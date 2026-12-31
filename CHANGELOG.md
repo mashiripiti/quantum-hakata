@@ -1,5 +1,11 @@
 # Amendments
 
+## Postponement of the start, 31 December 2026
+
+The author postponed the start of the study before any pulse was used, before any order of the questions was drawn, and before any throw. The pulse of 1 January 2027, 06:00:00 UTC, is not used. The programs that draw the order, send the throw and read the observations have no schedule and stop unless a file `START` is present. Versions 1, 2 and 3 of the protocol were therefore never executed.
+
+The start will be a new version of the protocol. In it the pulse is defined by a fixed interval after the publication of that version, so that no date is known before publication. The rule that excludes a question closing on or before the day of the throw remains. Until that version is published, `RULES.md` holds version 3 for the record and is not in force.
+
 ## Version 3, 31 December 2026
 
 Published before the pulse that orders the questions existed, before the throw, and before any observation. The question set, its numbering, its cuts, the rule for the pulse and the reading are unchanged. The amendments follow a review of version 2 for statistical power and for threats to validity. Version 2 is commit `9727990`, and its rules were published in commit `c41d869`.

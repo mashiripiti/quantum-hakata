@@ -6,7 +6,9 @@ A prospective randomised test of a four-tablet divination system against 300 pub
 
 Hakata are four carved tablets used for divination in Zimbabwe and neighbouring countries. Each lands marked side up or marked side down, which gives sixteen falls. In this study four qubits of a quantum computer generate the falls. A function verified in Lean 4 maps each fall to one of sixteen intervals of a public numerical variable. The null hypothesis states that falls and observations are independent, so that the probability of a correct interval is 1/16. The protocol, the questions and the analysis were published before the randomisation. The study is not registered with a registry. Site: [quantum-hakata.pages.dev](https://quantum-hakata.pages.dev).
 
-- `RULES.md`: the protocol, version 3.
+**Status: the start is postponed and no date is set. No order has been drawn and no throw has been made. See `CHANGELOG.md`.**
+
+- `RULES.md`: the protocol, version 3, never executed.
 - `CHANGELOG.md`: every amendment, with its reason.
 - `pool/pool.csv`: 300 questions, 25 closing in each month, each with a source, dates and 15 cuts.
 - `locked/SHA256SUMS`: the SHA-256 values of the files that do not change.

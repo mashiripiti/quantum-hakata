@@ -1,7 +1,6 @@
 name: Read what has come true
 on:
-  schedule: [{cron: "30 9 * * *"}]
-  workflow_dispatch: {}
+  workflow_dispatch: {}              # no schedule: the start is postponed, see CHANGELOG.md
 permissions: {contents: write, id-token: write, attestations: write}
 concurrency: {group: collect}
 jobs:
@@ -10,6 +9,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
+      - name: The start
+        run: '[ -f START ] || { echo "The start of the study is not set. Nothing is done."; exit 1; }'
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: pip install -q -r code/requirements.txt -r code/requirements-ledger.txt

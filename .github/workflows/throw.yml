@@ -1,8 +1,6 @@
 name: The throw
-on:                                   # follows the pick by itself, as soon as the key to IBM's machine is there; no hand needed
-  workflow_run: {workflows: [The pick], types: [completed]}
-  schedule: [{cron: "40 */3 * 1,2 *"}]
-  workflow_dispatch: {}
+on:
+  workflow_dispatch: {}              # no schedule and no trigger by the pick: the start is postponed, see CHANGELOG.md
 permissions: {contents: write, id-token: write, attestations: write}
 concurrency: {group: throw}
 jobs:
@@ -12,6 +10,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
+      - name: The start
+        run: '[ -f START ] || { echo "The start of the study is not set. Nothing is done."; exit 1; }'
       - id: ready
         run: if [ -f locked/picked.json ] && [ ! -f locked/throw.json ] && [ -n "$KEY" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "Nothing to do. Picked:" $([ -f locked/picked.json ] && echo yes || echo no) "Thrown:" $([ -f locked/throw.json ] && echo yes || echo no) "Key:" $([ -n "$KEY" ] && echo yes || echo no); fi
         env: {KEY: "${{ secrets.IBM_QUANTUM_TOKEN }}"}

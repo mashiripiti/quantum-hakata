@@ -1,7 +1,7 @@
 name: The ledger
 on:
   push: {branches: [main], paths: [locked/SHA256SUMS, RULES.md, "pool/**", "code/**", "lean/**", ".github/workflows/**"]}
-  schedule: [{cron: "20 */4 1-7 1 *"}]
+  schedule: [{cron: "20 */6 * * *"}]     # collects the stamps that Bitcoin has confirmed
   workflow_dispatch: {}
 permissions: {contents: write, id-token: write, attestations: write}
 concurrency: {group: ledger}
