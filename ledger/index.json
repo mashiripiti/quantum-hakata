@@ -50,8 +50,8 @@
   ],
   "fingerprint": "81ee7788e9711ab6f195afaaf97ea3d128258f4b28ef6afd98ac7c3e03420ec3",
   "previous": null,
-  "stamp": "pending",
-  "bitcoin_block": null
+  "stamp": "confirmed",
+  "bitcoin_block": 982499
  },
  {
   "entry": 2,
@@ -66,8 +66,8 @@
   ],
   "fingerprint": "083ce510b15554ae67c1f3e0764d941b8474200095f006ed063dcdb6a16bdf7e",
   "previous": "81ee7788e9711ab6f195afaaf97ea3d128258f4b28ef6afd98ac7c3e03420ec3",
-  "stamp": "pending",
-  "bitcoin_block": null
+  "stamp": "confirmed",
+  "bitcoin_block": 982500
  },
  {
   "entry": 3,
@@ -96,6 +96,24 @@
   ],
   "fingerprint": "af95d7de5b6585e591f5f401f8a3b22041f94f7aed1364a95b2866a55f6db30f",
   "previous": "083ce510b15554ae67c1f3e0764d941b8474200095f006ed063dcdb6a16bdf7e",
+  "stamp": "pending",
+  "bitcoin_block": null
+ },
+ {
+  "entry": 4,
+  "what": "The start is postponed: no pick, no throw, no reading",
+  "written": "2026-12-31T20:01:59+00:00",
+  "set_off_by": "push",
+  "commit": "31ec28b3f5f8ded01e8dc285b80fba8afa3084eb",
+  "run": "https://github.com/mashiripiti/quantum-hakata/actions/runs/53029832596",
+  "changed": [
+   ".github/workflows/collect.yml",
+   ".github/workflows/ledger.yml",
+   ".github/workflows/pick.yml",
+   ".github/workflows/throw.yml"
+  ],
+  "fingerprint": "abafceddf743831a944349af5589c412aedee804f62d1bb3e7200a1c54813468",
+  "previous": "af95d7de5b6585e591f5f401f8a3b22041f94f7aed1364a95b2866a55f6db30f",
   "stamp": "pending",
   "bitcoin_block": null
  }
