@@ -1,0 +1,42 @@
+// What the figures share: the frame with its reading line and controls, the eye that a hand can lead, and start, pause and dispose.
+import * as T from "three"; import { figure, figs, run, still } from "./stage.js"; import { lights } from "./slab.js"; import { wake as wakeSound, mute } from "./knock.js";
+export const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), clamp = T.MathUtils.clamp, damp = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt)), smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }; let running = false;
+/* the frame. make(canvas, frame) builds the figure and returns { tick, dispose, ... } */
+export function frame(host, label, { ratio = 1.42 } = {}) {
+  host.classList.add("ghosts"); const stage = el("div", "ghost-stage"), canvas = el("canvas"), tags = el("div", "ghost-tags"), line = el("p", "ghost-line"), bar = el("div", "ghost-bar"); stage.style.setProperty("--ratio", ratio); canvas.tabIndex = 0; canvas.setAttribute("role", "img"); canvas.setAttribute("aria-label", label); canvas.style.touchAction = "pan-y"; tags.ariaHidden = "true"; line.setAttribute("aria-live", "polite"); stage.append(canvas, tags); host.append(stage, line, bar); const off = [];
+  const X = { host, stage, canvas, tags, line, bar, still, sound: false, say(t) { if (line.textContent !== t) line.textContent = t; },
+    on(e, h, o, on = canvas) { on.addEventListener(e, h, o); off.push(() => on.removeEventListener(e, h, o)); },
+    button(t, h, to = bar) { const b = el("button", "", t); b.type = "button"; b.onclick = () => { wakeSound(); h(b); X.f?.wake(1); }; to.append(b); return b; },
+    group(t) { const g = el("span", "one"); g.append(el("i", "", t)); bar.append(g); return g; },
+    choice(list, h, first = 0, to = bar) { const B = list.map((t, i) => X.button(t, () => { pick(i); h(i); }, to)), pick = i => B.forEach((b, k) => b.setAttribute("aria-pressed", k === i)); pick(first); return { B, pick }; },
+    /* things sound when they strike; whoever wants silence presses here */
+    soundButton() { const b = X.button("Sound off", () => { b.textContent = mute() ? "Sound on" : "Sound off"; }); return b; },
+    tag(c = "ghost-tag") { const s = el("span", c); tags.append(s); return s; },
+    /* puts a tag at a point of the room */
+    pin(s, p, cam, show = 1, dy = -100) { if (!show) { s.style.opacity = 0; return; } const q = p.clone().project(cam), w = canvas.clientWidth, h = canvas.clientHeight, hw = s.offsetWidth / 2 + 4; s.style.transform = `translate(${clamp((q.x + 1) / 2 * w, hw, w - hw).toFixed(1)}px,${((1 - q.y) / 2 * h).toFixed(1)}px) translate(-50%,${dy}%)`; s.style.opacity = show; },
+    /* starts the drawing; o is what figure() of stage.js takes */
+    draw(o) { X.f = figure(canvas, o); X.light && (X.light.wake = () => X.f.wake(.5)); return X.f; }, light: lights(),
+    handle(api, kill) { const f = X.f, wake = f.wake; return { api, canvas, figure: f, frame: X, start() { f.wake = wake; wake(1); if (!running) { running = true; requestAnimationFrame(run); } }, pause() { f.awake = 0; f.wake = () => { }; }, dispose() { off.forEach(k => k()); kill?.(); X.light.stone.dispose(); const i = figs.indexOf(f); if (i >= 0) figs.splice(i, 1); f.seen = false; f.wake = () => { }; host.replaceChildren(); host.classList.remove("ghosts"); } }; } }; return X;
+}
+/* the eye: it looks at `at` from the distance d, turns with a drawn hand and settles; round = true looks at the back of the wall */
+export function eye(X, cam, o) {
+  const E = { yaw: 0, pitch: o.pitch, yawTo: 0, pitchTo: o.pitch, at: o.at.clone(), atTo: o.at.clone(), zoom: 1, zoomTo: 1, round: false, drag: null, free: true, ...o, home: { at: o.at.clone(), pitch: o.pitch } };
+  E.turn = v => { E.round = v ?? !E.round; E.yawTo = E.round ? Math.PI : 0; E.pitchTo = E.round ? .06 : E.home.pitch; E.zoomTo = 1; E.atTo.copy(E.round ? o.rear : E.home.at); X.f.wake(1); return E.round; };
+  E.by = (dx, dy) => { if (E.round) return; E.yaw = E.yawTo = clamp(E.yaw - dx * .005, -(o.swing ?? 1), o.swing ?? 1); E.pitch = E.pitchTo = clamp(E.pitch + dy * .004, o.low ?? .03, o.top ?? 1.1); };
+  E.tick = (dt, [w, h]) => { const k = X.still ? 1e3 : 4.5, a = Math.abs(E.yaw - E.yawTo) + Math.abs(E.pitch - E.pitchTo) + Math.abs(E.zoom - E.zoomTo) + E.at.distanceTo(E.atTo) * .02; E.yaw = damp(E.yaw, E.yawTo, k, dt); E.pitch = damp(E.pitch, E.pitchTo, k, dt); E.zoom = damp(E.zoom, E.zoomTo, k, dt); E.at.lerp(E.atTo, 1 - Math.exp(-k * dt)); const t = Math.tan(T.MathUtils.degToRad(cam.fov / 2)), q = Math.abs(Math.sin(E.yaw / 2)), W = o.width + ((o.rearWidth || o.width) - o.width) * q, HH = o.height + ((o.rearHeight || o.height) - o.height) * q, D = Math.max(W / 2 / t / (w / h), HH / 2 / t) / E.zoom; cam.aspect = w / h; cam.position.set(E.at.x + D * Math.sin(E.yaw) * Math.cos(E.pitch), E.at.y + D * Math.sin(E.pitch), E.at.z + D * Math.cos(E.yaw) * Math.cos(E.pitch)); cam.near = Math.max(1, D * .25); cam.far = D * 3 + 200; cam.lookAt(E.at); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); E.D = D; return a > .0008; }; return E;
+}
+/* the pointer: where it is, its ray, how fast it passes */
+export function pointer(X, cam, h = {}) {
+  const P = { on: false, x: 0, y: 0, dx: 0, dy: 0, down: null, ray: new T.Raycaster() }, n = new T.Vector2(), set = e => { P.x = e.clientX; P.y = e.clientY; };
+  P.aim = (x = P.x, y = P.y) => { const b = X.canvas.getBoundingClientRect(); n.set((x - b.left) / b.width * 2 - 1, 1 - (y - b.top) / b.height * 2); P.ray.setFromCamera(n, cam); return P.ray.ray; };
+  P.px = v => { const b = X.canvas.getBoundingClientRect(), q = v.clone().project(cam); return [b.left + (q.x + 1) / 2 * b.width, b.top + (1 - q.y) / 2 * b.height]; };
+  X.on("pointerenter", e => { P.on = true; set(e); h.enter?.(e); X.f.wake(); }); X.on("pointermove", e => { const dx = e.clientX - P.x, dy = e.clientY - P.y, was = P.on; P.on = true; set(e); if (!was) return; const d = P.down; if (d && d.id === e.pointerId) { d.far += Math.hypot(dx, dy); if (d.far > 6) h.drag?.(dx, dy, d, e); } else { P.dx += dx; P.dy += dy; h.pass?.(dx, dy, e); } X.f.wake(); });
+  X.on("pointerleave", () => { if (!P.down) P.on = false; X.f.wake(); }); X.on("pointerdown", e => { if (e.button) return; wakeSound(); P.on = true; set(e); P.down = { id: e.pointerId, far: 0, touch: e.pointerType === "touch" }; h.down?.(P.down, e); if (!P.down.touch || P.down.hold) X.canvas.setPointerCapture(e.pointerId); if (P.down.hold) X.canvas.style.touchAction = "none"; X.f.wake(1); });
+  const up = e => { const d = P.down; if (!d || d.id !== e.pointerId) return; P.down = null; X.canvas.style.touchAction = "pan-y"; if (e.type === "pointerup" && d.far <= 6) h.press?.(d, e); h.up?.(d, e); if (d.touch) P.on = false; X.f.wake(1); }; X.on("pointerup", up); X.on("pointercancel", up); X.on("touchmove", e => { if (P.down?.hold) e.preventDefault(); }, { passive: false }); return P;
+}
+/* the lamp that follows the hand: it hangs in front of the point p */
+export const lamp = (light, on, p, dt, back = V(0, 14, 20)) => { const u = light.u; const w = u.uHandOn.value; u.uHandOn.value = damp(w, on ? 1 : 0, 9, dt); if (on && p) u.uHand.value.lerp(p.clone().add(back), 1 - Math.exp(-14 * dt)); return Math.abs(u.uHandOn.value - (on ? 1 : 0)) > .004; };
+/* the engraved page on the back of a stage: a title, then paragraphs (text), headings ({ h }) and rows ({ row: [..], at: [..] }); widths in hundredths */
+export const page = (title, list, { size = 2.1, top = 11 } = {}) => (g, w, h, F) => { const u = w / 100; let y = top; const put = (s, x, z, f = "400") => { g.font = `${f} ${z * u}px ${F}`; g.fillText(s, x * u, y * u); }; g.textAlign = "left"; put(title, 8, 4, "600"); y += 2; g.fillRect(8 * u, y * u, 84 * u, .12 * u); y += 2.4 + size;
+  for (const k of list) { if (k.h) { y += 1.5; put(k.h, 8, size * 1.24, "600"); y += size * 1.8; continue; } if (k.row) { k.row.forEach((s, i) => put(String(s), k.at[i], size, k.bold ? "600" : "400")); y += size * 1.62; continue; } const f = k.i ? "italic 400" : "400"; g.font = `${f} ${size * u}px ${F}`; let line = ""; for (const word of (k.i || k).split(" ")) { if (g.measureText(line + word).width > 84 * u) { put(line, 8, size, f); y += size * 1.42; line = ""; } line += word + " "; } put(line, 8, size, f); y += size * 1.8; } };

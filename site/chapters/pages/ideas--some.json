@@ -1,0 +1,69 @@
+{
+ "slug": "ideas/some",
+ "file": "pages/ideas--some.html",
+ "title": "Malidoma Somé and the thing that knowledge can't eat",
+ "part": "0 Ideas",
+ "order": 2,
+ "summary": "A Dagara writer with a doctorate from Brandeis told the West that his people have no word for the supernatural. What he meant, what he says of technology and divination, what can be checked and what cannot.",
+ "words": 1405,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-word",
+   "text": "The word"
+  },
+  {
+   "level": 3,
+   "id": "the-man",
+   "text": "The man"
+  },
+  {
+   "level": 3,
+   "id": "the-elders-watch-a-film",
+   "text": "The elders watch a film"
+  },
+  {
+   "level": 3,
+   "id": "technology-without-machines",
+   "text": "Technology without machines"
+  },
+  {
+   "level": 3,
+   "id": "two-ways-of-not-believing-him",
+   "text": "Two ways of not believing him"
+  },
+  {
+   "level": 3,
+   "id": "what-the-word-does-for-this-study",
+   "text": "What the word does for this study"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "some94",
+  "someenc",
+  "some10",
+  "wikisome",
+  "heraclitean",
+  "tengan"
+ ],
+ "links": [
+  "ideas/technology-and-magic",
+  "ideas/african-thought",
+  "ch4",
+  "ch7"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The later books, with his account of cowrie divination, have not been read here.",
+  "No independent account of his initiation is known to us.",
+  "The word yielbongura should be checked with speakers of Dagara and in a dictionary."
+ ],
+ "data": []
+}

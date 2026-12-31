@@ -1,0 +1,34 @@
+{
+ "all_complete": [],
+ "all_nodup": [],
+ "read_bounds": [],
+ "read_parity": [],
+ "one_answer": [],
+ "unread_read": [],
+ "read_injective": [
+  "unread_read"
+ ],
+ "read_unread": [
+  "read_parity"
+ ],
+ "fair": [
+  "read_parity"
+ ],
+ "rangeOf_bounds": [],
+ "below_iff": [],
+ "covered": [
+  "rangeOf_bounds",
+  "below_iff"
+ ],
+ "no_overlap": [
+  "rangeOf_bounds",
+  "below_iff"
+ ],
+ "exactly_one_range": [
+  "covered",
+  "no_overlap"
+ ],
+ "distance_is_rps": [],
+ "distance_zero": [],
+ "quarters_are_fair": []
+}

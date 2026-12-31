@@ -1,0 +1,50 @@
+{
+ "settings": "hard contacts: step 0.05 ms, solref .00025, solimp .99 .999 .00005; bone; height 30 cm; random attitude; spin about 12 rad/s; spacing 8.4 cm",
+ "falls": 1940,
+ "each_tablet": {
+  "Chitokwadzima": {
+   "up": 792,
+   "down": 776,
+   "lean": 236,
+   "edge": 136
+  },
+  "Kwami": {
+   "lean": 305,
+   "down": 724,
+   "up": 763,
+   "edge": 148
+  },
+  "Chirume": {
+   "down": 764,
+   "up": 748,
+   "lean": 271,
+   "edge": 157
+  },
+  "Nhokwara": {
+   "edge": 155,
+   "down": 805,
+   "up": 835,
+   "lean": 145
+  }
+ },
+ "all_four_flat": 976,
+ "counts": [
+  59,
+  63,
+  64,
+  61,
+  54,
+  53,
+  55,
+  69,
+  62,
+  61,
+  58,
+  53,
+  70,
+  65,
+  58,
+  71
+ ],
+ "chi2_15df": 8.36
+}

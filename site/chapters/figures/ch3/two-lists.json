@@ -1,0 +1,295 @@
+{
+ "van_binsbergen": {
+  "tablets": [
+   "Chilume",
+   "Kwami",
+   "Lumwe",
+   "Ntakwala"
+  ],
+  "falls": {
+   "0000": "Mashangula",
+   "0001": "Ntakwala",
+   "0010": "Lumwe",
+   "0011": "Mitengwe",
+   "0100": "Kwami",
+   "0101": "Mbango",
+   "0110": "Take",
+   "0111": "Kwaga",
+   "1000": "Chilume",
+   "1001": "Mpululu",
+   "1010": "Zvibili",
+   "1011": "Ntagwana",
+   "1100": "Mbizimbili",
+   "1101": "Ku-lela",
+   "1110": "Vuba",
+   "1111": "Mbunga"
+  }
+ },
+ "werbner": {
+  "tablets": [
+   "Nkwame",
+   "Cilume",
+   "Takwala",
+   "Lungwe"
+  ],
+  "falls": {
+   "0000": "Mashangulo",
+   "1000": "Nkwame",
+   "0100": "Cilume",
+   "0010": "Takwala",
+   "0001": "Lungwe",
+   "0111": "Nthakwana",
+   "1011": "Gwazha",
+   "1101": "Mpululu",
+   "1110": "Kulela",
+   "1111": "Cidzuku",
+   "1100": "Mbizi Mbili",
+   "1010": "Vuba (Bango)",
+   "1001": "Take (Shange)",
+   "0101": "Zhibili",
+   "0110": "Cibele",
+   "0011": "Mitembwe"
+  }
+ },
+ "same_name": {
+  "Mashangula": "Mashangulo",
+  "Ntakwala": "Takwala",
+  "Lumwe": "Lungwe",
+  "Mitengwe": "Mitembwe",
+  "Kwami": "Nkwame",
+  "Mbango": "Vuba (Bango)",
+  "Take": "Take (Shange)",
+  "Kwaga": "Gwazha",
+  "Chilume": "Cilume",
+  "Mpululu": "Mpululu",
+  "Zvibili": "Zhibili",
+  "Ntagwana": "Nthakwana",
+  "Mbizimbili": "Mbizi Mbili",
+  "Ku-lela": "Kulela"
+ },
+ "all_24_pairings": [
+  {
+   "pairs": {
+    "Chilume": "Cilume",
+    "Kwami": "Nkwame",
+    "Lumwe": "Lungwe",
+    "Ntakwala": "Takwala"
+   },
+   "same_name_same_place": 13
+  },
+  {
+   "pairs": {
+    "Chilume": "Cilume",
+    "Kwami": "Takwala",
+    "Lumwe": "Lungwe",
+    "Ntakwala": "Nkwame"
+   },
+   "same_name_same_place": 7
+  },
+  {
+   "pairs": {
+    "Chilume": "Cilume",
+    "Kwami": "Nkwame",
+    "Lumwe": "Takwala",
+    "Ntakwala": "Lungwe"
+   },
+   "same_name_same_place": 7
+  },
+  {
+   "pairs": {
+    "Chilume": "Lungwe",
+    "Kwami": "Nkwame",
+    "Lumwe": "Cilume",
+    "Ntakwala": "Takwala"
+   },
+   "same_name_same_place": 6
+  },
+  {
+   "pairs": {
+    "Chilume": "Takwala",
+    "Kwami": "Nkwame",
+    "Lumwe": "Lungwe",
+    "Ntakwala": "Cilume"
+   },
+   "same_name_same_place": 6
+  },
+  {
+   "pairs": {
+    "Chilume": "Nkwame",
+    "Kwami": "Cilume",
+    "Lumwe": "Lungwe",
+    "Ntakwala": "Takwala"
+   },
+   "same_name_same_place": 6
+  },
+  {
+   "pairs": {
+    "Chilume": "Cilume",
+    "Kwami": "Lungwe",
+    "Lumwe": "Nkwame",
+    "Ntakwala": "Takwala"
+   },
+   "same_name_same_place": 5
+  },
+  {
+   "pairs": {
+    "Chilume": "Lungwe",
+    "Kwami": "Takwala",
+    "Lumwe": "Cilume",
+    "Ntakwala": "Nkwame"
+   },
+   "same_name_same_place": 3
+  },
+  {
+   "pairs": {
+    "Chilume": "Lungwe",
+    "Kwami": "Nkwame",
+    "Lumwe": "Takwala",
+    "Ntakwala": "Cilume"
+   },
+   "same_name_same_place": 3
+  },
+  {
+   "pairs": {
+    "Chilume": "Takwala",
+    "Kwami": "Cilume",
+    "Lumwe": "Lungwe",
+    "Ntakwala": "Nkwame"
+   },
+   "same_name_same_place": 3
+  },
+  {
+   "pairs": {
+    "Chilume": "Takwala",
+    "Kwami": "Nkwame",
+    "Lumwe": "Cilume",
+    "Ntakwala": "Lungwe"
+   },
+   "same_name_same_place": 3
+  },
+  {
+   "pairs": {
+    "Chilume": "Cilume",
+    "Kwami": "Lungwe",
+    "Lumwe": "Takwala",
+    "Ntakwala": "Nkwame"
+   },
+   "same_name_same_place": 3
+  },
+  {
+   "pairs": {
+    "Chilume": "Cilume",
+    "Kwami": "Takwala",
+    "Lumwe": "Nkwame",
+    "Ntakwala": "Lungwe"
+   },
+   "same_name_same_place": 3
+  },
+  {
+   "pairs": {
+    "Chilume": "Nkwame",
+    "Kwami": "Takwala",
+    "Lumwe": "Lungwe",
+    "Ntakwala": "Cilume"
+   },
+   "same_name_same_place": 3
+  },
+  {
+   "pairs": {
+    "Chilume": "Nkwame",
+    "Kwami": "Cilume",
+    "Lumwe": "Takwala",
+    "Ntakwala": "Lungwe"
+   },
+   "same_name_same_place": 3
+  },
+  {
+   "pairs": {
+    "Chilume": "Lungwe",
+    "Kwami": "Cilume",
+    "Lumwe": "Nkwame",
+    "Ntakwala": "Takwala"
+   },
+   "same_name_same_place": 2
+  },
+  {
+   "pairs": {
+    "Chilume": "Takwala",
+    "Kwami": "Lungwe",
+    "Lumwe": "Nkwame",
+    "Ntakwala": "Cilume"
+   },
+   "same_name_same_place": 2
+  },
+  {
+   "pairs": {
+    "Chilume": "Nkwame",
+    "Kwami": "Lungwe",
+    "Lumwe": "Cilume",
+    "Ntakwala": "Takwala"
+   },
+   "same_name_same_place": 2
+  },
+  {
+   "pairs": {
+    "Chilume": "Lungwe",
+    "Kwami": "Takwala",
+    "Lumwe": "Nkwame",
+    "Ntakwala": "Cilume"
+   },
+   "same_name_same_place": 1
+  },
+  {
+   "pairs": {
+    "Chilume": "Lungwe",
+    "Kwami": "Cilume",
+    "Lumwe": "Takwala",
+    "Ntakwala": "Nkwame"
+   },
+   "same_name_same_place": 1
+  },
+  {
+   "pairs": {
+    "Chilume": "Takwala",
+    "Kwami": "Lungwe",
+    "Lumwe": "Cilume",
+    "Ntakwala": "Nkwame"
+   },
+   "same_name_same_place": 1
+  },
+  {
+   "pairs": {
+    "Chilume": "Takwala",
+    "Kwami": "Cilume",
+    "Lumwe": "Nkwame",
+    "Ntakwala": "Lungwe"
+   },
+   "same_name_same_place": 1
+  },
+  {
+   "pairs": {
+    "Chilume": "Nkwame",
+    "Kwami": "Lungwe",
+    "Lumwe": "Takwala",
+    "Ntakwala": "Cilume"
+   },
+   "same_name_same_place": 1
+  },
+  {
+   "pairs": {
+    "Chilume": "Nkwame",
+    "Kwami": "Takwala",
+    "Lumwe": "Cilume",
+    "Ntakwala": "Lungwe"
+   },
+   "same_name_same_place": 1
+  }
+ ],
+ "falls_of_two_or_more": {
+  "of": 11,
+  "agree": 8,
+  "random_orders": 1000000,
+  "highest_seen": 8,
+  "mean": 0.909174
+ }
+}

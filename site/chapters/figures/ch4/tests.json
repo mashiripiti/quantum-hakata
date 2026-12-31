@@ -1,0 +1,81 @@
+{
+ "note": "Hits of the I Ching series are counted back from the printed rates; intervals of the first six rows are 95% Wilson intervals computed here, those of the last two are the bootstrap intervals of the source.",
+ "rows": [
+  {
+   "name": "I Ching, series 1",
+   "size": "93 people",
+   "hits": 30,
+   "n": 93,
+   "chance": 0.25,
+   "rate": 0.3225806451612903,
+   "low": 0.23624803528547356,
+   "high": 0.4229893172572353
+  },
+  {
+   "name": "I Ching, series 2",
+   "size": "107 people",
+   "hits": 37,
+   "n": 107,
+   "chance": 0.25,
+   "rate": 0.34579439252336447,
+   "low": 0.2624314009416045,
+   "high": 0.4398464441995699
+  },
+  {
+   "name": "I Ching, series 3",
+   "size": "43 people",
+   "hits": 11,
+   "n": 43,
+   "chance": 0.25,
+   "rate": 0.2558139534883721,
+   "low": 0.14929365877065542,
+   "high": 0.40238689868254857
+  },
+  {
+   "name": "I Ching, three series together",
+   "size": "243 people",
+   "hits": 78,
+   "n": 243,
+   "chance": 0.25,
+   "rate": 0.32098765432098764,
+   "low": 0.26546588719814396,
+   "high": 0.38208136577704327
+  },
+  {
+   "name": "Astrologers, first or second choice",
+   "size": "116 charts",
+   "hits": 86,
+   "n": 116,
+   "chance": 0.6666666666666666,
+   "rate": 0.7413793103448276,
+   "low": 0.6548629844406985,
+   "high": 0.8124204964207052
+  },
+  {
+   "name": "Astrologers, first choice",
+   "size": "116 charts",
+   "hits": 40,
+   "n": 116,
+   "chance": 0.3333333333333333,
+   "rate": 0.3448275862068966,
+   "low": 0.2645561947174846,
+   "high": 0.4350472818716131
+  },
+  {
+   "name": "Language models with tarot",
+   "size": "600 forecasts",
+   "chance": 0.5,
+   "rate": 0.46,
+   "low": 0.42,
+   "high": 0.5
+  },
+  {
+   "name": "Language models with the I Ching",
+   "size": "600 forecasts",
+   "chance": 0.5,
+   "rate": 0.38,
+   "low": 0.34,
+   "high": 0.42
+  }
+ ]
+}

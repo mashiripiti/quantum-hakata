@@ -1,0 +1,67 @@
+{
+ "slug": "method/order",
+ "file": "pages/method--order.html",
+ "title": "The order of the questions, by a public number",
+ "part": "1 Method",
+ "order": 3,
+ "summary": "Why the questions are put in order by a random number that did not exist when they were published, how the beacon works, how the order is computed, and what an attacker could still do.",
+ "words": 1105,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-problem",
+   "text": "The problem"
+  },
+  {
+   "level": 3,
+   "id": "the-solution",
+   "text": "The solution"
+  },
+  {
+   "level": 3,
+   "id": "the-calculation",
+   "text": "The calculation"
+  },
+  {
+   "level": 3,
+   "id": "how-a-pulse-is-made",
+   "text": "How a pulse is made"
+  },
+  {
+   "level": 3,
+   "id": "what-the-beacon-does-not-promise",
+   "text": "What the beacon does not promise"
+  },
+  {
+   "level": 3,
+   "id": "the-substitute",
+   "text": "The substitute"
+  },
+  {
+   "level": 3,
+   "id": "the-attack-that-remains-and-its-size",
+   "text": "The attack that remains, and its size"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [
+  "nistbeacon",
+  "kelsey",
+  "drand"
+ ],
+ "links": [
+  "method/record"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The beacon of NIST is offered as a trial service. A combination of two beacons would be stronger.",
+  "Nobody outside NIST can check how a single pulse was made."
+ ],
+ "data": []
+}

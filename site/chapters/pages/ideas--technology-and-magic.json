@@ -1,0 +1,64 @@
+{
+ "slug": "ideas/technology-and-magic",
+ "file": "pages/ideas--technology-and-magic.html",
+ "title": "Indistinguishable from magic",
+ "part": "0 Ideas",
+ "order": 3,
+ "summary": "Clarke’s third law, read forwards and backwards. Magic as the technology that costs nothing, technology as a spell cast by difficulty, and divination described as an instrument with a specification.",
+ "words": 1282,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-law-and-its-date",
+   "text": "The law and its date"
+  },
+  {
+   "level": 3,
+   "id": "gell-the-baseline-of-zero-work",
+   "text": "Gell: the baseline of zero work"
+  },
+  {
+   "level": 3,
+   "id": "a-quantum-computer-as-a-prow-board",
+   "text": "A quantum computer as a prow-board"
+  },
+  {
+   "level": 3,
+   "id": "divination-described-as-an-instrument",
+   "text": "Divination described as an instrument"
+  },
+  {
+   "level": 3,
+   "id": "where-the-comparison-breaks",
+   "text": "Where the comparison breaks"
+  },
+  {
+   "level": 3,
+   "id": "the-law-turned-round",
+   "text": "The law, turned round"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "clarke",
+  "gell92"
+ ],
+ "links": [
+  "method/throw",
+  "ch6",
+  "ch4",
+  "ideas/african-thought"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Marcel Mauss and Henri Hubert, A general theory of magic (1902 to 1903), has not been read here and is only named.",
+  "Gell's shorter essay of 1988 was read in a summary."
+ ],
+ "data": []
+}

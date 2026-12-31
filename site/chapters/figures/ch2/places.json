@@ -1,0 +1,107 @@
+{
+ "note": "Positions are of the chief town or centre of the people named and are no boundary.",
+ "places": [
+  {
+   "name": "Court of the Munhumutapa, 1561",
+   "lon": 30.95,
+   "lat": -16.25,
+   "kind": "early witness or find"
+  },
+  {
+   "name": "Hinterland of Sofala, 1609",
+   "lon": 34.72,
+   "lat": -20.18,
+   "kind": "early witness or find"
+  },
+  {
+   "name": "Khami, ivory pieces",
+   "lon": 28.43,
+   "lat": -20.16,
+   "kind": "early witness or find"
+  },
+  {
+   "name": "Great Zimbabwe, 1891",
+   "lon": 30.93,
+   "lat": -20.27,
+   "kind": "early witness or find"
+  },
+  {
+   "name": "Shona",
+   "lon": 30.9,
+   "lat": -18.7,
+   "kind": "Kwami senior female"
+  },
+  {
+   "name": "Bikita",
+   "lon": 31.62,
+   "lat": -20.1,
+   "kind": "Kwami senior female"
+  },
+  {
+   "name": "Francistown",
+   "lon": 27.51,
+   "lat": -21.17,
+   "kind": "Kwami senior female"
+  },
+  {
+   "name": "Western Kalanga",
+   "lon": 27.1,
+   "lat": -20.72,
+   "kind": "Kwami senior male"
+  },
+  {
+   "name": "Ndebele",
+   "lon": 28.9,
+   "lat": -19.55,
+   "kind": "Kwami senior male"
+  },
+  {
+   "name": "Venda",
+   "lon": 30.5,
+   "lat": -22.95,
+   "kind": "Kwami senior male"
+  },
+  {
+   "name": "Gananwa",
+   "lon": 28.95,
+   "lat": -23.1,
+   "kind": "Kwami senior male"
+  },
+  {
+   "name": "Tswapong",
+   "lon": 27.6,
+   "lat": -22.65,
+   "kind": "Kwami senior male"
+  },
+  {
+   "name": "Pedi",
+   "lon": 30.0,
+   "lat": -24.55,
+   "kind": "Kwami senior male"
+  },
+  {
+   "name": "Kwena",
+   "lon": 25.5,
+   "lat": -24.4,
+   "kind": "Kwami senior male"
+  },
+  {
+   "name": "Tati",
+   "lon": 27.75,
+   "lat": -21.6,
+   "kind": "no Kwami name"
+  },
+  {
+   "name": "Masemola",
+   "lon": 29.65,
+   "lat": -24.95,
+   "kind": "no Kwami name"
+  },
+  {
+   "name": "Ngwaketse",
+   "lon": 25.35,
+   "lat": -25.0,
+   "kind": "no Kwami name"
+  }
+ ]
+}

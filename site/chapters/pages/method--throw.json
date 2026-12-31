@@ -1,0 +1,63 @@
+{
+ "slug": "method/throw",
+ "file": "pages/method--throw.html",
+ "title": "The throw",
+ "part": "1 Method",
+ "order": 4,
+ "summary": "The circuit, the job, the choice of the four qubits, why each question gets one shot and no more, why everything is in one job, and how it is made certain that the first throw is the only one.",
+ "words": 1129,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-circuit",
+   "text": "The circuit"
+  },
+  {
+   "level": 3,
+   "id": "the-job",
+   "text": "The job"
+  },
+  {
+   "level": 3,
+   "id": "one-shot-for-one-question",
+   "text": "One shot for one question"
+  },
+  {
+   "level": 3,
+   "id": "which-machine-which-qubits",
+   "text": "Which machine, which qubits"
+  },
+  {
+   "level": 3,
+   "id": "the-first-throw-is-the-only-throw",
+   "text": "The first throw is the only throw"
+  },
+  {
+   "level": 3,
+   "id": "when-the-throw-is-made",
+   "text": "When the throw is made"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [],
+ "links": [
+  "ch7",
+  "method/alternation",
+  "ch6",
+  "method/control"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [
+  "n_test_shots"
+ ],
+ "open_questions": [
+  "The report of the machine rests on the word of one manufacturer.",
+  "A run on a second machine of another kind would show whether anything depends on the first."
+ ],
+ "data": []
+}

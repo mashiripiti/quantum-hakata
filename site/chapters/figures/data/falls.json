@@ -1,0 +1,178 @@
+[
+ {
+  "r": 1,
+  "bits": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "name": "Mashangula",
+  "alt": "All four tablets marked side down."
+ },
+ {
+  "r": 2,
+  "bits": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "name": "Ntakwala",
+  "alt": "Nhokwara marked side up, Chitokwadzima, Kwami and Chirume marked side down."
+ },
+ {
+  "r": 3,
+  "bits": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "name": "Lumwe",
+  "alt": "Chirume marked side up, Chitokwadzima, Kwami and Nhokwara marked side down."
+ },
+ {
+  "r": 4,
+  "bits": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "name": "Mitengwe",
+  "alt": "Chirume and Nhokwara marked side up, Chitokwadzima and Kwami marked side down."
+ },
+ {
+  "r": 5,
+  "bits": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "name": "Kwami",
+  "alt": "Kwami marked side up, Chitokwadzima, Chirume and Nhokwara marked side down."
+ },
+ {
+  "r": 6,
+  "bits": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "name": "Mbango",
+  "alt": "Kwami and Nhokwara marked side up, Chitokwadzima and Chirume marked side down."
+ },
+ {
+  "r": 7,
+  "bits": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "name": "Take",
+  "alt": "Kwami and Chirume marked side up, Chitokwadzima and Nhokwara marked side down."
+ },
+ {
+  "r": 8,
+  "bits": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "name": "Kwaga",
+  "alt": "Kwami, Chirume and Nhokwara marked side up, Chitokwadzima marked side down."
+ },
+ {
+  "r": 9,
+  "bits": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "name": "Chilume",
+  "alt": "Chitokwadzima marked side up, Kwami, Chirume and Nhokwara marked side down."
+ },
+ {
+  "r": 10,
+  "bits": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "name": "Mpululu",
+  "alt": "Chitokwadzima and Nhokwara marked side up, Kwami and Chirume marked side down."
+ },
+ {
+  "r": 11,
+  "bits": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "name": "Zvibili",
+  "alt": "Chitokwadzima and Chirume marked side up, Kwami and Nhokwara marked side down."
+ },
+ {
+  "r": 12,
+  "bits": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "name": "Ntagwana",
+  "alt": "Chitokwadzima, Chirume and Nhokwara marked side up, Kwami marked side down."
+ },
+ {
+  "r": 13,
+  "bits": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "name": "Mbizimbili",
+  "alt": "Chitokwadzima and Kwami marked side up, Chirume and Nhokwara marked side down."
+ },
+ {
+  "r": 14,
+  "bits": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "name": "Ku-lela",
+  "alt": "Chitokwadzima, Kwami and Nhokwara marked side up, Chirume marked side down."
+ },
+ {
+  "r": 15,
+  "bits": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "name": "Vuba",
+  "alt": "Chitokwadzima, Kwami and Chirume marked side up, Nhokwara marked side down."
+ },
+ {
+  "r": 16,
+  "bits": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "name": "Mbunga",
+  "alt": "All four tablets marked side up."
+ }
+]

@@ -1,0 +1,779 @@
+{
+ "ascher": {
+  "status": "via",
+  "text": "Ascher, M. (1997). Malagasy <i>sikidy</i>: a case in ethnomathematics. <i>Historia Mathematica</i> 24.",
+  "url": "",
+  "via": "chemillier07",
+  "note": null
+ },
+ "super": {
+  "status": "read",
+  "text": "Association for Psychological Science (2015). Superforecasters: the art of accurate predictions. A summary of Mellers, B. et al. (2015), <i>Perspectives on Psychological Science</i> 10 (3), 267-281.",
+  "url": "https://www.psychologicalscience.org/news/minds-business/superforecasters-the-art-of-accurate-predictions.html",
+  "via": null,
+  "note": null
+ },
+ "avigad": {
+  "status": "read",
+  "text": "Avigad, J. (2023). Mathematics and the formal turn. arXiv:2311.00007.",
+  "url": "https://arxiv.org/abs/2311.00007",
+  "via": null,
+  "note": null
+ },
+ "bartos": {
+  "status": "read",
+  "text": "Bartoš, F., Sarafoglou, A. et al. (2023). Fair coins tend to land on the same side they started: evidence from 350,757 flips. arXiv:2310.04153.",
+  "url": "https://arxiv.org/abs/2310.04153",
+  "via": null,
+  "note": null
+ },
+ "bent": {
+  "status": "read",
+  "text": "Bent, J. T. (1892). <i>The Ruined Cities of Mashonaland</i>. Longmans, Green and Co., London; pp. 38-39.",
+  "url": "https://www.gutenberg.org/ebooks/69067",
+  "via": null,
+  "note": null
+ },
+ "bird": {
+  "status": "part",
+  "text": "Bird, S. R. (2004). African divination: the hakata oracle. In <i>Llewellyn's 2005 Magical Almanac</i>, Llewellyn, St Paul, pp. 77-82.",
+  "url": "https://archive.org/details/2005magicalalman00llew",
+  "via": null,
+  "note": "A popular work. Read as the paragraphs that contain the word hakata."
+ },
+ "born": {
+  "status": "read",
+  "text": "Born, M. (1926). Zur Quantenmechanik der Stoßvorgänge. <i>Zeitschrift für Physik</i> 37, 863-867. Read in the English translation of D. H. Delphenich.",
+  "url": "https://www.neo-classical-physics.info/uploads/3/0/6/5/3065888/born_-_qm_for_collisions_i.pdf",
+  "via": null,
+  "note": null
+ },
+ "bourdillon": {
+  "status": "part",
+  "text": "Bourdillon, M. F. C. (1976). <i>The Shona Peoples</i>. Mambo Press, Gwelo; the page on the three kinds of divining dice, about p. 183.",
+  "url": "https://archive.org/details/micro_IA41160207_0009",
+  "via": null,
+  "note": "One page read, in the Human Relations Area Files."
+ },
+ "boyer": {
+  "status": "part",
+  "text": "Boyer, P. (2020). Why divination? Evolved psychology and strategic interaction in the production of truth. <i>Current Anthropology</i> 61 (1), 100-123.",
+  "url": "https://doi.org/10.1086/706879",
+  "via": null,
+  "note": "Abstract read."
+ },
+ "brier": {
+  "status": "via",
+  "text": "Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. <i>Monthly Weather Review</i> 78, 1-3.",
+  "url": "",
+  "via": "gneiting",
+  "note": null
+ },
+ "bm": {
+  "status": "read",
+  "text": "British Museum. Divination tablet, Af1935,1012.5, Bikita, given by H. N. Watters. Catalogue note.",
+  "url": "https://www.britishmuseum.org/collection/object/E_Af1935-1012-5",
+  "via": null,
+  "note": null
+ },
+ "boesch": {
+  "status": "via",
+  "text": "Bösch, H., Steinkamp, F. and Boller, E. (2006). Examining psychokinesis: the interaction of human intention with random number generators. <i>Psychological Bulletin</i> 132.",
+  "url": "",
+  "via": "maier",
+  "note": null
+ },
+ "caiado": {
+  "status": "read",
+  "text": "Caiado, A. (1561). Report on the death of Father Gonçalo da Silveira, passed on by L. Frois. Portuguese text and English translation in <i>Documentos sobre os Portugueses em Moçambique e na África Central, 1497-1840 / Documents on the Portuguese in Mozambique and Central Africa</i>, vol. VIII (1975), Centro de Estudos Históricos Ultramarinos, Lisbon; pp. 48-49.",
+  "url": "https://archive.org/details/dli.ernet.535585",
+  "via": null,
+  "note": "We read pp. 39-53. The names of the writer and of the correspondent and the date, 15 December 1561, are taken from Ellert (1984), who follows Beach (1980)."
+ },
+ "carlson": {
+  "status": "part",
+  "text": "Carlson, S. (1985). A double-blind test of astrology. <i>Nature</i> 318, 419-425.",
+  "url": "https://doi.org/10.1038/318419a0",
+  "via": null,
+  "note": null
+ },
+ "certified": {
+  "status": "part",
+  "text": "Certified randomness using a trapped-ion quantum processor (2025). <i>Nature</i> 640.",
+  "url": "https://arxiv.org/abs/2503.20498",
+  "via": null,
+  "note": "Abstract read."
+ },
+ "chav80": {
+  "status": "read",
+  "text": "Chavunduka, G. L. (1980). Witchcraft and the law in Zimbabwe. <i>Zambezia</i> 8 (2), 129-147.",
+  "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol8n2%2Fjuz008002003.pdf",
+  "via": null,
+  "note": null
+ },
+ "zinatha": {
+  "status": "part",
+  "text": "Chavunduka, G. L. (1986). ZINATHA: the organisation of traditional medicine in Zimbabwe. In M. Last and G. L. Chavunduka (eds), <i>The professionalisation of African medicine</i>, 29-49. Manchester University Press.",
+  "url": "https://www.africabib.org/rec.php?RID=188287825",
+  "via": null,
+  "note": null
+ },
+ "chemillier07": {
+  "status": "read",
+  "text": "Chemillier, M. (2007). Mathématiques de tradition orale. <i>Mathématiques et sciences humaines</i> 178, 11-40.",
+  "url": "https://core.ac.uk/download/224230791.pdf",
+  "via": null,
+  "note": "In French. The translations are ours."
+ },
+ "chemillier12": {
+  "status": "read",
+  "text": "Chemillier, M. (2012). La preuve dans la divination à Madagascar.",
+  "url": "https://ehess.modelisationsavoirs.fr/marc/publi/rochebrune/Preuve%20divination.pdf",
+  "via": null,
+  "note": "In French."
+ },
+ "chigwedere": {
+  "status": "read",
+  "text": "Chigwedere witchcraft case, litmus test for the law. <i>NewsDay</i>, Harare, October 2016.",
+  "url": "https://www.newsday.co.zw/2016/10/chigwedere-witchcraft-case-litmus-test-law",
+  "via": null,
+  "note": null
+ },
+ "chireshe": {
+  "status": "read",
+  "text": "Chireshe, E., Chireshe, R. and Shumba, A. (2012). Witchcraft and social life in Zimbabwe: documenting the evidence. 163-172.",
+  "url": "https://www.academia.edu/114561136/Witchraft_and_Social_Life_in_Zimbabwe_Documenting_the_Evidence",
+  "via": null,
+  "note": null
+ },
+ "clarke": {
+  "status": "read",
+  "text": "Clarke's three laws. Wikipedia, English. With the references to <i>Profiles of the future</i> (1962, revised 1973) and <i>Science</i> 159 (1968), 255.",
+  "url": "https://en.wikipedia.org/wiki/Clarke%27s_three_laws",
+  "via": null,
+  "note": null
+ },
+ "cleveland": {
+  "status": "read",
+  "text": "Cleveland Museum of Art. Divination tray (<i>opon Ifá</i>), 1993.235.",
+  "url": "https://www.clevelandart.org/art/1993.235",
+  "via": null,
+  "note": null
+ },
+ "zimcode": {
+  "status": "read",
+  "text": "Criminal Law (Codification and Reform) Act, Zimbabwe, no. 23 of 2004, in force from 1 July 2006. Chapter V, part VI, sections 97-102. Extract distributed by Veritas.",
+  "url": "https://ntjwg.uwazi.io/api/files/1551337643509dcxw5u01idi.pdf",
+  "via": null,
+  "note": null
+ },
+ "lean4": {
+  "status": "read",
+  "text": "de Moura, L. and Ullrich, S. (2021). The Lean 4 theorem prover and programming language. <i>Automated Deduction, CADE 28</i>.",
+  "url": "https://lean-lang.org/papers/lean4.pdf",
+  "via": null,
+  "note": null
+ },
+ "diaconis": {
+  "status": "read",
+  "text": "Diaconis, P., Holmes, S. and Montgomery, R. (2007). Dynamical bias in the coin toss. <i>SIAM Review</i> 49 (2), 211-235.",
+  "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/diaconis_coinbias.pdf",
+  "via": null,
+  "note": null
+ },
+ "dsaedolos": {
+  "status": "read",
+  "text": "<i>Dictionary of South African English</i>. Entry <i>dolos</i>.",
+  "url": "https://dsae.co.za/entry/dolos/e02033",
+  "via": null,
+  "note": null
+ },
+ "dsae": {
+  "status": "read",
+  "text": "<i>Dictionary of South African English</i>. Entry <i>inkatha</i>.",
+  "url": "https://dsae.co.za/entry/inkatha/e03290",
+  "via": null,
+  "note": null
+ },
+ "lcrh": {
+  "status": "read",
+  "text": "divination-bench (2026). Source code and results. GitHub, user lcrh.",
+  "url": "https://github.com/lcrh/divination_bench",
+  "via": null,
+  "note": null
+ },
+ "diwan": {
+  "status": "read",
+  "text": "Diwan, M. A. (2004). Conflict between state legal norms and norms underlying popular beliefs: witchcraft in Africa as a case study. <i>Duke Journal of Comparative and International Law</i> 14, 351-387.",
+  "url": "https://scholarship.law.duke.edu/cgi/viewcontent.cgi?article=1129&context=djcil",
+  "via": null,
+  "note": null
+ },
+ "santos": {
+  "status": "read",
+  "text": "dos Santos, J. (1609). <i>Ethiopia Oriental</i>. Évora. Portuguese text and English translation in G. M. Theal (ed.), <i>Records of South-Eastern Africa</i>, vol. VII (1901), Government of the Cape Colony; book I, chapter XIV, pp. 29-30 and 211.",
+  "url": "https://archive.org/details/recordofsoutheas07gmth",
+  "via": null,
+  "note": null
+ },
+ "drand": {
+  "status": "read",
+  "text": "drand (2026). Cryptography. Project documentation; and: quicknet is live (2023).",
+  "url": "https://docs.drand.love/docs/cryptography/",
+  "via": null,
+  "note": null
+ },
+ "eagle": {
+  "status": "read",
+  "text": "Eagle, A. (2018). Chance versus randomness. <i>Stanford Encyclopedia of Philosophy</i>.",
+  "url": "https://plato.stanford.edu/entries/chance-randomness/",
+  "via": null,
+  "note": null
+ },
+ "edwards": {
+  "status": "via",
+  "text": "Edwards, W. In <i>Native Affairs Department Annual</i> 7, p. 16.",
+  "url": "",
+  "via": "gelfand64",
+  "note": null
+ },
+ "ellert": {
+  "status": "read",
+  "text": "Ellert, H. (1984). <i>The Material Culture of Zimbabwe</i>. Longman and Sam Gozo, Harare; pp. 21-23 and 122.",
+  "url": "https://archive.org/details/materialcultureo0000elle",
+  "via": null,
+  "note": null
+ },
+ "dowsing": {
+  "status": "read",
+  "text": "Enright, J. T. and Betz, H.-D. (1999). Exchange on the Munich dowsing experiments. <i>Skeptical Inquirer</i>, September/October 1999.",
+  "url": "https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/1999/09/22164939/p59.pdf",
+  "via": null,
+  "note": null
+ },
+ "epstein": {
+  "status": "via",
+  "text": "Epstein, E. S. (1969). A scoring system for probability forecasts of ranked categories. <i>Journal of Applied Meteorology</i> 8, 985-987.",
+  "url": "",
+  "via": "gneiting",
+  "note": null
+ },
+ "ertel": {
+  "status": "read",
+  "text": "Ertel, S. (2009). Appraisal of Shawn Carlson's renowned astrology tests. <i>Journal of Scientific Exploration</i> 23 (2), 125-137.",
+  "url": "https://journalofscientificexploration.org/index.php/jse/article/view/99/37",
+  "via": null,
+  "note": null
+ },
+ "ep": {
+  "status": "via",
+  "text": "Evans-Pritchard, E. E. (1937). <i>Witchcraft, Oracles and Magic among the Azande</i>. Clarendon Press, Oxford; pp. 260, 299-302.",
+  "url": "",
+  "via": "shallit92",
+  "note": null
+ },
+ "fisher": {
+  "status": "read",
+  "text": "Fisher, R. A. (1937). <i>The design of experiments</i>, 2nd edition. Oliver and Boyd, Edinburgh. First published 1935.",
+  "url": "https://www.gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf",
+  "via": null,
+  "note": null
+ },
+ "gelfand59": {
+  "status": "part",
+  "text": "Gelfand, M. (1959). <i>Shona Ritual, with Special Reference to the Chaminuka Cult</i>. Juta, Cape Town; pp. 111-124.",
+  "url": "https://archive.org/details/shotaritualwiths0000mich",
+  "via": null,
+  "note": "Read as the paragraphs that contain the word hakata."
+ },
+ "gelfand64": {
+  "status": "part",
+  "text": "Gelfand, M. (1964). <i>Witch Doctor: Traditional Medicine Man of Rhodesia</i>. Harvill Press, London; pp. 76-77.",
+  "url": "https://archive.org/details/witchdoctor0000mich",
+  "via": null,
+  "note": "Read pp. 76-77. The title is that of the book."
+ },
+ "gelfand69": {
+  "status": "read",
+  "text": "Gelfand, M. (1969). The Shona religion. <i>Zambezia</i> 1 (1), 37-45.",
+  "url": "https://d.lib.msu.edu/juz/5",
+  "via": null,
+  "note": null
+ },
+ "gell88": {
+  "status": "part",
+  "text": "Gell, A. (1988). Technology and magic. <i>Anthropology Today</i> 4 (2), 6-9.",
+  "url": "https://www.scribd.com/document/872253626/GELL-A-1988-Technology-and-Magic",
+  "via": null,
+  "note": null
+ },
+ "gell92": {
+  "status": "read",
+  "text": "Gell, A. (1992). The technology of enchantment and the enchantment of technology. In J. Coote and A. Shelton (eds), <i>Anthropology, art and aesthetics</i>, 40-63. Clarendon Press, Oxford.",
+  "url": "https://www.xenopraxis.net/readings/gell_technologyenchantment.pdf",
+  "via": null,
+  "note": null
+ },
+ "gneiting": {
+  "status": "read",
+  "text": "Gneiting, T. and Raftery, A. E. (2005). Strictly proper scoring rules, prediction, and estimation. Technical Report 463R, Department of Statistics, University of Washington; published in 2007 in the <i>Journal of the American Statistical Association</i> 102.",
+  "url": "https://apps.dtic.mil/sti/pdfs/ADA454828.pdf",
+  "via": null,
+  "note": null
+ },
+ "gombe": {
+  "status": "read",
+  "text": "Gombe, J. M. (1986). <i>Tsika dzaVaShona</i>. College Press, Harare; pp. 62-67.",
+  "url": "https://archive.org/details/tsikadzavashona0000gomb",
+  "via": null,
+  "note": "In Shona. The translations are ours."
+ },
+ "some10": {
+  "status": "read",
+  "text": "Goodman, L. (2010). Between two worlds: Malidoma Somé on rites of passage. Interview. <i>The Sun</i>, July 2010.",
+  "url": "https://www.thesunmagazine.org/articles/22686-between-two-worlds",
+  "via": null,
+  "note": null
+ },
+ "pindula": {
+  "status": "read",
+  "text": "Gordon Chavunduka. Pindula, the Zimbabwean encyclopaedia.",
+  "url": "https://www.pindula.co.zw/Gordon_Chavunduka",
+  "via": null,
+  "note": null
+ },
+ "guinn": {
+  "status": "read",
+  "text": "Guinn, J. The statistics of the I Ching. <i>Gathering 4 Gardner</i>, exchange book 15.",
+  "url": "https://www.gathering4gardner.org/g4g15gift/ExchangeArchive-IChing-G15-054-1.pdf",
+  "via": null,
+  "note": null
+ },
+ "hensen": {
+  "status": "part",
+  "text": "Hensen, B. et al. (2015). Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. <i>Nature</i> 526.",
+  "url": "https://arxiv.org/abs/1508.05949",
+  "via": null,
+  "note": "Abstract read."
+ },
+ "hong": {
+  "status": "read",
+  "text": "Hong, Z. (2025). Randomization, ritual, and cultural evolution: revisiting Omar Khayyam Moore's \"Divination: A New Perspective\". <i>Nature &amp; Anthropology</i> 3, 10022.",
+  "url": "https://doi.org/10.70322/natanthropol.2025.10022",
+  "via": null,
+  "note": null
+ },
+ "hh21": {
+  "status": "read",
+  "text": "Hong, Z. and Henrich, J. (2021). The cultural evolution of epistemic practices: the case of divination. <i>Human Nature</i>.",
+  "url": "https://doi.org/10.1007/s12110-021-09408-6",
+  "via": null,
+  "note": null
+ },
+ "hh": {
+  "status": "read",
+  "text": "Hong, Z. and Henrich, J. (2024). Instrumentality, empiricism, and rationality in Nuosu divination. <i>Religion, Brain &amp; Behavior</i>.",
+  "url": "https://doi.org/10.1080/2153599X.2024.2363761",
+  "via": null,
+  "note": null
+ },
+ "calib": {
+  "status": "read",
+  "text": "Hour-by-hour calibration of IBM quantum processors. Compiled by GitHub user Flingocho from data of IBM; reading of 3 December 2026.",
+  "url": "https://github.com/Flingocho/ibm-quantum-calibration",
+  "via": null,
+  "note": null
+ },
+ "howman": {
+  "status": "read",
+  "text": "Howman, E. G. (1918). The traditional history and customs of the Makaranga (Warozwi). <i>South African Journal of Science</i> 15, 383-393.",
+  "url": "https://archive.org/details/southafricanjour15sout",
+  "via": null,
+  "note": "Read pp. 383 and 388-391."
+ },
+ "hunt": {
+  "status": "via",
+  "text": "Hunt, N. A. (1950, 1954, 1962). On hakata, in <i>Native Affairs Department Annual</i> 27, 40-46; 31, 16-23; 39, 14-16.",
+  "url": "",
+  "via": "vb96",
+  "note": null
+ },
+ "kalangadict": {
+  "status": "read",
+  "text": "Kalanga dictionary, after J. T. Mathangwane. Entries <i>hakata</i>, <i>chilume</i>, <i>lulimi</i>, <i>shangu</i> and others.",
+  "url": "https://www.kalanga.org",
+  "via": null,
+  "note": null
+ },
+ "kelsey": {
+  "status": "part",
+  "text": "Kelsey, J., Brandão, L. T. A. N., Peralta, R. and Booth, H. (2019). <i>A reference for randomness beacons: format and protocol version 2</i>. NISTIR 8213, draft.",
+  "url": "https://doi.org/10.6028/NIST.IR.8213-draft",
+  "via": null,
+  "note": null
+ },
+ "kelso": {
+  "status": "read",
+  "text": "Kelso, C. C. (1993). <i>Witches and healers in southern Africa</i>. Letter CCK-22, Institute of Current World Affairs.",
+  "url": "http://www.icwa.org/wp-content/uploads/2015/09/CCK-22.pdf",
+  "via": null,
+  "note": null
+ },
+ "bulawayo": {
+  "status": "read",
+  "text": "Khami Ruins, a guide. Bulawayo1872.",
+  "url": "https://bulawayo1872.com/tourist/KhamiRuins.htm",
+  "via": null,
+  "note": null
+ },
+ "krips": {
+  "status": "read",
+  "text": "Krips, H. (2007). Measurement in quantum theory. <i>Stanford Encyclopedia of Philosophy</i>.",
+  "url": "https://plato.stanford.edu/archives/win2012/entries/qt-measurement/",
+  "via": null,
+  "note": null
+ },
+ "lindon": {
+  "status": "read",
+  "text": "Lindon, M. and Malek, A. (2022). Anytime-valid inference for multinomial count data. <i>Advances in Neural Information Processing Systems</i> 35. arXiv:2011.03567.",
+  "url": "https://arxiv.org/abs/2011.03567",
+  "via": null,
+  "note": null
+ },
+ "chav86": {
+  "status": "read",
+  "text": "Mafico, T. J. and Chavunduka, G. L. (1986). Witchcraft: belief and realities. A debate. <i>Zambezia</i> 13 (2), 119-137.",
+  "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol13n2%2Fjuz013002005.pdf",
+  "via": null,
+  "note": null
+ },
+ "maier": {
+  "status": "read",
+  "text": "Maier, M. A., Dechamps, M. C. and Pflitsch, M. (2018). Intentional observer effects on quantum randomness: a Bayesian analysis reveals evidence against micro-psychokinesis. <i>Frontiers in Psychology</i> 9, 379.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5872141",
+  "via": null,
+  "note": null
+ },
+ "wikisome": {
+  "status": "read",
+  "text": "Malidoma Patrice Somé. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Malidoma_Patrice_Som%C3%A9",
+  "via": null,
+  "note": null
+ },
+ "manfredi": {
+  "status": "read",
+  "text": "Manfredi, V. (2021). Icons and oracles across the confluence. Draft of 13 January 2021, African Studies Center, Boston University.",
+  "url": "https://people.bu.edu/manfredi/MetaphysicalMigrations.pdf",
+  "via": null,
+  "note": "A draft by its author."
+ },
+ "met": {
+  "status": "read",
+  "text": "Metropolitan Museum of Art. Oracle bone, Shang dynasty, 67.43.14.",
+  "url": "https://www.metmuseum.org/art/collection/search/42045",
+  "via": null,
+  "note": null
+ },
+ "moore": {
+  "status": "via",
+  "text": "Moore, O. K. (1957). Divination: a new perspective. <i>American Anthropologist</i> 59, 69-74.",
+  "url": "https://doi.org/10.1525/aa.1957.59.1.02a00060",
+  "via": "vs",
+  "note": null
+ },
+ "mj": {
+  "status": "read",
+  "text": "MuJoCo, version 4.2. Google DeepMind.",
+  "url": "https://github.com/google-deepmind/mujoco",
+  "via": null,
+  "note": "Rigid-body dynamics of the falls."
+ },
+ "moyer": {
+  "status": "read",
+  "text": "Museum of Witchcraft and Magic, Boscastle. Object 3874, with a description of the procedure by E. Moyer.",
+  "url": "https://museumofwitchcraftandmagic.co.uk/object/opon-ifa-or-geomantic-divination-tray-from-nigeria/",
+  "via": null,
+  "note": null
+ },
+ "nistbeacon": {
+  "status": "read",
+  "text": "NIST (2026). Interoperable randomness beacons: NIST randomness beacon, version 2.0. Project page.",
+  "url": "https://csrc.nist.gov/projects/interoperable-randomness-beacons/beacon-20",
+  "via": null,
+  "note": null
+ },
+ "nosek": {
+  "status": "read",
+  "text": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C. and Mellor, D. T. (2018). The preregistration revolution. <i>Proceedings of the National Academy of Sciences</i> 115 (11), 2600-2606.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500",
+  "via": null,
+  "note": null
+ },
+ "heraclitean": {
+  "status": "read",
+  "text": "Of Water and the Spirit by Malidoma Patrice Somé. Review, Heraclitean Fire, 14 September 2010.",
+  "url": "https://heracliteanfire.net/2010/09/14/of-water-and-the-spirit-by-malidoma-patrice-some/",
+  "via": null,
+  "note": null
+ },
+ "olupona": {
+  "status": "read",
+  "text": "Olupona, J. (2005). Divination: Ifa divination. In <i>Encyclopedia of Religion</i>.",
+  "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/divination-ifa-divination",
+  "via": null,
+  "note": null
+ },
+ "riemer": {
+  "status": "read",
+  "text": "Riemer, W., Stoyan, D. and Obreschkow, D. (2014). Cuboidal dice and Gibbs distributions. <i>Metrika</i> 77, 247-256.",
+  "url": "https://arxiv.org/abs/1302.3925",
+  "via": null,
+  "note": null
+ },
+ "robinson": {
+  "status": "part",
+  "text": "Robinson, D. (1975). Divination in ancient China. <i>Journal of the Royal Statistical Society, Series C</i> 24 (3), 329-332.",
+  "url": "https://doi.org/10.2307/2347094",
+  "via": null,
+  "note": "Abstract read."
+ },
+ "roe": {
+  "status": "read",
+  "text": "Roe, C. A., Martin, S. and Drennan, H. (2014). Effects of participant and target system lability upon PK performance using an I Ching task. NECTAR repository, University of Northampton.",
+  "url": "https://nectar.northampton.ac.uk/id/eprint/7038/",
+  "via": null,
+  "note": null
+ },
+ "sanderson": {
+  "status": "via",
+  "text": "Sanderson, J. (1860). In <i>Journal of the Royal Geographical Society</i> 30, p. 243.",
+  "url": "",
+  "via": "dsaedolos",
+  "note": null
+ },
+ "shallit92": {
+  "status": "read",
+  "text": "Shallit, J. (1992). Randomized algorithms in \"primitive\" cultures, or what is the oracle complexity of a dead chicken? <i>SIGACT News</i> 23 (4), 77-80.",
+  "url": "https://doi.org/10.1145/148080.148082",
+  "via": null,
+  "note": null
+ },
+ "shallit93": {
+  "status": "read",
+  "text": "Shallit, J. (1993). Letter to the editor of <i>SIGACT News</i>, 22 January 1993, with the explanation of R. Fagin and L. Stockmeyer.",
+  "url": "https://cs.uwaterloo.ca/~shallit/Papers/parberry.pdf",
+  "via": null,
+  "note": null
+ },
+ "shikano": {
+  "status": "read",
+  "text": "Shikano, Y., Tamura, K. and Raymond, R. (2020). Detecting temporal correlation via quantum random number generation. arXiv:2004.01330.",
+  "url": "https://arxiv.org/abs/2004.01330",
+  "via": null,
+  "note": null
+ },
+ "shoko20": {
+  "status": "read",
+  "text": "Shoko, T. (2020). Religion, gullibility, health and well-being: the case of traditional healers in Harare, Zimbabwe. <i>Alternation</i> Special Edition 35, 146-159.",
+  "url": "https://alternation.ukzn.ac.za/wp-content/uploads/2025/11/09-shoko-min.pdf",
+  "via": null,
+  "note": null
+ },
+ "shoko": {
+  "status": "read",
+  "text": "Shoko, T. and Chiwara, A. (2015). Names of the pieces from an interview of 9 January 1990; p. 8.",
+  "url": "",
+  "via": null,
+  "note": "Read in an earlier session; the title is still to be entered."
+ },
+ "sibanda18": {
+  "status": "read",
+  "text": "Sibanda, F. (2018). The legality of witchcraft allegations in colonial and postcolonial Zimbabwe. In M. C. Green, T. J. Gunn and M. Hill (eds), <i>Religion, law and security in Africa</i>, 297-313. African Sun Media.",
+  "url": "https://doi.org/10.18820/9781928314431/20",
+  "via": null,
+  "note": null
+ },
+ "some94": {
+  "status": "read",
+  "text": "Somé, M. P. (1994). <i>Of water and the spirit: ritual, magic, and initiation in the life of an African shaman</i>. Putnam, New York.",
+  "url": "https://www.everand.com/book/921209102/Of-Water-and-the-Spirit-Ritual-Magic-and-Initiation-in-the-Life-of-an-African-Shaman",
+  "via": null,
+  "note": "Introduction and the opening of chapter 1 read, in a publisher's preview without page numbers."
+ },
+ "someenc": {
+  "status": "read",
+  "text": "Somé, Malidoma Patrice. In <i>Encyclopedia.com</i>.",
+  "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/some-malidoma-patrice",
+  "via": null,
+  "note": null
+ },
+ "stanford": {
+  "status": "read",
+  "text": "Stanford University Libraries. Catalogue record of <i>Nada: the Southern Rhodesia Native Affairs Department annual</i>, nos. 1-40, 1923-63, DT962 .A25.",
+  "url": "https://searchworks.stanford.edu/view/416996",
+  "via": null,
+  "note": null
+ },
+ "storm02": {
+  "status": "read",
+  "text": "Storm, L. (2002). A parapsychological investigation of the I Ching: seeking psi in an ancient Chinese system of divination. <i>Australian Journal of Parapsychology</i> 2.",
+  "url": "https://www.aiprinc.org/documents/para-ac08_Storm_2002.pdf",
+  "via": null,
+  "note": null
+ },
+ "storm25": {
+  "status": "read",
+  "text": "Storm, L. (2025). Meaningfulness in the I Ching using a Q-sort RNG method. <i>Journal of the Society for Psychical Research</i> 89 (2), 65-93.",
+  "url": "https://www.koestler-parapsychology.psy.ed.ac.uk/Documents/KPU_1082_Published_Results.pdf",
+  "via": null,
+  "note": null
+ },
+ "st01": {
+  "status": "read",
+  "text": "Storm, L. and Thalbourne, M. A. (2001). Studies of the I Ching: I. A replication. <i>Journal of Parapsychology</i> 65.",
+  "url": "https://www.aiprinc.org/documents/para-ac08_Storm%20and%20Thalbourne_2001.pdf",
+  "via": null,
+  "note": null
+ },
+ "tamura": {
+  "status": "read",
+  "text": "Tamura, K. and Shikano, Y. (2019). Quantum random numbers generated by a cloud superconducting quantum computer. arXiv:1906.04410.",
+  "url": "https://arxiv.org/abs/1906.04410",
+  "via": null,
+  "note": null
+ },
+ "tengan": {
+  "status": "read",
+  "text": "Tengan, A. B. (2018). <i>Of life and health: the language of art and religion in an African medical system</i>. Berghahn, New York. Introduction.",
+  "url": "https://www.berghahnbooks.com/downloads/intros/TenganOf_intro.pdf",
+  "via": null,
+  "note": null
+ },
+ "nada": {
+  "status": "read",
+  "text": "The Online Books Page, University of Pennsylvania. Record of <i>NADA: The Southern Rhodesia Native Affairs Department Annual</i>.",
+  "url": "https://onlinebooks.library.upenn.edu/webbin/serial?id=nadazw",
+  "via": null,
+  "note": null
+ },
+ "ots": {
+  "status": "read",
+  "text": "Todd, P. (2016). OpenTimestamps: scalable, trust-minimized, distributed timestamping with Bitcoin.",
+  "url": "https://petertodd.org/2016/opentimestamps-announcement",
+  "via": null,
+  "note": null
+ },
+ "tracey63": {
+  "status": "via",
+  "text": "Tracey, H. (1963). In <i>Native Affairs Department Annual</i> 40, 105-107.",
+  "url": "",
+  "via": "vb96",
+  "note": null
+ },
+ "tracey": {
+  "status": "via",
+  "text": "Tracey, H. In <i>Native Affairs Department Annual</i> 12, p. 23.",
+  "url": "",
+  "via": "gelfand64",
+  "note": null
+ },
+ "tutani": {
+  "status": "read",
+  "text": "Tutani, C. (2013). Chavunduka was a complete humanist. <i>NewsDay</i>, Harare, January 2013.",
+  "url": "https://www.newsday.co.zw/2013/01/chavunduka-was-a-complete-humanist/",
+  "via": null,
+  "note": null
+ },
+ "unesco": {
+  "status": "read",
+  "text": "UNESCO. Ifa divination system. Representative List of the Intangible Cultural Heritage of Humanity, proclaimed 2005, inscribed 2008.",
+  "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146",
+  "via": null,
+  "note": null
+ },
+ "vb95": {
+  "status": "read",
+  "text": "van Binsbergen, W. (1995). Four-tablet divination as trans-regional medical technology in Southern Africa. <i>Journal of Religion in Africa</i> 25 (2), 114-140.",
+  "url": "https://quest-journal.net/shikanda/african_religion/techno.htm",
+  "via": null,
+  "note": "Read in the author's version."
+ },
+ "vb96": {
+  "status": "read",
+  "text": "van Binsbergen, W. (1996). Regional and historical connections of four-tablet divination in Southern Africa. <i>Journal of Religion in Africa</i> 26 (1), 2-29.",
+  "url": "https://www.quest-journal.net/shikanda/african_religion/trans.htm",
+  "via": null,
+  "note": "Read in the author's version."
+ },
+ "vs": {
+  "status": "read",
+  "text": "Vollweiler, L. G. and Sanchez, A. B. (1983). Divination: \"adaptive\" from whose perspective? <i>Ethnology</i> 22, 193-209.",
+  "url": "https://doi.org/10.2307/3773462",
+  "via": null,
+  "note": null
+ },
+ "sicard": {
+  "status": "via",
+  "text": "von Sicard, H. (1959). The hakata names. <i>Native Affairs Department Annual</i> 36, 26-29.",
+  "url": "",
+  "via": "gelfand64",
+  "note": null
+ },
+ "werbner": {
+  "status": "read",
+  "text": "Werbner, R. P. (1973). The superabundance of understanding: Kalanga rhetoric and domestic divination. <i>American Anthropologist</i> 75 (5), 1414-1440.",
+  "url": "http://www.era.anthropology.ac.uk/Divination/Werbner/kalanga.html",
+  "via": null,
+  "note": null
+ },
+ "commons": {
+  "status": "read",
+  "text": "Wikimedia Commons. File: Sikidy 1895.jpg.",
+  "url": "https://commons.wikimedia.org/wiki/File:Sikidy_1895.jpg",
+  "via": null,
+  "note": null
+ },
+ "wikigeo": {
+  "status": "read",
+  "text": "Wikipedia. Arabic geomancy. Used for the order of the European table.",
+  "url": "https://en.wikipedia.org/wiki/Arabic_geomancy",
+  "via": null,
+  "note": null
+ },
+ "wikisikidy": {
+  "status": "read",
+  "text": "Wikipedia. Sikidy. With references to W. Ellis, Flacourt, Decary and others.",
+  "url": "https://en.wikipedia.org/wiki/Sikidy",
+  "via": null,
+  "note": "Used for dates that we could not check at their sources."
+ },
+ "herald06": {
+  "status": "read",
+  "text": "Witchcraft Act amendment hailed. <i>The Herald</i>, Harare, 10 May 2006. Reprinted by World Wide Religious News.",
+  "url": "https://wwrn.org/articles/21496/",
+  "via": null,
+  "note": null
+ },
+ "yong": {
+  "status": "read",
+  "text": "Yong, E. H. and Mahadevan, L. (2011). Probability, geometry, and dynamics in the toss of a thick coin. arXiv:1008.4559.",
+  "url": "https://arxiv.org/abs/1008.4559",
+  "via": null,
+  "note": null
+ },
+ "zeitlyn": {
+  "status": "read",
+  "text": "Zeitlyn, D. (2021). Divination and ontologies: a reflection. <i>Social Analysis</i> 65 (2), 139-160.",
+  "url": "https://doi.org/10.3167/sa.2021.650208",
+  "via": null,
+  "note": null
+ },
+ "khami": {
+  "status": "read",
+  "text": "Zimbabwe Field Guide. Khami (Khame) Ruins.",
+  "url": "https://www.zimfieldguide.com/node/53",
+  "via": null,
+  "note": null
+ }
+}

@@ -1,0 +1,15 @@
+// The four tablets as bodies of the world, and the sound of their blows.
+import { SHAPE, TH, hull } from "./physics.js"; import { world } from "./world.js"; export { getMuJoCo } from "./world.js";
+const HULLS = SHAPE.map(s => hull(s).map(p => p.map(v => v * 100)));
+export const table = (density, ground) => world(HULLS.map(hull => ({ hull, density })), { stone: ground === "plate" });
+/* The sound of a blow. A free bar of thickness h and length L rings first at 1.028 (h/L2) sqrt(E/density); bone 18 GPa, hardwood 12 GPa. A thick short bar rings lower than that law, here by a fifth. Under it lies the dull body of a small solid, and the stone answers low. */
+let ac; export const wakeSound = () => { try { ac ||= new (window.AudioContext || window.webkitAudioContext)(); if (ac.state !== "running") ac.resume(); } catch { } return ac?.state; };
+for (const k of ["pointerdown", "pointerup", "touchend", "click", "keydown"]) document.addEventListener(k, wakeSound, { capture: true, passive: true });
+const RING = { glass: { c: 5200, body: 1850, dull: .06, ring: .05, bright: 5200, loud: .8 }, bone: { c: Math.sqrt(18e9 / 1900), body: 1310, dull: .034, ring: .012, bright: 4600, loud: 1.1 }, wood: { c: Math.sqrt(12e9 / 680), body: 905, dull: .05, ring: .016, bright: 2600, loud: .95 } };
+export function knock(h, stuff = "bone", soft = 1, rate = 1) {
+  if (!ac || ac.state !== "running" || h.on === "wall") return; const s = RING[stuff], t = ac.currentTime + .004 + Math.min(.4, (h.t || 0) / rate), out = ac.createGain(), pan = ac.createStereoPanner(), v = Math.min(1, h.v / 1.7) ** .85 * soft; pan.pan.value = Math.max(-.7, Math.min(.7, h.x / 26)); out.gain.value = .42 * v * s.loud; out.connect(pan).connect(ac.destination);
+  const tone = (f, a, dc) => { if (f > ac.sampleRate * .45) return; const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = f; g.gain.setValueAtTime(a, t); g.gain.exponentialRampToValueAtTime(.0004, t + dc * 2.2); o.connect(g).connect(out); o.start(t); o.stop(t + .3); }, vary = () => 1 + (Math.random() - .5) * .04, hard = .35 + .65 * Math.min(1, h.v / 1.2);
+  for (const [i, w] of h.j >= 0 ? [[h.i, .8], [h.j, .7]] : [[h.i, 1]]) { const L = SHAPE[i].L / 100, f1 = .8 * 1.028 * TH / 100 / (L * L) * s.c * vary(), b = s.body * (12 / SHAPE[i].L) ** 1.6 * vary(); tone(b, .5 * w, s.dull); tone(b * 2.62, .27 * w, s.dull * .6); tone(f1, .3 * w * hard, s.ring); tone(f1 * 2.45, .13 * w * hard, s.ring * .6); }
+  if (h.on === "stone") { tone(168 * vary(), .34 * Math.min(1, h.v), .045); tone(412 * vary(), .16, .03); }
+  const n = ac.createBufferSource(), b = ac.createBuffer(1, ac.sampleRate * .03, ac.sampleRate), D = b.getChannelData(0); for (let i = 0; i < D.length; i++) D[i] = (Math.random() * 2 - 1) * Math.exp(-i / D.length * 14); n.buffer = b; const f = ac.createBiquadFilter(); f.type = "bandpass"; f.frequency.value = s.bright * (.6 + .4 * hard); f.Q.value = .6; const e = ac.createGain(); e.gain.value = .9; n.connect(f).connect(e).connect(out); n.start(t);
+}

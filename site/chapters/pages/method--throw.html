@@ -1,0 +1,37 @@
+<section class="chapter page" id="method-throw">
+<h2>The throw</h2>
+<p class="lead">The circuit, the job, the choice of the four qubits, why each question gets one shot and no more, why everything is in one job, and how it is made certain that the first throw is the only one.</p>
+<h3 id="the-circuit">The circuit</h3>
+<p>Four qubits stand for the four tablets, in the order Chitokwadzima, Kwami, Chirume, Nhokwara. Each starts in the state 0. One Hadamard gate brings each into an equal superposition of 0 and 1. All four are measured. A 1 means that the marked side is up.</p>
+<pre class="code">Chitokwadzima  |0&gt; ──H──M
+Kwami          |0&gt; ──H──M
+Chirume        |0&gt; ──H──M
+Nhokwara       |0&gt; ──H──M</pre>
+<p>Written out, the state before the measurement is <span class="m">(1/4) Σ |skcn⟩</span>, a sum over all sixteen strings of four bits, and each string is found with probability <span class="m">(1/4)<sup>2</sup> = 1/16</span>. <a href="{{page:ch7}}">ch7</a> explains what this means and what it does not mean.</p>
+<p>There is no gate between the qubits. The tablets are thrown side by side, not tied together. An entangled state would look more spectacular in a drawing. It would also remove falls: in the state <span class="m">(|0000⟩ + |1111⟩)/\sqrt{2}</span> only two of the sixteen can occur. Nor could anyone see the entanglement in the results of a single arrangement of measurements. It shows only when several are compared, as in a test of Bell’s inequality.</p>
+<h3 id="the-job">The job</h3>
+<p>The circuit is sent once, in one job, with one shot for every question and {{n_test_shots}} further shots. A shot is one preparation and one measurement. The machine returns the shots in the order in which they were made. Shot <span class="m"><i>i</i></span> answers the question in place <span class="m"><i>i</i></span>. The further shots answer nothing. They show how even the machine is.</p>
+<pre class="code">qc = QuantumCircuit(4)
+qc.h(range(4))
+qc.measure_all()
+isa = generate_preset_pass_manager(1, backend=machine, initial_layout=four_best).run(qc)
+job = SamplerV2(mode=machine).run([(isa, None, questions + test_shots)])</pre>
+<p>These are the essential lines of the program. The third argument asks for the bits of every shot, kept one by one, and not for a table of frequencies.</p>
+<h3 id="one-shot-for-one-question">One shot for one question</h3>
+<p>A quantum computer is normally used in another way. A circuit is run a few thousand times, and the most frequent result is reported. That is right for a calculation, where the answer is the same each time and the rest is noise. For a throw it is wrong. The most frequent of thousands of even results is an accident of the noise, or, worse, a portrait of the machine’s lean. Published programs that cast the I Ching on quantum computers have worked in that way.</p>
+<p>A diviner throws once and reads what lies there. So does this study.</p>
+<h3 id="which-machine-which-qubits">Which machine, which qubits</h3>
+<p>The machine is the one with the shortest queue among those open to the account on the day. The four qubits are those with the smallest published error in reading. Both rules are in the program, so that nobody chooses. The names are recorded with the result.</p>
+<p>Reading errors matter more than any other fault here. A Hadamard gate goes wrong once in several thousand times. A reading goes wrong about once in a hundred, and it often errs in one direction, since a qubit in the state 1 can fall to 0 while it is being read. <a href="{{page:method/alternation}}">method/alternation</a> shows what is done about it.</p>
+<h3 id="the-first-throw-is-the-only-throw">The first throw is the only throw</h3>
+<p>The most damaging objection to any experiment of this kind is short: “How many times did you try?” If a study is run a hundred times and only the best is shown, a result that luck gives once in a hundred is almost sure to turn up.</p>
+<div class="scroll"><table class="plain"><caption><b>Table 1.</b> The chance that at least one of several honest throws passes a test at the level of one in a hundred.</caption><thead><tr><th>Throws made in secret</th><th>1</th><th>2</th><th>5</th><th>10</th><th>20</th><th>50</th><th>69</th><th>100</th></tr></thead><tbody><tr><td>Chance that one passes</td><td>1%</td><td>2%</td><td>5%</td><td>10%</td><td>18%</td><td>39%</td><td>50%</td><td>63%</td></tr></tbody></table></div>
+<p>Five measures stand against this.</p>
+<ol><li><b>The outcome is unknown at the time of the throw.</b> This is the strongest. When the tablets fall, none of the events has happened. There is nothing to select by. Throwing a hundred times would give a hundred sets of falls with no means of telling which is good. Selection would become possible only when the answers begin to come in, and by then the falls have long been public.</li><li><b>The number of the job is published before the result is requested.</b> The program writes it down, saves it in public and has it time-stamped. Only then does it ask for the answer.</li><li><b>The list of all earlier jobs of the account is published with it.</b></li><li><b>The program refuses to throw twice.</b> If the file with the falls exists, it stops.</li><li><b>A failed job stays on record.</b> If a job ends without a result, its number and state are written into a list, and a new one may be sent. The first job that returns a result is the throw.</li></ol>
+<p>What these measures do not cover: someone might use another account. The first measure makes that pointless.</p>
+<h3 id="when-the-throw-is-made">When the throw is made</h3>
+<p>The program starts the throw by itself when the order of the questions is known and the key to the machine is present. The protocol names a last day after which there will be no throw. Questions that close before the result arrives are left out, whatever their answer.</p>
+<p>A person starts the whole procedure. This is deliberate. The tradition knows no throw without someone who asks. A person takes the decision to publish, and from there on the steps follow without a hand.</p>
+<h3 id="alternatives-considered">Alternatives considered</h3>
+<ul><li><b>Real tablets, thrown by a hand.</b> The closest to the tradition. A hand can steer a gentle throw, and it cannot be shown afterwards that it did not (<a href="{{page:ch6}}">ch6</a>). For a test of the <i>hakata</i> as such, tablets thrown by a willing diviner are the better experiment. It is listed among the studies to come.</li><li><b>An ordinary random number program.</b> Its output follows from a starting value. If that value were known, the falls would be known before they fell. It serves as the control arm (<a href="{{page:method/control}}">method/control</a>).</li><li><b>A radioactive source or an optical generator.</b> Equally quantum, and cheaper. Few people can check one from a distance, and none keeps a public record of jobs.</li><li><b>A certified quantum generator.</b> Randomness that is proved by a violation of Bell’s inequality needs two separated devices, and at present a laboratory. See <a href="{{page:ch7}}">ch7</a>.</li><li><b>One job for each question.</b> This was considered and dropped. Hundreds of jobs mean hundreds of queues, several days, changing calibrations and many chances to fail.</li><li><b>More qubits, one set of four for each question.</b> All falls in a single shot. It would use worse qubits as well as good ones, and neighbouring qubits disturb each other when they are read.</li></ul>
+</section>

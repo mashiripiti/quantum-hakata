@@ -1,0 +1,480 @@
+{
+ "columns": [
+  "senior male",
+  "senior female",
+  "junior male",
+  "junior female"
+ ],
+ "families": {
+  "kwami": "Kwami",
+  "tokwa": "Tokwadzima",
+  "chirume": "Chirume",
+  "nhokwara": "Nhokwara, Ntakwala",
+  "lumwe": "Lumwe",
+  "oldman": "Moremogolo, \"old man\"",
+  "thogwane": "Thogwane",
+  "other": "names without a relative in the Shona or Kalanga sets"
+ },
+ "rows": [
+  {
+   "place": "Shona",
+   "source": "Nettleton; Hunt; Gelfand; Bourdillon",
+   "cells": [
+    [
+     {
+      "name": "Chitokwadzima",
+      "family": "tokwa"
+     }
+    ],
+    [
+     {
+      "name": "Kwami",
+      "family": "kwami"
+     }
+    ],
+    [
+     {
+      "name": "Chirume",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Nhokwara",
+      "family": "nhokwara"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Francistown",
+   "source": "van Binsbergen; Junod; Garbutt; Coertze",
+   "cells": [
+    [
+     {
+      "name": "Chilume",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Kwami",
+      "family": "kwami"
+     }
+    ],
+    [
+     {
+      "name": "Lumwe",
+      "family": "lumwe"
+     }
+    ],
+    [
+     {
+      "name": "Ntakwala",
+      "family": "nhokwara"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Western Kalanga",
+   "source": "Werbner 1973",
+   "cells": [
+    [
+     {
+      "name": "Nkwame",
+      "family": "kwami"
+     }
+    ],
+    [
+     {
+      "name": "Takwala",
+      "family": "nhokwara"
+     }
+    ],
+    [
+     {
+      "name": "Cilume",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Lungwe",
+      "family": "lumwe"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Ndebele",
+   "source": "Nettleton",
+   "cells": [
+    [
+     {
+      "name": "Kwami",
+      "family": "kwami"
+     }
+    ],
+    [
+     {
+      "name": "Dagwala",
+      "family": "other"
+     }
+    ],
+    [
+     {
+      "name": "Chirume",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Lumwe",
+      "family": "lumwe"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Venda",
+   "source": "Stayt; Nettleton",
+   "cells": [
+    [
+     {
+      "name": "Hwami",
+      "family": "kwami"
+     }
+    ],
+    [
+     {
+      "name": "Thwalima",
+      "family": "tokwa"
+     }
+    ],
+    [
+     {
+      "name": "Tshilume",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Lumwe",
+      "family": "lumwe"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Gananwa",
+   "source": "Roberts; Nettleton",
+   "cells": [
+    [
+     {
+      "name": "Lekhamen",
+      "family": "kwami"
+     }
+    ],
+    [
+     {
+      "name": "Gwadima",
+      "family": "tokwa"
+     }
+    ],
+    [
+     {
+      "name": "Selume",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Lumwe",
+      "family": "lumwe"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Tswapong",
+   "source": "Werbner 1989",
+   "cells": [
+    [
+     {
+      "name": "Legwame",
+      "family": "kwami"
+     }
+    ],
+    [
+     {
+      "name": "Thwagadima",
+      "family": "tokwa"
+     }
+    ],
+    [
+     {
+      "name": "Selome",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Lengwe",
+      "family": "lumwe"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Pedi (Tsonga)",
+   "source": "Junod 1927",
+   "cells": [
+    [
+     {
+      "name": "Legoame",
+      "family": "kwami"
+     }
+    ],
+    [
+     {
+      "name": "Thoagadime",
+      "family": "tokwa"
+     }
+    ],
+    [
+     {
+      "name": "Selume",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Thogoane",
+      "family": "thogwane"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Sotho",
+   "source": "Hammond-Tooke 1989",
+   "cells": [
+    [
+     {
+      "name": "Legwame",
+      "family": "kwami"
+     }
+    ],
+    [
+     {
+      "name": "Thwagadima",
+      "family": "tokwa"
+     }
+    ],
+    [
+     {
+      "name": "Selumi",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Thogwane",
+      "family": "thogwane"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Kwena",
+   "source": "de Jager and Seboni 1964",
+   "cells": [
+    [
+     {
+      "name": "Moremogolo",
+      "family": "oldman"
+     },
+     {
+      "name": "Jaro",
+      "family": "other"
+     },
+     {
+      "name": "Legwame",
+      "family": "kwami"
+     },
+     {
+      "name": "Serumi",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Mmamotse",
+      "family": "other"
+     },
+     {
+      "name": "Pubagadi",
+      "family": "other"
+     }
+    ],
+    [
+     {
+      "name": "Thwagadima",
+      "family": "tokwa"
+     }
+    ],
+    [
+     {
+      "name": "Thogwane",
+      "family": "thogwane"
+     },
+     {
+      "name": "Pootana",
+      "family": "other"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Tati",
+   "source": "Willoughby",
+   "cells": [
+    [
+     {
+      "name": "Moremogolo",
+      "family": "oldman"
+     },
+     {
+      "name": "Thlwagadima",
+      "family": "tokwa"
+     }
+    ],
+    [
+     {
+      "name": "Pubagadi",
+      "family": "other"
+     },
+     {
+      "name": "Tome",
+      "family": "other"
+     },
+     {
+      "name": "Caro",
+      "family": "other"
+     }
+    ],
+    [
+     {
+      "name": "Kgosana",
+      "family": "other"
+     }
+    ],
+    [
+     {
+      "name": "Khatsana",
+      "family": "other"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Masemola",
+   "source": "Eiselen 1932",
+   "cells": [
+    [
+     {
+      "name": "More o Moxolo",
+      "family": "oldman"
+     }
+    ],
+    [
+     {
+      "name": "Mmakxadi",
+      "family": "other"
+     }
+    ],
+    [
+     {
+      "name": "Selumi",
+      "family": "chirume"
+     }
+    ],
+    [
+     {
+      "name": "Selumi",
+      "family": "chirume"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Ngwaketse",
+   "source": "Campbell 1979",
+   "cells": [
+    [
+     {
+      "name": "More Mogolo",
+      "family": "oldman"
+     }
+    ],
+    [
+     {
+      "name": "Kgadi-etona",
+      "family": "other"
+     }
+    ],
+    [
+     {
+      "name": "Jaro",
+      "family": "other"
+     }
+    ],
+    [
+     {
+      "name": "Kgatsene",
+      "family": "other"
+     }
+    ]
+   ]
+  },
+  {
+   "place": "Botswana, general",
+   "source": "Staugård 1985",
+   "cells": [
+    [
+     {
+      "name": "Lekwame",
+      "family": "kwami"
+     },
+     {
+      "name": "More Mogolo",
+      "family": "oldman"
+     }
+    ],
+    [
+     {
+      "name": "Kgadietona",
+      "family": "other"
+     }
+    ],
+    [
+     {
+      "name": "Silume",
+      "family": "chirume"
+     },
+     {
+      "name": "Faro",
+      "family": "other"
+     }
+    ],
+    [
+     {
+      "name": "Kgatsane",
+      "family": "other"
+     }
+    ]
+   ]
+  }
+ ]
+}

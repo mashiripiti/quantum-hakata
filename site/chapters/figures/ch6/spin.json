@@ -1,0 +1,113 @@
+{
+ "settings": "each tablet alone, marked side up, 30 cm high, tilt about 5 degrees, spin about a random horizontal axis; hard contacts as in throws.json",
+ "sweep": [
+  {
+   "spin": 0,
+   "tablets": 600,
+   "flat": 579,
+   "same": 0.7219,
+   "se": 0.0186,
+   "edge": 20,
+   "lean": 1
+  },
+  {
+   "spin": 2,
+   "tablets": 600,
+   "flat": 573,
+   "same": 0.7155,
+   "se": 0.0188,
+   "edge": 24,
+   "lean": 3
+  },
+  {
+   "spin": 4,
+   "tablets": 600,
+   "flat": 579,
+   "same": 0.4335,
+   "se": 0.0206,
+   "edge": 20,
+   "lean": 1
+  },
+  {
+   "spin": 6,
+   "tablets": 600,
+   "flat": 508,
+   "same": 0.565,
+   "se": 0.022,
+   "edge": 86,
+   "lean": 6
+  },
+  {
+   "spin": 8,
+   "tablets": 600,
+   "flat": 474,
+   "same": 0.5021,
+   "se": 0.023,
+   "edge": 119,
+   "lean": 7
+  },
+  {
+   "spin": 10,
+   "tablets": 600,
+   "flat": 531,
+   "same": 0.4068,
+   "se": 0.0213,
+   "edge": 66,
+   "lean": 3
+  },
+  {
+   "spin": 12,
+   "tablets": 600,
+   "flat": 528,
+   "same": 0.5114,
+   "se": 0.0218,
+   "edge": 69,
+   "lean": 3
+  },
+  {
+   "spin": 15,
+   "tablets": 600,
+   "flat": 550,
+   "same": 0.5145,
+   "se": 0.0213,
+   "edge": 48,
+   "lean": 2
+  },
+  {
+   "spin": 20,
+   "tablets": 600,
+   "flat": 540,
+   "same": 0.5778,
+   "se": 0.0213,
+   "edge": 53,
+   "lean": 7
+  },
+  {
+   "spin": 25,
+   "tablets": 600,
+   "flat": 522,
+   "same": 0.5345,
+   "se": 0.0218,
+   "edge": 75,
+   "lean": 3
+  },
+  {
+   "spin": 30,
+   "tablets": 600,
+   "flat": 562,
+   "same": 0.4484,
+   "se": 0.021,
+   "edge": 37,
+   "lean": 1
+  },
+  {
+   "spin": 40,
+   "tablets": 600,
+   "flat": 553,
+   "same": 0.5063,
+   "se": 0.0213,
+   "edge": 43,
+   "lean": 4
+  }
+ ]
+}

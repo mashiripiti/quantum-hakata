@@ -1,0 +1,12 @@
+/* What the living figures need beside the type of the paper. */
+.ghosts{--ink:#000;--soft:#45494d;--line:#b9c0c5;--state:#1a2be0}
+.ghost-stage{position:relative;width:100%;aspect-ratio:var(--ratio,1.42);max-height:92svh;user-select:none;-webkit-user-select:none}
+.ghost-stage canvas{width:100%;height:100%;display:block}.ghost-stage canvas:focus-visible{outline:2px solid var(--state);outline-offset:-3px}
+.ghost-tags{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.ghost-tag{position:absolute;left:0;top:0;opacity:0;transition:opacity .16s;background:#f3f5f6;color:#000;font-size:15px;line-height:1.3;padding:5px 11px 6px;white-space:nowrap;font-feature-settings:"tnum","lnum"}.ghost-tag b{font-weight:600}
+.ghost-line{font-size:17px;line-height:1.4;min-height:2.8em;margin:14px 0 6px}
+.ghost-bar{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:baseline;font-size:16px}.ghost-bar button{font:inherit;color:inherit;background:none;border:0;border-bottom:1px solid #0007;padding:6px 0;cursor:pointer}.ghost-bar button:hover:not(:disabled){color:var(--state);border-color:var(--state)}.ghost-bar button:disabled{color:#8b9196;border-color:transparent;cursor:default}
+.ghost-bar .one{display:inline-flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline}.ghost-bar i{font-style:normal;color:var(--soft)}.ghost-bar [aria-pressed=false]{color:var(--soft);border-color:transparent}
+@media(max-width:620px){.ghost-stage{aspect-ratio:min(var(--ratio,1.42),1.2)}.ghost-line{font-size:16px}}
+.way-tag{position:absolute;left:0;top:0;opacity:0;transition:opacity .2s;color:#dfe8ff;font-size:14.5px;line-height:1;white-space:nowrap;text-shadow:0 0 5px #0a0f18,0 0 9px #0a0f18,0 0 2px #0a0f18}
+.way-tag.name{color:#fff;font-size:17px}.way-tag b{font-weight:600}

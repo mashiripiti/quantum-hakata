@@ -1,0 +1,104 @@
+{
+ "model": "eight grounds; chance .5 that game is present on a rested ground; after a hunt that chance is multiplied by 1-leaves; each ground returns towards .5 by 5% a turn; 400 turns, 400 runs a point; tools/ch4_hunting_model.py",
+ "points": [
+  {
+   "leaves": 1.0,
+   "habit": 0.13,
+   "habit_se": 0.0008,
+   "lot": 0.1352,
+   "lot_se": 0.0009,
+   "rotate": 0.1574,
+   "rotate_se": 0.0009
+  },
+  {
+   "leaves": 0.9,
+   "habit": 0.1423,
+   "habit_se": 0.0008,
+   "lot": 0.1474,
+   "lot_se": 0.0008,
+   "rotate": 0.1716,
+   "rotate_se": 0.001
+  },
+  {
+   "leaves": 0.8,
+   "habit": 0.1537,
+   "habit_se": 0.0008,
+   "lot": 0.1609,
+   "lot_se": 0.0009,
+   "rotate": 0.1863,
+   "rotate_se": 0.001
+  },
+  {
+   "leaves": 0.7,
+   "habit": 0.1701,
+   "habit_se": 0.0009,
+   "lot": 0.1775,
+   "lot_se": 0.0009,
+   "rotate": 0.2032,
+   "rotate_se": 0.001
+  },
+  {
+   "leaves": 0.6,
+   "habit": 0.189,
+   "habit_se": 0.0009,
+   "lot": 0.1981,
+   "lot_se": 0.0009,
+   "rotate": 0.2221,
+   "rotate_se": 0.001
+  },
+  {
+   "leaves": 0.5,
+   "habit": 0.2099,
+   "habit_se": 0.0009,
+   "lot": 0.2202,
+   "lot_se": 0.001,
+   "rotate": 0.2446,
+   "rotate_se": 0.001
+  },
+  {
+   "leaves": 0.4,
+   "habit": 0.2405,
+   "habit_se": 0.0009,
+   "lot": 0.2504,
+   "lot_se": 0.001,
+   "rotate": 0.2755,
+   "rotate_se": 0.0011
+  },
+  {
+   "leaves": 0.3,
+   "habit": 0.2757,
+   "habit_se": 0.001,
+   "lot": 0.2886,
+   "lot_se": 0.001,
+   "rotate": 0.3099,
+   "rotate_se": 0.0011
+  },
+  {
+   "leaves": 0.2,
+   "habit": 0.324,
+   "habit_se": 0.0011,
+   "lot": 0.3362,
+   "lot_se": 0.0011,
+   "rotate": 0.357,
+   "rotate_se": 0.0012
+  },
+  {
+   "leaves": 0.1,
+   "habit": 0.3871,
+   "habit_se": 0.0012,
+   "lot": 0.4047,
+   "lot_se": 0.0013,
+   "rotate": 0.4162,
+   "rotate_se": 0.0012
+  },
+  {
+   "leaves": 0.0,
+   "habit": 0.5012,
+   "habit_se": 0.0012,
+   "lot": 0.4984,
+   "lot_se": 0.0012,
+   "rotate": 0.4997,
+   "rotate_se": 0.0013
+  }
+ ]
+}

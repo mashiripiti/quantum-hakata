@@ -1,0 +1,64 @@
+{
+ "slug": "method/ranges",
+ "file": "pages/method--ranges.html",
+ "title": "Sixteen ranges for every question",
+ "part": "1 Method",
+ "order": 2,
+ "summary": "How fifteen cuts are computed from the past of a number: the transformation, five ways to find a centre and a spread, rounding, a worked example, and a trial on a year that was already over.",
+ "words": 1391,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-aim",
+   "text": "The aim"
+  },
+  {
+   "level": 3,
+   "id": "the-computation",
+   "text": "The computation"
+  },
+  {
+   "level": 3,
+   "id": "worked-example-a-series-that-grows",
+   "text": "Worked example: a series that grows"
+  },
+  {
+   "level": 3,
+   "id": "worked-example-a-price",
+   "text": "Worked example: a price"
+  },
+  {
+   "level": 3,
+   "id": "was-it-any-good-a-trial-on-a-year-that-was-over",
+   "text": "Was it any good? A trial on a year that was over"
+  },
+  {
+   "level": 3,
+   "id": "when-there-is-no-history",
+   "text": "When there is no history"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [],
+ "links": [
+  "ch9",
+  "method/questions",
+  "method/analysis"
+ ],
+ "figures": [],
+ "tables": 2,
+ "values_to_fill": [
+  "n_judgement"
+ ],
+ "open_questions": [
+  "The cuts were too narrow at the upper end in the trial year. A later set could draw cuts from the past errors of the method itself instead of from a normal curve.",
+  "Skewed series might deserve a skewed curve."
+ ],
+ "data": [
+  "method-numbers.json"
+ ]
+}

@@ -1,0 +1,83 @@
+[
+ {
+  "slug": "ideas/chavunduka",
+  "file": "pages/ideas--chavunduka.html",
+  "title": "Gordon Chavunduka and the question that would not go away",
+  "part": "0 Ideas",
+  "order": 1,
+  "summary": "A sociologist from Penhalonga, later head of the University of Zimbabwe and president of its healers, asked his colleagues whether some witchcraft might be real, and asked the law to stop pretending. What he said, what he did, and what the law now says about throwing hakata.",
+  "words": 1871
+ },
+ {
+  "slug": "ideas/some",
+  "file": "pages/ideas--some.html",
+  "title": "Malidoma Somé and the thing that knowledge can't eat",
+  "part": "0 Ideas",
+  "order": 2,
+  "summary": "A Dagara writer with a doctorate from Brandeis told the West that his people have no word for the supernatural. What he meant, what he says of technology and divination, what can be checked and what cannot.",
+  "words": 1405
+ },
+ {
+  "slug": "ideas/technology-and-magic",
+  "file": "pages/ideas--technology-and-magic.html",
+  "title": "Indistinguishable from magic",
+  "part": "0 Ideas",
+  "order": 3,
+  "summary": "Clarke’s third law, read forwards and backwards. Magic as the technology that costs nothing, technology as a spell cast by difficulty, and divination described as an instrument with a specification.",
+  "words": 1282
+ },
+ {
+  "slug": "method",
+  "file": "pages/method.html",
+  "title": "The method, step by step",
+  "part": "1 Method",
+  "order": 0,
+  "summary": "The whole procedure in one page: thirteen steps from an idea to a judgement, what each step prevents, and where its reasons are given in full.",
+  "words": 824
+ },
+ {
+  "slug": "method/questions",
+  "file": "pages/method--questions.html",
+  "title": "What a question must be",
+  "part": "1 Method",
+  "order": 1,
+  "summary": "The rules for a question, the reasons for each rule, and why choosing easy or difficult questions cannot help the falls.",
+  "words": 1273
+ },
+ {
+  "slug": "method/ranges",
+  "file": "pages/method--ranges.html",
+  "title": "Sixteen ranges for every question",
+  "part": "1 Method",
+  "order": 2,
+  "summary": "How fifteen cuts are computed from the past of a number: the transformation, five ways to find a centre and a spread, rounding, a worked example, and a trial on a year that was already over.",
+  "words": 1391
+ },
+ {
+  "slug": "method/order",
+  "file": "pages/method--order.html",
+  "title": "The order of the questions, by a public number",
+  "part": "1 Method",
+  "order": 3,
+  "summary": "Why the questions are put in order by a random number that did not exist when they were published, how the beacon works, how the order is computed, and what an attacker could still do.",
+  "words": 1105
+ },
+ {
+  "slug": "method/throw",
+  "file": "pages/method--throw.html",
+  "title": "The throw",
+  "part": "1 Method",
+  "order": 4,
+  "summary": "The circuit, the job, the choice of the four qubits, why each question gets one shot and no more, why everything is in one job, and how it is made certain that the first throw is the only one.",
+  "words": 1129
+ },
+ {
+  "slug": "method/alternation",
+  "file": "pages/method--alternation.html",
+  "title": "Turning the tablets over",
+  "part": "1 Method",
+  "order": 5,
+  "summary": "Real qubits lean. The mathematics of the lean, what it would do to a test, and how turning all tablets at every second place removes nearly all of it.",
+  "words": 962
+ }
+]

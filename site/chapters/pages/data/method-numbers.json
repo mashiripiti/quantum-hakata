@@ -1,0 +1,272 @@
+{
+ "null_by_outcome": [
+  {
+   "outcome": 1,
+   "mean": 7.5,
+   "variance": 21.25
+  },
+  {
+   "outcome": 2,
+   "mean": 6.625,
+   "variance": 19.609375
+  },
+  {
+   "outcome": 3,
+   "mean": 5.875,
+   "variance": 16.984375
+  },
+  {
+   "outcome": 4,
+   "mean": 5.25,
+   "variance": 13.9375
+  },
+  {
+   "outcome": 5,
+   "mean": 4.75,
+   "variance": 10.9375
+  },
+  {
+   "outcome": 6,
+   "mean": 4.375,
+   "variance": 8.359375
+  },
+  {
+   "outcome": 7,
+   "mean": 4.125,
+   "variance": 6.484375
+  },
+  {
+   "outcome": 8,
+   "mean": 4.0,
+   "variance": 5.5
+  },
+  {
+   "outcome": 9,
+   "mean": 4.0,
+   "variance": 5.5
+  },
+  {
+   "outcome": 10,
+   "mean": 4.125,
+   "variance": 6.484375
+  },
+  {
+   "outcome": 11,
+   "mean": 4.375,
+   "variance": 8.359375
+  },
+  {
+   "outcome": 12,
+   "mean": 4.75,
+   "variance": 10.9375
+  },
+  {
+   "outcome": 13,
+   "mean": 5.25,
+   "variance": 13.9375
+  },
+  {
+   "outcome": 14,
+   "mean": 5.875,
+   "variance": 16.984375
+  },
+  {
+   "outcome": 15,
+   "mean": 6.625,
+   "variance": 19.609375
+  },
+  {
+   "outcome": 16,
+   "mean": 7.5,
+   "variance": 21.25
+  }
+ ],
+ "null_mean": 5.3125,
+ "null_var_cond": 12.8828125,
+ "lines": [
+  {
+   "n": 50,
+   "score_line": 4.06,
+   "score_p": 0.00476,
+   "hits": 9,
+   "hits_p": 0.00351,
+   "expected": 3.125
+  },
+  {
+   "n": 100,
+   "score_line": 4.42,
+   "score_p": 0.00482,
+   "hits": 14,
+   "hits_p": 0.00377,
+   "expected": 6.25
+  },
+  {
+   "n": 150,
+   "score_line": 4.573,
+   "score_p": 0.00498,
+   "hits": 19,
+   "hits_p": 0.0027,
+   "expected": 9.375
+  },
+  {
+   "n": 200,
+   "score_line": 4.66,
+   "score_p": 0.00498,
+   "hits": 23,
+   "hits_p": 0.00366,
+   "expected": 12.5
+  },
+  {
+   "n": 250,
+   "score_line": 4.72,
+   "score_p": 0.00499,
+   "hits": 27,
+   "hits_p": 0.00421,
+   "expected": 15.625
+  },
+  {
+   "n": 300,
+   "score_line": 4.767,
+   "score_p": 0.00493,
+   "hits": 31,
+   "hits_p": 0.00446,
+   "expected": 18.75
+  },
+  {
+   "n": 400,
+   "score_line": 4.85,
+   "score_p": 0.00493,
+   "hits": 39,
+   "hits_p": 0.00435,
+   "expected": 25.0
+  },
+  {
+   "n": 500,
+   "score_line": 4.906,
+   "score_p": 0.00492,
+   "hits": 47,
+   "hits_p": 0.00387,
+   "expected": 31.25
+  },
+  {
+   "n": 1000,
+   "score_line": 5.02,
+   "score_p": 0.00495,
+   "hits": 84,
+   "hits_p": 0.0042,
+   "expected": 62.5
+  }
+ ],
+ "joint": [
+  {
+   "n": 100,
+   "score": 0.00498,
+   "hits": 0.003985,
+   "both": 0.000365,
+   "either": 0.0086
+  },
+  {
+   "n": 300,
+   "score": 0.00511,
+   "hits": 0.004555,
+   "both": 0.00034,
+   "either": 0.009325
+  }
+ ],
+ "bias": [
+  {
+   "bias": 0.005,
+   "max_plain": 0.06504,
+   "min_plain": 0.06004,
+   "max_alt": 0.06254,
+   "min_alt": 0.06249,
+   "size_plain": 0.00775,
+   "size_alt": 0.00449,
+   "size_adversary": 0.00775
+  },
+  {
+   "bias": 0.01,
+   "max_plain": 0.06765,
+   "min_plain": 0.05765,
+   "max_alt": 0.06265,
+   "min_alt": 0.06245,
+   "size_plain": 0.01305,
+   "size_alt": 0.0046,
+   "size_adversary": 0.01305
+  },
+  {
+   "bias": 0.02,
+   "max_plain": 0.07312,
+   "min_plain": 0.05308,
+   "max_alt": 0.0631,
+   "min_alt": 0.0623,
+   "size_plain": 0.03355,
+   "size_alt": 0.00507,
+   "size_adversary": 0.03355
+  },
+  {
+   "bias": 0.03,
+   "max_plain": 0.0789,
+   "min_plain": 0.0488,
+   "max_alt": 0.06385,
+   "min_alt": 0.06205,
+   "size_plain": 0.07584,
+   "size_alt": 0.00593,
+   "size_adversary": 0.07584
+  },
+  {
+   "bias": 0.05,
+   "max_plain": 0.09151,
+   "min_plain": 0.04101,
+   "max_alt": 0.06626,
+   "min_alt": 0.06126,
+   "size_plain": 0.26519,
+   "size_alt": 0.00959,
+   "size_adversary": 0.26519
+  }
+ ],
+ "grinding": [
+  {
+   "tries": 1,
+   "chance": 0.01
+  },
+  {
+   "tries": 2,
+   "chance": 0.0199
+  },
+  {
+   "tries": 5,
+   "chance": 0.049
+  },
+  {
+   "tries": 10,
+   "chance": 0.0956
+  },
+  {
+   "tries": 20,
+   "chance": 0.1821
+  },
+  {
+   "tries": 50,
+   "chance": 0.395
+  },
+  {
+   "tries": 69,
+   "chance": 0.5002
+  },
+  {
+   "tries": 100,
+   "chance": 0.634
+  },
+  {
+   "tries": 300,
+   "chance": 0.951
+  }
+ ],
+ "peeking": {
+  "every_question": 0.029075,
+  "each_of_12_months": 0.01855,
+  "once": 0.004875,
+  "note": "nominal level .005 for hits, 300 questions, first look after 20"
+ }
+}

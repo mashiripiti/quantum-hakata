@@ -1,0 +1,26 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/piazzolla": "^6.0.3",
+    "@fontsource-variable/stix-two-text": "^6.0.2",
+    "@fontsource/stix-two-math": "^6.0.0",
+    "@fontsource/stix-two-text": "^6.0.2",
+    "@mujoco/mujoco": "^4.2.0",
+    "@sparticuz/chromium": "^158.0.1",
+    "cannon-es": "^0.20.0",
+    "cheerio": "^1.2.0",
+    "esbuild": "^0.28.2",
+    "katex": "^0.19.6",
+    "marked": "^18.4.5",
+    "three": "^0.188.0"
+  }
+}

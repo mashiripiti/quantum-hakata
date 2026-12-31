@@ -1,0 +1,65 @@
+{
+ "slug": "method",
+ "file": "pages/method.html",
+ "title": "The method, step by step",
+ "part": "1 Method",
+ "order": 0,
+ "summary": "The whole procedure in one page: thirteen steps from an idea to a judgement, what each step prevents, and where its reasons are given in full.",
+ "words": 824,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-steps",
+   "text": "The steps"
+  },
+  {
+   "level": 3,
+   "id": "the-logic-in-one-paragraph",
+   "text": "The logic in one paragraph"
+  },
+  {
+   "level": 3,
+   "id": "what-is-fixed-and-what-may-grow",
+   "text": "What is fixed and what may grow"
+  },
+  {
+   "level": 3,
+   "id": "who-does-what",
+   "text": "Who does what"
+  },
+  {
+   "level": 3,
+   "id": "reading-the-pages-of-this-part",
+   "text": "Reading the pages of this part"
+  }
+ ],
+ "references": [],
+ "links": [
+  "method/questions",
+  "method/ranges",
+  "method/reading",
+  "method/analysis",
+  "method/record",
+  "method/order",
+  "method/control",
+  "method/throw",
+  "method/alternation",
+  "method/observation",
+  "method/score",
+  "method/threats",
+  "method/power",
+  "method/alternatives",
+  "method/repeat"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [
+  "n_questions",
+  "n_test_shots"
+ ],
+ "open_questions": [
+  "Whether one throw for one question resembles a consultation closely enough to say anything about consultations (see method/threats).",
+  "Whether a second machine from another maker gives the same distribution."
+ ],
+ "data": []
+}

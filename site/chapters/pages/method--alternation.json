@@ -1,0 +1,59 @@
+{
+ "slug": "method/alternation",
+ "file": "pages/method--alternation.html",
+ "title": "Turning the tablets over",
+ "part": "1 Method",
+ "order": 5,
+ "summary": "Real qubits lean. The mathematics of the lean, what it would do to a test, and how turning all tablets at every second place removes nearly all of it.",
+ "words": 962,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-lean",
+   "text": "The lean"
+  },
+  {
+   "level": 3,
+   "id": "the-remedy",
+   "text": "The remedy"
+  },
+  {
+   "level": 3,
+   "id": "the-proof-that-turning-does-no-harm",
+   "text": "The proof that turning does no harm"
+  },
+  {
+   "level": 3,
+   "id": "the-adversary",
+   "text": "The adversary"
+  },
+  {
+   "level": 3,
+   "id": "checking-the-machine",
+   "text": "Checking the machine"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [],
+ "links": [
+  "method/reading",
+  "method/order",
+  "method/analysis",
+  "ch4"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [
+  "n_test_shots"
+ ],
+ "open_questions": [
+  "The calculation treats the four readings as independent of each other and of the shot before. The test shots can show whether they are."
+ ],
+ "data": [
+  "method-numbers.json"
+ ]
+}

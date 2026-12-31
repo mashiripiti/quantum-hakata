@@ -1,0 +1,257 @@
+{
+ "fall-instants": {
+  "chapter": 1,
+  "kind": "live fall",
+  "still": "fall/instant-1.webp to instant-6.webp (0.11, 0.17, 0.22, 0.25, 0.34 s and rest)",
+  "data": "data/fall-zvibili.json",
+  "more": "data/recorded-falls.json: one recorded fall for each of the sixteen outcomes, same solver settings, so that the site can play any outcome",
+  "camera": "at [0,15.4,0] cm, elevation 18 degrees, distance 100 cm, 18.4 px per cm in a 1120 by 640 frame",
+  "data_format": "frames[k][i] = [x, y, z (centimetres, y up, z towards the reader), quaternion x, y, z, w, speed m/s, spin rad/s] of tablet i in the order Chitokwadzima, Kwami, Chirume, Nhokwara; seconds_between_frames gives the step. recorded-falls.json holds the first seven numbers. The pose is that of site/src/lab/tablet.js.",
+  "clearance": "From this camera the outlines of any two tablets stay at least 1.0 cm apart from release to rest. deepest_mm gives the deepest penetration at any solver step.",
+  "react": "The pointer moved from left to right runs the fall, with one set of tablets only. A press plays it at 1/20 of real time. No ghosts and no trails: no frame may show one object inside or in front of another."
+ },
+ "tablets-wellcome": {
+  "chapter": 1,
+  "kind": "photograph",
+  "still": "photographs/wellcome-M0017881.jpg",
+  "licence": "CC BY 4.0, read on https://wellcomecollection.org/works/s26dk543",
+  "react": "A lens under the pointer, two times. The four tablets may be lit from the side of the pointer only if the picture is marked as altered."
+ },
+ "sixteen-outcomes": {
+  "chapter": 1,
+  "kind": "object grid",
+  "still": "sixteen/fall-01.webp to fall-16.webp",
+  "data": "data/falls.json",
+  "react": "Each cell is four solid tablets on the plate. A tablet under the pointer turns over and the whole grid moves the reader to the cell that now matches; the name changes with it. A press opens the entry of that fall in Chapter 3."
+ },
+ "four-tablets": {
+  "chapter": 2,
+  "kind": "objects",
+  "still": "tablets/<name>-marked.webp and <name>-plain.webp, 460 by 1040",
+  "data": "the site already has the four models",
+  "react": "Each tablet is live and separate in its own column. The pointer passing over one turns it to its plain face; a press opens the entry of that name. A tablet pushed into its neighbour strikes it and stops."
+ },
+ "bent-engravings": {
+  "chapter": 2,
+  "kind": "public domain engraving",
+  "still": "photographs/bent-1892-p38.png, bent-1892-p39.png",
+  "licence": "Public domain. J. T. Bent, 1892, from Project Gutenberg no. 69067",
+  "react": "A lens under the pointer."
+ },
+ "sources": {
+  "chapter": 2,
+  "kind": "time line",
+  "still": "ch2/sources.svg (inline in the chapter)",
+  "data": "ch2/sources.json",
+  "react": "The pointer moved along the line shows the note of the nearest source beside its date. Years 1886 to 2020 are the enlarged part."
+ },
+ "hakata-map": {
+  "chapter": 2,
+  "kind": "map",
+  "still": "ch2/map.svg (inline)",
+  "data": "ch2/places.json",
+  "react": "A place under the pointer lights its row in the table of names and shows its four tablets in their local names. Land outlines from Natural Earth, public domain."
+ },
+ "names-by-rank": {
+  "chapter": 2,
+  "kind": "table as figure",
+  "still": "ch2/names-by-rank.svg (inline)",
+  "data": "ch2/names-by-rank.json",
+  "react": "A name under the pointer keeps its tint and all other families fade, so that the family can be followed from place to place; the count of its ranks is written out. g[data-family] and g[data-row] carry the keys."
+ },
+ "pairings": {
+  "chapter": 3,
+  "kind": "chart",
+  "still": "ch3/pairings.svg (inline)",
+  "data": "ch3/two-lists.json",
+  "react": "A bar under the pointer names its pairing and, in the figure below it, draws the lines that this pairing would give, so that the order of the best pairing appears out of the disorder of the others."
+ },
+ "two-lists": {
+  "chapter": 3,
+  "kind": "concordance",
+  "still": "ch3/two-lists.svg (inline)",
+  "data": "ch3/two-lists.json",
+  "react": "A name under the pointer keeps its line and the others fade; four small tablets take that fall. A press opens the entry. The three broken lines can be played as the chain of Section 3.4, one step at a time."
+ },
+ "carving-grammar": {
+  "chapter": 2,
+  "kind": "diagram",
+  "still": "ch2/carving-grammar.svg (inline)",
+  "data": "tools/carving_grammar.py",
+  "react": "A tablet under the pointer turns into the carved model with the same name (figures/tablets/NAME-marked.webp, or the live tablet), so that plan and carving can be compared. Its entry is one press away."
+ },
+ "hunting": {
+  "chapter": 4,
+  "kind": "plot",
+  "still": "ch4/hunting.svg (inline)",
+  "data": "ch4/hunting.json",
+  "react": "The model can run live: a slider for the share of game that leaves, eight grounds that darken when hunted, three hunters moving. Program: tools/ch4_hunting_model.py."
+ },
+ "two-fowls": {
+  "chapter": 4,
+  "kind": "diagram",
+  "still": "ch4/two-fowls.svg (inline)",
+  "data": "formulae in the cells",
+  "react": "A handle for d, the strength of the poison. The four cells change area with their probability; the two valid ones stay equal at every setting."
+ },
+ "silence": {
+  "chapter": 4,
+  "kind": "plot",
+  "still": "ch4/silence.svg (inline)",
+  "data": "ch4/silence.json",
+  "react": "The pointer moves along the axis of untold failures; the two heard rates are printed. A field of one hundred dots, successes and failures, fades out the failures that are not told."
+ },
+ "tests": {
+  "chapter": 4,
+  "kind": "chart",
+  "still": "ch4/tests.svg (inline)",
+  "data": "ch4/tests.json",
+  "react": "A row under the pointer prints hits, trials, chance rate and interval in plain figures."
+ },
+ "signs": {
+  "chapter": 5,
+  "kind": "diagram",
+  "still": "ch5/signs.svg (inline)",
+  "data": "none",
+  "react": "A press casts that sign afresh, by its own means: four tablets fall, seeds are counted off, nuts are marked, three coins are thrown."
+ },
+ "sikidy-photograph": {
+  "chapter": 5,
+  "kind": "photograph",
+  "still": "photographs/sikidy-1895.webp",
+  "licence": "public domain, Wikimedia Commons",
+  "react": "None. The four figures on the mat may be enlarged."
+ },
+ "sikidy": {
+  "chapter": 5,
+  "kind": "machine",
+  "still": "ch5/sikidy.svg (inline)",
+  "data": "ch5/sikidy.json",
+  "react": "Every cell of the square is a button that adds or removes a seed; the eight lower figures recompute at once, and position 12 is seen to stay even. A press draws a new random square."
+ },
+ "repeats": {
+  "chapter": 5,
+  "kind": "chart",
+  "still": "ch5/repeats.svg (inline)",
+  "data": "ch5/sikidy.json (distinct_figures)",
+  "react": "The table made in the figure above is marked in its bar."
+ },
+ "ifa-tray": {
+  "chapter": 5,
+  "kind": "photograph",
+  "still": "photographs/ifa-tray-cleveland-1993-235.webp",
+  "licence": "public domain (CC0), Cleveland Museum of Art 1993.235",
+  "react": "None."
+ },
+ "oracle-bone": {
+  "chapter": 5,
+  "kind": "photograph",
+  "still": "photographs/oracle-bone-met-67-43-14.webp",
+  "licence": "public domain (CC0), Metropolitan Museum 67.43.14",
+  "react": "None."
+ },
+ "yarrow": {
+  "chapter": 5,
+  "kind": "chart",
+  "still": "ch5/yarrow.svg (inline)",
+  "data": "ch5/yarrow.json; program tools/ch5_figures.py",
+  "react": "A handle for the spread of the hand, from one stalk to ten; the last bar moves with it."
+ },
+ "one-shot": {
+  "chapter": 7,
+  "kind": "diagram",
+  "still": "ch7/one-shot.svg (inline)",
+  "data": "none",
+  "react": "The existing Bloch figure of the site can take the place of this still. A press on the measurement draws one outcome and the arrow goes to that pole."
+ },
+ "bell": {
+  "chapter": 7,
+  "kind": "number line",
+  "still": "ch7/bell.svg (inline)",
+  "data": "S 2.42, standard error 0.20, limits 2 and 2.8284",
+  "react": "None needed."
+ },
+ "bias": {
+  "chapter": 7,
+  "kind": "chart",
+  "still": "ch7/bias.svg (inline)",
+  "data": "ch7/bias.json",
+  "react": "A handle for the bias of a bit, from 0 to .05. Grey and black bars move; the black ones hardly do."
+ },
+ "scale": {
+  "chapter": 8,
+  "kind": "diagram",
+  "still": "ch8/scale.svg (inline)",
+  "data": "none",
+  "react": "Two handles, the reading and the outcome. The distance is printed. A press throws the tablets and sets the reading."
+ },
+ "dull": {
+  "chapter": 8,
+  "kind": "chart",
+  "still": "ch8/dull.svg (inline)",
+  "data": "ch8/scoring.json",
+  "react": "A press adds one more imagined study to the heap."
+ },
+ "power": {
+  "chapter": 8,
+  "kind": "plot",
+  "still": "ch8/power.svg (inline)",
+  "data": "ch8/scoring.json",
+  "react": "The pointer reads off the power at a number of questions."
+ },
+ "rule": {
+  "chapter": 9,
+  "kind": "machine",
+  "still": "ch9/rule.svg (inline)",
+  "data": "none",
+  "react": "Four tablets that turn over at a press, a switch for odd or even place, and the sum worked out below. The site has a reading figure already; this is its plan."
+ },
+ "theorems": {
+  "chapter": 9,
+  "kind": "graph",
+  "still": "ch9/theorems.svg (inline)",
+  "data": "ch9/theorems.json",
+  "react": "A statement under the pointer shows its Lean text and lights the statements on which it rests."
+ },
+ "two-worlds": {
+  "chapter": 10,
+  "kind": "chart",
+  "still": "ch10/two-worlds.svg (inline)",
+  "data": "exact binomial, formula in tools/ch10_figures.py",
+  "react": "A handle moves the true rate from 1 in 16 to 1 in 4; the second hill walks away from the first."
+ },
+ "belief": {
+  "chapter": 10,
+  "kind": "plot",
+  "still": "ch10/belief.svg (inline)",
+  "data": "ch10/belief.json",
+  "react": "Two handles: belief before, and number of hits. The belief after is printed in words, such as 8 in 100."
+ },
+ "rest": {
+  "chapter": 6,
+  "kind": "drawing",
+  "still": "ch6/rest.svg (inline)",
+  "react": "Push a block with the mouse: it tips over to its next resting position under the real physics, and the red point shows the rise of the centre of mass."
+ },
+ "counts": {
+  "chapter": 6,
+  "kind": "chart",
+  "still": "ch6/counts.svg (inline)",
+  "data": "ch6/throws.json",
+  "react": "A bar under the mouse shows the tablets of that fall. A throw button adds the live throws of the visitor as a second row of bars."
+ },
+ "same-side": {
+  "chapter": 6,
+  "kind": "chart",
+  "still": "ch6/same-side.svg (inline)",
+  "data": "ch6/spin.json",
+  "react": "The mouse picks a spin. One tablet beside the chart is let go with exactly that spin and falls under the real physics."
+ },
+ "nudge": {
+  "chapter": 6,
+  "kind": "chart",
+  "still": "ch6/nudge.svg (inline)",
+  "data": "ch6/nudge.json",
+  "react": "Two separate frames above the chart, never one over the other, play the same throw with and without the first difference. Moving over the chart sets the time in both."
+ }
+}

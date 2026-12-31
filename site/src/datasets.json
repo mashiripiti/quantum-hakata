@@ -1,0 +1,403 @@
+[
+{
+"id": "questions-v3",
+"title": "Question set, version 3",
+"file": "pool/pool.json",
+"rows": "300",
+"note": "Version 3 was never executed. The set is in revision for version 4.",
+"desc": "The 300 questions of version 3 with units, sources, cuts and dates.",
+"fields": [
+[
+"id",
+"number of the question, 1 to 300"
+],
+[
+"month",
+"month of 2027 in which it closes"
+],
+[
+"question",
+"the variable, in words"
+],
+[
+"unit",
+"unit of the value"
+],
+[
+"source",
+"publisher and series"
+],
+[
+"link",
+"address of the source"
+],
+[
+"producer",
+"institution that makes the number"
+],
+[
+"cuts",
+"the fifteen cuts, in rising order"
+],
+[
+"closes",
+"last day to which the value refers"
+],
+[
+"read",
+"reading date"
+],
+[
+"series",
+"key of the series in the file of past values"
+],
+[
+"how",
+"method by which the cuts were computed"
+],
+[
+"provisional",
+"true if the cuts rest on a stated judgement"
+]
+]
+},
+{
+"id": "questions-v3-table",
+"title": "Question set, version 3, as a table",
+"file": "pool/pool.csv",
+"rows": "300",
+"note": "Version 3 was never executed. The set is in revision for version 4.",
+"desc": "The same 300 questions as comma-separated values.",
+"fields": [
+[
+"id",
+"number of the question, 1 to 300"
+],
+[
+"month",
+"month of 2027 in which it closes"
+],
+[
+"question",
+"the variable, in words"
+],
+[
+"unit",
+"unit of the value"
+],
+[
+"source",
+"publisher and series"
+],
+[
+"link",
+"address of the source"
+],
+[
+"producer",
+"institution that makes the number"
+],
+[
+"cuts",
+"the fifteen cuts, in rising order"
+],
+[
+"closes",
+"last day to which the value refers"
+],
+[
+"read",
+"reading date"
+],
+[
+"series",
+"key of the series in the file of past values"
+],
+[
+"how",
+"method by which the cuts were computed"
+],
+[
+"provisional",
+"true if the cuts rest on a stated judgement"
+]
+]
+},
+{
+"id": "past-values",
+"title": "Past values",
+"file": "pool/history_monthly.txt",
+"rows": "one line for each series",
+"note": "Version 3 was never executed. The set is in revision for version 4.",
+"desc": "Monthly values of every series up to the end of 2026, from which the cuts were computed.",
+"licence": "The terms of each source",
+"fields": [
+[
+"key",
+"key of the series, first field of a line"
+],
+[
+"start",
+"first month, as year-month"
+],
+[
+"values",
+"monthly values, separated by commas; x marks a missing month"
+]
+]
+},
+{
+"id": "falls",
+"title": "The sixteen falls",
+"file": "pool/falls.csv",
+"rows": "16",
+"desc": "Name, meaning and vector of each fall, after van Binsbergen (1995).",
+"fields": [
+[
+"range",
+"number of the interval, 1 to 16"
+],
+[
+"Chitokwadzima, Kwami, Chirume, Nhokwara",
+"1 if the marked side is up"
+],
+[
+"name",
+"name of the fall in Francistown"
+],
+[
+"meaning",
+"recorded meaning, in brief"
+]
+]
+},
+{
+"id": "reading-table",
+"title": "The reading function as a decision table",
+"file": "pool/hakata.dmn",
+"rows": "16 rules",
+"desc": "The reading function in the DMN standard of the Object Management Group.",
+"fields": [
+[
+"inputEntry",
+"condition on the place or on a tablet"
+],
+[
+"outputEntry",
+"number of the interval"
+]
+]
+},
+{
+"id": "simulated-throws",
+"title": "100,000 simulated throws",
+"file": "simulation/throws.csv.gz",
+"rows": "100,000",
+"desc": "Four digital tablets, five amounts of spin, 20,000 throws for each.",
+"long": "Each line holds one block of throws. A throw is written as four signs in the order Chitokwadzima, Kwami, Chirume, Nhokwara.",
+"fields": [
+[
+"spin_sd",
+"standard deviation of each component of the spin, radians a second"
+],
+[
+"block",
+"number of the block; the generator is seeded with it"
+],
+[
+"falls",
+"throws separated by spaces: 1 marked side up, 0 marked side down, s standing on a long side, l leaning on another tablet"
+]
+]
+},
+{
+"id": "power",
+"title": "Power of the primary analysis",
+"file": "results/power.csv",
+"rows": "54",
+"desc": "Probability that the study detects an effect, by its size and the number of questions, from 40,000 simulated studies for each value.",
+"fields": [
+[
+"questions",
+"questions"
+],
+[
+"alternative",
+"alternative"
+],
+[
+"hit_probability",
+"hit probability"
+],
+[
+"mean_score",
+"mean score"
+],
+[
+"power_score",
+"power score"
+],
+[
+"power_hits",
+"power hits"
+],
+[
+"power_primary",
+"power primary"
+]
+]
+},
+{
+"id": "rehearsal-order",
+"title": "Rehearsal: order of the questions",
+"file": "locked/rehearsal_picked.json",
+"rows": "300",
+"note": "A rehearsal with pseudo-random numbers. It is not the throw.",
+"desc": "The order of the questions computed from a test pulse.",
+"fields": [
+[
+"source",
+"origin of the pulse"
+],
+[
+"value",
+"the pulse"
+],
+[
+"order",
+"numbers of the questions in their order"
+],
+[
+"control",
+"readings of the control arm"
+],
+[
+"display",
+"questions of the display set"
+]
+]
+},
+{
+"id": "rehearsal-throw",
+"title": "Rehearsal: falls",
+"file": "locked/rehearsal_throw.json",
+"rows": "300",
+"note": "A rehearsal with pseudo-random numbers. It is not the throw.",
+"desc": "300 falls made by an ordinary computer to test the program.",
+"fields": [
+[
+"measured",
+"the four bits as measured"
+],
+[
+"open",
+"the four tablets after the turn at even places"
+],
+[
+"band",
+"number of the interval"
+]
+]
+},
+{
+"id": "rehearsal-readings",
+"title": "Rehearsal: readings",
+"file": "results/rehearsal_readings.csv",
+"rows": "300",
+"note": "A rehearsal with invented observations. It is not a result.",
+"desc": "Invented observations, used to test the scoring program.",
+"fields": [
+[
+"id",
+"id"
+],
+[
+"value",
+"value"
+],
+[
+"read_on",
+"read on"
+],
+[
+"evidence",
+"evidence"
+]
+]
+},
+{
+"id": "tablets-model",
+"title": "The model of the tablets",
+"file": "simulation/tablets.xml",
+"rows": "4 bodies",
+"desc": "The four tablets as rigid bodies in the format of MuJoCo.",
+"fields": [
+[
+"mesh, geom",
+"outline, density and friction of a tablet"
+],
+[
+"option",
+"time step and settings of the solver"
+]
+]
+},
+{
+"id": "fingerprints",
+"title": "Fingerprints of version 3",
+"file": "locked/SHA256SUMS",
+"rows": "18",
+"desc": "SHA-256 values of the eighteen fixed files of version 3.",
+"fields": [
+[
+"sha256",
+"64 hexadecimal digits"
+],
+[
+"file",
+"path of the file, seen from the folder code"
+]
+]
+},
+{
+"id": "ledger-index",
+"title": "Index of the ledger",
+"file": "ledger/index.json",
+"rows": "4",
+"desc": "The entries of the ledger with their fingerprints, commits and Bitcoin blocks.",
+"fields": [
+[
+"entry",
+"number of the entry"
+],
+[
+"what",
+"event"
+],
+[
+"written",
+"time, UTC"
+],
+[
+"set_off_by",
+"trigger of the job"
+],
+[
+"commit",
+"commit of the repository"
+],
+[
+"fingerprint",
+"SHA-256 of the entry"
+],
+[
+"previous",
+"SHA-256 of the entry before"
+],
+[
+"bitcoin_block",
+"block that confirms it, when confirmed"
+]
+]
+}
+]

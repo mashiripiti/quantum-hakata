@@ -1,0 +1,42 @@
+{
+ "title": "The machine in sixteen objects",
+ "sets": [
+  [
+   "The throw",
+   [
+    "The sixteen ghosts",
+    "The spin that needs two turns",
+    "The decision",
+    "The graphs as tablets"
+   ]
+  ],
+  [
+   "Inside the machine",
+   [
+    "The quantum computer",
+    "From the hand to the junction",
+    "The floating magnet",
+    "The passage through the wall"
+   ]
+  ],
+  [
+   "The strange laws",
+   [
+    "Two slits",
+    "Two coins",
+    "The game of two players",
+    "Three polarisers"
+   ]
+  ],
+  [
+   "Other dimensions",
+   [
+    "The cube of four dimensions",
+    "The atom",
+    "The fading state",
+    "One whole throw"
+   ]
+  ]
+ ],
+ "chapter7": {"1": "one-shot"}
+}

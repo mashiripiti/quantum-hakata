@@ -1,0 +1,61 @@
+{
+ "slug": "method/questions",
+ "file": "pages/method--questions.html",
+ "title": "What a question must be",
+ "part": "1 Method",
+ "order": 1,
+ "summary": "The rules for a question, the reasons for each rule, and why choosing easy or difficult questions cannot help the falls.",
+ "words": 1273,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-rules",
+   "text": "The rules"
+  },
+  {
+   "level": 3,
+   "id": "why-numbers",
+   "text": "Why numbers"
+  },
+  {
+   "level": 3,
+   "id": "why-public-statistics",
+   "text": "Why public statistics"
+  },
+  {
+   "level": 3,
+   "id": "can-the-choice-of-questions-help-the-falls",
+   "text": "Can the choice of questions help the falls?"
+  },
+  {
+   "level": 3,
+   "id": "dependence-among-questions",
+   "text": "Dependence among questions"
+  },
+  {
+   "level": 3,
+   "id": "an-example-taken-apart",
+   "text": "An example, taken apart"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [],
+ "links": [
+  "ch4",
+  "method/power",
+  "method/threats",
+  "method/score"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether questions that matter to the person who asks would give another result.",
+  "Whether questions drawn by lot from a register of all monthly statistics would change anything."
+ ],
+ "data": []
+}
