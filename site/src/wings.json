@@ -4,16 +4,15 @@
   "lead": "The thing that knowledge can’t eat.",
   "desc": "Magic and machines, witchcraft and the law, and the thinkers who asked what lies beyond explanation.",
   "first": [
+   "ideas/chavunduka",
+   "ideas/some",
    "ideas/marechera",
-   "ideas/stone",
-   "ideas/light",
-   "ideas/double",
-   "ideas/unseen",
-   "ideas/language",
-   "ideas/poems",
-   "ideas/science-fiction",
-   "ideas/lottery",
-   "ideas/impossible-professor"
+   "ideas/technology-and-magic",
+   "ideas/african-thought",
+   "ideas/physicists",
+   "ideas/computer-magic",
+   "ideas/chance",
+   "ideas/secrecy"
   ]
  },
  "histories": {
@@ -24,5 +23,27 @@
   "title": "People",
   "desc": "The thinkers and healers whose work stands behind this one."
  },
- "hold": []
+ "hold": [],
+ "move": {
+  "ideas/science-fiction": "fiction",
+  "ideas/lottery": "fiction/lottery",
+  "ideas/impossible-professor": "fiction/impossible-professor"
+ },
+ "unlisted": [
+  "ideas/stone",
+  "ideas/light",
+  "ideas/double",
+  "ideas/unseen",
+  "ideas/language",
+  "ideas/poems"
+ ],
+ "as": {
+  "fiction": {
+   "title": "Science fiction",
+   "summary": "A ghost with a television in her palm, a water spirit in a laboratory, Lagos and Achimota, and then Clarke’s monks, Asimov, Le Guin’s foretellers, Dick and the I Ching, Lem, Egan and Butler."
+  },
+  "ideas/marechera": {
+   "title": "Dambudzo Marechera"
+  }
+ }
 }
