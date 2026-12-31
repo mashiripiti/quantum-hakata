@@ -68,5 +68,35 @@
   "previous": "81ee7788e9711ab6f195afaaf97ea3d128258f4b28ef6afd98ac7c3e03420ec3",
   "stamp": "pending",
   "bitcoin_block": null
+ },
+ {
+  "entry": 3,
+  "what": "Protocol version 3: 300 questions in the primary analysis, hypotheses, power, limitations",
+  "written": "2026-12-31T19:02:57+00:00",
+  "set_off_by": "push",
+  "commit": "638f2b72dc54498d1db9396236e65244b6e4d8d7",
+  "run": "https://github.com/mashiripiti/quantum-hakata/actions/runs/53021877773",
+  "changed": [
+   ".github/workflows/throw.yml",
+   "RULES.md",
+   "code/collect.py",
+   "code/ledger.py",
+   "code/pick.py",
+   "code/power.py",
+   "code/read.py",
+   "code/score.py",
+   "code/test_all.py",
+   "code/test_quantum.py",
+   "code/test_wait.py",
+   "code/throw.py",
+   "lean/Reading.lean",
+   "locked/SHA256SUMS",
+   "results/power.csv",
+   "results/rehearsal_readings.csv"
+  ],
+  "fingerprint": "af95d7de5b6585e591f5f401f8a3b22041f94f7aed1364a95b2866a55f6db30f",
+  "previous": "083ce510b15554ae67c1f3e0764d941b8474200095f006ed063dcdb6a16bdf7e",
+  "stamp": "pending",
+  "bitcoin_block": null
  }
 ]
