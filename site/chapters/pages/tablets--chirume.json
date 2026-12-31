@@ -1,0 +1,80 @@
+{
+ "slug": "tablets/chirume",
+ "file": "pages/tablets--chirume.html",
+ "title": "Chirume: the man",
+ "part": "3 The four tablets",
+ "order": 3,
+ "summary": "The one name whose sense every speaker can hear. A young man in most places, a blade in all. The tablet by which a new set is put to the test, with a housefly.",
+ "words": 573,
+ "headings": [
+  {
+   "level": 3,
+   "id": "names",
+   "text": "Names"
+  },
+  {
+   "level": 3,
+   "id": "who-he-is",
+   "text": "Who he is"
+  },
+  {
+   "level": 3,
+   "id": "the-fly",
+   "text": "The fly"
+  },
+  {
+   "level": 3,
+   "id": "young-man-old-man",
+   "text": "Young man, old man"
+  },
+  {
+   "level": 3,
+   "id": "the-eight-falls-in-which-he-speaks",
+   "text": "The eight falls in which he speaks"
+  },
+  {
+   "level": 3,
+   "id": "in-the-arithmetic",
+   "text": "In the arithmetic"
+  },
+  {
+   "level": 3,
+   "id": "in-the-throw",
+   "text": "In the throw"
+  }
+ ],
+ "references": [
+  "vb96",
+  "kalangadict",
+  "howman",
+  "edwards",
+  "sicard",
+  "werbner",
+  "gombe",
+  "vb95",
+  "bird",
+  "gelfand59"
+ ],
+ "links": [
+  "ch3",
+  "falls/lumwe",
+  "falls/mitengwe",
+  "falls/take",
+  "falls/kwaga",
+  "falls/zvibili",
+  "falls/ntagwana",
+  "falls/vuba",
+  "falls/mbunga",
+  "ch6"
+ ],
+ "figures": [
+  "tablets/chirume-marked.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "In the falls of this study the Kalanga name at Chirume's place is Lumwe, which belongs to a different family of names.",
+  "Whether the fly test is remembered today."
+ ],
+ "data": []
+}

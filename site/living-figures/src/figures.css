@@ -27,3 +27,7 @@
 .ball-tag{position:absolute;left:0;top:0;opacity:0;color:#eef3ff;font-size:16px;line-height:1;white-space:nowrap;font-feature-settings:"tnum","lnum"}.ball-tag b{font-weight:600}
 @media(max-width:900px){.ball-tag{font-size:12.5px;text-align:center;line-height:1.15}.ball-tag span{display:block}}
 @media(max-width:700px){.ball-tag+.way-tag,.way-tag{font-size:11.5px}}
+/* the line keeps clear of the machine and of the flask */
+@media(min-width:701px){.machine[data-mode=open] .ghost-line,.machine[data-mode=door] .ghost-line{max-width:min(22rem,26vw)}}
+.machine[data-mode=lab] .ghost-stage>.ghost-line{position:absolute;left:clamp(18px,5.4vw,96px);top:clamp(56px,15vh,170px);max-width:min(26rem,34vw);font-size:clamp(17px,1.6vw,22px)}
+@media(max-width:700px){.machine[data-mode=lab] .ghost-stage>.ghost-line{top:9vh;max-width:86vw}}

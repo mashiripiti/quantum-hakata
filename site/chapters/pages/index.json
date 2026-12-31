@@ -394,5 +394,50 @@
   "order": 16,
   "summary": "All four open. A meeting, a collection, people coming together. The one fall on which the two lists share neither the name nor the sense, and the best argument for a link with the Arabic art of sand.",
   "words": 573
+ },
+ {
+  "slug": "tablets",
+  "file": "pages/tablets.html",
+  "title": "The tablets as things",
+  "part": "3 The four tablets",
+  "order": 0,
+  "summary": "Size, material, holes, carving, cost and care of the four pieces, with every measured example that we could find, and what a museum label can and cannot tell.",
+  "words": 905
+ },
+ {
+  "slug": "tablets/chitokwadzima",
+  "file": "pages/tablets--chitokwadzima.html",
+  "title": "Chitokwadzima: the crocodile",
+  "part": "3 The four tablets",
+  "order": 1,
+  "summary": "The senior male in Shona sets, and the senior female nearly everywhere to the south. The only one of the four names that keeps nothing fixed, the only tablet that is a picture, and the only one whose luck is flatly disputed.",
+  "words": 785
+ },
+ {
+  "slug": "tablets/kwami",
+  "file": "pages/tablets--kwami.html",
+  "title": "Kwami: the one whose sex depends on where you stand",
+  "part": "3 The four tablets",
+  "order": 2,
+  "summary": "An old woman in Shona and in Francistown, an old man in nine other records, always senior, and in both countries the fall of what lasts. For one early witness, death and the crocodile.",
+  "words": 642
+ },
+ {
+  "slug": "tablets/chirume",
+  "file": "pages/tablets--chirume.html",
+  "title": "Chirume: the man",
+  "part": "3 The four tablets",
+  "order": 3,
+  "summary": "The one name whose sense every speaker can hear. A young man in most places, a blade in all. The tablet by which a new set is put to the test, with a housefly.",
+  "words": 573
+ },
+ {
+  "slug": "tablets/nhokwara",
+  "file": "pages/tablets--nhokwara.html",
+  "title": "Nhokwara: the one on whom all agree",
+  "part": "3 The four tablets",
+  "order": 4,
+  "summary": "The young woman. Every source makes this tablet female, nearly every one makes her young, and most make her fortunate. The least disputed of the four, and the least written about.",
+  "words": 527
  }
 ]

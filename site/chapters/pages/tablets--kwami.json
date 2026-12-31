@@ -1,0 +1,78 @@
+{
+ "slug": "tablets/kwami",
+ "file": "pages/tablets--kwami.html",
+ "title": "Kwami: the one whose sex depends on where you stand",
+ "part": "3 The four tablets",
+ "order": 2,
+ "summary": "An old woman in Shona and in Francistown, an old man in nine other records, always senior, and in both countries the fall of what lasts. For one early witness, death and the crocodile.",
+ "words": 642,
+ "headings": [
+  {
+   "level": 3,
+   "id": "names",
+   "text": "Names"
+  },
+  {
+   "level": 3,
+   "id": "who-she-is-or-he",
+   "text": "Who she is, or he"
+  },
+  {
+   "level": 3,
+   "id": "the-witness-for-death",
+   "text": "The witness for death"
+  },
+  {
+   "level": 3,
+   "id": "the-carving",
+   "text": "The carving"
+  },
+  {
+   "level": 3,
+   "id": "the-eight-falls-in-which-kwami-speaks",
+   "text": "The eight falls in which Kwami speaks"
+  },
+  {
+   "level": 3,
+   "id": "in-the-arithmetic",
+   "text": "In the arithmetic"
+  },
+  {
+   "level": 3,
+   "id": "in-the-throw",
+   "text": "In the throw"
+  }
+ ],
+ "references": [
+  "vb96",
+  "vb95",
+  "howman",
+  "edwards",
+  "sicard",
+  "werbner",
+  "ellert",
+  "gombe",
+  "bird"
+ ],
+ "links": [
+  "falls/kwami",
+  "falls/mbango",
+  "falls/take",
+  "falls/kwaga",
+  "falls/mbizimbili",
+  "falls/kulela",
+  "falls/vuba",
+  "falls/mbunga",
+  "ch6"
+ ],
+ "figures": [
+  "tablets/kwami-marked.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Why Kwami changed sex at the border of Shona speech.",
+  "Whether Howman's report of the crocodile is a slip or a survival."
+ ],
+ "data": []
+}

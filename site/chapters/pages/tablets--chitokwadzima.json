@@ -1,0 +1,78 @@
+{
+ "slug": "tablets/chitokwadzima",
+ "file": "pages/tablets--chitokwadzima.html",
+ "title": "Chitokwadzima: the crocodile",
+ "part": "3 The four tablets",
+ "order": 1,
+ "summary": "The senior male in Shona sets, and the senior female nearly everywhere to the south. The only one of the four names that keeps nothing fixed, the only tablet that is a picture, and the only one whose luck is flatly disputed.",
+ "words": 785,
+ "headings": [
+  {
+   "level": 3,
+   "id": "names",
+   "text": "Names"
+  },
+  {
+   "level": 3,
+   "id": "who-he-is",
+   "text": "Who he is"
+  },
+  {
+   "level": 3,
+   "id": "north-and-south",
+   "text": "North and south"
+  },
+  {
+   "level": 3,
+   "id": "the-crocodile",
+   "text": "The crocodile"
+  },
+  {
+   "level": 3,
+   "id": "the-eight-falls-in-which-he-speaks",
+   "text": "The eight falls in which he speaks"
+  },
+  {
+   "level": 3,
+   "id": "in-the-arithmetic",
+   "text": "In the arithmetic"
+  },
+  {
+   "level": 3,
+   "id": "in-the-throw",
+   "text": "In the throw"
+  }
+ ],
+ "references": [
+  "vb96",
+  "howman",
+  "edwards",
+  "sicard",
+  "ellert",
+  "gombe",
+  "bird",
+  "bent"
+ ],
+ "links": [
+  "ch2",
+  "falls/chilume",
+  "falls/mpululu",
+  "falls/zvibili",
+  "falls/ntagwana",
+  "falls/mbizimbili",
+  "falls/kulela",
+  "falls/vuba",
+  "falls/mbunga",
+  "ch6"
+ ],
+ "figures": [
+  "tablets/chitokwadzima-marked.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "What the name means. The proposed sense, that which becomes weak and blind, is reported at third hand.",
+  "Why the name belongs to a woman south of the Limpopo."
+ ],
+ "data": []
+}

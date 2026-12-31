@@ -1,0 +1,74 @@
+{
+ "slug": "tablets/nhokwara",
+ "file": "pages/tablets--nhokwara.html",
+ "title": "Nhokwara: the one on whom all agree",
+ "part": "3 The four tablets",
+ "order": 4,
+ "summary": "The young woman. Every source makes this tablet female, nearly every one makes her young, and most make her fortunate. The least disputed of the four, and the least written about.",
+ "words": 527,
+ "headings": [
+  {
+   "level": 3,
+   "id": "names",
+   "text": "Names"
+  },
+  {
+   "level": 3,
+   "id": "who-she-is",
+   "text": "Who she is"
+  },
+  {
+   "level": 3,
+   "id": "the-carving",
+   "text": "The carving"
+  },
+  {
+   "level": 3,
+   "id": "the-eight-falls-in-which-she-speaks",
+   "text": "The eight falls in which she speaks"
+  },
+  {
+   "level": 3,
+   "id": "in-the-arithmetic",
+   "text": "In the arithmetic"
+  },
+  {
+   "level": 3,
+   "id": "in-the-throw",
+   "text": "In the throw"
+  }
+ ],
+ "references": [
+  "vb96",
+  "howman",
+  "edwards",
+  "tracey",
+  "sicard",
+  "werbner",
+  "ellert",
+  "gombe",
+  "vb95",
+  "bird"
+ ],
+ "links": [
+  "falls/ntakwala",
+  "falls/mitengwe",
+  "falls/mbango",
+  "falls/kwaga",
+  "falls/mpululu",
+  "falls/ntagwana",
+  "falls/kulela",
+  "falls/mbunga",
+  "ch6"
+ ],
+ "figures": [
+  "tablets/nhokwara-marked.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether Nhokwara and the Kalanga Ntakwala are the same name. The equation is ours.",
+  "What the design at the lower end represents."
+ ],
+ "data": []
+}

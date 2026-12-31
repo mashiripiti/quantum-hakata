@@ -1,0 +1,70 @@
+{
+ "slug": "tablets",
+ "file": "pages/tablets.html",
+ "title": "The tablets as things",
+ "part": "3 The four tablets",
+ "order": 0,
+ "summary": "Size, material, holes, carving, cost and care of the four pieces, with every measured example that we could find, and what a museum label can and cannot tell.",
+ "words": 905,
+ "headings": [
+  {
+   "level": 3,
+   "id": "four-pieces-one-family",
+   "text": "Four pieces, one family"
+  },
+  {
+   "level": 3,
+   "id": "measured-examples",
+   "text": "Measured examples"
+  },
+  {
+   "level": 3,
+   "id": "material",
+   "text": "Material"
+  },
+  {
+   "level": 3,
+   "id": "the-hole-and-the-string",
+   "text": "The hole and the string"
+  },
+  {
+   "level": 3,
+   "id": "the-carving",
+   "text": "The carving"
+  },
+  {
+   "level": 3,
+   "id": "making-and-price",
+   "text": "Making and price"
+  },
+  {
+   "level": 3,
+   "id": "what-a-museum-has",
+   "text": "What a museum has"
+  }
+ ],
+ "references": [
+  "howman",
+  "bm",
+  "bm12",
+  "bm45",
+  "vb95",
+  "gelfand59",
+  "werbner",
+  "bent"
+ ],
+ "links": [
+  "ch6",
+  "accounts/1609",
+  "ch2",
+  "tablets/chitokwadzima"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "No tablet has been handled for this study. Every measurement is taken from a catalogue or a book.",
+  "No weight and no thickness profile has been published anywhere that we have looked, although both decide how a tablet falls."
+ ],
+ "data": []
+}

@@ -104,6 +104,20 @@
   "via": "gneiting",
   "note": null
  },
+ "bm45": {
+  "status": "read",
+  "text": "British Museum. Divination tablet of ivory, Af1945,03.2, from a group of thirteen given by V. M. Jackson. Catalogue entry.",
+  "url": "https://www.britishmuseum.org/collection/object/E_Af1945-03-2",
+  "via": null,
+  "note": null
+ },
+ "bm12": {
+  "status": "read",
+  "text": "British Museum. Divination tablet, Af1935,1012.12, Bikita, given by H. N. Watters. Catalogue entry.",
+  "url": "https://www.britishmuseum.org/collection/object/E_Af1935-1012-12",
+  "via": null,
+  "note": null
+ },
  "bm": {
   "status": "read",
   "text": "British Museum. Divination tablet, Af1935,1012.5, Bikita, given by H. N. Watters. Catalogue note.",
@@ -398,6 +412,13 @@
   "via": "shallit92",
   "note": null
  },
+ "finnegan": {
+  "status": "read",
+  "text": "Finnegan, R. (2012). <i>Oral literature in Africa</i>, 2nd edition. Open Book Publishers, Cambridge. Chapter 7.",
+  "url": "https://books.openbookpublishers.com/10.11647/obp.0025/ch7.xhtml",
+  "via": null,
+  "note": null
+ },
  "musodza": {
   "status": "read",
   "text": "First science fiction novel in Shona. Nehanda Radio, 7 June 2011. On M. Musodza, <i>MunaHacha maive nei?</i>",
@@ -643,6 +664,13 @@
   "via": null,
   "note": null
  },
+ "laydevant": {
+  "status": "via",
+  "text": "Laydevant, F. (1933). The praises of the divining bones among the Basotho. <i>Bantu Studies</i> 7, 341-373.",
+  "url": "",
+  "via": "finnegan",
+  "note": null
+ },
  "leguin": {
   "status": "via",
   "text": "Le Guin, U. K. (1969). <i>The left hand of darkness</i>. Ace, New York. With an introduction added in 1976.",
@@ -741,6 +769,13 @@
   "via": "pordzik",
   "note": "Quoted from Pordzik and Pattison. The book itself was not read."
  },
+ "masoga": {
+  "status": "read",
+  "text": "Masoga, M., Nel, P. and Moleleki, M. (2004). African diviner-healers and oral performance: a perspective on Sepedi divination. <i>Acta Academica</i> 36 (1), 40-53.",
+  "url": "https://journals.ufs.ac.za/index.php/aa/article/view/819",
+  "via": null,
+  "note": null
+ },
  "mavhunga17": {
   "status": "part",
   "text": "Mavhunga, C. C. (ed.) (2017). <i>What do science, technology, and innovation mean from Africa?</i> MIT Press, Cambridge, Massachusetts. Introduction.",
@@ -766,6 +801,13 @@
   "status": "read",
   "text": "Metropolitan Museum of Art. Oracle bone, Shang dynasty, 67.43.14.",
   "url": "https://www.metmuseum.org/art/collection/search/42045",
+  "via": null,
+  "note": null
+ },
+ "mojalefa": {
+  "status": "read",
+  "text": "Mojalefa, M. J. (2009). Divination expressed through poetry: the divinatory poems of Johannes Mokgwadi. <i>South African Journal of African Languages</i> 29 (1), 96-108.",
+  "url": "https://scispace.com/pdf/divination-expressed-through-poetry-the-divinatory-poems-of-508tkzprv8.pdf",
   "via": null,
   "note": null
  },
@@ -1203,6 +1245,20 @@
   "via": null,
   "note": "Read in the author's version."
  },
+ "vbform": {
+  "status": "read",
+  "text": "van Binsbergen, W. (2012). Standard sangoma consultation request form: African spiritual e-advice. Version of October 2012.",
+  "url": "http://m.quest-journal.net/shikanda/african_religion/standard.htm",
+  "via": null,
+  "note": null
+ },
+ "sangomasci": {
+  "status": "part",
+  "text": "van Binsbergen, W. (2021). <i>Sangoma science: from ethnography to intercultural ontology</i>. Papers in Intercultural Philosophy and Transcontinental Comparative Studies 20. Shikanda Press, Hoofddorp.",
+  "url": "http://m.quest-journal.net/shikanda/topicalities/Sangoma_Science_version_Juli_2021.pdf",
+  "via": null,
+  "note": "The preface and the introduction were read, to about p. 40."
+ },
  "veitbul": {
   "status": "read",
   "text": "Veit-Wild, F. (1987). Words as bullets: the writings of Dambudzo Marechera. <i>Zambezia</i> 14 (2), 113-120.",
@@ -1312,6 +1368,13 @@
   "status": "read",
   "text": "Zero-knowledge proof. Wikipedia, English.",
   "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
+  "via": null,
+  "note": null
+ },
+ "bentbm": {
+  "status": "read",
+  "text": "Zimbabwe Field Guide. James Theodore Bent and Mabel Virginia Anna Bent gave many artefacts to the British Museum.",
+  "url": "https://www.zimfieldguide.com/sites/masvingo/james-theodore-bent-and-mabel-virginia-anna-bent-gave-many-artefacts-british-museum",
   "via": null,
   "note": null
  },
