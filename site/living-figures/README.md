@@ -23,6 +23,12 @@ Every figure is an object: it answers the pointer without a press, turns, and is
 | 14 | The atom, then the molecule | `src/atom.js`, `src/orbitals.js` | `mount(host)` |
 | 15 | The fading state | `src/fading.js` | `mount(host)` |
 | 16 | One whole throw: 300 falls on one floor | `src/whole-throw.js`, `src/field-falls.json` | `mount(host, { data: { source, ranks, counts } })`; without data it is a simulation and says so |
+| 17 | The stone throws too: radioactive granite | `src/stone.js` | `mount(host)` |
+| 18 | The tablet that never lands: a black hole | `src/hole.js` | `mount(host)` |
+| 19 | The names (of God): eight wheels, the stars go out | `src/names.js`, `src/sky.js`, `src/galaxy.js`, `src/stars.json`, `src/tick-sound.js`, `assets/milky.webp` | `mount(host)` |
+| 20 | Old light: the tower under the real stars | `src/old-light.js`, `src/sky.js`, `src/galaxy.js`, `src/stars.json`, `assets/milky.webp` | `mount(host)` |
+| 21 | The watched stone (quantum Zeno effect) | `src/watched.js`, `src/rock.js`, `src/stone-sound.js` | `mount(host)` |
+| 24 | The monkeys' library | `src/library.js` | `mount(host)` |
 | | **The sound, for the whole project** | `src/knock.js`, `src/modes.js`, `src/blows.js` | see below |
 
 Each needs what it imports from `src/`, and `src/figures.css`. The older demonstration that lays the tablets face up may stay, apart and under its own name.
@@ -30,6 +36,10 @@ Each needs what it imports from `src/`, and `src/figures.css`. The older demonst
 **Three rules of the author for every figure.** There is no sound button and no sign for sleeping sound: the sound belongs to the page. A figure answers as soon as the pointer comes near, without a press. What falls is not put back.
 
 The caption of each figure stands in `index.html`. Sources and tests: `SOURCES.md`.
+
+**Changed on 1 January 2027, take again:** `src/names.js` with `src/galaxy.js` and `assets/milky.webp` (the Milky Way is a soft band with dark lanes and unresolved stars; brighter stars of unequal size; walls and a tower on the horizon). `src/two-coins.js`, `src/coin-room.js`, `src/coin.js` and `assets/coins/` (large coins, the light follows them up, the field of Janus is calmer). `src/hole.js` (about twenty times less work for the graphics card).
+
+The numbers 17 to 32 follow `THE SECOND SIXTEEN.md`. Captions stand in `index.html` beside each object.
 
 ## How to use one
 ```js
@@ -46,7 +56,7 @@ g.api.measure();  g.api.measure([1]);  g.api.pulse();  g.api.turn(true);  g.api.
 ## The quantum computer
 - It fills the window and is black around it, so give it a page of its own. The note under it in `machine.html` belongs to it.
 - `voice`: up to five sound files, one for each line, for the author's own voice. They play when the line appears.
-- `lines`: other words in place of the five, each `[text, source, address]`. A line from Marechera can stand here once its source is confirmed.
+- `lines`: other words in place of the five, each `[text, source, address]`. 
 - With no 3D the words and the end are shown as text. Arrow keys go from part to part, Enter opens the door, Escape leads out of the dark at any time. Nothing flashes.
 
 ## The shared engine

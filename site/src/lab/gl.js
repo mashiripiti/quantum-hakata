@@ -23,7 +23,7 @@ export function draw(f, dt) { if (gone.v) return;
   const w = f.canvas.clientWidth, h = f.canvas.clientHeight; if (!w || !h) return; const k = Math.min(devicePixelRatio || 1, 2) * f.scale, W = Math.round(w * k), H = Math.round(h * k);
   if (f.canvas.width !== W || f.canvas.height !== H) { f.canvas.width = W; f.canvas.height = H; f.sized = true; }
   if (W > big[0] || H > big[1]) { big = [Math.max(W, big[0]), Math.max(H, big[1])]; R.setPixelRatio(1); R.setSize(big[0], big[1], false); }
-  if (f.tick(dt, [w, h])) f.wake(.25); f.sized = false; if (window.__skip) return; f.before?.(R, W, H); R.setRenderTarget(null); R.setViewport(0, 0, W, H); R.setScissor(0, 0, W, H); R.clear(); R.render(f.scene, f.cam); f.g.clearRect(0, 0, W, H); f.g.drawImage(cv, 0, big[1] - H, W, H, 0, 0, W, H); f.after?.([w, h]);
+  if (f.tick(dt, [w, h])) f.wake(.25); f.sized = false; if (window.__skip) return; f.before?.(R, W, H); R.setRenderTarget(null); if (f.views) f.views(R, W, H); else { R.setViewport(0, 0, W, H); R.setScissor(0, 0, W, H); R.clear(); R.render(f.scene, f.cam); } f.g.clearRect(0, 0, W, H); f.g.drawImage(cv, 0, big[1] - H, W, H, 0, 0, W, H); f.after?.([w, h]);
 }
 /* a slow machine gets fewer pixels by itself, never fewer pictures */
 let last = 0, slow = 0; function pace(f, ms) { slow = slow * .92 + ms * .08; if (slow > 24 && f.scale > .5) { f.scale = Math.max(.5, f.scale - .12); slow = 14; } }
