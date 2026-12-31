@@ -1,0 +1,12 @@
+name: Read what has come true
+on:
+  schedule: [{cron: "30 9 * * *"}]
+  workflow_dispatch: {}
+permissions: {contents: write}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd code && python3 collect.py
+      - run: git config user.name 'github-actions[bot]' && git config user.email '41898282+github-actions[bot]@users.noreply.github.com' && git add results && (git diff --cached --quiet || (git commit -m "Readings" && git push))

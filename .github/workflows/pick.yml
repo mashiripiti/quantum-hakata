@@ -1,0 +1,13 @@
+name: The pick
+on:
+  schedule: [{cron: "5 6,18 1-7 1 *"}, {cron: "10 7,19 1-7 1 *"}]     # after each possible pulse, and again after an hour for the stand-in
+  workflow_dispatch: {}
+permissions: {contents: write}
+jobs:
+  pick:                              # does nothing until the files are public and their pulse has come, and nothing after the one pick
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd code && sha256sum -c ../locked/SHA256SUMS && python3 pick.py
+        env: {GITHUB_TOKEN: "${{ github.token }}"}
+      - run: git config user.name 'github-actions[bot]' && git config user.email '41898282+github-actions[bot]@users.noreply.github.com' && git add locked && (git diff --cached --quiet || (git commit -m "The pick" && git push))
