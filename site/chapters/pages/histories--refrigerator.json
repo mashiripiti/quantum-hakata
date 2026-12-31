@@ -1,0 +1,51 @@
+{
+ "slug": "histories/refrigerator",
+ "file": "pages/histories--refrigerator.html",
+ "title": "The coldest place",
+ "part": "5 Histories of the instruments",
+ "order": 6,
+ "summary": "A throw at a hundredth of a degree above absolute zero. Why it must be so cold, how two kinds of helium do it, and the three years in which it did not work.",
+ "words": 868,
+ "headings": [
+  {
+   "level": 3,
+   "id": "why-cold",
+   "text": "Why cold"
+  },
+  {
+   "level": 3,
+   "id": "two-kinds-of-helium",
+   "text": "Two kinds of helium"
+  },
+  {
+   "level": 3,
+   "id": "heinz-london-s-idea",
+   "text": "Heinz London's idea"
+  },
+  {
+   "level": 3,
+   "id": "what-hangs-in-the-room",
+   "text": "What hangs in the room"
+  }
+ ],
+ "references": [
+  "dilwiki",
+  "ford",
+  "insidefridge"
+ ],
+ "links": [
+  "accounts/gelfand"
+ ],
+ "figures": [
+  "histories/cold.svg"
+ ],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The temperature of the processor on the day of the throw is not published.",
+  "Where the machine stands is published for the data centre and not for the building."
+ ],
+ "data": [
+  "figures/histories/cold.svg"
+ ]
+}

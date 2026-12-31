@@ -1,4 +1,11 @@
 {
+ "randmillion": {
+  "status": "read",
+  "text": "A million random digits with 100,000 normal deviates. Wikipedia, English. With the front matter of the RAND edition.",
+  "url": "https://en.wikipedia.org/wiki/A_Million_Random_Digits_with_100,000_Normal_Deviates",
+  "via": null,
+  "note": null
+ },
  "aaserud": {
   "status": "read",
   "text": "Aaserud, F. Niels Bohr and Confucius. Niels Bohr Archive, Copenhagen.",
@@ -10,6 +17,34 @@
   "status": "part",
   "text": "Abelson, H., Sussman, G. J. and Sussman, J. (1996). <i>Structure and interpretation of computer programs</i>, 2nd edition. MIT Press. Chapter 1.",
   "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Structure_and_Interpretation_of_Computer_Programs_(Abelson_Sussman_and_Sussman)/01%3A_Building_Abstractions_with_Procedures",
+  "via": null,
+  "note": null
+ },
+ "aiforecast": {
+  "status": "read",
+  "text": "AI forecasting in 2026: what 11 analyses say (2026). EA Forum.",
+  "url": "https://forum.effectivealtruism.org/posts/Spyz3wESZu2eeqhDj/ai-forecasting-in-2026-what-11-analyses-say",
+  "via": null,
+  "note": null
+ },
+ "hasanwiki": {
+  "status": "read",
+  "text": "Al-Hasan ibn Sulaiman. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Al-Hasan_ibn_Sulaiman",
+  "via": null,
+  "note": null
+ },
+ "aipnobel": {
+  "status": "read",
+  "text": "American Institute of Physics (2025). 2025 Nobel Prize resources: Clarke, Devoret and Martinis.",
+  "url": "https://www.aip.org/nobel-prize-2025",
+  "via": null,
+  "note": null
+ },
+ "leanbug2": {
+  "status": "read",
+  "text": "An AI 'disproof' of Collatz slipped past two proof checkers (2026). AI Bacon.",
+  "url": "https://aibacon.net/posts/lean-kernel-soundness-bug-ai-collatz-disproof-two-checkers.html",
   "via": null,
   "note": null
  },
@@ -69,6 +104,13 @@
   "via": null,
   "note": "A popular work. Read as the paragraphs that contain the word hakata."
  },
+ "blum": {
+  "status": "read",
+  "text": "Blum, M. (1981). Coin flipping by telephone. Berkeley, 10 November 1981.",
+  "url": "https://luca-giuzzi.unibs.it/corsi/Support/papers-cryptography//Coin_flipping.pdf",
+  "via": null,
+  "note": null
+ },
  "born": {
   "status": "read",
   "text": "Born, M. (1926). Zur Quantenmechanik der Stoßvorgänge. <i>Zeitschrift für Physik</i> 37, 863-867. Read in the English translation of D. H. Delphenich.",
@@ -97,11 +139,25 @@
   "via": null,
   "note": "Abstract read."
  },
+ "josephsonwiki": {
+  "status": "read",
+  "text": "Brian Josephson. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Brian_Josephson",
+  "via": null,
+  "note": null
+ },
  "brier": {
   "status": "via",
   "text": "Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. <i>Monthly Weather Review</i> 78, 1-3.",
   "url": "",
   "via": "gneiting",
+  "note": null
+ },
+ "bmkilwa": {
+  "status": "read",
+  "text": "British Museum. Copper alloy coin of Kilwa with rhyming Arabic inscriptions, 1938,0210.1. Catalogue entry.",
+  "url": "https://www.britishmuseum.org/collection/object/C_1938-0210-1",
+  "via": null,
   "note": null
  },
  "bm45": {
@@ -223,6 +279,13 @@
   "via": null,
   "note": null
  },
+ "coinwiki": {
+  "status": "read",
+  "text": "Coin flipping. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Coin_flipping",
+  "via": null,
+  "note": null
+ },
  "wignerwiki": {
   "status": "read",
   "text": "Consciousness causes collapse. Wikipedia, English.",
@@ -311,6 +374,13 @@
   "status": "read",
   "text": "<i>Dictionary of South African English</i>. Entry <i>inkatha</i>.",
   "url": "https://dsae.co.za/entry/inkatha/e03290",
+  "via": null,
+  "note": null
+ },
+ "dilwiki": {
+  "status": "read",
+  "text": "Dilution refrigerator. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Dilution_refrigerator",
   "via": null,
   "note": null
  },
@@ -433,12 +503,33 @@
   "via": null,
   "note": null
  },
+ "ford": {
+  "status": "part",
+  "text": "Ford, P. (2015). On the fiftieth anniversary of the dilution refrigerator. <i>Institute of Physics, History of Physics Group Newsletter</i> 33.",
+  "url": "https://www.iop.org/sites/default/files/2020-06/HP-issue33-Dec2015.pdf",
+  "via": null,
+  "note": "Pp. 16 and 33 to 44."
+ },
+ "ciphers": {
+  "status": "read",
+  "text": "From ciphers to confidentiality: secrecy, openness and priority in science. <i>British Journal for the History of Science</i>.",
+  "url": "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/abs/from-ciphers-to-confidentiality-secrecy-openness-and-priority-in-science/6168FC1B2160EE91F047749D987A0743",
+  "via": null,
+  "note": null
+ },
  "qbism": {
   "status": "part",
   "text": "Fuchs, C. A. and Stacey, B. C. (2016). QBism: quantum theory as a hero's handbook. arXiv:1612.07308.",
   "url": "https://arxiv.org/abs/1612.07308",
   "via": null,
   "note": null
+ },
+ "fukui": {
+  "status": "read",
+  "text": "Fukui, H. (2026). The referee was right, and so was Lean: proof, peer review, and the machine, 1665-2026. arXiv:2611.38553.",
+  "url": "https://arxiv.org/pdf/2611.38553",
+  "via": null,
+  "note": "Not refereed."
  },
  "gagiano": {
   "status": "read",
@@ -510,6 +601,13 @@
   "via": null,
   "note": "In Shona. The translations are ours."
  },
+ "silveirabio": {
+  "status": "read",
+  "text": "Gonçalo da Silveira. Wikipedia, English. With references to Mudenge (1988), Rea (1960) and Roufe (2015).",
+  "url": "https://en.wikipedia.org/wiki/Gon%C3%A7alo_da_Silveira",
+  "via": null,
+  "note": null
+ },
  "some10": {
   "status": "read",
   "text": "Goodman, L. (2010). Between two worlds: Malidoma Somé on rites of passage. Interview. <i>The Sun</i>, July 2010.",
@@ -531,6 +629,20 @@
   "via": null,
   "note": null
  },
+ "guy": {
+  "status": "read",
+  "text": "Guy, J. The beginnings of globalisation. South African History Online.",
+  "url": "https://sahistory.org.za/archive/book-1-ancient-civilizations-and-global-trade-chapter-2-beginnings-globalisation-jeff-guy",
+  "via": null,
+  "note": null
+ },
+ "itphistory": {
+  "status": "part",
+  "text": "Harrison, J., Urban, J. and Wiedijk, F. (2014). History of interactive theorem proving. In <i>Handbook of the history of logic</i> 9.",
+  "url": "https://www.cl.cam.ac.uk/~jrh13/papers/joerg.pdf",
+  "via": null,
+  "note": "To the section on Mizar and Isabelle."
+ },
  "havel": {
   "status": "read",
   "text": "Havel, I. M. (1994). Remarks on Schrödinger's concept of consciousness. Center for Theoretical Study, Prague.",
@@ -544,6 +656,20 @@
   "url": "https://arxiv.org/abs/1508.05949",
   "via": null,
   "note": "Abstract read."
+ },
+ "herodotus": {
+  "status": "read",
+  "text": "Herodotus, <i>Histories</i>, book 1, chapters 46-55 and 90-91. Loeb edition, 1920.",
+  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1B*.html",
+  "via": null,
+  "note": null
+ },
+ "qrng": {
+  "status": "part",
+  "text": "Herrero-Collantes, M. and Garcia-Escartin, J. C. (2017). Quantum random number generators. <i>Reviews of Modern Physics</i> 89, 015004. arXiv:1604.03304.",
+  "url": "https://arxiv.org/abs/1604.03304",
+  "via": null,
+  "note": "Sections IV and VI and the history."
  },
  "hong": {
   "status": "read",
@@ -594,11 +720,25 @@
   "via": null,
   "note": "Read pp. 383 and 388-391."
  },
+ "huffman72": {
+  "status": "via",
+  "text": "Huffman, T. N. (1972). An Arab coin from Zimbabwe. <i>Arnoldia Rhodesia</i> 5 (32).",
+  "url": "",
+  "via": "guy",
+  "note": null
+ },
  "hunt": {
   "status": "via",
   "text": "Hunt, N. A. (1950, 1954, 1962). On hakata, in <i>Native Affairs Department Annual</i> 27, 40-46; 31, 16-23; 39, 14-16.",
   "url": "",
   "via": "vb96",
+  "note": null
+ },
+ "kerrich": {
+  "status": "read",
+  "text": "John Edmund Kerrich. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/John_Edmund_Kerrich",
+  "via": null,
   "note": null
  },
  "josephnjuzu": {
@@ -608,11 +748,25 @@
   "via": null,
   "note": null
  },
+ "santosbio": {
+  "status": "read",
+  "text": "João dos Santos. <i>Catholic Encyclopedia</i>.",
+  "url": "https://newadvent.org/cathen/13464a.htm",
+  "via": null,
+  "note": null
+ },
  "kalangadict": {
   "status": "read",
   "text": "Kalanga dictionary, after J. T. Mathangwane. Entries <i>hakata</i>, <i>chilume</i>, <i>lulimi</i>, <i>shangu</i> and others.",
   "url": "https://www.kalanga.org",
   "via": null,
+  "note": null
+ },
+ "keller": {
+  "status": "via",
+  "text": "Keller, J. B. (1986). The probability of heads. <i>American Mathematical Monthly</i> 93, 191-197.",
+  "url": "",
+  "via": "mahayong",
   "note": null
  },
  "kellynine": {
@@ -650,6 +804,13 @@
   "via": null,
   "note": null
  },
+ "kilwawiki": {
+  "status": "read",
+  "text": "Kilwa Sultanate. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Kilwa_Sultanate",
+  "via": null,
+  "note": null
+ },
  "kleroterion": {
   "status": "read",
   "text": "Kleroterion. Wikipedia, English.",
@@ -657,10 +818,31 @@
   "via": null,
   "note": null
  },
+ "krantz": {
+  "status": "part",
+  "text": "Krantz, P. et al. (2019). A quantum engineer's guide to superconducting qubits. <i>Applied Physics Reviews</i> 6, 021318. arXiv:1904.06560.",
+  "url": "https://arxiv.org/abs/1904.06560",
+  "via": null,
+  "note": "To the end of the section on noise."
+ },
  "krips": {
   "status": "read",
   "text": "Krips, H. (2007). Measurement in quantum theory. <i>Stanford Encyclopedia of Philosophy</i>.",
   "url": "https://plato.stanford.edu/archives/win2012/entries/qt-measurement/",
+  "via": null,
+  "note": null
+ },
+ "lecuyer": {
+  "status": "read",
+  "text": "L'Ecuyer, P. (2017). History of uniform random number generation. <i>Proceedings of the 2017 Winter Simulation Conference</i>, 202-230.",
+  "url": "https://www.informs-sim.org/wsc17papers/includes/files/016.pdf",
+  "via": null,
+  "note": null
+ },
+ "lawrence": {
+  "status": "read",
+  "text": "Lawrence, J. (2022). Pointers for quantum measurement theory. arXiv:2203.11144.",
+  "url": "https://arxiv.org/html/2203.11144",
   "via": null,
   "note": null
  },
@@ -677,6 +859,27 @@
   "url": "https://libarynth.org/the_left_hand_of_darkness",
   "via": "litcharts",
   "note": "Quoted from two published selections of passages. Pages as given by LitCharts, which does not name its edition."
+ },
+ "leanwiki": {
+  "status": "read",
+  "text": "Lean (proof assistant). Wikipedia, English. Consulted December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)",
+  "via": null,
+  "note": null
+ },
+ "leanrh": {
+  "status": "read",
+  "text": "Lean FRO and Mathlib Initiative (2026). Lean verification of the Riemann hypothesis. Lean community blog, 21 November 2026.",
+  "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+  "via": null,
+  "note": null
+ },
+ "legge4": {
+  "status": "read",
+  "text": "Legge, J. (1882). <i>The Yî King</i>. Sacred Books of the East 16. Hexagram 4, Măng.",
+  "url": "https://sacred-texts.com/ich/ic04.htm",
+  "via": null,
+  "note": null
  },
  "lem84": {
   "status": "read",
@@ -699,10 +902,24 @@
   "via": null,
   "note": null
  },
+ "macrobius": {
+  "status": "read",
+  "text": "Macrobius, <i>Saturnalia</i> 1.7.22. Latin text and translation at Sententiae Antiquae, Heads or ships?",
+  "url": "https://sententiaeantiquae.com/2016/12/30/heads-or-ships/",
+  "via": null,
+  "note": null
+ },
  "chav86": {
   "status": "read",
   "text": "Mafico, T. J. and Chavunduka, G. L. (1986). Witchcraft: belief and realities. A debate. <i>Zambezia</i> 13 (2), 119-137.",
   "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol13n2%2Fjuz013002005.pdf",
+  "via": null,
+  "note": null
+ },
+ "mahayong": {
+  "status": "read",
+  "text": "Mahadevan, L. and Yong, E. H. (2011). Probability, physics, and the coin toss. <i>Physics Today</i> 64 (7), 66-67.",
+  "url": "https://physicstoday.aip.org/quick-study/probability-physics-and-the-coin-toss",
   "via": null,
   "note": null
  },
@@ -790,6 +1007,20 @@
   "via": "resane",
   "note": "Pages are those of the edition of 2010 used by Resane."
  },
+ "mcdonald": {
+  "status": "read",
+  "text": "McDonald, D. G. (2001). The Nobel laureate versus the graduate student. <i>Physics Today</i> 54 (7), 46-51.",
+  "url": "https://physicstoday.aip.org/features/the-nobel-laureate-versus-the-graduate-student",
+  "via": null,
+  "note": null
+ },
+ "kilwacoins": {
+  "status": "read",
+  "text": "Medieval Africa: the Kilwa coins of Sultan al-Hasan ibn Sulayman in their historical context. CoinTalk. With references to Walker (1936), Freeman-Grenville and Chittick.",
+  "url": "https://www.cointalk.com/threads/medieval-africa-the-kilwa-coins-of-sultan-al-%E1%B8%A4asan-ibn-sulaym%C4%81n-in-their-historical-context.361280/",
+  "via": null,
+  "note": null
+ },
  "menander": {
   "status": "read",
   "text": "Menander, <i>Monostichoi</i> 726, in Cicero, <i>Letters to Atticus</i> 1.12.1. Database of code-switching in Roman literature, University of Cambridge.",
@@ -797,10 +1028,31 @@
   "via": null,
   "note": null
  },
+ "fitzroy": {
+  "status": "read",
+  "text": "Met Office. Robert FitzRoy and the early Met Office.",
+  "url": "https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/robert-fitzroy",
+  "via": null,
+  "note": null
+ },
  "met": {
   "status": "read",
   "text": "Metropolitan Museum of Art. Oracle bone, Shang dynasty, 67.43.14.",
   "url": "https://www.metmuseum.org/art/collection/search/42045",
+  "via": null,
+  "note": null
+ },
+ "minev": {
+  "status": "part",
+  "text": "Minev, Z. K. et al. (2019). To catch and reverse a quantum jump mid-flight. <i>Nature</i> 570, 200-204. arXiv:1803.00545.",
+  "url": "https://arxiv.org/abs/1803.00545",
+  "via": null,
+  "note": "The abstract."
+ },
+ "missingtrick": {
+  "status": "read",
+  "text": "Missing a trick: how psychology could benefit more from the paranormal. <i>The Psychologist</i>, British Psychological Society.",
+  "url": "https://www.bps.org.uk/psychologist/missing-trick-how-psychology-could-benefit-more-paranormal",
   "via": null,
   "note": null
  },
@@ -839,6 +1091,13 @@
   "via": null,
   "note": "Rigid-body dynamics of the falls."
  },
+ "mukwende": {
+  "status": "part",
+  "text": "Mukwende, T. An archaeological study of the Zimbabwe culture capital of Khami, south-western Zimbabwe. Doctoral thesis, University of Cape Town.",
+  "url": "https://open.uct.ac.za/server/api/core/bitstreams/35cccf9b-c16f-4259-a71b-9cb411e7886a/content",
+  "via": null,
+  "note": "Searched for the divining pieces and not found to discuss them in the part read."
+ },
  "musodza16": {
   "status": "read",
   "text": "MunaHacha maive nei? The first speculative fiction novel in ChiShona re-published. Bulawayo24, 2016.",
@@ -860,6 +1119,20 @@
   "via": null,
   "note": null
  },
+ "finley": {
+  "status": "read",
+  "text": "Murphy, A. H. (1996). The Finley affair: a signal event in the history of forecast verification. <i>Weather and Forecasting</i> 11, 3-20.",
+  "url": "https://www.spaceweather.gov/sites/default/files/images/u30/Murphy,%20A.H.,%201996%20-%20The%20Finely%20Affair.pdf",
+  "via": null,
+  "note": null
+ },
+ "murrayteare": {
+  "status": "part",
+  "text": "Murray, D. B. and Teare, S. W. (1993). Probability of a tossed coin landing on edge. <i>Physical Review E</i> 48, 2547-2552.",
+  "url": "https://link.aps.org/doi/10.1103/PhysRevE.48.2547",
+  "via": null,
+  "note": "The abstract."
+ },
  "arp": {
   "status": "read",
   "text": "Museum of Modern Art, New York. Jean (Hans) Arp, <i>Untitled (Collage with squares arranged according to the laws of chance)</i>, 1916-17.",
@@ -871,6 +1144,13 @@
   "status": "read",
   "text": "Museum of Witchcraft and Magic, Boscastle. Object 3874, with a description of the procedure by E. Moyer.",
   "url": "https://museumofwitchcraftandmagic.co.uk/object/opon-ifa-or-geomantic-divination-tray-from-nigeria/",
+  "via": null,
+  "note": null
+ },
+ "janusas": {
+  "status": "read",
+  "text": "Museums Victoria. Bronze as of the Roman Republic, after 211 BC, NU 2313 (Crawford 56/2). Photographs by Justine Philip.",
+  "url": "https://collections.museumsvictoria.com.au/items/62790",
   "via": null,
   "note": null
  },
@@ -909,6 +1189,13 @@
   "via": null,
   "note": null
  },
+ "numkilwa": {
+  "status": "read",
+  "text": "Numista. 1 fals, al-Hasan bin Sulayman, Kilwa Sultanate. Catalogue number 141806 (Album 1183).",
+  "url": "https://en.numista.com/141806",
+  "via": null,
+  "note": null
+ },
  "heraclitean": {
   "status": "read",
   "text": "Of Water and the Spirit by Malidoma Patrice Somé. Review, Heraclitean Fire, 14 September 2010.",
@@ -944,6 +1231,34 @@
   "via": null,
   "note": null
  },
+ "mutapawar": {
+  "status": "read",
+  "text": "Portuguese-Mutapa conflicts. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Portuguese%E2%80%93Mutapa_conflicts",
+  "via": null,
+  "note": null
+ },
+ "leanbug": {
+  "status": "read",
+  "text": "Postmortem for kernel soundness bug 14576 (L. de Moura, 1 August 2026), as reported.",
+  "url": "https://wpnews.pro/news/postmortem-for-kernel-soundness-bug-14576",
+  "via": null,
+  "note": null
+ },
+ "heron": {
+  "status": "read",
+  "text": "PostQuantum (2025). IBM launches Heron R3 (ibm_pittsburgh).",
+  "url": "https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/",
+  "via": null,
+  "note": null
+ },
+ "prestholdt": {
+  "status": "part",
+  "text": "Prestholdt, J. G. (1998). <i>As artistry permits and custom may ordain: the social fabric of material consumption in the Swahili world, circa 1450 to 1600</i>. PAS Working Papers 3, Northwestern University.",
+  "url": "https://africanstudies.northwestern.edu/docs/publications-research/working-papers/presholdt.pdf",
+  "via": null,
+  "note": "Read for the use of the word mouro."
+ },
  "decoherence": {
   "status": "read",
   "text": "Quantum decoherence. Wikipedia, English.",
@@ -955,6 +1270,13 @@
   "status": "read",
   "text": "Quarantine (G. Egan, 1992). Wikipedia, English.",
   "url": "https://en.wikipedia.org/wiki/Quarantine_(Greg_Egan_novel)",
+  "via": null,
+  "note": null
+ },
+ "fitzword": {
+  "status": "read",
+  "text": "Quinion, M. Weather words: forecast. <i>World Wide Words</i>. With the quotation from FitzRoy, <i>The weather book</i>, 1863.",
+  "url": "https://www.worldwidewords.org/ar-wea1.html",
   "via": null,
   "note": null
  },
@@ -971,6 +1293,13 @@
   "url": "https://bmcr.brynmawr.edu/2019/2019.09.47",
   "via": null,
   "note": null
+ },
+ "rhwiki": {
+  "status": "part",
+  "text": "Riemann hypothesis. Wikipedia, English. Consulted December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+  "via": null,
+  "note": "The passages on 2026."
  },
  "riemer": {
   "status": "read",
@@ -990,6 +1319,13 @@
   "status": "read",
   "text": "Roe, C. A., Martin, S. and Drennan, H. (2014). Effects of participant and target system lability upon PK performance using an I Ching task. NECTAR repository, University of Northampton.",
   "url": "https://nectar.northampton.ac.uk/id/eprint/7038/",
+  "via": null,
+  "note": null
+ },
+ "underpressure": {
+  "status": "read",
+  "text": "Royal Society (2026). Under pressure.",
+  "url": "https://royalsociety.org/blog/2026/10/under-pressure/",
   "via": null,
   "note": null
  },
@@ -1098,10 +1434,24 @@
   "via": null,
   "note": null
  },
+ "straumann": {
+  "status": "read",
+  "text": "Straumann, N. (2017). Einstein in 1916: \"On the quantum theory of radiation\". arXiv:1703.08176.",
+  "url": "https://arxiv.org/abs/1703.08176",
+  "via": null,
+  "note": null
+ },
  "strlew": {
   "status": "part",
   "text": "Strickland, L. and Lewis, H. R. (2022). <i>Leibniz on binary: the invention of computer arithmetic</i>. MIT Press, Cambridge, Massachusetts.",
   "url": "https://philarchive.org/archive/STRLOB",
+  "via": null,
+  "note": null
+ },
+ "nobelcircuits": {
+  "status": "read",
+  "text": "Superconducting quantum circuits: at the heart of the 2025 Nobel Prize in Physics (2025). <i>Physics Today</i>.",
+  "url": "https://www.physics.umd.edu/courses/Phys798C/AnlageFall25/Superconducting%20quantum%20circuits_%20At%20the%20heart%20of%20the%202025%20Nobel%20Prize%20in%20Physics%20-%20Physics%20Today.pdf",
   "via": null,
   "note": null
  },
@@ -1130,6 +1480,13 @@
   "status": "read",
   "text": "Tengan, A. B. (2018). <i>Of life and health: the language of art and religion in an African medical system</i>. Berghahn, New York. Introduction.",
   "url": "https://www.berghahnbooks.com/downloads/intros/TenganOf_intro.pdf",
+  "via": null,
+  "note": null
+ },
+ "tournaments": {
+  "status": "read",
+  "text": "Tetlock, P. E., Mellers, B. A., Rohrbaugh, N. and Chen, E. (2014). Forecasting tournaments: tools for increasing transparency and improving the quality of debate. <i>Current Directions in Psychological Science</i> 23, 290-295.",
+  "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/2014---forecasting-tournaments-tools-for-increasing-transparency-and-improving-debate.pdf",
   "via": null,
   "note": null
  },
@@ -1189,6 +1546,13 @@
   "via": "gelfand64",
   "note": null
  },
+ "tmpa": {
+  "status": "via",
+  "text": "Traditional Medical Practitioners Act, Zimbabwe, no. 38 of 1981.",
+  "url": "",
+  "via": "zinwarn",
+  "note": "The Act is listed by ZimLII; the council and its register at work are described by NewsDay."
+ },
  "turing39": {
   "status": "part",
   "text": "Turing, A. M. (1939). Systems of logic based on ordinals. <i>Proceedings of the London Mathematical Society</i> 45, 161-228.",
@@ -1231,6 +1595,13 @@
   "via": null,
   "note": null
  },
+ "vb91": {
+  "status": "read",
+  "text": "van Binsbergen, W. (1991). Becoming a sangoma: religious anthropological field-work in Francistown, Botswana. <i>Journal of Religion in Africa</i> 21 (4), 309-344.",
+  "url": "https://www.quest-journal.net/shikanda/african_religion/become.htm",
+  "via": null,
+  "note": null
+ },
  "vb95": {
   "status": "read",
   "text": "van Binsbergen, W. (1995). Four-tablet divination as trans-regional medical technology in Southern Africa. <i>Journal of Religion in Africa</i> 25 (2), 114-140.",
@@ -1245,12 +1616,26 @@
   "via": null,
   "note": "Read in the author's version."
  },
+ "vbturner": {
+  "status": "part",
+  "text": "van Binsbergen, W. (2007). Experiential anthropology, and the reality and world history of spirit: questions for Edith Turner. Symposium paper, Radboud University Nijmegen, 30 January 2007.",
+  "url": "http://m.quest-journal.net/shikanda/african_religion/questions_for_Edith_Turner.pdf",
+  "via": null,
+  "note": "Pp. 29 and 30 and the parts on divination."
+ },
  "vbform": {
   "status": "read",
   "text": "van Binsbergen, W. (2012). Standard sangoma consultation request form: African spiritual e-advice. Version of October 2012.",
   "url": "http://m.quest-journal.net/shikanda/african_religion/standard.htm",
   "via": null,
   "note": null
+ },
+ "vb13": {
+  "status": "part",
+  "text": "van Binsbergen, W. (2013). African divination across time and space: typology and intercultural epistemology. In van Beek, W. E. A. and Peek, P. M. (eds), <i>Reviewing reality: dynamics of African divination</i>, LIT, Berlin, pp. 339-375.",
+  "url": "http://m.quest-journal.net/shikanda/topicalities/binsbergen_in_van_beek_and_peek.pdf",
+  "via": null,
+  "note": "Read to p. 361 and in part beyond."
  },
  "sangomasci": {
   "status": "part",
@@ -1263,6 +1648,13 @@
   "status": "read",
   "text": "Veit-Wild, F. (1987). Words as bullets: the writings of Dambudzo Marechera. <i>Zambezia</i> 14 (2), 113-120.",
   "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol14n2%2Fjuz014002004.pdf",
+  "via": null,
+  "note": null
+ },
+ "ernie": {
+  "status": "read",
+  "text": "Virtual Colossus. Who or what was ERNIE?",
+  "url": "https://ernie.virtualcolossus.co.uk/history",
   "via": null,
   "note": null
  },
@@ -1291,6 +1683,13 @@
   "status": "read",
   "text": "Werbner, R. P. (1973). The superabundance of understanding: Kalanga rhetoric and domestic divination. <i>American Anthropologist</i> 75 (5), 1414-1440.",
   "url": "http://www.era.anthropology.ac.uk/Divination/Werbner/kalanga.html",
+  "via": null,
+  "note": null
+ },
+ "insidefridge": {
+  "status": "read",
+  "text": "What a quantum computer looks like inside: the cryostat, the wiring and the chip (2026). TrendInTech, 12 December 2026.",
+  "url": "https://trendintech.com/2026/12/12/does-quantum-computer-look-like/",
   "via": null,
   "note": null
  },
@@ -1343,6 +1742,13 @@
   "via": null,
   "note": null
  },
+ "wiseman19": {
+  "status": "part",
+  "text": "Wiseman, R., Watt, C. and Kornbrot, D. (2019). Registered reports: an early example and analysis. <i>PeerJ</i> 7, e6232.",
+  "url": "https://uhra.herts.ac.uk/id/eprint/7632/",
+  "via": null,
+  "note": "The abstract."
+ },
  "herald06": {
   "status": "read",
   "text": "Witchcraft Act amendment hailed. <i>The Herald</i>, Harare, 10 May 2006. Reprinted by World Wide Religious News.",
@@ -1378,10 +1784,31 @@
   "via": null,
   "note": null
  },
+ "khame2": {
+  "status": "read",
+  "text": "Zimbabwe Field Guide. Khame (previously Khami) Ruins, a UNESCO World Heritage cultural site.",
+  "url": "https://www.zimfieldguide.com/sites/bulawayo/khame-previously-khami-ruins-unesco-world-heritage-cultural-site",
+  "via": null,
+  "note": null
+ },
  "khami": {
   "status": "read",
   "text": "Zimbabwe Field Guide. Khami (Khame) Ruins.",
   "url": "https://www.zimfieldguide.com/node/53",
+  "via": null,
+  "note": null
+ },
+ "zinwarn": {
+  "status": "read",
+  "text": "Zinatha warns bogus healers. <i>NewsDay</i>, Harare.",
+  "url": "https://www.newsday.co.zw/news/article/229304/zinatha-warns-bogus-healers",
+  "via": null,
+  "note": null
+ },
+ "zurek": {
+  "status": "read",
+  "text": "Zurek, W. H. (2002). Decoherence and the transition from quantum to classical, revisited. <i>Los Alamos Science</i> 27. arXiv:quant-ph/0306072.",
+  "url": "https://arxiv.org/pdf/quant-ph/0306072",
   "via": null,
   "note": null
  },

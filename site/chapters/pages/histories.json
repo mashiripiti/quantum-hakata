@@ -1,0 +1,40 @@
+{
+ "slug": "histories",
+ "file": "pages/histories.html",
+ "title": "Where each instrument came from",
+ "part": "5 Histories of the instruments",
+ "order": 0,
+ "summary": "The study joins a coin, a sealed letter, a cold circuit, a logic and a weather office. Each has a history of its own, and each was invented to stop somebody fooling himself.",
+ "words": 332,
+ "headings": [
+  {
+   "level": 3,
+   "id": "nine-histories",
+   "text": "Nine histories"
+  },
+  {
+   "level": 3,
+   "id": "one-thread",
+   "text": "One thread"
+  }
+ ],
+ "references": [],
+ "links": [
+  "histories/oracle-test",
+  "histories/coin",
+  "histories/random-machines",
+  "histories/measurement",
+  "histories/qubit",
+  "histories/refrigerator",
+  "histories/lean",
+  "histories/forecasts",
+  "histories/preregistration"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Chinese, Indian and Arabic histories of chance and proof are hardly touched in this part."
+ ],
+ "data": []
+}

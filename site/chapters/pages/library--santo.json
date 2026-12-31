@@ -1,0 +1,35 @@
+{
+ "slug": "library/santo",
+ "file": "pages/library--santo.html",
+ "title": "Espírito Santo, Divination, 2019",
+ "part": "7 Library",
+ "order": 84,
+ "summary": "An entry in the Open Encyclopedia of Anthropology.",
+ "words": 75,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "santo"
+ ],
+ "links": [],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

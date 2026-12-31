@@ -1,0 +1,43 @@
+{
+ "slug": "library/hh",
+ "file": "pages/library--hh.html",
+ "title": "Hong and Henrich, Nuosu divination, 2024",
+ "part": "7 Library",
+ "order": 67,
+ "summary": "Field work among the Nuosu of south-west China, with counts of what diviners said and what clients accepted.",
+ "words": 222,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "hh"
+ ],
+ "links": [
+  "ch1",
+  "ch4"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

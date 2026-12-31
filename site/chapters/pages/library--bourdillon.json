@@ -1,0 +1,46 @@
+{
+ "slug": "library/bourdillon",
+ "file": "pages/library--bourdillon.html",
+ "title": "Bourdillon, The Shona peoples, 1976",
+ "part": "7 Library",
+ "order": 3,
+ "summary": "The standard ethnography of the Shona, by an anthropologist and Jesuit. Many editions.",
+ "words": 285,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "bourdillon"
+ ],
+ "links": [
+  "ch3",
+  "ch4",
+  "ch6",
+  "accounts/ditaola",
+  "accounts/van-binsbergen"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

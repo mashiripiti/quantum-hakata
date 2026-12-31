@@ -1,0 +1,56 @@
+{
+ "slug": "histories/forecasts",
+ "file": "pages/histories--forecasts.html",
+ "title": "Forecasts that can be wrong",
+ "part": "5 Histories of the instruments",
+ "order": 8,
+ "summary": "The admiral who invented the word, the sergeant whose forecasts were 96.6 per cent correct and nearly worthless, and the amateurs who beat the spies.",
+ "words": 862,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-admiral",
+   "text": "The admiral"
+  },
+  {
+   "level": 3,
+   "id": "the-sergeant",
+   "text": "The sergeant"
+  },
+  {
+   "level": 3,
+   "id": "the-number-between-nought-and-one",
+   "text": "The number between nought and one"
+  },
+  {
+   "level": 3,
+   "id": "the-amateurs",
+   "text": "The amateurs"
+  },
+  {
+   "level": 3,
+   "id": "the-machines",
+   "text": "The machines"
+  }
+ ],
+ "references": [
+  "fitzroy",
+  "fitzword",
+  "underpressure",
+  "finley",
+  "tournaments",
+  "aiforecast"
+ ],
+ "links": [
+  "ch8",
+  "method/alternatives"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "Insurance, markets and epidemics have their own histories of forecasting, which are not told here.",
+  "The figures on language models are from a survey that changes monthly."
+ ],
+ "data": []
+}

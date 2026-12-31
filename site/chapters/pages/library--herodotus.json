@@ -1,0 +1,43 @@
+{
+ "slug": "library/herodotus",
+ "file": "pages/library--herodotus.html",
+ "title": "Herodotus, on Croesus",
+ "part": "7 Library",
+ "order": 243,
+ "summary": "Chapters 46 to 55 and 90 to 91 of the first book.",
+ "words": 107,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "herodotus"
+ ],
+ "links": [
+  "histories/oracle-test",
+  "ideas/language"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

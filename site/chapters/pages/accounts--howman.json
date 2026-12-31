@@ -1,0 +1,56 @@
+{
+ "slug": "accounts/howman",
+ "file": "pages/accounts--howman.html",
+ "title": "1918: Howman, or the law takes notes",
+ "part": "4 The written accounts",
+ "order": 5,
+ "summary": "A magistrate’s description of a craft that he was obliged to punish. The first four names, two kinds of set, the hands, the clap, the silence, and the sentence that the diviner is not a cheat.",
+ "words": 714,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-witness-and-the-law",
+   "text": "The witness and the law"
+  },
+  {
+   "level": 3,
+   "id": "two-instruments",
+   "text": "Two instruments"
+  },
+  {
+   "level": 3,
+   "id": "the-act",
+   "text": "The act"
+  },
+  {
+   "level": 3,
+   "id": "the-meanings",
+   "text": "The meanings"
+  },
+  {
+   "level": 3,
+   "id": "a-trial",
+   "text": "A trial"
+  },
+  {
+   "level": 3,
+   "id": "not-a-cheat",
+   "text": "Not a cheat"
+  }
+ ],
+ "references": [
+  "howman"
+ ],
+ "links": [
+  "ch6",
+  "tablets/kwami"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Why Howman's meanings disagree with every later author.",
+  "How many of the pieces of the professional set had falls of their own."
+ ],
+ "data": []
+}

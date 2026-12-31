@@ -1,0 +1,37 @@
+{
+ "slug": "library/chav86",
+ "file": "pages/library--chav86.html",
+ "title": "Mafico and Chavunduka, a debate, 1986",
+ "part": "7 Library",
+ "order": 90,
+ "summary": "A theologian and a sociologist on whether witches exist.",
+ "words": 100,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "chav86"
+ ],
+ "links": [
+  "ideas/chavunduka"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

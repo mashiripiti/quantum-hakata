@@ -1,0 +1,25 @@
+slug: library/diaconis
+title: Diaconis, Holmes and Montgomery, Dynamical bias, 2007
+part: 7 Library
+order: 168
+summary: Mathematicians and a film camera.
+---
+
+**Chance, lots and coins.** The work: [@diaconis]
+
+> Diaconis, P., Holmes, S. and Montgomery, R. (2007). Dynamical bias in the coin toss. <i>SIAM Review</i> 49 (2), 211-235.
+
+## What it gives
+
+The prediction of 51 in a hundred for the side that was up.
+
+## How far it was read
+
+Opened and read, in whole or in the pages cited.
+
+## What rests on it here
+
+| Page | Passage | Place in the work |
+|---|---|---|
+| [[ch6\|The physics of a thrown tablet]] | They also built a machine that tosses a coin and always gets heads. | pp. 211-213 |
+| [[histories/coin\|The coin]] | Diaconis, Holmes and Montgomery calculated in 2007 that a coin tossed by a human hand should land as it started about 51 times in a hundred. |  |

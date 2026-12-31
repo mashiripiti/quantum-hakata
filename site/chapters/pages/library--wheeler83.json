@@ -1,0 +1,37 @@
+{
+ "slug": "library/wheeler83",
+ "file": "pages/library--wheeler83.html",
+ "title": "Wheeler, Law without law, 1983",
+ "part": "7 Library",
+ "order": 212,
+ "summary": "A long essay in the collection on measurement that he edited with Zurek.",
+ "words": 131,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "wheeler83"
+ ],
+ "links": [
+  "ideas/physicists"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

@@ -1,0 +1,37 @@
+{
+ "slug": "library/mahayong",
+ "file": "pages/library--mahayong.html",
+ "title": "Mahadevan and Yong, Probability, physics and the coin toss, 2011",
+ "part": "7 Library",
+ "order": 180,
+ "summary": "Two pages for physicists.",
+ "words": 112,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "mahayong"
+ ],
+ "links": [
+  "histories/coin"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

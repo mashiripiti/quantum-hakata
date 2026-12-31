@@ -1,0 +1,43 @@
+{
+ "slug": "library/ascher",
+ "file": "pages/library--ascher.html",
+ "title": "Ascher, Malagasy sikidy, 1997",
+ "part": "7 Library",
+ "order": 43,
+ "summary": "The article that brought the algebra of sikidy to the notice of mathematicians.",
+ "words": 105,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "ascher"
+ ],
+ "links": [
+  "library/chemillier07",
+  "ch5"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

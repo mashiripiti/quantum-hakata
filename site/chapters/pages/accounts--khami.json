@@ -1,0 +1,46 @@
+{
+ "slug": "accounts/khami",
+ "file": "pages/accounts--khami.html",
+ "title": "Khami: ivory without a name",
+ "part": "4 The written accounts",
+ "order": 3,
+ "summary": "Pieces of carved ivory from the burnt passage of a royal house near Bulawayo. They are called divining dice because they look like divining dice. Three or five of them.",
+ "words": 589,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-place",
+   "text": "The place"
+  },
+  {
+   "level": 3,
+   "id": "the-find",
+   "text": "The find"
+  },
+  {
+   "level": 3,
+   "id": "the-logic-of-a-name",
+   "text": "The logic of a name"
+  },
+  {
+   "level": 3,
+   "id": "what-kind-of-place",
+   "text": "What kind of place"
+  }
+ ],
+ "references": [
+  "khami",
+  "khame2",
+  "vb96",
+  "mukwende"
+ ],
+ "links": [],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The number of pieces, their measurements and their carving. The plate in Robinson's report of 1959 has not been seen by us.",
+  "Whether anything but resemblance identifies them."
+ ],
+ "data": []
+}

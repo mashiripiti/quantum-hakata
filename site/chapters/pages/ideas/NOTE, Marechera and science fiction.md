@@ -32,3 +32,6 @@ For the thread "Marechera, the door to the ideas". From 1 January these two page
 
 ## For the passage on "the versions of yourself that did not come out of the womb with you"
 There is a stronger link than the fifteen unthrown falls in general. Werbner 1973 recorded Kalanga diviners reading the falls that did NOT come: "hypothetical outcomes", reasoning "as if it were an exhaustive search among alternatives" (p. 1418); a fall that "was omitted" clears an old woman of suspicion (p. 1425). See the page `falls`, section "The falls that did not come".
+
+## Left out on his word
+One Zimbabwean novelist (T. H.) is left out of both pages because the user said on 31 December, 22:19 UTC, that he is not interested in that author. Do not bring the name back.

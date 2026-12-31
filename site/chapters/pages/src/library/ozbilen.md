@@ -1,0 +1,24 @@
+slug: library/ozbilen
+title: Özbilen, on Tutuola, 2024
+part: 7 Library
+order: 160
+summary: An essay on My life in the bush of ghosts.
+---
+
+**Literature.** The work: [@ozbilen]
+
+> Özbilen, D. K. (2024). Exploring Afrojujuism in Amos Tutuola's <i>My life in the bush of ghosts</i>. <i>Disiplinlerarası Afrika Çalışmaları Dergisi</i> 2 (2), 95-114.
+
+## What it gives
+
+The ghostess with a television in her hand, in a book of 1954.
+
+## How far it was read
+
+Opened and read, in whole or in the pages cited.
+
+## What rests on it here
+
+| Page | Passage | Place in the work |
+|---|---|---|
+| [[ideas/science-fiction\|Science fiction, or the wedding]] | One of them is the Television-handed Ghostess, who has the far-seeing apparatus in the palm of her hand, and shows him his own people in it. |  |

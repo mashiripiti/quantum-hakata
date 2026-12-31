@@ -1,0 +1,42 @@
+{
+ "slug": "library/tengan",
+ "file": "pages/library--tengan.html",
+ "title": "Tengan, Of life and health, 2018",
+ "part": "7 Library",
+ "order": 99,
+ "summary": "A study of Dagara healing by a Dagara anthropologist.",
+ "words": 139,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "tengan"
+ ],
+ "links": [
+  "ideas/some"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "library/finnegan",
+ "file": "pages/library--finnegan.html",
+ "title": "Finnegan, Oral literature in Africa",
+ "part": "7 Library",
+ "order": 38,
+ "summary": "The great survey of the spoken arts of the continent, in its second, open edition of 2012. Chapter 7 is on religious poetry and includes Sotho divining praises and Ifá.",
+ "words": 204,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "finnegan"
+ ],
+ "links": [
+  "accounts/ditaola"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

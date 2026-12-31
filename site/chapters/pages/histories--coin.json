@@ -1,0 +1,92 @@
+{
+ "slug": "histories/coin",
+ "file": "pages/histories--coin.html",
+ "title": "The coin",
+ "part": "5 Histories of the instruments",
+ "order": 2,
+ "summary": "The simplest oracle there is: two sides, one throw. Two real coins carry the page. One shows the god with two faces and a ship. The other came from an island in the Indian Ocean to Great Zimbabwe, and is tossed here as a qubit is tossed.",
+ "words": 1960,
+ "headings": [
+  {
+   "level": 3,
+   "id": "heads-or-ships",
+   "text": "Heads or ships"
+  },
+  {
+   "level": 3,
+   "id": "the-name-and-the-prayer",
+   "text": "The name and the prayer"
+  },
+  {
+   "level": 3,
+   "id": "what-a-coin-decides",
+   "text": "What a coin decides"
+  },
+  {
+   "level": 3,
+   "id": "what-happens-in-the-air",
+   "text": "What happens in the air"
+  },
+  {
+   "level": 3,
+   "id": "the-side-that-was-up",
+   "text": "The side that was up"
+  },
+  {
+   "level": 3,
+   "id": "on-edge",
+   "text": "On edge"
+  },
+  {
+   "level": 3,
+   "id": "the-copper-that-comes-back",
+   "text": "The copper that comes back"
+  },
+  {
+   "level": 3,
+   "id": "coin-tablet-qubit",
+   "text": "Coin, tablet, qubit"
+  }
+ ],
+ "references": [
+  "janusas",
+  "macrobius",
+  "bmkilwa",
+  "numkilwa",
+  "kilwacoins",
+  "huffman72",
+  "guy",
+  "hasanwiki",
+  "kilwawiki",
+  "coinwiki",
+  "keller",
+  "diaconis",
+  "bartos",
+  "kerrich",
+  "murrayteare",
+  "mahayong"
+ ],
+ "links": [
+  "accounts/1609",
+  "accounts/1561",
+  "ch5",
+  "accounts/gelfand",
+  "tablets",
+  "ch7",
+  "ch6",
+  "histories/measurement"
+ ],
+ "figures": [
+  "histories/coin-bands.svg"
+ ],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The numbers for the speed of a toss are ours, chosen as ordinary values. No toss was measured for this page.",
+  "Two sultans of Kilwa bore the name al-Hasan ibn Sulaiman, one in the fourteenth century and one in the fifteenth. To which of them a given copper belongs is disputed among cataloguers.",
+  "Huffman's report of the coin from Great Zimbabwe was not seen, and we do not know its exact find place."
+ ],
+ "data": [
+  "figures/histories/coin-bands.svg"
+ ]
+}

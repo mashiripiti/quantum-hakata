@@ -1,0 +1,37 @@
+{
+ "slug": "library/kerrich",
+ "file": "pages/library--kerrich.html",
+ "title": "John Kerrich",
+ "part": "7 Library",
+ "order": 174,
+ "summary": "An encyclopaedia article on the prisoner who tossed a coin 10,000 times.",
+ "words": 78,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "kerrich"
+ ],
+ "links": [
+  "histories/coin"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

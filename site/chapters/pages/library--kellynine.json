@@ -1,0 +1,35 @@
+{
+ "slug": "library/kellynine",
+ "file": "pages/library--kellynine.html",
+ "title": "Kelly, Arthur C. Clarke: two religious explorations, 2014",
+ "part": "7 Library",
+ "order": 141,
+ "summary": "An essay on faith in his stories.",
+ "words": 72,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "kellynine"
+ ],
+ "links": [],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

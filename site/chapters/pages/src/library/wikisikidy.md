@@ -1,0 +1,25 @@
+slug: library/wikisikidy
+title: Sikidy
+part: 7 Library
+order: 57
+summary: An encyclopaedia article with a large bibliography.
+---
+
+**Related systems.** The work: [@wikisikidy]
+
+> Wikipedia. Sikidy. With references to W. Ellis, Flacourt, Decary and others.
+
+## What it gives
+
+The inseparables, the rare tables and the honour that goes to those who find them.
+
+## How far it was read
+
+Opened and read, in whole or in the pages cited. Used for dates that we could not check at their sources.
+
+## What rests on it here
+
+| Page | Passage | Place in the work |
+|---|---|---|
+| [[ch5\|Sikidy, Ifá and the I Ching]] | The pairs are called the inseparables. |  |
+| [[ch5\|Sikidy, Ifá and the I Ching]] | New ones bring their finder fame, and are written on doors. |  |

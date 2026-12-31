@@ -1,0 +1,45 @@
+{
+ "slug": "accounts/werbner",
+ "file": "pages/accounts--werbner.html",
+ "title": "1964 to 1969: Werbner, or two consultations heard to the end",
+ "part": "4 The written accounts",
+ "order": 7,
+ "summary": "The only complete transcripts of a hakata sitting that we have found. A birth and a sleepless wife: every fall in order, what was said, who gave way.",
+ "words": 835,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-material",
+   "text": "The material"
+  },
+  {
+   "level": 3,
+   "id": "the-first-a-birth",
+   "text": "The first: a birth"
+  },
+  {
+   "level": 3,
+   "id": "the-second-a-sleepless-wife",
+   "text": "The second: a sleepless wife"
+  },
+  {
+   "level": 3,
+   "id": "what-the-two-teach",
+   "text": "What the two teach"
+  }
+ ],
+ "references": [
+  "werbner"
+ ],
+ "links": [
+  "falls"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Werbner observed many sittings and printed two. We do not know how typical they are.",
+  "The falls that were thrown can be compared with chance only if the number of all sittings is known."
+ ],
+ "data": []
+}

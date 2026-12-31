@@ -1,0 +1,55 @@
+{
+ "slug": "accounts/ditaola",
+ "file": "pages/accounts--ditaola.html",
+ "title": "Ditaola: the falls that are poems",
+ "part": "4 The written accounts",
+ "order": 10,
+ "summary": "South of the Limpopo the bones are many, the four stand among them as chiefs, and each fall is a poem. Laydevant in Lesotho in 1933, and the diviner-poets of Limpopo.",
+ "words": 782,
+ "headings": [
+  {
+   "level": 3,
+   "id": "more-bones",
+   "text": "More bones"
+  },
+  {
+   "level": 3,
+   "id": "praising",
+   "text": "Praising"
+  },
+  {
+   "level": 3,
+   "id": "the-client-agrees",
+   "text": "The client agrees"
+  },
+  {
+   "level": 3,
+   "id": "poets",
+   "text": "Poets"
+  },
+  {
+   "level": 3,
+   "id": "oral-art",
+   "text": "Oral art"
+  }
+ ],
+ "references": [
+  "finnegan",
+  "mojalefa",
+  "bourdillon",
+  "masoga"
+ ],
+ "links": [
+  "ch5",
+  "tablets"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Laydevant's article is known to us through Finnegan.",
+  "A thesis on the praises of the divining bones by M. A. Kekana (Pretoria, 2005) exists and could not be read.",
+  "Whether the Sotho falls correspond one to one with the sixteen of the north."
+ ],
+ "data": []
+}

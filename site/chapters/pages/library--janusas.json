@@ -1,0 +1,37 @@
+{
+ "slug": "library/janusas",
+ "file": "pages/library--janusas.html",
+ "title": "The bronze of Janus",
+ "part": "7 Library",
+ "order": 184,
+ "summary": "The museum record of a Roman as, NU 2313, in Melbourne.",
+ "words": 103,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "janusas"
+ ],
+ "links": [
+  "histories/coin"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

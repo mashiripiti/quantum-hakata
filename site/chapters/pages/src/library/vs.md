@@ -1,0 +1,25 @@
+slug: library/vs
+title: Vollweiler and Sanchez, 1983
+part: 7 Library
+order: 76
+summary: A critical return to the ethnography on which Moore relied.
+---
+
+**Tests of oracles.** The work: [@vs]
+
+> Vollweiler, L. G. and Sanchez, A. B. (1983). Divination: "adaptive" from whose perspective? <i>Ethnology</i> 22, 193-209.
+
+## What it gives
+
+The count: of 34 cases only one comes near to what Moore had claimed.
+
+## How far it was read
+
+Opened and read, in whole or in the pages cited.
+
+## What rests on it here
+
+| Page | Passage | Place in the work |
+|---|---|---|
+| [[ch4\|Earlier research]] | A pattern that breaks “hunting habits in a random fashion”, in the summary of two of Moore’s critics, “has survival value”. | p. 193 |
+| [[ch4\|Earlier research]] | Vollweiler and Sanchez went back to the ethnography and counted. |  |

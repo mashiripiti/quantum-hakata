@@ -1,0 +1,42 @@
+{
+ "slug": "library/qrng",
+ "file": "pages/library--qrng.html",
+ "title": "Herrero-Collantes and Garcia-Escartin, Quantum random number generators, 2017",
+ "part": "7 Library",
+ "order": 172,
+ "summary": "The standard review.",
+ "words": 177,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "qrng"
+ ],
+ "links": [
+  "histories/random-machines"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

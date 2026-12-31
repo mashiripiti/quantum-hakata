@@ -1,0 +1,52 @@
+{
+ "slug": "accounts",
+ "file": "pages/accounts.html",
+ "title": "Who saw hakata, and what they wrote",
+ "part": "4 The written accounts",
+ "order": 0,
+ "summary": "A line of witnesses from 1561 to the present: what each was, what each wanted, what each saw, and what we lose if that witness is taken away.",
+ "words": 603,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-line",
+   "text": "The line"
+  },
+  {
+   "level": 3,
+   "id": "four-ways-of-being-a-witness",
+   "text": "Four ways of being a witness"
+  },
+  {
+   "level": 3,
+   "id": "if-one-witness-is-removed",
+   "text": "If one witness is removed"
+  }
+ ],
+ "references": [
+  "sanderson",
+  "edwards",
+  "tracey",
+  "laydevant"
+ ],
+ "links": [
+  "accounts/1561",
+  "accounts/1609",
+  "accounts/khami",
+  "accounts/bent",
+  "accounts/howman",
+  "accounts/ditaola",
+  "accounts/gelfand",
+  "accounts/werbner",
+  "accounts/gombe",
+  "accounts/van-binsbergen"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "No account by a diviner in that person's own words, from any date before the 1970s, has come to our notice.",
+  "The record is empty between 1616 and 1860, and nobody has explained whether the silence lies in the practice or in the archive."
+ ],
+ "data": []
+}

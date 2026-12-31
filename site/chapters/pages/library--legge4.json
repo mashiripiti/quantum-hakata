@@ -1,0 +1,42 @@
+{
+ "slug": "library/legge4",
+ "file": "pages/library--legge4.html",
+ "title": "Legge, The Yî King, 1882: the fourth hexagram",
+ "part": "7 Library",
+ "order": 48,
+ "summary": "The classical English translation of the I Ching by a missionary and scholar.",
+ "words": 134,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "legge4"
+ ],
+ "links": [
+  "accounts/gelfand"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

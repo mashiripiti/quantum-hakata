@@ -1,0 +1,42 @@
+{
+ "slug": "library/strlew",
+ "file": "pages/library--strlew.html",
+ "title": "Strickland and Lewis, Leibniz on binary, 2022",
+ "part": "7 Library",
+ "order": 126,
+ "summary": "Leibniz’s writings on the binary system in translation.",
+ "words": 135,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "strlew"
+ ],
+ "links": [
+  "ideas/computer-magic"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

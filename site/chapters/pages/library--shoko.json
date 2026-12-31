@@ -1,0 +1,42 @@
+{
+ "slug": "library/shoko",
+ "file": "pages/library--shoko.html",
+ "title": "Shoko and Chiwara, 2015",
+ "part": "7 Library",
+ "order": 20,
+ "summary": "A text on Karanga healing that gives names of divining pieces from an interview of 9 January 1990.",
+ "words": 165,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "shoko"
+ ],
+ "links": [
+  "ch2"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

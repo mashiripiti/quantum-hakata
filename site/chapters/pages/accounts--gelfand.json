@@ -1,0 +1,58 @@
+{
+ "slug": "accounts/gelfand",
+ "file": "pages/accounts--gelfand.html",
+ "title": "1959 to 1969: Gelfand, or the physician",
+ "part": "4 The written accounts",
+ "order": 6,
+ "summary": "A doctor sits with the healers of Mashonaland for years. How a set is made to see, what the pupil is told, where the spirit acts, and one honest doubt.",
+ "words": 815,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-witness",
+   "text": "The witness"
+  },
+  {
+   "level": 3,
+   "id": "blind-tablets",
+   "text": "Blind tablets"
+  },
+  {
+   "level": 3,
+   "id": "the-fly",
+   "text": "The fly"
+  },
+  {
+   "level": 3,
+   "id": "a-lesson",
+   "text": "A lesson"
+  },
+  {
+   "level": 3,
+   "id": "in-the-air",
+   "text": "In the air"
+  },
+  {
+   "level": 3,
+   "id": "the-doubt",
+   "text": "The doubt"
+  }
+ ],
+ "references": [
+  "gelfand59",
+  "gelfand64",
+  "legge4",
+  "gelfand69"
+ ],
+ "links": [
+  "tablets/chirume",
+  "ch6"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Gelfand's three books were read in extracts, not as wholes."
+ ],
+ "data": []
+}

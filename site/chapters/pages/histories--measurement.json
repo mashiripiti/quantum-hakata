@@ -1,0 +1,66 @@
+{
+ "slug": "histories/measurement",
+ "file": "pages/histories--measurement.html",
+ "title": "The measurement problem",
+ "part": "5 Histories of the instruments",
+ "order": 4,
+ "summary": "What physicists have said since 1900 about the moment at which something definite happens. The formula was settled in 1926. What it means has not been settled yet.",
+ "words": 1133,
+ "headings": [
+  {
+   "level": 3,
+   "id": "before-1926",
+   "text": "Before 1926"
+  },
+  {
+   "level": 3,
+   "id": "the-footnote",
+   "text": "The footnote"
+  },
+  {
+   "level": 3,
+   "id": "the-cut",
+   "text": "The cut"
+  },
+  {
+   "level": 3,
+   "id": "einstein-bell-delft",
+   "text": "Einstein, Bell, Delft"
+  },
+  {
+   "level": 3,
+   "id": "what-the-air-does",
+   "text": "What the air does"
+  },
+  {
+   "level": 3,
+   "id": "the-jump-watched",
+   "text": "The jump, watched"
+  },
+  {
+   "level": 3,
+   "id": "where-matters-stand",
+   "text": "Where matters stand"
+  }
+ ],
+ "references": [
+  "straumann",
+  "born",
+  "zurek",
+  "lawrence",
+  "hensen",
+  "minev"
+ ],
+ "links": [
+  "ch7",
+  "ideas/physicists"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The account of von Neumann, Zeh and the early decoherence papers rests on Lawrence and Zurek.",
+  "Pilot wave and collapse theories are named and not explained."
+ ],
+ "data": []
+}

@@ -1,0 +1,37 @@
+{
+ "slug": "library/ciphers",
+ "file": "pages/library--ciphers.html",
+ "title": "From ciphers to confidentiality",
+ "part": "7 Library",
+ "order": 255,
+ "summary": "An article on how scientists hid and claimed discoveries.",
+ "words": 105,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "ciphers"
+ ],
+ "links": [
+  "histories/preregistration"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

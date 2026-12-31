@@ -1,0 +1,63 @@
+{
+ "slug": "histories/lean",
+ "file": "pages/histories--lean.html",
+ "title": "Proof by machine",
+ "part": "5 Histories of the instruments",
+ "order": 7,
+ "summary": "Sixty years of teaching a machine to say no. From Automath to Lean, with the summer in which the checker itself was fooled, and the autumn in which it certified a proof that nobody understands.",
+ "words": 1102,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-wish",
+   "text": "The wish"
+  },
+  {
+   "level": 3,
+   "id": "four-families",
+   "text": "Four families"
+  },
+  {
+   "level": 3,
+   "id": "theorems-too-large-for-a-referee",
+   "text": "Theorems too large for a referee"
+  },
+  {
+   "level": 3,
+   "id": "lean",
+   "text": "Lean"
+  },
+  {
+   "level": 3,
+   "id": "july-2026-the-checker-is-fooled",
+   "text": "July 2026: the checker is fooled"
+  },
+  {
+   "level": 3,
+   "id": "november-2026-true-and-not-understood",
+   "text": "November 2026: true, and not understood"
+  }
+ ],
+ "references": [
+  "itphistory",
+  "fukui",
+  "leanwiki",
+  "lean4",
+  "leanbug",
+  "leanbug2",
+  "leanrh",
+  "rhwiki"
+ ],
+ "links": [
+  "ch9",
+  "method/reading"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The events of 2026 are recent. The status of the proofs named here may have changed since December 2026.",
+  "The release of Lean used in this study should be named on the record, together with the statement that it contains the repairs of July 2026."
+ ],
+ "data": []
+}

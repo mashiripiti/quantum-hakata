@@ -1,0 +1,64 @@
+{
+ "slug": "accounts/van-binsbergen",
+ "file": "pages/accounts--van-binsbergen.html",
+ "title": "From 1988: van Binsbergen, or the scholar who threw",
+ "part": "4 The written accounts",
+ "order": 9,
+ "summary": "A Dutch professor went to Francistown to study a church and came back a diviner. He says that his tablets tell the truth about strangers, that he can influence how they fall, that he does not believe in spirits, and that a computer can take their place.",
+ "words": 861,
+ "headings": [
+  {
+   "level": 3,
+   "id": "crossing-over",
+   "text": "Crossing over"
+  },
+  {
+   "level": 3,
+   "id": "his-first-throw",
+   "text": "His first throw"
+  },
+  {
+   "level": 3,
+   "id": "challenged",
+   "text": "Challenged"
+  },
+  {
+   "level": 3,
+   "id": "four-statements",
+   "text": "Four statements"
+  },
+  {
+   "level": 3,
+   "id": "how-this-bears-on-the-study",
+   "text": "How this bears on the study"
+  },
+  {
+   "level": 3,
+   "id": "a-witness-for-both-sides",
+   "text": "A witness for both sides"
+  }
+ ],
+ "references": [
+  "vb91",
+  "vbturner",
+  "sangomasci",
+  "vb13",
+  "vbform",
+  "bourdillon",
+  "maier"
+ ],
+ "links": [
+  "falls",
+  "ch7",
+  "method/throw"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "He reports no count of right and wrong readings.",
+  "Whether the software that he mentions still exists, and how it draws its falls.",
+  "\"Sangoma science\" (2021) was read only in its first forty pages."
+ ],
+ "data": []
+}

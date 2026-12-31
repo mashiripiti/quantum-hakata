@@ -1,16 +1,36 @@
 {
  "slug": "ideas/marechera",
  "file": "pages/ideas--marechera.html",
- "title": "Dambudzo Marechera: chance decides better than we do",
+ "title": "Dambudzo Marechera, the door",
  "part": "0 Ideas",
- "order": 4,
- "summary": "The Zimbabwean writer who refused both the ancestors and the empire, and in doing so left the best sentences anyone has written about what this study does. Chance, doubles, metamorphosis, time, and the man-fish in the river.",
- "words": 2238,
+ "order": -5,
+ "summary": "The Zimbabwean writer who takes us in. A sentence about Hamlet on the last numbered page of his second novel, the thrown stone it comes from, and why a man who mocked every ancestor and every empire is the right person to open a study of four tablets and a quantum computer.",
+ "words": 2358,
  "headings": [
   {
    "level": 3,
-   "id": "the-line",
-   "text": "The line"
+   "id": "the-sentence",
+   "text": "The sentence"
+  },
+  {
+   "level": 3,
+   "id": "who-throws-the-stone",
+   "text": "Who throws the stone"
+  },
+  {
+   "level": 3,
+   "id": "why-hamlet",
+   "text": "Why Hamlet"
+  },
+  {
+   "level": 3,
+   "id": "the-thing-that-moves-by-itself",
+   "text": "The thing that moves by itself"
+  },
+  {
+   "level": 3,
+   "id": "those-who-carry-and-do-not-know-what",
+   "text": "Those who carry and do not know what"
   },
   {
    "level": 3,
@@ -24,33 +44,18 @@
   },
   {
    "level": 3,
-   "id": "metamorphosis-as-the-only-fact",
-   "text": "Metamorphosis as the only fact"
+   "id": "the-monstrous-midway",
+   "text": "The monstrous midway"
   },
   {
    "level": 3,
-   "id": "more-than-one-kind-of-reality",
-   "text": "More than one kind of reality"
+   "id": "fragments-that-fall",
+   "text": "Fragments that fall"
   },
   {
    "level": 3,
-   "id": "the-man-fish",
-   "text": "The man-fish"
-  },
-  {
-   "level": 3,
-   "id": "what-was-said-about-his-mother",
-   "text": "What was said about his mother"
-  },
-  {
-   "level": 3,
-   "id": "writing-in-a-ruin-while-the-war-goes-on",
-   "text": "Writing in a ruin while the war goes on"
-  },
-  {
-   "level": 3,
-   "id": "what-we-take-from-him",
-   "text": "What we take from him"
+   "id": "five-doors",
+   "text": "Five doors"
   },
   {
    "level": 3,
@@ -61,31 +66,45 @@
  "references": [
   "maresun",
   "pordzik",
+  "frame",
+  "cotton",
+  "florio",
+  "plutarch",
+  "hamlet",
+  "robertson",
   "menander",
+  "wikimenander",
+  "winstedt",
+  "renehan",
+  "arrephoros",
+  "brennan",
+  "marepenguin",
+  "mg21",
   "marelec",
-  "wikimare",
   "veitbul",
   "gagiano",
-  "vambe",
-  "pattison",
-  "josephnjuzu",
-  "mareins",
-  "bould"
+  "mg15",
+  "decker"
  ],
  "links": [
+  "method/order",
   "ch7",
-  "ideas/science-fiction",
-  "ch2",
-  "ideas/chavunduka"
+  "method/reading",
+  "ideas/stone",
+  "ideas/light",
+  "ideas/double",
+  "ideas/unseen",
+  "ideas/language",
+  "ideas/science-fiction"
  ],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],
  "open_questions": [
-  "The novels were read only in the quotations of scholars; every page number says whose.",
-  "Who put Menander's line into the English that Marechera prints was not found.",
-  "Whether his poems speak of chance or of physics was not established, since the collected poems could not be read.",
-  "The story of the n'anga and his mother rests on one witness."
+  "The sentence was read in the public full-text search of the Internet Archive, which shows a few words round each hit; the printed page has not been seen, and its punctuation should be compared with it.",
+  "Its page in the first edition of 1980, which has 117 pages, was not found.",
+  "Whether Marechera took the pairing of Hamlet with this verse from a critic is not known.",
+  "Mindblast, Cemetery of Mind and Scrapiron Blues were read only in the quotations of others."
  ],
  "data": []
 }

@@ -1,0 +1,42 @@
+{
+ "slug": "library/fukui",
+ "file": "pages/library--fukui.html",
+ "title": "Fukui, The referee was right, and so was Lean, 2026",
+ "part": "7 Library",
+ "order": 231,
+ "summary": "An essay on peer review and machine proof, written within days of the events.",
+ "words": 152,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "fukui"
+ ],
+ "links": [
+  "histories/lean"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

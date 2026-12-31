@@ -1,0 +1,67 @@
+{
+ "slug": "histories/qubit",
+ "file": "pages/histories--qubit.html",
+ "title": "A circuit that is an atom",
+ "part": "5 Histories of the instruments",
+ "order": 5,
+ "summary": "How a piece of metal that can be seen under a lens was made to behave like a single atom, by people who wanted to know whether quantum mechanics stops somewhere.",
+ "words": 1148,
+ "headings": [
+  {
+   "level": 3,
+   "id": "does-it-stop-somewhere",
+   "text": "Does it stop somewhere?"
+  },
+  {
+   "level": 3,
+   "id": "the-student-and-the-laureate",
+   "text": "The student and the laureate"
+  },
+  {
+   "level": 3,
+   "id": "berkeley-1984-and-1985",
+   "text": "Berkeley, 1984 and 1985"
+  },
+  {
+   "level": 3,
+   "id": "from-atom-to-tablet",
+   "text": "From atom to tablet"
+  },
+  {
+   "level": 3,
+   "id": "what-a-throw-is-then",
+   "text": "What a throw is, then"
+  },
+  {
+   "level": 3,
+   "id": "how-long-it-lasts",
+   "text": "How long it lasts"
+  },
+  {
+   "level": 3,
+   "id": "large-or-small",
+   "text": "Large or small?"
+  }
+ ],
+ "references": [
+  "nobelcircuits",
+  "mcdonald",
+  "josephsonwiki",
+  "aipnobel",
+  "heron",
+  "krantz"
+ ],
+ "links": [
+  "ch7",
+  "method/alternation",
+  "histories/measurement"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "Physics papers of 1962, 1980 and 1985 are known here through later accounts.",
+  "The control electronics are not described."
+ ],
+ "data": []
+}

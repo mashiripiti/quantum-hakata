@@ -73,8 +73,8 @@
 "tr": "log"
 },
 "views": {
-"method": "pool",
-"n": 48,
+"method": "walk",
+"k": 3,
 "tr": "log"
 },
 "euroinflation": {

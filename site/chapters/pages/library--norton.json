@@ -1,0 +1,37 @@
+{
+ "slug": "library/norton",
+ "file": "pages/library--norton.html",
+ "title": "Norton, Ancient randomizers",
+ "part": "7 Library",
+ "order": 186,
+ "summary": "An essay by a philosopher of science.",
+ "words": 105,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "norton"
+ ],
+ "links": [
+  "ideas/chance"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

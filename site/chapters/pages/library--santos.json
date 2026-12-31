@@ -1,0 +1,44 @@
+{
+ "slug": "library/santos",
+ "file": "pages/library--santos.html",
+ "title": "Dos Santos, Ethiopia Oriental, 1609",
+ "part": "7 Library",
+ "order": 8,
+ "summary": "The report of a Portuguese Dominican who spent the years from 1586 to 1597 on the coast and the Zambezi. Theal printed the Portuguese and an English translation in 1901.",
+ "words": 342,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "santos"
+ ],
+ "links": [
+  "ch1",
+  "ch2",
+  "accounts/1609"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

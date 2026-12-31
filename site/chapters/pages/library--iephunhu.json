@@ -1,0 +1,37 @@
+{
+ "slug": "library/iephunhu",
+ "file": "pages/library--iephunhu.html",
+ "title": "Mangena, Hunhu and ubuntu",
+ "part": "7 Library",
+ "order": 107,
+ "summary": "An encyclopaedia entry by a Zimbabwean philosopher.",
+ "words": 99,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "iephunhu"
+ ],
+ "links": [
+  "ideas/african-thought"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

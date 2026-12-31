@@ -1,0 +1,54 @@
+{
+ "slug": "accounts/law",
+ "file": "pages/accounts--law.html",
+ "title": "Hakata before the law",
+ "part": "4 The written accounts",
+ "order": 11,
+ "summary": "For eighty years it was a crime to do some of what these pages describe. What was forbidden, what was left alone, and what the change of 2006 did.",
+ "words": 471,
+ "headings": [
+  {
+   "level": 3,
+   "id": "why-this-page-is-here",
+   "text": "Why this page is here"
+  },
+  {
+   "level": 3,
+   "id": "the-stages",
+   "text": "The stages"
+  },
+  {
+   "level": 3,
+   "id": "what-was-and-was-not-forbidden",
+   "text": "What was and was not forbidden"
+  },
+  {
+   "level": 3,
+   "id": "what-it-did-to-the-evidence",
+   "text": "What it did to the evidence"
+  },
+  {
+   "level": 3,
+   "id": "now",
+   "text": "Now"
+  }
+ ],
+ "references": [
+  "tmpa",
+  "chav80",
+  "howman",
+  "zimcode"
+ ],
+ "links": [
+  "ideas/chavunduka",
+  "accounts/werbner",
+  "method/questions"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "How many diviners were convicted for throwing hakata in particular. We have found no count."
+ ],
+ "data": []
+}

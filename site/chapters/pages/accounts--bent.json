@@ -1,0 +1,53 @@
+{
+ "slug": "accounts/bent",
+ "file": "pages/accounts--bent.html",
+ "title": "1891: Bent, or the first picture",
+ "part": "4 The written accounts",
+ "order": 4,
+ "summary": "A British excavator sees sets hanging in the huts of Inyamanda, buys some, engraves them, and records a throw at the new moon. He asked what the designs meant and got no answer.",
+ "words": 531,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-visitor",
+   "text": "The visitor"
+  },
+  {
+   "level": 3,
+   "id": "what-he-saw",
+   "text": "What he saw"
+  },
+  {
+   "level": 3,
+   "id": "what-is-new-here",
+   "text": "What is new here"
+  },
+  {
+   "level": 3,
+   "id": "a-forecast-by-the-month",
+   "text": "A forecast by the month"
+  },
+  {
+   "level": 3,
+   "id": "where-they-went",
+   "text": "Where they went"
+  }
+ ],
+ "references": [
+  "bent",
+  "bentbm"
+ ],
+ "links": [
+  "accounts/gelfand"
+ ],
+ "figures": [
+  "photographs/bent-1892-p38.png"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "What Bent was told and by whom, since he worked through interpreters.",
+  "Which of the sets in the British Museum are the ones engraved."
+ ],
+ "data": []
+}

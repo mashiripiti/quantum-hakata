@@ -1,0 +1,67 @@
+{
+ "slug": "ideas/unseen",
+ "file": "pages/ideas--unseen.html",
+ "title": "The unseen",
+ "part": "0 Ideas",
+ "order": -1,
+ "summary": "The man-fish in the river, a family’s account of a healer and an illness, and the laughter of a writer who believed in none of it and could not leave it alone. What witchcraft is in his books, told with the caution that the living and the dead deserve.",
+ "words": 1278,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-man-fish",
+   "text": "The man-fish"
+  },
+  {
+   "level": 3,
+   "id": "his-mockery",
+   "text": "His mockery"
+  },
+  {
+   "level": 3,
+   "id": "the-family-s-account",
+   "text": "The family's account"
+  },
+  {
+   "level": 3,
+   "id": "his-name",
+   "text": "His name"
+  },
+  {
+   "level": 3,
+   "id": "what-is-unseen-here",
+   "text": "What is unseen here"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "veitbul",
+  "josephnjuzu",
+  "marehun",
+  "pattison",
+  "armstrong",
+  "nicholls",
+  "mg21",
+  "mushaka"
+ ],
+ "links": [
+  "tablets/chitokwadzima",
+  "ideas/marechera",
+  "ideas/chavunduka",
+  "accounts/law",
+  "ideas/light"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The story of the n'anga and the mother rests on one brother's account, given after a death and read here at second and third hand.",
+  "His own words about witchcraft, apart from the stories, were not found.",
+  "The article An Afro-cosmological approach to The house of hunger, in Matatu 55 (2024), could not be opened."
+ ],
+ "data": []
+}

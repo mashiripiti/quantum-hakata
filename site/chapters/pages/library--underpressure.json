@@ -1,0 +1,37 @@
+{
+ "slug": "library/underpressure",
+ "file": "pages/library--underpressure.html",
+ "title": "Under pressure, 2026",
+ "part": "7 Library",
+ "order": 250,
+ "summary": "A historical note by the Royal Society on its own part in the affair.",
+ "words": 99,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "underpressure"
+ ],
+ "links": [
+  "histories/forecasts"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "histories/random-machines",
+ "file": "pages/histories--random-machines.html",
+ "title": "Machines that make chance",
+ "part": "5 Histories of the instruments",
+ "order": 3,
+ "summary": "How chance was manufactured, from sheep’s ankles to beams of light. Every new method was introduced because the one before had been caught leaning.",
+ "words": 1080,
+ "headings": [
+  {
+   "level": 3,
+   "id": "found",
+   "text": "Found"
+  },
+  {
+   "level": 3,
+   "id": "read-from-a-book",
+   "text": "Read from a book"
+  },
+  {
+   "level": 3,
+   "id": "the-electronic-wheel",
+   "text": "The electronic wheel"
+  },
+  {
+   "level": 3,
+   "id": "ernie",
+   "text": "ERNIE"
+  },
+  {
+   "level": 3,
+   "id": "chance-by-formula",
+   "text": "Chance by formula"
+  },
+  {
+   "level": 3,
+   "id": "chance-from-matter",
+   "text": "Chance from matter"
+  },
+  {
+   "level": 3,
+   "id": "chance-that-can-be-shown",
+   "text": "Chance that can be shown"
+  },
+  {
+   "level": 3,
+   "id": "the-pattern",
+   "text": "The pattern"
+  }
+ ],
+ "references": [
+  "lecuyer",
+  "randmillion",
+  "ernie",
+  "vonneumann",
+  "qrng",
+  "certified",
+  "tamura",
+  "shikano"
+ ],
+ "links": [
+  "ideas/chance",
+  "method/alternation",
+  "method/order",
+  "method/threats"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Lotteries and gambling machines are left out.",
+  "The story of the generators used by cryptographers, and of those that were weakened on purpose, deserves a page."
+ ],
+ "data": []
+}

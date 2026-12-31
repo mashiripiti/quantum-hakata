@@ -1,0 +1,37 @@
+{
+ "slug": "library/dick76",
+ "file": "pages/library--dick76.html",
+ "title": "Interview with Philip K. Dick, 1976",
+ "part": "7 Library",
+ "order": 130,
+ "summary": "A later conversation.",
+ "words": 98,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "dick76"
+ ],
+ "links": [
+  "ideas/science-fiction"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

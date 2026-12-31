@@ -1,0 +1,44 @@
+{
+ "slug": "library/epstein",
+ "file": "pages/library--epstein.html",
+ "title": "Epstein, Ranked categories, 1969",
+ "part": "7 Library",
+ "order": 240,
+ "summary": "The score that we use, in its first form.",
+ "words": 131,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "epstein"
+ ],
+ "links": [
+  "library/gneiting",
+  "ch8",
+  "method/score"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

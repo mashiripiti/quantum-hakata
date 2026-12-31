@@ -1,0 +1,37 @@
+{
+ "slug": "library/musodza16",
+ "file": "pages/library--musodza16.html",
+ "title": "On Musodza's novel republished, 2016",
+ "part": "7 Library",
+ "order": 149,
+ "summary": "A news report.",
+ "words": 85,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "musodza16"
+ ],
+ "links": [
+  "ideas/science-fiction"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

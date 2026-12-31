@@ -1,0 +1,42 @@
+{
+ "slug": "library/manfredi",
+ "file": "pages/library--manfredi.html",
+ "title": "Manfredi, Icons and oracles across the confluence, 2021",
+ "part": "7 Library",
+ "order": 49,
+ "summary": "A draft by a linguist on the divination systems between the Niger and the Benue.",
+ "words": 156,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "manfredi"
+ ],
+ "links": [
+  "ch5"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

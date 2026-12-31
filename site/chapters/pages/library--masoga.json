@@ -1,0 +1,37 @@
+{
+ "slug": "library/masoga",
+ "file": "pages/library--masoga.html",
+ "title": "Masoga, Nel and Moleleki, 2004",
+ "part": "7 Library",
+ "order": 40,
+ "summary": "An article on the diviner as an oral performer among the Pedi, from interviews.",
+ "words": 120,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "masoga"
+ ],
+ "links": [
+  "accounts/ditaola"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

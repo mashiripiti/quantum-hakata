@@ -1,0 +1,67 @@
+{
+ "slug": "library/werbner",
+ "file": "pages/library--werbner.html",
+ "title": "Werbner, The superabundance of understanding, 1973",
+ "part": "7 Library",
+ "order": 31,
+ "summary": "A study of divination in the homes of the Western Kalanga, with fieldwork of 1964 to 1969. It prints two consultations from start to finish.",
+ "words": 1613,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "werbner"
+ ],
+ "links": [
+  "ch1",
+  "ch2",
+  "ch3",
+  "ch4",
+  "accounts/werbner",
+  "falls/chilume",
+  "falls/kulela",
+  "falls/kwaga",
+  "falls/kwami",
+  "falls/lumwe",
+  "falls/mashangula",
+  "falls/mbango",
+  "falls/mbizimbili",
+  "falls/mbunga",
+  "falls/mitengwe",
+  "falls/mpululu",
+  "falls/ntagwana",
+  "falls/ntakwala",
+  "falls/take",
+  "falls/vuba",
+  "falls/zvibili",
+  "falls",
+  "tablets/chirume",
+  "tablets/kwami",
+  "tablets/nhokwara",
+  "tablets"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

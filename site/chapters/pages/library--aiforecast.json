@@ -1,0 +1,42 @@
+{
+ "slug": "library/aiforecast",
+ "file": "pages/library--aiforecast.html",
+ "title": "AI forecasting in 2026",
+ "part": "7 Library",
+ "order": 237,
+ "summary": "A survey of eleven analyses.",
+ "words": 106,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "aiforecast"
+ ],
+ "links": [
+  "histories/forecasts"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

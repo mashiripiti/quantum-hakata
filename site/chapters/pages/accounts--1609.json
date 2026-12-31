@@ -1,0 +1,52 @@
+{
+ "slug": "accounts/1609",
+ "file": "pages/accounts--1609.html",
+ "title": "1609: chacatas on a string",
+ "part": "4 The written accounts",
+ "order": 2,
+ "summary": "João dos Santos gives the word for the first time, and attaches it to small round discs that everyone carries. He also saw what people did when they had left theirs at home.",
+ "words": 635,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-witness",
+   "text": "The witness"
+  },
+  {
+   "level": 3,
+   "id": "what-he-describes",
+   "text": "What he describes"
+  },
+  {
+   "level": 3,
+   "id": "why-this-passage-matters",
+   "text": "Why this passage matters"
+  },
+  {
+   "level": 3,
+   "id": "lines-on-the-ground",
+   "text": "Lines on the ground"
+  },
+  {
+   "level": 3,
+   "id": "drawing-lots-without-the-lots",
+   "text": "Drawing lots without the lots"
+  }
+ ],
+ "references": [
+  "santosbio",
+  "santos",
+  "vb96"
+ ],
+ "links": [
+  "accounts/gelfand"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether round chacatas and flat tablets were two instruments under one name, or stages of one instrument.",
+  "Whether the lines on the ground were geomancy."
+ ],
+ "data": []
+}

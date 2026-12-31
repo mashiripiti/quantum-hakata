@@ -1,0 +1,43 @@
+{
+ "slug": "library/moore",
+ "file": "pages/library--moore.html",
+ "title": "Moore, Divination: a new perspective, 1957",
+ "part": "7 Library",
+ "order": 69,
+ "summary": "Six pages that changed the subject: divination might work because it is random.",
+ "words": 102,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "moore"
+ ],
+ "links": [
+  "library/vs",
+  "ch4"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

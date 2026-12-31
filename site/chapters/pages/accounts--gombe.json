@@ -1,0 +1,48 @@
+{
+ "slug": "accounts/gombe",
+ "file": "pages/accounts--gombe.html",
+ "title": "1986: Gombe, or hakata in Shona",
+ "part": "4 The written accounts",
+ "order": 8,
+ "summary": "Six pages in a book on Shona customs, written by a Shona author for Shona readers. The tablets are the means by which the diviner talks to the dead, and they are drawn, twelve of them.",
+ "words": 572,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-book",
+   "text": "The book"
+  },
+  {
+   "level": 3,
+   "id": "the-means-of-speaking",
+   "text": "The means of speaking"
+  },
+  {
+   "level": 3,
+   "id": "alone-with-them",
+   "text": "Alone with them"
+  },
+  {
+   "level": 3,
+   "id": "the-twelve-drawings",
+   "text": "The twelve drawings"
+  },
+  {
+   "level": 3,
+   "id": "one-people-two-explanations",
+   "text": "One people, two explanations"
+  }
+ ],
+ "references": [
+  "gombe"
+ ],
+ "links": [],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Other Shona descriptions exist, among them those in the Native Affairs Department Annual by N. A. Hunt, which we have not been able to read.",
+  "Our translations have not been checked by a second speaker."
+ ],
+ "data": []
+}

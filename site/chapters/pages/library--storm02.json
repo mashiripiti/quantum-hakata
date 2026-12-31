@@ -1,0 +1,43 @@
+{
+ "slug": "library/storm02",
+ "file": "pages/library--storm02.html",
+ "title": "Storm, I Ching series three, 2002",
+ "part": "7 Library",
+ "order": 73,
+ "summary": "The third series and the sum of all three.",
+ "words": 173,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "storm02"
+ ],
+ "links": [
+  "ch1",
+  "ch4"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

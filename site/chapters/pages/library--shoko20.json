@@ -1,0 +1,37 @@
+{
+ "slug": "library/shoko20",
+ "file": "pages/library--shoko20.html",
+ "title": "Shoko, Religion and healing, 2020",
+ "part": "7 Library",
+ "order": 95,
+ "summary": "An article on healers and prophets in Zimbabwe.",
+ "words": 101,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "shoko20"
+ ],
+ "links": [
+  "ideas/chavunduka"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

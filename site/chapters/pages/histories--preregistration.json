@@ -1,0 +1,64 @@
+{
+ "slug": "histories/preregistration",
+ "file": "pages/histories--preregistration.html",
+ "title": "Saying it beforehand",
+ "part": "5 Histories of the instruments",
+ "order": 9,
+ "summary": "Anagrams, sealed notes, a coin tossed by telephone, and the parapsychologist who introduced the registered report forty years before the rest of science.",
+ "words": 965,
+ "headings": [
+  {
+   "level": 3,
+   "id": "two-things-at-once",
+   "text": "Two things at once"
+  },
+  {
+   "level": 3,
+   "id": "letters-in-disorder",
+   "text": "Letters in disorder"
+  },
+  {
+   "level": 3,
+   "id": "sealed-envelopes",
+   "text": "Sealed envelopes"
+  },
+  {
+   "level": 3,
+   "id": "heads-or-tails-by-telephone",
+   "text": "Heads or tails by telephone"
+  },
+  {
+   "level": 3,
+   "id": "a-plan-as-a-promise",
+   "text": "A plan as a promise"
+  },
+  {
+   "level": 3,
+   "id": "forty-years-earlier",
+   "text": "Forty years earlier"
+  },
+  {
+   "level": 3,
+   "id": "the-present-sequence",
+   "text": "The present sequence"
+  }
+ ],
+ "references": [
+  "ciphers",
+  "blum",
+  "missingtrick",
+  "wiseman19"
+ ],
+ "links": [
+  "method/record",
+  "method"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The history of trial registers in medicine is given in one line.",
+  "Martin Johnson's own statements of 1975 are known through later authors."
+ ],
+ "data": []
+}

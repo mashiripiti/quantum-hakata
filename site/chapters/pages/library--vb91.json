@@ -1,0 +1,42 @@
+{
+ "slug": "library/vb91",
+ "file": "pages/library--vb91.html",
+ "title": "Van Binsbergen, Becoming a sangoma, 1991",
+ "part": "7 Library",
+ "order": 23,
+ "summary": "The story of his own initiation at Francistown.",
+ "words": 202,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "vb91"
+ ],
+ "links": [
+  "accounts/van-binsbergen"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

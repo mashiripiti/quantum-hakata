@@ -1,0 +1,42 @@
+{
+ "slug": "library/prestholdt",
+ "file": "pages/library--prestholdt.html",
+ "title": "Prestholdt, Consumption in the Swahili world, 1998",
+ "part": "7 Library",
+ "order": 94,
+ "summary": "A study of trade, cloth and status on the coast between 1450 and 1600, from Portuguese sources.",
+ "words": 136,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "prestholdt"
+ ],
+ "links": [
+  "accounts/1561"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

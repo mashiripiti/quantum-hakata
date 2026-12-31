@@ -1,0 +1,56 @@
+{
+ "slug": "library/howman",
+ "file": "pages/library--howman.html",
+ "title": "Howman, History and customs of the Makaranga, 1918",
+ "part": "7 Library",
+ "order": 15,
+ "summary": "An article by a native commissioner of the Victoria district in the South African Journal of Science.",
+ "words": 978,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "howman"
+ ],
+ "links": [
+  "ch2",
+  "ch3",
+  "ch4",
+  "ch6",
+  "accounts/howman",
+  "accounts/law",
+  "falls/chilume",
+  "falls/kwami",
+  "falls/zvibili",
+  "ideas/stone",
+  "tablets/chirume",
+  "tablets/chitokwadzima",
+  "tablets/kwami",
+  "tablets/nhokwara",
+  "tablets"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

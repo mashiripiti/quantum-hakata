@@ -1,0 +1,65 @@
+{
+ "slug": "ideas/language",
+ "file": "pages/ideas--language.html",
+ "title": "The language",
+ "part": "0 Ideas",
+ "order": 0,
+ "summary": "A boy loses his speech and reads of a prince who asked an oracle for his. What the oracle answered, what Marechera did to English, why he is learning to speak when he should learn to be silent, and in what language four tablets talk.",
+ "words": 977,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-stammer",
+   "text": "The stammer"
+  },
+  {
+   "level": 3,
+   "id": "the-prince-and-the-oracle",
+   "text": "The prince and the oracle"
+  },
+  {
+   "level": 3,
+   "id": "two-languages",
+   "text": "Two languages"
+  },
+  {
+   "level": 3,
+   "id": "to-learn-to-be-silent",
+   "text": "To learn to be silent"
+  },
+  {
+   "level": 3,
+   "id": "in-what-language-do-tablets-speak",
+   "text": "In what language do tablets speak?"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "marepenguin",
+  "marehun",
+  "herodotus",
+  "mushava",
+  "mareins",
+  "marelec",
+  "maresun"
+ ],
+ "links": [
+  "ideas/science-fiction",
+  "method/questions",
+  "ideas/marechera",
+  "accounts/gombe",
+  "falls"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "His remarks on Shona and English are quoted from essays that do not always name the interview.",
+  "The Shona play in Scrapiron Blues was not read."
+ ],
+ "data": []
+}

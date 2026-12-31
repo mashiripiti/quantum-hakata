@@ -1,0 +1,72 @@
+{
+ "slug": "ideas/double",
+ "file": "pages/ideas--double.html",
+ "title": "The double",
+ "part": "0 Ideas",
+ "order": -2,
+ "summary": "“I think I am the doppelganger.” A man who walks into his own manuscript, twins who ran an office on a rubbish dump, the fifteen falls that did not happen, and two particles which are often called twins and are something stranger.",
+ "words": 1310,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-one-who-had-not-been-met",
+   "text": "The one who had not been met"
+  },
+  {
+   "level": 3,
+   "id": "my-double-walks-in",
+   "text": "My double walks in"
+  },
+  {
+   "level": 3,
+   "id": "twins-on-the-heap",
+   "text": "Twins on the heap"
+  },
+  {
+   "level": 3,
+   "id": "the-mirror-that-comes-off",
+   "text": "The mirror that comes off"
+  },
+  {
+   "level": 3,
+   "id": "the-versions-that-were-not-born",
+   "text": "The versions that were not born"
+  },
+  {
+   "level": 3,
+   "id": "the-particles-that-are-called-twins",
+   "text": "The particles that are called twins"
+  },
+  {
+   "level": 3,
+   "id": "why-a-study-needs-a-double",
+   "text": "Why a study needs a double"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "armstrong",
+  "pattison",
+  "maresun",
+  "vambe",
+  "marepenguin",
+  "nicholls"
+ ],
+ "links": [
+  "method/analysis",
+  "ch7",
+  "method/control"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The Writer's Grain and the scene of the tape recorder were read only in snippets and in quotations.",
+  "Who is meant by \"you\" in the passage on the fraction of an inch was cut off by the search."
+ ],
+ "data": []
+}

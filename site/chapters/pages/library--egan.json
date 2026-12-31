@@ -1,0 +1,37 @@
+{
+ "slug": "library/egan",
+ "file": "pages/library--egan.html",
+ "title": "Quarantine, by Egan, 1992",
+ "part": "7 Library",
+ "order": 152,
+ "summary": "An encyclopaedia article on a novel.",
+ "words": 100,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "egan"
+ ],
+ "links": [
+  "ideas/science-fiction"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

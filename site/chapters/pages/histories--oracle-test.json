@@ -1,0 +1,56 @@
+{
+ "slug": "histories/oracle-test",
+ "file": "pages/histories--oracle-test.html",
+ "title": "A king tests the oracles",
+ "part": "5 Histories of the instruments",
+ "order": 1,
+ "summary": "Croesus of Lydia sent the same sealed question to seven oracles on the same day. It is the oldest controlled test of divination on record. The design is almost right, and its flaw cost him his kingdom.",
+ "words": 695,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-design",
+   "text": "The design"
+  },
+  {
+   "level": 3,
+   "id": "the-result",
+   "text": "The result"
+  },
+  {
+   "level": 3,
+   "id": "marked-as-a-modern-study",
+   "text": "Marked as a modern study"
+  },
+  {
+   "level": 3,
+   "id": "one-out-of-seven",
+   "text": "One out of seven"
+  },
+  {
+   "level": 3,
+   "id": "the-question-he-did-ask",
+   "text": "The question he did ask"
+  },
+  {
+   "level": 3,
+   "id": "what-we-took-from-him",
+   "text": "What we took from him"
+  }
+ ],
+ "references": [
+  "herodotus"
+ ],
+ "links": [
+  "method/analysis",
+  "method/questions"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether any of it happened. Herodotus wrote about a century after the events, and Delphi had an interest in the story.",
+  "How many oracles gave no answer or a wrong one, and in what words."
+ ],
+ "data": []
+}

@@ -1,0 +1,37 @@
+{
+ "slug": "library/dsaedolos",
+ "file": "pages/library--dsaedolos.html",
+ "title": "Dictionary of South African English: dolos",
+ "part": "7 Library",
+ "order": 36,
+ "summary": "A historical dictionary’s entry on the word used by Bent and many settlers.",
+ "words": 86,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "dsaedolos"
+ ],
+ "links": [
+  "ch2"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

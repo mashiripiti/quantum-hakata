@@ -1,0 +1,43 @@
+{
+ "slug": "library/tmpa",
+ "file": "pages/library--tmpa.html",
+ "title": "Traditional Medical Practitioners Act, 1981",
+ "part": "7 Library",
+ "order": 100,
+ "summary": "The law that gave healers a council and a register.",
+ "words": 133,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "tmpa"
+ ],
+ "links": [
+  "library/zinwarn",
+  "accounts/law"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

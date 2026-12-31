@@ -10,10 +10,11 @@
  },
  "histories": {
   "title": "Histories",
-  "desc": "Who threw, who wrote it down, who forbade it."
+  "desc": "How people learnt not to deceive themselves: the oracle put to the test, the coin, the qubit, the proof checker, the promise made beforehand."
  },
  "people": {
   "title": "People",
   "desc": "The thinkers and healers whose work stands behind this one."
- }
+ },
+ "hold": []
 }
