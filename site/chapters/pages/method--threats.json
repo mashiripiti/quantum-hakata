@@ -1,0 +1,55 @@
+{
+ "slug": "method/threats",
+ "file": "pages/method--threats.html",
+ "title": "How this study could be wrong",
+ "part": "1 Method",
+ "order": 13,
+ "summary": "Every way we can think of in which the result might mislead, sorted by what it would do and what has been done against it, with those that nothing can be done against at the end.",
+ "words": 900,
+ "headings": [
+  {
+   "level": 3,
+   "id": "two-directions",
+   "text": "Two directions"
+  },
+  {
+   "level": 3,
+   "id": "things-that-could-produce-a-false-success",
+   "text": "Things that could produce a false success"
+  },
+  {
+   "level": 3,
+   "id": "things-that-could-hide-a-real-effect",
+   "text": "Things that could hide a real effect"
+  },
+  {
+   "level": 3,
+   "id": "what-the-result-would-be-about",
+   "text": "What the result would be about"
+  },
+  {
+   "level": 3,
+   "id": "three-objections-that-will-be-made",
+   "text": "Three objections that will be made"
+  },
+  {
+   "level": 3,
+   "id": "the-threat-from-ourselves",
+   "text": "The threat from ourselves"
+  }
+ ],
+ "references": [],
+ "links": [
+  "method/power",
+  "method/repeat"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "This list was made by the people who made the study. A hostile reader would make a better one, and is invited to."
+ ],
+ "data": [
+  "more.json"
+ ]
+}

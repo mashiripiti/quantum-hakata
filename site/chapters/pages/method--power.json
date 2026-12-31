@@ -1,0 +1,61 @@
+{
+ "slug": "method/power",
+ "file": "pages/method--power.html",
+ "title": "What the study could see",
+ "part": "1 Method",
+ "order": 11,
+ "summary": "Power is the chance of finding an effect that is really there. How strong would the knowledge in the falls have to be for this study to notice it, and what may be concluded if it notices nothing?",
+ "words": 881,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-forgotten-half",
+   "text": "The forgotten half"
+  },
+  {
+   "level": 3,
+   "id": "two-invented-oracles",
+   "text": "Two invented oracles"
+  },
+  {
+   "level": 3,
+   "id": "in-plain-terms",
+   "text": "In plain terms"
+  },
+  {
+   "level": 3,
+   "id": "what-silence-would-mean",
+   "text": "What silence would mean"
+  },
+  {
+   "level": 3,
+   "id": "why-the-number-of-questions-was-raised",
+   "text": "Why the number of questions was raised"
+  },
+  {
+   "level": 3,
+   "id": "how-many-questions-would-be-enough",
+   "text": "How many questions would be enough?"
+  },
+  {
+   "level": 3,
+   "id": "what-the-calculation-leaves-out",
+   "text": "What the calculation leaves out"
+  }
+ ],
+ "references": [],
+ "links": [
+  "ch4",
+  "method/repeat",
+  "ideas/african-thought"
+ ],
+ "figures": [],
+ "tables": 2,
+ "values_to_fill": [],
+ "open_questions": [
+  "The two forms of ability assumed here are inventions. Nobody knows what form knowledge in a fall would take."
+ ],
+ "data": [
+  "power.csv"
+ ]
+}

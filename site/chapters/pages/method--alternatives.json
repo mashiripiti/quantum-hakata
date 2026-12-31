@@ -1,0 +1,62 @@
+{
+ "slug": "method/alternatives",
+ "file": "pages/method--alternatives.html",
+ "title": "What was not done",
+ "part": "1 Method",
+ "order": 16,
+ "summary": "All rejected choices in one table, with the reason and the condition under which the other choice would have been the better one.",
+ "words": 683,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-questions",
+   "text": "The questions"
+  },
+  {
+   "level": 3,
+   "id": "the-ranges",
+   "text": "The ranges"
+  },
+  {
+   "level": 3,
+   "id": "order-and-throw",
+   "text": "Order and throw"
+  },
+  {
+   "level": 3,
+   "id": "the-reading",
+   "text": "The reading"
+  },
+  {
+   "level": 3,
+   "id": "score-and-analysis",
+   "text": "Score and analysis"
+  },
+  {
+   "level": 3,
+   "id": "the-larger-alternative",
+   "text": "The larger alternative"
+  }
+ ],
+ "references": [],
+ "links": [
+  "method/questions",
+  "method/ranges",
+  "method/order",
+  "method/throw",
+  "method/alternation",
+  "method/reading",
+  "ch10",
+  "method/score",
+  "method/analysis",
+  "method/control",
+  "method/sequential"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Several rejected designs are better than this one for other questions. They are listed in method/repeat."
+ ],
+ "data": []
+}

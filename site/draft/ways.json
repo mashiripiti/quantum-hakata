@@ -1,0 +1,147 @@
+{
+"war": {
+"method": "walk",
+"k": 3,
+"tr": "log"
+},
+"wareurope": {
+"method": "pool",
+"n": 12,
+"tr": "log"
+},
+"gpr": {
+"method": "walk",
+"k": 3,
+"tr": "log"
+},
+"csai": {
+"method": "yoy",
+"n": 36,
+"tr": "log"
+},
+"tsmc": {
+"method": "yoy",
+"n": 36,
+"tr": "log"
+},
+"kev": {
+"method": "pool",
+"n": 12,
+"tr": "log"
+},
+"food": {
+"method": "change",
+"n": 10,
+"tr": "log"
+},
+"italy": {
+"method": "walk",
+"tr": "log"
+},
+"boats": {
+"method": "pool",
+"n": 12,
+"tr": "log"
+},
+"asteroids": {
+"method": "pool",
+"n": 12,
+"tr": "log"
+},
+"sunspots": {
+"method": "walk",
+"tr": "log"
+},
+"launches": {
+"method": "pool",
+"n": 12,
+"tr": "log"
+},
+"satellites": {
+"method": "pool",
+"n": 12,
+"tr": "log"
+},
+"biorxiv": {
+"method": "walk",
+"k": 3,
+"tr": "log"
+},
+"arxiv": {
+"method": "yoy",
+"n": 36,
+"tr": "log"
+},
+"views": {
+"method": "pool",
+"n": 48,
+"tr": "log"
+},
+"euroinflation": {
+"method": "walk",
+"tr": "id"
+},
+"debt": {
+"method": "yoy",
+"n": 60,
+"tr": "log"
+},
+"tenyear": {
+"method": "walk",
+"tr": "log"
+},
+"yen": {
+"method": "walk",
+"tr": "log"
+},
+"eurodollar": {
+"method": "walk",
+"tr": "log"
+},
+"gold": {
+"method": "change",
+"n": 5,
+"tr": "log"
+},
+"copper": {
+"method": "walk",
+"tr": "log"
+},
+"brent": {
+"method": "walk",
+"tr": "log"
+},
+"coffee": {
+"method": "walk",
+"tr": "log"
+},
+"bitcoin": {
+"method": "walk",
+"tr": "log"
+},
+"vix": {
+"method": "pool",
+"n": 24,
+"tr": "log"
+},
+"stocks": {
+"method": "change",
+"n": 10,
+"tr": "log"
+},
+"visitors": {
+"method": "walk",
+"k": 6,
+"tr": "log"
+},
+"goals": {
+"method": "level",
+"n": 8,
+"tr": "log"
+},
+"quakes": {
+"method": "pool",
+"n": 48,
+"tr": "log"
+}
+}

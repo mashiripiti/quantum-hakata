@@ -29,3 +29,6 @@ For the thread "Marechera, the door to the ideas". From 1 January these two page
 ## Science fiction: sound
 - See the page; every source is in the bibliography. Checked by calculation: 1,042 names a second; 1,640 a day by hand; 12^9 = 5.16e9, 13^9 = 10.6e9; 54.1 throws on average to see all sixteen falls.
 - Weak points: the novels were not reread; the outcome of Genly's question (it proves true) and the hexagram 61 scene are from summaries; "first science fiction novel in Shona" is the publisher's claim.
+
+## For the passage on "the versions of yourself that did not come out of the womb with you"
+There is a stronger link than the fifteen unthrown falls in general. Werbner 1973 recorded Kalanga diviners reading the falls that did NOT come: "hypothetical outcomes", reasoning "as if it were an exhaustive search among alternatives" (p. 1418); a fall that "was omitted" clears an old woman of suspicion (p. 1425). See the page `falls`, section "The falls that did not come".

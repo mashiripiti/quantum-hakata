@@ -1,0 +1,73 @@
+{
+ "slug": "method/record",
+ "file": "pages/method--record.html",
+ "title": "The record",
+ "part": "1 Method",
+ "order": 14,
+ "summary": "How a stranger can be sure that nothing was changed afterwards. Fingerprints, a chain, a stamp on the Bitcoin blockchain, and a log kept by a company that has no interest in the matter. How to check it all without trusting anyone.",
+ "words": 1005,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-needs-to-be-proved",
+   "text": "What needs to be proved"
+  },
+  {
+   "level": 3,
+   "id": "fingerprints",
+   "text": "Fingerprints"
+  },
+  {
+   "level": 3,
+   "id": "the-chain",
+   "text": "The chain"
+  },
+  {
+   "level": 3,
+   "id": "the-stamp",
+   "text": "The stamp"
+  },
+  {
+   "level": 3,
+   "id": "the-outside-clock",
+   "text": "The outside clock"
+  },
+  {
+   "level": 3,
+   "id": "checking-it",
+   "text": "Checking it"
+  },
+  {
+   "level": 3,
+   "id": "what-a-record-cannot-do",
+   "text": "What a record cannot do"
+  },
+  {
+   "level": 3,
+   "id": "an-older-record",
+   "text": "An older record"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [
+  "ots",
+  "nosek"
+ ],
+ "links": [
+  "method/order",
+  "method/throw",
+  "ch4"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The time stamps prove that a file existed before a certain moment. They cannot prove who made it.",
+  "A copy of the repository in an independent archive is planned."
+ ],
+ "data": []
+}

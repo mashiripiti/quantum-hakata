@@ -1,0 +1,57 @@
+{
+ "slug": "method/repeat",
+ "file": "pages/method--repeat.html",
+ "title": "Doing it again",
+ "part": "1 Method",
+ "order": 15,
+ "summary": "Three kinds of repetition: running the same files, making the same study anew, and asking a better question. What each needs, what it would prove, and the experiments we would like to see others do.",
+ "words": 902,
+ "headings": [
+  {
+   "level": 3,
+   "id": "three-things-called-repetition",
+   "text": "Three things called repetition"
+  },
+  {
+   "level": 3,
+   "id": "reproducing",
+   "text": "Reproducing"
+  },
+  {
+   "level": 3,
+   "id": "replicating",
+   "text": "Replicating"
+  },
+  {
+   "level": 4,
+   "id": "adding-studies-up",
+   "text": "Adding studies up"
+  },
+  {
+   "level": 3,
+   "id": "extending-six-experiments-worth-doing",
+   "text": "Extending: six experiments worth doing"
+  },
+  {
+   "level": 3,
+   "id": "what-would-convince",
+   "text": "What would convince"
+  }
+ ],
+ "references": [
+  "fisher"
+ ],
+ "links": [
+  "method/record",
+  "ch6",
+  "ch5"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "No replication by others is known to be under way.",
+  "The study with a diviner needs a diviner who wants it."
+ ],
+ "data": []
+}

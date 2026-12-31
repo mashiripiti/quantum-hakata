@@ -150,7 +150,7 @@
   "part": "1 Method",
   "order": 6,
   "summary": "From four tablets to one of sixteen ranges in one line of arithmetic, why nobody interprets, what has been proved about the rule and what no proof can reach, and a reading done by hand.",
-  "words": 1098
+  "words": 1085
  },
  {
   "slug": "method/control",
@@ -187,5 +187,59 @@
   "order": 10,
   "summary": "One question, two tests, one time. How the probability of the result under pure luck is computed, why the level is one in a hundred and is cut in two, and which second looks are allowed.",
   "words": 1177
+ },
+ {
+  "slug": "method/power",
+  "file": "pages/method--power.html",
+  "title": "What the study could see",
+  "part": "1 Method",
+  "order": 11,
+  "summary": "Power is the chance of finding an effect that is really there. How strong would the knowledge in the falls have to be for this study to notice it, and what may be concluded if it notices nothing?",
+  "words": 881
+ },
+ {
+  "slug": "method/sequential",
+  "file": "pages/method--sequential.html",
+  "title": "A test that may be watched",
+  "part": "1 Method",
+  "order": 12,
+  "summary": "The answers arrive over a year and everyone will want to know how it stands. An ordinary test is spoilt by looking. This one is not. The mathematics of a wager against luck, with its price.",
+  "words": 922
+ },
+ {
+  "slug": "method/threats",
+  "file": "pages/method--threats.html",
+  "title": "How this study could be wrong",
+  "part": "1 Method",
+  "order": 13,
+  "summary": "Every way we can think of in which the result might mislead, sorted by what it would do and what has been done against it, with those that nothing can be done against at the end.",
+  "words": 900
+ },
+ {
+  "slug": "method/record",
+  "file": "pages/method--record.html",
+  "title": "The record",
+  "part": "1 Method",
+  "order": 14,
+  "summary": "How a stranger can be sure that nothing was changed afterwards. Fingerprints, a chain, a stamp on the Bitcoin blockchain, and a log kept by a company that has no interest in the matter. How to check it all without trusting anyone.",
+  "words": 1005
+ },
+ {
+  "slug": "method/repeat",
+  "file": "pages/method--repeat.html",
+  "title": "Doing it again",
+  "part": "1 Method",
+  "order": 15,
+  "summary": "Three kinds of repetition: running the same files, making the same study anew, and asking a better question. What each needs, what it would prove, and the experiments we would like to see others do.",
+  "words": 902
+ },
+ {
+  "slug": "method/alternatives",
+  "file": "pages/method--alternatives.html",
+  "title": "What was not done",
+  "part": "1 Method",
+  "order": 16,
+  "summary": "All rejected choices in one table, with the reason and the condition under which the other choice would have been the better one.",
+  "words": 683
  }
 ]

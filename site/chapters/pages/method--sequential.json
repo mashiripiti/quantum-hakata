@@ -1,0 +1,62 @@
+{
+ "slug": "method/sequential",
+ "file": "pages/method--sequential.html",
+ "title": "A test that may be watched",
+ "part": "1 Method",
+ "order": 12,
+ "summary": "The answers arrive over a year and everyone will want to know how it stands. An ordinary test is spoilt by looking. This one is not. The mathematics of a wager against luck, with its price.",
+ "words": 922,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-trouble-with-looking",
+   "text": "The trouble with looking"
+  },
+  {
+   "level": 3,
+   "id": "a-wager",
+   "text": "A wager"
+  },
+  {
+   "level": 3,
+   "id": "what-is-wagered-on",
+   "text": "What is wagered on"
+  },
+  {
+   "level": 3,
+   "id": "a-small-example",
+   "text": "A small example"
+  },
+  {
+   "level": 3,
+   "id": "the-price",
+   "text": "The price"
+  },
+  {
+   "level": 3,
+   "id": "how-to-watch-it",
+   "text": "How to watch it"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [
+  "lindon"
+ ],
+ "links": [
+  "method/analysis",
+  "method/reading"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The four classes of nearness were chosen for simplicity. Other divisions would favour other kinds of ability."
+ ],
+ "data": [
+  "sequential.json"
+ ]
+}

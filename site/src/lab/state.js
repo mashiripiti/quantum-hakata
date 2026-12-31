@@ -1,10 +1,11 @@
 // The state of the study, from the published files. Nothing here is written by an AI: intervals, falls and statistics are worked out from the data.
-import D from "./data.json";
+import D from "./data.json"; import DK from "./deck.json"; // deck.json: the draft of version 4
 export { sha256, binom, tail, wilson, distanceLaw, bandOf, day, MONTHS } from "./maths.js";
 import { bandOf, day } from "./maths.js";
 export const REPO = "https://github.com/mashiripiti/quantum-hakata/", RAW = "https://raw.githubusercontent.com/mashiripiti/quantum-hakata/main/", BLOB = REPO + "blob/main/", CLIMATE = D.sub.indexOf("Climate and water");
 export const NAME = ["Chitokwadzima", "Kwami", "Chirume", "Nhokwara"], SUB = D.sub, FALLS = D.names.map((n, i) => ({ r: i + 1, n, m: D.mean[i], up: [i >> 3 & 1, i >> 2 & 1, i >> 1 & 1, i & 1] })), power = D.power, sums = D.sums, voice = D.voice;
 export const pool = D.pool.map(([id, month, q, unit, s, cuts, closes, read, sub, how, prov, dec]) => ({ id, month, q, unit, source: D.src[s][0], link: D.src[s][1], cuts, closes, read, sub, how, prov, dec })), byId = Object.fromEntries(pool.map(q => [q.id, q]));
+export const DECK = { sub: DK.sub, pool: DK.pool.map(([id, month, q, unit, s, cuts, closes, read, sub, how, prov, dec, series]) => ({ id, month, q, unit, source: DK.src[s][0], link: DK.src[s][1], cuts, closes, read, sub, how, prov, dec, series })) };
 export function num(q, v) { const u = q.unit.split(",")[0]; return (u.startsWith("US$") ? "US$" : "") + v.toLocaleString("en-US", { minimumFractionDigits: q.dec, maximumFractionDigits: q.dec }); }
 export function interval(q, r) { let u = q.unit.split(",")[0]; if (u.startsWith("US$")) u = u.slice(3).trim(); const t = ["", "magnitude"].includes(u) ? "" : " " + u, c = q.cuts; return r === 1 ? `${num(q, c[0])}${t} or less` : r === 16 ? `More than ${num(q, c[14])}${t}` : `More than ${num(q, c[r - 2])}, up to ${num(q, c[r - 1])}${t}`; }
 /* the reading, written for this page from RULES.md alone: i is the place, from 1 */
