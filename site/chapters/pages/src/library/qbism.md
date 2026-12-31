@@ -1,13 +1,15 @@
 slug: library/qbism
 title: Fuchs and Stacey, QBism, 2016
 part: 7 Library
-order: 200
+order: 229
 summary: A programme in which a quantum state is somebody's expectation.
 ---
 
 **Physics and its meaning.** The work: [@qbism]
 
 > Fuchs, C. A. and Stacey, B. C. (2016). QBism: quantum theory as a hero's handbook. arXiv:1612.07308.
+
+Address: `https://arxiv.org/abs/1612.07308`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/musodza16
 title: On Musodza's novel republished, 2016
 part: 7 Library
-order: 149
+order: 170
 summary: A news report.
 ---
 
 **Literature.** The work: [@musodza16]
 
 > MunaHacha maive nei? The first speculative fiction novel in ChiShona re-published. Bulawayo24, 2016.
+
+Address: `https://bulawayo24.com/index-id-entertainment-sc-arts-byo-87555.html`
 
 ## What it gives
 

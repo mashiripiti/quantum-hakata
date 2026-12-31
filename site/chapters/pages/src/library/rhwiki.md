@@ -1,13 +1,15 @@
 slug: library/rhwiki
 title: Riemann hypothesis
 part: 7 Library
-order: 236
+order: 269
 summary: An encyclopaedia article.
 ---
 
 **Proof.** The work: [@rhwiki]
 
 > Riemann hypothesis. Wikipedia, English. Consulted December 2026.
+
+Address: `https://en.wikipedia.org/wiki/Riemann_hypothesis`
 
 ## What it gives
 

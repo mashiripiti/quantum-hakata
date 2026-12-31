@@ -9,6 +9,8 @@ summary: A chapter in a yearly almanac for practitioners of magic, by Stephanie 
 
 > Bird, S. R. (2004). African divination: the hakata oracle. In <i>Llewellyn's 2005 Magical Almanac</i>, Llewellyn, St Paul, pp. 77-82.
 
+Address: `https://archive.org/details/2005magicalalman00llew`
+
 ## What it gives
 
 The most detailed account of the four characters in recent print, with a proverb for the fall of the two elders; and evidence that the oracle now lives in a new market.

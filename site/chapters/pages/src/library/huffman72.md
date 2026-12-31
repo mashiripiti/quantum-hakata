@@ -1,7 +1,7 @@
 slug: library/huffman72
 title: Huffman, An Arab coin from Zimbabwe, 1972
 part: 7 Library
-order: 173
+order: 202
 summary: The first publication of the coin found at Great Zimbabwe.
 ---
 

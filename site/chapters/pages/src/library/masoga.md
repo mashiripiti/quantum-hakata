@@ -1,13 +1,15 @@
 slug: library/masoga
 title: Masoga, Nel and Moleleki, 2004
 part: 7 Library
-order: 40
+order: 41
 summary: An article on the diviner as an oral performer among the Pedi, from interviews.
 ---
 
 **Southern Africa.** The work: [@masoga]
 
 > Masoga, M., Nel, P. and Moleleki, M. (2004). African diviner-healers and oral performance: a perspective on Sepedi divination. <i>Acta Academica</i> 36 (1), 40-53.
+
+Address: `https://journals.ufs.ac.za/index.php/aa/article/view/819`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/wikinine
 title: The nine billion names of God
 part: 7 Library
-order: 157
+order: 185
 summary: An encyclopaedia article.
 ---
 
 **Literature.** The work: [@wikinine]
 
 > The nine billion names of God. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/The_Nine_Billion_Names_of_God`
 
 ## What it gives
 

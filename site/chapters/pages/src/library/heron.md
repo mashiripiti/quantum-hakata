@@ -1,13 +1,15 @@
 slug: library/heron
 title: PostQuantum, IBM's Heron r3, 2025
 part: 7 Library
-order: 223
+order: 256
 summary: A report on three generations of one processor.
 ---
 
 **The machine.** The work: [@heron]
 
 > PostQuantum (2025). IBM launches Heron R3 (ibm_pittsburgh).
+
+Address: `https://postquantum.com/industry-news/ibm-heron-r3-pittsburgh/`
 
 ## What it gives
 

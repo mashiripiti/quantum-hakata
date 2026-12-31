@@ -9,6 +9,8 @@ summary: The book in which Theodore Bent reported his excavations at Great Zimba
 
 > Bent, J. T. (1892). <i>The Ruined Cities of Mashonaland</i>. Longmans, Green and Co., London; pp. 38-39.
 
+Address: `https://www.gutenberg.org/ebooks/69067`
+
 ## What it gives
 
 The first pictures of the tablets, and the statement that every family had a set, thrown at the new moon.

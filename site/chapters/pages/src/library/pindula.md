@@ -1,13 +1,15 @@
 slug: library/pindula
 title: Pindula, Gordon Chavunduka
 part: 7 Library
-order: 87
+order: 88
 summary: The article of a Zimbabwean encyclopaedia.
 ---
 
 **Religion, law and healing.** The work: [@pindula]
 
 > Gordon Chavunduka. Pindula, the Zimbabwean encyclopaedia.
+
+Address: `https://www.pindula.co.zw/Gordon_Chavunduka`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/gell88
 title: Gell, Technology and magic, 1988
 part: 7 Library
-order: 120
+order: 121
 summary: A short earlier essay.
 ---
 
 **Magic and machines.** The work: [@gell88]
 
 > Gell, A. (1988). Technology and magic. <i>Anthropology Today</i> 4 (2), 6-9.
+
+Address: `https://www.scribd.com/document/872253626/GELL-A-1988-Technology-and-Magic`
 
 ## What it gives
 

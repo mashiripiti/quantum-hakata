@@ -1,13 +1,15 @@
 slug: library/wikisikidy
 title: Sikidy
 part: 7 Library
-order: 57
+order: 58
 summary: An encyclopaedia article with a large bibliography.
 ---
 
 **Related systems.** The work: [@wikisikidy]
 
 > Wikipedia. Sikidy. With references to W. Ellis, Flacourt, Decary and others.
+
+Address: `https://en.wikipedia.org/wiki/Sikidy`
 
 ## What it gives
 

@@ -9,6 +9,8 @@ summary: An essay by a South African anthropologist who is also a trained divine
 
 > Croucamp, A. Traditional African divination systems as information technology. Reprinted by herri.
 
+Address: `https://admin.herri.org.za/wp-content/uploads/2022/12/Traditional-African-divination-systems-as-information-technology_0.pdf`
+
 ## What it gives
 
 The idea that the objects on the mat are a store outside the head, larger than the head can hold at one time.

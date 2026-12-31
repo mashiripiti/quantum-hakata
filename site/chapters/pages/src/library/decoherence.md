@@ -1,13 +1,15 @@
 slug: library/decoherence
 title: Quantum decoherence
 part: 7 Library
-order: 208
+order: 238
 summary: An encyclopaedia article.
 ---
 
 **Physics and its meaning.** The work: [@decoherence]
 
 > Quantum decoherence. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Quantum_decoherence`
 
 ## What it gives
 

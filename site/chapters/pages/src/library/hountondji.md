@@ -1,13 +1,15 @@
 slug: library/hountondji
 title: Hountondji, African philosophy: myth and reality
 part: 7 Library
-order: 106
+order: 107
 summary: The attack on ethnophilosophy by a philosopher from Benin.
 ---
 
 **African philosophy and knowledge.** The work: [@hountondji]
 
 > Hountondji, P. J. (1996). <i>African philosophy: myth and reality</i>, 2nd edition. Indiana University Press, Bloomington.
+
+Address: `https://plato.stanford.edu/entries/africana/`
 
 ## What it gives
 

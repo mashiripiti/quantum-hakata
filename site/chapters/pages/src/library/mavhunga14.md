@@ -1,13 +1,15 @@
 slug: library/mavhunga14
 title: On Mavhunga's Transient workspaces, 2014
 part: 7 Library
-order: 104
+order: 105
 summary: A report on a historian of technology at MIT who grew up in Zimbabwe.
 ---
 
 **African philosophy and knowledge.** The work: [@mavhunga14]
 
 > Dizikes, P. (2014). The overlooked history of African technology. MIT News, 6 October 2014. On C. C. Mavhunga, <i>Transient workspaces</i>.
+
+Address: `https://news.mit.edu/2014/clapperton-mavhunga-book-african-technology-1006`
 
 ## What it gives
 

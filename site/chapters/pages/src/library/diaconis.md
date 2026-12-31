@@ -1,13 +1,15 @@
 slug: library/diaconis
 title: Diaconis, Holmes and Montgomery, Dynamical bias, 2007
 part: 7 Library
-order: 168
+order: 197
 summary: Mathematicians and a film camera.
 ---
 
 **Chance, lots and coins.** The work: [@diaconis]
 
 > Diaconis, P., Holmes, S. and Montgomery, R. (2007). Dynamical bias in the coin toss. <i>SIAM Review</i> 49 (2), 211-235.
+
+Address: `https://www.stat.berkeley.edu/~aldous/157/Papers/diaconis_coinbias.pdf`
 
 ## What it gives
 

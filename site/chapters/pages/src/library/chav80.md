@@ -1,13 +1,15 @@
 slug: library/chav80
 title: Chavunduka, Witchcraft and the law, 1980
 part: 7 Library
-order: 78
+order: 79
 summary: The inaugural lecture of a sociologist at the new university of Harare.
 ---
 
 **Religion, law and healing.** The work: [@chav80]
 
 > Chavunduka, G. L. (1980). Witchcraft and the law in Zimbabwe. <i>Zambezia</i> 8 (2), 129-147.
+
+Address: `https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol8n2%2Fjuz008002003.pdf`
 
 ## What it gives
 

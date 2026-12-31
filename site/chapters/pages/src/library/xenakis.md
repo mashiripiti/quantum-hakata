@@ -1,13 +1,15 @@
 slug: library/xenakis
 title: Gibson, Stochastic distributions in Xenakis, 2022
 part: 7 Library
-order: 170
+order: 199
 summary: A technical study.
 ---
 
 **Chance, lots and coins.** The work: [@xenakis]
 
 > Gibson, B. (2022). The use of stochastic distributions in the instrumental works of Iannis Xenakis: between chance and intuition. University of Évora.
+
+Address: `https://rdpc.uevora.pt/handle/10174/34491`
 
 ## What it gives
 

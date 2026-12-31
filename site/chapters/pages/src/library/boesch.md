@@ -1,7 +1,7 @@
 slug: library/boesch
 title: Bösch, Steinkamp and Boller, 2006
 part: 7 Library
-order: 59
+order: 60
 summary: A review of 380 experiments on influencing random generators.
 ---
 

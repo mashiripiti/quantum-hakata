@@ -1,13 +1,15 @@
 slug: library/prestholdt
 title: Prestholdt, Consumption in the Swahili world, 1998
 part: 7 Library
-order: 94
+order: 95
 summary: A study of trade, cloth and status on the coast between 1450 and 1600, from Portuguese sources.
 ---
 
 **Religion, law and healing.** The work: [@prestholdt]
 
 > Prestholdt, J. G. (1998). <i>As artistry permits and custom may ordain: the social fabric of material consumption in the Swahili world, circa 1450 to 1600</i>. PAS Working Papers 3, Northwestern University.
+
+Address: `https://africanstudies.northwestern.edu/docs/publications-research/working-papers/presholdt.pdf`
 
 ## What it gives
 

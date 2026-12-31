@@ -1,13 +1,15 @@
 slug: library/finley
 title: Murphy, The Finley affair, 1996
 part: 7 Library
-order: 247
+order: 280
 summary: The history of one table of four numbers.
 ---
 
 **Forecasts, scores and experiments.** The work: [@finley]
 
 > Murphy, A. H. (1996). The Finley affair: a signal event in the history of forecast verification. <i>Weather and Forecasting</i> 11, 3-20.
+
+Address: `https://www.spaceweather.gov/sites/default/files/images/u30/Murphy,%20A.H.,%201996%20-%20The%20Finely%20Affair.pdf`
 
 ## What it gives
 

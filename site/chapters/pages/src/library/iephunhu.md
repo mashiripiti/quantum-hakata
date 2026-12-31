@@ -1,13 +1,15 @@
 slug: library/iephunhu
 title: Mangena, Hunhu and ubuntu
 part: 7 Library
-order: 107
+order: 108
 summary: An encyclopaedia entry by a Zimbabwean philosopher.
 ---
 
 **African philosophy and knowledge.** The work: [@iephunhu]
 
 > Mangena, F. Hunhu/ubuntu in the traditional thought of Southern Africa. <i>Internet Encyclopedia of Philosophy</i>.
+
+Address: `https://iep.utm.edu/hunhu-ubuntu-southern-african-thought/`
 
 ## What it gives
 

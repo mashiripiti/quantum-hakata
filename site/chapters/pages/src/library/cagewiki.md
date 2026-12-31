@@ -1,13 +1,15 @@
 slug: library/cagewiki
 title: Music of Changes
 part: 7 Library
-order: 185
+order: 214
 summary: An encyclopaedia article on John Cage's piece of 1951.
 ---
 
 **Chance, lots and coins.** The work: [@cagewiki]
 
 > Music of Changes. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Music_of_Changes`
 
 ## What it gives
 

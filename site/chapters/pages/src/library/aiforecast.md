@@ -1,13 +1,15 @@
 slug: library/aiforecast
 title: AI forecasting in 2026
 part: 7 Library
-order: 237
+order: 270
 summary: A survey of eleven analyses.
 ---
 
 **Forecasts, scores and experiments.** The work: [@aiforecast]
 
 > AI forecasting in 2026: what 11 analyses say (2026). EA Forum.
+
+Address: `https://forum.effectivealtruism.org/posts/Spyz3wESZu2eeqhDj/ai-forecasting-in-2026-what-11-analyses-say`
 
 ## What it gives
 

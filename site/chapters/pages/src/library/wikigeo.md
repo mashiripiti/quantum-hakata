@@ -1,13 +1,15 @@
 slug: library/wikigeo
 title: Arabic geomancy
 part: 7 Library
-order: 56
+order: 57
 summary: An encyclopaedia article.
 ---
 
 **Related systems.** The work: [@wikigeo]
 
 > Wikipedia. Arabic geomancy. Used for the order of the European table.
+
+Address: `https://en.wikipedia.org/wiki/Arabic_geomancy`
 
 ## What it gives
 

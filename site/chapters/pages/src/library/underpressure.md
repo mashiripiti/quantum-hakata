@@ -1,13 +1,15 @@
 slug: library/underpressure
 title: Under pressure, 2026
 part: 7 Library
-order: 250
+order: 283
 summary: A historical note by the Royal Society on its own part in the affair.
 ---
 
 **Forecasts, scores and experiments.** The work: [@underpressure]
 
 > Royal Society (2026). Under pressure.
+
+Address: `https://royalsociety.org/blog/2026/10/under-pressure/`
 
 ## What it gives
 

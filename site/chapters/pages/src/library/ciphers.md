@@ -1,13 +1,15 @@
 slug: library/ciphers
 title: From ciphers to confidentiality
 part: 7 Library
-order: 255
+order: 288
 summary: An article on how scientists hid and claimed discoveries.
 ---
 
 **Records and dates.** The work: [@ciphers]
 
 > From ciphers to confidentiality: secrecy, openness and priority in science. <i>British Journal for the History of Science</i>.
+
+Address: `https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/abs/from-ciphers-to-confidentiality-secrecy-openness-and-priority-in-science/6168FC1B2160EE91F047749D987A0743`
 
 ## What it gives
 

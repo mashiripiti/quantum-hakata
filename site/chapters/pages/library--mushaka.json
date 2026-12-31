@@ -1,0 +1,42 @@
+{
+ "slug": "library/mushaka",
+ "file": "pages/library--mushaka.html",
+ "title": "Mushakavanhu, on Marechera's death, 2019",
+ "part": "7 Library",
+ "order": 171,
+ "summary": "A small book on the death and the grave.",
+ "words": 124,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "mushaka"
+ ],
+ "links": [
+  "ideas/unseen"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

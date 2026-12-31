@@ -1,13 +1,15 @@
 slug: library/mj
 title: MuJoCo
 part: 7 Library
-order: 222
+order: 255
 summary: A program that computes how rigid bodies move and collide, free since 2022.
 ---
 
 **The machine.** The work: [@mj]
 
 > MuJoCo, version 4.2. Google DeepMind.
+
+Address: `https://github.com/google-deepmind/mujoco`
 
 ## What it gives
 

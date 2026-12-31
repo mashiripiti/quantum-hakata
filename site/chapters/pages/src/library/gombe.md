@@ -9,6 +9,8 @@ summary: A book in Shona on Shona customs. Pages 62 to 67 are about the diviner.
 
 > Gombe, J. M. (1986). <i>Tsika dzaVaShona</i>. College Press, Harare; pp. 62-67.
 
+Address: `https://archive.org/details/tsikadzavashona0000gomb`
+
 ## What it gives
 
 The only account in Shona that we have read. The tablets as a way of speaking with the dead, and twelve drawings from which we inferred a rule for the carvings.

@@ -56,3 +56,27 @@ R["four_different"] = 24 * math.prod(f.values())
 R["fowls"] = {d: (2 * d * (1 - d), 2 / (2 * d * (1 - d))) for d in (.5, .3, .2, .1, .05)}
 json.dump(R, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "systems.json"), "w"), indent=1, default=str)
 for k, v in R.items(): print(k, v)
+# ---- second part: more oracles, same methods
+X = {}; ent = lambda P: H(list(P))
+three = Counter(tuple(sorted(x)) for x in itertools.product(range(6), repeat=3)); X["three_dice"] = dict(n=len(three), bits=ent(v / 216 for v in three.values()), C=(math.comb(8, 3), math.comb(8, 5)), kinds=Counter(three.values()))
+four = Counter(tuple(sorted(x)) for x in itertools.product(range(4), repeat=3)); X["three_long_dice"] = dict(ordered=64, unordered=len(four))
+b4 = lambda p: bino(4, p); X["ling"] = dict(bits=3 * H(b4(.5)), most=(6 / 16) ** 3, least=(1 / 16) ** 3)
+X["sticks"] = {p: dict(zip("mo do gae geol yut".split(), [round(x, 4) for x in b4(p)]), bits=H(b4(p))) for p in (.4, .5, .6, .7)}
+q = b4(.5); four_ = [q[1], q[2], q[3], q[0] + q[4]]; X["yut_book"] = dict(classes=four_, bits=3 * H(four_)); q = b4(.6); f6 = [q[1], q[2], q[3], q[0] + q[4]]; X["yut_book_.6"] = f6
+S, J, U = {8, 10, 4, 3, 2, 1, 12}, {11, 9, 7, 6, 5}, {13, 14, 15, 16, 0}
+for p in (.4, .5, .6):
+    B = bino(16, p); s, j, u = [sum(B[k] for k in z) for z in (S, J, U)]; X[f"hands{p}"] = dict(senior=s, junior=j, open=u, right=s + j * j, left=j * s, none=u + j * u)
+X["blocks20"] = .5 ** 20; X["fowl45"] = (2 * .45 * .55, 1 / (2 * .45 * .55)); X["fowl_obs"] = 22 / 49
+X["stalks_forever"] = dict(whole=(1 / 8) / (1 / 8 + 3 / 8), six_broken=.75 ** 6, six_whole=.25 ** 6)
+X["opele"] = {p: 8 * H([p, 1 - p]) for p in (.5, .55, .6)}; X["hakata"] = 4
+X["halves3"] = {p: sum(x ** 3 for x in bino(6, p)) for p in (.4, .5, .6)}
+X["halves_ratio"] = dict(two=sum(x * x for x in bino(6, .5)), marked_two=1 / 64)
+# marks against no marks: bits kept by n two-faced pieces when nobody can tell them apart
+X["marks"] = {n: (n, H(bino(n, .5))) for n in (2, 3, 4, 6, 8, 12, 16)}
+R["more"] = {k: (v if not isinstance(v, dict) else {str(a): b for a, b in v.items()}) for k, v in X.items()}; json.dump(R, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "systems.json"), "w"), indent=1, default=str)
+for k, v in X.items(): print(k, v)
+# ---- the sikidy as a code: 64 marks, 16 free
+w = Counter(sum(bin(v).count("1") for v in t.values()) for t in T); C = dict(length=64, free=16, weights=dict(sorted(w.items())), least=min(k for k in w if k))
+print("code", C); R["code"] = C
+seeds = sorted(sum(4 + (4 - bin(v).count("1")) for v in t.values()) for t in T[:]); R["seeds_needed"] = dict(least=seeds[0], most=seeds[-1], mean=sum(seeds) / len(seeds)); print(R["seeds_needed"])
+json.dump(R, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "systems.json"), "w"), indent=1, default=str)

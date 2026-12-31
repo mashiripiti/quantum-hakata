@@ -1,13 +1,15 @@
 slug: library/janusas
 title: The bronze of Janus
 part: 7 Library
-order: 184
+order: 213
 summary: The museum record of a Roman as, NU 2313, in Melbourne.
 ---
 
 **Chance, lots and coins.** The work: [@janusas]
 
 > Museums Victoria. Bronze as of the Roman Republic, after 211 BC, NU 2313 (Crawford 56/2). Photographs by Justine Philip.
+
+Address: `https://collections.museumsvictoria.com.au/items/62790`
 
 ## What it gives
 

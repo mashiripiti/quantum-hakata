@@ -1,13 +1,15 @@
 slug: library/super
 title: Superforecasters, 2015
 part: 7 Library
-order: 238
+order: 271
 summary: A report on the tournament.
 ---
 
 **Forecasts, scores and experiments.** The work: [@super]
 
 > Association for Psychological Science (2015). Superforecasters: the art of accurate predictions. A summary of Mellers, B. et al. (2015), <i>Perspectives on Psychological Science</i> 10 (3), 267-281.
+
+Address: `https://www.psychologicalscience.org/news/minds-business/superforecasters-the-art-of-accurate-predictions.html`
 
 ## What it gives
 

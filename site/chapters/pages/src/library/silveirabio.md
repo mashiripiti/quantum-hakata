@@ -1,13 +1,15 @@
 slug: library/silveirabio
 title: Gonçalo da Silveira
 part: 7 Library
-order: 85
+order: 86
 summary: An encyclopaedia article with references to Mudenge, Rea and Roufe.
 ---
 
 **Religion, law and healing.** The work: [@silveirabio]
 
 > Gonçalo da Silveira. Wikipedia, English. With references to Mudenge (1988), Rea (1960) and Roufe (2015).
+
+Address: `https://en.wikipedia.org/wiki/Gon%C3%A7alo_da_Silveira`
 
 ## What it gives
 

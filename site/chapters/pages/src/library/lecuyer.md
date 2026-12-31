@@ -1,13 +1,15 @@
 slug: library/lecuyer
 title: L'Ecuyer, Random number generation, 2017
 part: 7 Library
-order: 178
+order: 207
 summary: A history by one of the makers of modern generators.
 ---
 
 **Chance, lots and coins.** The work: [@lecuyer]
 
 > L'Ecuyer, P. (2017). History of uniform random number generation. <i>Proceedings of the 2017 Winter Simulation Conference</i>, 202-230.
+
+Address: `https://www.informs-sim.org/wsc17papers/includes/files/016.pdf`
 
 ## What it gives
 

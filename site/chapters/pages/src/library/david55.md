@@ -1,13 +1,15 @@
 slug: library/david55
 title: David, Dicing and gaming, 1955
 part: 7 Library
-order: 167
+order: 196
 summary: A statistician's history of ancient chance.
 ---
 
 **Chance, lots and coins.** The work: [@david55]
 
 > David, F. N. (1955). Studies in the history of probability and statistics. I. Dicing and gaming. <i>Biometrika</i> 42, 1-15.
+
+Address: `https://www.esev.ipv.pt/mat1ciclo/textos/historia%20da%20matematica/Studies_in_the_History_of_Probability_and_Statistics_I._Dicing_and_Gaming.pdf`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/bartos
 title: Bartoš and others, Fair coins, 2023
 part: 7 Library
-order: 163
+order: 192
 summary: Forty-eight people and 350,757 tosses.
 ---
 
 **Chance, lots and coins.** The work: [@bartos]
 
 > Bartoš, F., Sarafoglou, A. et al. (2023). Fair coins tend to land on the same side they started: evidence from 350,757 flips. arXiv:2310.04153.
+
+Address: `https://arxiv.org/abs/2310.04153`
 
 ## What it gives
 

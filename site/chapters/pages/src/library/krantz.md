@@ -1,13 +1,15 @@
 slug: library/krantz
 title: Krantz and others, A quantum engineer's guide, 2019
 part: 7 Library
-order: 220
+order: 253
 summary: A textbook article for those who build the machines.
 ---
 
 **The machine.** The work: [@krantz]
 
 > Krantz, P. et al. (2019). A quantum engineer's guide to superconducting qubits. <i>Applied Physics Reviews</i> 6, 021318. arXiv:1904.06560.
+
+Address: `https://arxiv.org/abs/1904.06560`
 
 ## What it gives
 

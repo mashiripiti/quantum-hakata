@@ -9,6 +9,8 @@ summary: A list of the objects from Southern Rhodesia that Theodore and Mabel Be
 
 > Zimbabwe Field Guide. James Theodore Bent and Mabel Virginia Anna Bent gave many artefacts to the British Museum.
 
+Address: `https://www.zimfieldguide.com/sites/masvingo/james-theodore-bent-and-mabel-virginia-anna-bent-gave-many-artefacts-british-museum`
+
 ## What it gives
 
 That the museum has divining tablets under Bent's name, and that no village was recorded.

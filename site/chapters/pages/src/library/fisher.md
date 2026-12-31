@@ -1,13 +1,15 @@
 slug: library/fisher
 title: Fisher, The design of experiments
 part: 7 Library
-order: 241
+order: 274
 summary: The book of the lady and the tea.
 ---
 
 **Forecasts, scores and experiments.** The work: [@fisher]
 
 > Fisher, R. A. (1937). <i>The design of experiments</i>, 2nd edition. Oliver and Boyd, Edinburgh. First published 1935.
+
+Address: `https://www.gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf`
 
 ## What it gives
 

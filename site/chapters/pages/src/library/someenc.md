@@ -1,13 +1,15 @@
 slug: library/someenc
 title: Somé in Encyclopedia.com
 part: 7 Library
-order: 98
+order: 99
 summary: A biographical entry.
 ---
 
 **Religion, law and healing.** The work: [@someenc]
 
 > Somé, Malidoma Patrice. In <i>Encyclopedia.com</i>.
+
+Address: `https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/some-malidoma-patrice`
 
 ## What it gives
 

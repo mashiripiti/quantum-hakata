@@ -1,13 +1,15 @@
 slug: library/mavhunga17
 title: Mavhunga, What do science, technology and innovation mean from Africa?, 2017
 part: 7 Library
-order: 108
+order: 109
 summary: A collection of essays.
 ---
 
 **African philosophy and knowledge.** The work: [@mavhunga17]
 
 > Mavhunga, C. C. (ed.) (2017). <i>What do science, technology, and innovation mean from Africa?</i> MIT Press, Cambridge, Massachusetts. Introduction.
+
+Address: `https://direct.mit.edu/books/oa-edited-volume/3757/What-Do-Science-Technology-and-Innovation-Mean`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/hasanwiki
 title: Al-Hasan ibn Sulaiman
 part: 7 Library
-order: 162
+order: 191
 summary: An encyclopaedia article.
 ---
 
 **Chance, lots and coins.** The work: [@hasanwiki]
 
 > Al-Hasan ibn Sulaiman. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Al-Hasan_ibn_Sulaiman`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/commons
 title: Photograph of sikidy, 1895
 part: 7 Library
-order: 55
+order: 56
 summary: A picture of a diviner at work, photographer unknown.
 ---
 
 **Related systems.** The work: [@commons]
 
 > Wikimedia Commons. File: Sikidy 1895.jpg.
+
+Address: `https://commons.wikimedia.org/wiki/File:Sikidy_1895.jpg`
 
 ## What it gives
 

@@ -1,7 +1,7 @@
 slug: library/ep
 title: Evans-Pritchard, Witchcraft, oracles and magic among the Azande, 1937
 part: 7 Library
-order: 64
+order: 65
 summary: The most influential book ever written about an African oracle.
 ---
 

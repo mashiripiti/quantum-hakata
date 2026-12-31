@@ -1,13 +1,15 @@
 slug: library/lcrh
 title: divination-bench, 2026
 part: 7 Library
-order: 61
+order: 62
 summary: A program and its results: language models forecast with and without tarot and the I Ching.
 ---
 
 **Tests of oracles.** The work: [@lcrh]
 
 > divination-bench (2026). Source code and results. GitHub, user lcrh.
+
+Address: `https://github.com/lcrh/divination_bench`
 
 ## What it gives
 

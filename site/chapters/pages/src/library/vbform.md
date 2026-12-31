@@ -9,6 +9,8 @@ summary: The page on which clients could order a consultation by e-mail.
 
 > van Binsbergen, W. (2012). Standard sangoma consultation request form: African spiritual e-advice. Version of October 2012.
 
+Address: `http://m.quest-journal.net/shikanda/african_religion/standard.htm`
+
 ## What it gives
 
 The first computer known to us that took the place of the tablets in the hands of a certified diviner.

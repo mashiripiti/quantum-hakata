@@ -1,13 +1,15 @@
 slug: library/nosek
 title: Nosek and others, The preregistration revolution, 2018
 part: 7 Library
-order: 248
+order: 281
 summary: The case for saying it beforehand, by those who built the registers.
 ---
 
 **Forecasts, scores and experiments.** The work: [@nosek]
 
 > Nosek, B. A., Ebersole, C. R., DeHaven, A. C. and Mellor, D. T. (2018). The preregistration revolution. <i>Proceedings of the National Academy of Sciences</i> 115 (11), 2600-2606.
+
+Address: `https://pmc.ncbi.nlm.nih.gov/articles/PMC5856500`
 
 ## What it gives
 

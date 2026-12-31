@@ -1,13 +1,15 @@
 slug: library/drand
 title: drand
 part: 7 Library
-order: 254
+order: 287
 summary: The documentation of a beacon run by many parties.
 ---
 
 **Records and dates.** The work: [@drand]
 
 > drand (2026). Cryptography. Project documentation; and: quicknet is live (2023).
+
+Address: `https://docs.drand.love/docs/cryptography/`
 
 ## What it gives
 

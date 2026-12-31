@@ -1,13 +1,15 @@
 slug: library/fitzword
 title: The word forecast
 part: 7 Library
-order: 249
+order: 282
 summary: A note by a lexicographer.
 ---
 
 **Forecasts, scores and experiments.** The work: [@fitzword]
 
 > Quinion, M. Weather words: forecast. <i>World Wide Words</i>. With the quotation from FitzRoy, <i>The weather book</i>, 1863.
+
+Address: `https://www.worldwidewords.org/ar-wea1.html`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/robinson
 title: Robinson, Divination in ancient China, 1975
 part: 7 Library
-order: 53
+order: 54
 summary: A note in the journal of the Royal Statistical Society.
 ---
 
 **Related systems.** The work: [@robinson]
 
 > Robinson, D. (1975). Divination in ancient China. <i>Journal of the Royal Statistical Society, Series C</i> 24 (3), 329-332.
+
+Address: `https://doi.org/10.2307/2347094`
 
 ## What it gives
 

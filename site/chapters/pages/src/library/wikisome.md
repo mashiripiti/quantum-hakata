@@ -1,13 +1,15 @@
 slug: library/wikisome
 title: Malidoma Patrice Somé
 part: 7 Library
-order: 91
+order: 92
 summary: An encyclopaedia article.
 ---
 
 **Religion, law and healing.** The work: [@wikisome]
 
 > Malidoma Patrice Somé. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Malidoma_Patrice_Som%C3%A9`
 
 ## What it gives
 

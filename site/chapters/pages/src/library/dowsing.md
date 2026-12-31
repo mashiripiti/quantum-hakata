@@ -1,13 +1,15 @@
 slug: library/dowsing
 title: Enright and Betz, Exchange on dowsing, 1999
 part: 7 Library
-order: 62
+order: 63
 summary: A critic and an experimenter argue about the same 843 trials near Munich.
 ---
 
 **Tests of oracles.** The work: [@dowsing]
 
 > Enright, J. T. and Betz, H.-D. (1999). Exchange on the Munich dowsing experiments. <i>Skeptical Inquirer</i>, September/October 1999.
+
+Address: `https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/1999/09/22164939/p59.pdf`
 
 ## What it gives
 

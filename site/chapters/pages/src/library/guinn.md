@@ -1,13 +1,15 @@
 slug: library/guinn
 title: Guinn, The statistics of the I Ching
 part: 7 Library
-order: 47
+order: 48
 summary: A paper for a meeting of friends of recreational mathematics.
 ---
 
 **Related systems.** The work: [@guinn]
 
 > Guinn, J. The statistics of the I Ching. <i>Gathering 4 Gardner</i>, exchange book 15.
+
+Address: `https://www.gathering4gardner.org/g4g15gift/ExchangeArchive-IChing-G15-054-1.pdf`
 
 ## What it gives
 

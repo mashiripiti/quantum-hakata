@@ -1,13 +1,15 @@
 slug: library/daemon
 title: Daemon
 part: 7 Library
-order: 119
+order: 120
 summary: An encyclopaedia article.
 ---
 
 **Magic and machines.** The work: [@daemon]
 
 > Daemon (computing). Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Daemon_(computing)`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/strlew
 title: Strickland and Lewis, Leibniz on binary, 2022
 part: 7 Library
-order: 126
+order: 127
 summary: Leibniz's writings on the binary system in translation.
 ---
 
 **Magic and machines.** The work: [@strlew]
 
 > Strickland, L. and Lewis, H. R. (2022). <i>Leibniz on binary: the invention of computer arithmetic</i>. MIT Press, Cambridge, Massachusetts.
+
+Address: `https://philarchive.org/archive/STRLOB`
 
 ## What it gives
 

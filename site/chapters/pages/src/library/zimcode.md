@@ -1,13 +1,15 @@
 slug: library/zimcode
 title: Criminal Law Code of Zimbabwe
 part: 7 Library
-order: 82
+order: 83
 summary: The statute that replaced the Act of 1899 on 1 July 2006.
 ---
 
 **Religion, law and healing.** The work: [@zimcode]
 
 > Criminal Law (Codification and Reform) Act, Zimbabwe, no. 23 of 2004, in force from 1 July 2006. Chapter V, part VI, sections 97-102. Extract distributed by Veritas.
+
+Address: `https://ntjwg.uwazi.io/api/files/1551337643509dcxw5u01idi.pdf`
 
 ## What it gives
 

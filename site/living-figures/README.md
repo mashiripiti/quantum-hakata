@@ -12,8 +12,17 @@ Every figure is an object: it answers the pointer without a press, turns, and is
 | 3 | The decision | `src/decision.js` | `mount(host)` |
 | 4 | Three hundred throws, a graph that builds itself | `src/graphs.js`, `src/throws-rehearsal.json` | `mount(host, { data: { source, ranks } })`; the real throws take the place of the rehearsal here |
 | **5** | **The quantum computer and the passage into the dark. A page of its own.** | `machine.html` as the pattern, `src/quantum-computer.js` | `mount(host, { voice, lines })` |
-| 10 | Two coins | `src/two-coins.js`, `assets/coins/` | `mount(host)`, still being polished |
-| 13 | The cube in four dimensions | `src/four-cube.js` | `mount(host)`, two mends to come |
+| 10 | Two coins | `src/two-coins.js`, `assets/coins/` | `mount(host)` |
+| 13 | The cube in four dimensions | `src/four-cube.js` | `mount(host)` |
+| 6 | From the hand to the barrier: eight powers of ten, sizes true | `src/depth.js` | `mount(host)` |
+| 7 | The floating magnet: superconductivity | `src/floating.js`, `src/magnet.js`, `src/rigid.js` (changed) | `mount(host)` |
+| 8 | The passage through the wall | `src/passage.js`, `src/wave1d.js`, `src/tap.js` | `mount(host)` |
+| 9 | Two slits | `src/slits.js` | `mount(host)` |
+| 11 | The game that only entangled pairs win so often (CHSH) | `src/game.js`, `src/ring.js` | `mount(host)` |
+| 12 | Three polarisers | `src/polarisers.js` | `mount(host)` |
+| 14 | The atom, then the molecule | `src/atom.js`, `src/orbitals.js` | `mount(host)` |
+| 15 | The fading state | `src/fading.js` | `mount(host)` |
+| 16 | One whole throw: 300 falls on one floor | `src/whole-throw.js`, `src/field-falls.json` | `mount(host, { data: { source, ranks, counts } })`; without data it is a simulation and says so |
 | | **The sound, for the whole project** | `src/knock.js`, `src/modes.js`, `src/blows.js` | see below |
 
 Each needs what it imports from `src/`, and `src/figures.css`. The older demonstration that lays the tablets face up may stay, apart and under its own name.

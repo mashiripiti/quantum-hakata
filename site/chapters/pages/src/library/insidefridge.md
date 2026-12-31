@@ -1,13 +1,15 @@
 slug: library/insidefridge
 title: What a quantum computer looks like inside, 2026
 part: 7 Library
-order: 227
+order: 260
 summary: A report for general readers with references.
 ---
 
 **The machine.** The work: [@insidefridge]
 
 > What a quantum computer looks like inside: the cryostat, the wiring and the chip (2026). TrendInTech, 12 December 2026.
+
+Address: `https://trendintech.com/2026/12/12/does-quantum-computer-look-like/`
 
 ## What it gives
 

@@ -98,3 +98,45 @@
 - The fall in the dark is one of 32 worked out beforehand by the solver, two for each outcome, all of them flat. Which outcome is drawn by the random numbers of the browser. What lies in the light is what was heard.
 - Shortened: to open a real machine it is first warmed, which takes days.
 - Not measured: the speed on a real graphics card.
+
+## 6. From the hand to the barrier
+- Plates of 500 by 120 µm, 70 µm apart, of 200 nm niobium on silicon: Gambetta and others, [arXiv 1605.08009](https://arxiv.org/abs/1605.08009), design E, read. The layer of oxide, 1.66 to 1.88 nm on average, films of 15 and 60 nm: Zeng and others, [arXiv 1407.0173](https://arxiv.org/abs/1407.0173), read.
+- By judgement: the overlap of 0.10 by 0.15 µm (a usual size), the arrangement of twenty-five circuits on a chip of 16 mm, the gold package, the wires. No maker's chip is copied.
+- Aluminium is drawn as its crystal (0.405 nm). The oxide has no order; its atoms are placed at random, not closer than 0.19 nm, two of aluminium to three of oxygen.
+- The current of pairs is I₀ sin φ (Josephson 1962, from knowledge). The blue is an image of the wave of the pairs. A pair is much wider than the last picture, so no pair is drawn as a ball.
+
+## 7. The floating magnet
+- The model of two images: Kordyuk, J. Appl. Phys. 83 (1998) 610, from knowledge, **not reopened**. It treats the plate as endless.
+- Test (`tests/magnet.mjs`): lift of an upright dipole 0.1338 N against 3μ₀m²/(32πh⁴) = 0.1338; of a lying one, half; no field through the surface. In the page the force settles at 6.2 N, the weight.
+- The magnet is cut into 27 dipoles, remanence 1.2 T, density 7.5 g/cm³. Chosen: how far a hand must pull (9 mm) before the caught field comes along, and the damping of the swing.
+- A magnet that was cooled too far away falls when the plate is turned over. That follows from the forces.
+- The sound of the magnet: the vibrations of the bone tablet, made stiffer and heavier. Computed, not compared with a recording.
+
+## 8. The passage
+- Schrödinger's equation in one dimension, solved step by step (Crank and Nicolson). Against the exact share that passes: within about 0.003. The whole stays 1 to 1e-12.
+
+## 9. Two slits
+- One point for each particle, drawn from |ψ₁ + ψ₂|², or from |ψ₁|² + |ψ₂|² when the way is watched. Counted: 772 in bright stripes, 84 in dark; no stripes when watched.
+
+## 11. The game
+- Bell 1964; Clauser, Horne, Shimony and Holt 1969; from knowledge. Best agreed plan 3/4, entangled pairs cos²(π/8) = 0.8536. Counted 0.85368 over 103,001 rounds. Each player alone sees 1/2.
+
+## 12. Three polarisers
+- cos²α at each sheet. Crossed: nothing. A third at 45° between them: 1/8. Counted 93 of 693, expected 86.6.
+
+## 13, mended
+- The cube comes to rest in the nearest view in which no corner hides another and no names cross (checked from 13 random turns).
+
+## 14. The atom
+- The exact states of hydrogen. Test (`tests/orbitals.mjs`): the norm is 1 and the mean distance exact for 1s, 2p, 3d, 4f and 2s. 20,000 looks at 1s: mean distance 1.496 against 1.5.
+- The molecule is Pauling's sum of two 1s waves (1928): 1.32 Å and 1.76 eV. The exact values, 1.06 Å and 2.79 eV, stand on the back of the wall.
+- Shown slowed, and with the proton far too large.
+
+## 15. The fading state
+- T₁ and T₂: ibm_fez 130 and 84 µs, medians of 3 December 2024, [arXiv 2501.18036](https://arxiv.org/abs/2501.18036); ibm_kingston 248.74 and 146.95, ibm_marrakesh 195.18 and 89.01, [arXiv 2507.08088](https://arxiv.org/abs/2507.08088), Table II. Read.
+- The steady drift between copies, 14 µs, is **chosen**.
+- Test (`tests/fading.mjs`): the mean of 60,000 copies against the equations of Bloch with an echo, largest difference 1.8 standard errors.
+
+## 16. One whole throw
+- The protocol is that of `RULES.md`, version 3, section 4, step 4: 4,300 shots, 300 of them the falls.
+- Twenty-four falls were worked out by the solver. A tablet is alike on both sides in shape and weight, so the same fall serves for either face: the face is what chance gives, the motion is what the solver gives.

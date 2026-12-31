@@ -1,13 +1,15 @@
 slug: library/kilwawiki
 title: Kilwa Sultanate
 part: 7 Library
-order: 176
+order: 205
 summary: An encyclopaedia article.
 ---
 
 **Chance, lots and coins.** The work: [@kilwawiki]
 
 > Kilwa Sultanate. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Kilwa_Sultanate`
 
 ## What it gives
 

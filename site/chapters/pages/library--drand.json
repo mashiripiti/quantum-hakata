@@ -3,9 +3,9 @@
  "file": "pages/library--drand.html",
  "title": "drand",
  "part": "7 Library",
- "order": 254,
+ "order": 287,
  "summary": "The documentation of a beacon run by many parties.",
- "words": 104,
+ "words": 106,
  "headings": [
   {
    "level": 3,

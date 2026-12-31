@@ -1,13 +1,15 @@
 slug: library/zinwarn
 title: NewsDay on the healers' council
 part: 7 Library
-order: 103
+order: 104
 summary: A report on the registration of healers.
 ---
 
 **Religion, law and healing.** The work: [@zinwarn]
 
 > Zinatha warns bogus healers. <i>NewsDay</i>, Harare.
+
+Address: `https://www.newsday.co.zw/news/article/229304/zinatha-warns-bogus-healers`
 
 ## What it gives
 

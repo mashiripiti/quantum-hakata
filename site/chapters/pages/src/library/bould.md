@@ -1,13 +1,15 @@
 slug: library/bould
 title: Bould, African science fiction 101, 2015
 part: 7 Library
-order: 131
+order: 135
 summary: Notes by a critic of science fiction.
 ---
 
 **Literature.** The work: [@bould]
 
 > Bould, M. (2015). African science fiction 101, and pages tagged Dambudzo Marechera.
+
+Address: `https://markbould.com/tag/dambudzo-marechera/`
 
 ## What it gives
 

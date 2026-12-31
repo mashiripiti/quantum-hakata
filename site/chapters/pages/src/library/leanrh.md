@@ -1,13 +1,15 @@
 slug: library/leanrh
 title: Verification of the Riemann hypothesis, 2026
 part: 7 Library
-order: 234
+order: 267
 summary: The statement of the two organisations that look after Lean.
 ---
 
 **Proof.** The work: [@leanrh]
 
 > Lean FRO and Mathlib Initiative (2026). Lean verification of the Riemann hypothesis. Lean community blog, 21 November 2026.
+
+Address: `https://leanprover-community.github.io/blog/posts/riemann-hypothesis/`
 
 ## What it gives
 

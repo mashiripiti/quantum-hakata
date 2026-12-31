@@ -1,13 +1,15 @@
 slug: library/hong
 title: Hong, Moore's hypothesis revisited, 2025
 part: 7 Library
-order: 65
+order: 66
 summary: A review of sixty years of dispute over the Naskapi shoulder blades.
 ---
 
 **Tests of oracles.** The work: [@hong]
 
 > Hong, Z. (2025). Randomization, ritual, and cultural evolution: revisiting Omar Khayyam Moore's "Divination: A New Perspective". <i>Nature &amp; Anthropology</i> 3, 10022.
+
+Address: `https://doi.org/10.70322/natanthropol.2025.10022`
 
 ## What it gives
 

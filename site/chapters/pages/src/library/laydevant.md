@@ -1,7 +1,7 @@
 slug: library/laydevant
 title: Laydevant, Praises of the divining bones, 1933
 part: 7 Library
-order: 39
+order: 40
 summary: An article by a missionary in Lesotho, in Bantu Studies, that prints the poems of the falls with translations.
 ---
 

@@ -1,13 +1,15 @@
 slug: library/tutani
 title: Tutani, Chavunduka was a complete humanist, 2013
 part: 7 Library
-order: 101
+order: 102
 summary: An obituary by a former student.
 ---
 
 **Religion, law and healing.** The work: [@tutani]
 
 > Tutani, C. (2013). Chavunduka was a complete humanist. <i>NewsDay</i>, Harare, January 2013.
+
+Address: `https://www.newsday.co.zw/2013/01/chavunduka-was-a-complete-humanist/`
 
 ## What it gives
 

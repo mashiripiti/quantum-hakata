@@ -1,13 +1,15 @@
 slug: library/vonneumann
 title: Von Neumann, Various techniques, 1951
 part: 7 Library
-order: 192
+order: 221
 summary: Three pages that every programmer half remembers.
 ---
 
 **Chance, lots and coins.** The work: [@vonneumann]
 
 > von Neumann, J. (1951). Various techniques used in connection with random digits. Reprinted in <i>Collected works</i> V, 768-770.
+
+Address: `https://mcnpx.lanl.gov/pdf_files/InBook_Computing_1961_Neumann_JohnVonNeumannCollectedWorks_VariousTechniquesUsedinConnectionwithRandomDigits.pdf`
 
 ## What it gives
 

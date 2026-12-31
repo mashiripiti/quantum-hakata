@@ -9,6 +9,8 @@ summary: A detailed visitor's guide to the ruins near Bulawayo, with their histo
 
 > Zimbabwe Field Guide. Khami (Khame) Ruins.
 
+Address: `https://www.zimfieldguide.com/node/53`
+
 ## What it gives
 
 The ivory pieces from the covered passage, the dates of the Torwa capital, the fire.

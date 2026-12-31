@@ -1,13 +1,15 @@
 slug: library/golem
 title: Golem XIV
 part: 7 Library
-order: 139
+order: 150
 summary: An encyclopaedia article on Lem's book.
 ---
 
 **Literature.** The work: [@golem]
 
 > Golem XIV (S. Lem, 1973 and 1981). Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Golem_XIV`
 
 ## What it gives
 

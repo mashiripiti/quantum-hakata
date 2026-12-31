@@ -1,13 +1,15 @@
 slug: library/riemer
 title: Riemer, Stoyan and Obreschkow, Cuboidal dice, 2014
 part: 7 Library
-order: 189
+order: 218
 summary: Experiments with blocks of unequal sides.
 ---
 
 **Chance, lots and coins.** The work: [@riemer]
 
 > Riemer, W., Stoyan, D. and Obreschkow, D. (2014). Cuboidal dice and Gibbs distributions. <i>Metrika</i> 77, 247-256.
+
+Address: `https://arxiv.org/abs/1302.3925`
 
 ## What it gives
 

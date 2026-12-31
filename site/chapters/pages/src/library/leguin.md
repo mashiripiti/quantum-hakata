@@ -1,13 +1,15 @@
 slug: library/leguin
 title: Le Guin, The left hand of darkness, 1969
 part: 7 Library
-order: 142
+order: 156
 summary: A novel with a chapter on foretelling.
 ---
 
 **Literature.** The work: [@leguin]
 
 > Le Guin, U. K. (1969). <i>The left hand of darkness</i>. Ace, New York. With an introduction added in 1976.
+
+Address: `https://libarynth.org/the_left_hand_of_darkness`
 
 ## What it gives
 

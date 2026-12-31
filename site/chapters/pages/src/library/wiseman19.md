@@ -1,13 +1,15 @@
 slug: library/wiseman19
 title: Wiseman, Watt and Kornbrot, Registered reports, 2019
 part: 7 Library
-order: 252
+order: 285
 summary: A look back at a journal of parapsychology.
 ---
 
 **Forecasts, scores and experiments.** The work: [@wiseman19]
 
 > Wiseman, R., Watt, C. and Kornbrot, D. (2019). Registered reports: an early example and analysis. <i>PeerJ</i> 7, e6232.
+
+Address: `https://uhra.herts.ac.uk/id/eprint/7632/`
 
 ## What it gives
 

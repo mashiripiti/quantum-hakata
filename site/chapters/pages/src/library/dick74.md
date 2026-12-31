@@ -1,13 +1,15 @@
 slug: library/dick74
 title: Cover, interview with Philip K. Dick, 1974
 part: 7 Library
-order: 133
+order: 139
 summary: A conversation in Vertex.
 ---
 
 **Literature.** The work: [@dick74]
 
 > Cover, A. B. (1974). Vertex interviews Philip K. Dick. <i>Vertex</i> 1 (6), February.
+
+Address: `https://hex.ooo/library/vertex_pkd.html`
 
 ## What it gives
 

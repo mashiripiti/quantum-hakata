@@ -1,13 +1,15 @@
 slug: library/lastquestion
 title: The last question, by Asimov, 1956
 part: 7 Library
-order: 154
+order: 182
 summary: An encyclopaedia article on the story of a computer that is asked the same question through all of time.
 ---
 
 **Literature.** The work: [@lastquestion]
 
 > The last question (I. Asimov, 1956). Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/The_Last_Question`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/moore
 title: Moore, Divination: a new perspective, 1957
 part: 7 Library
-order: 69
+order: 70
 summary: Six pages that changed the subject: divination might work because it is random.
 ---
 
 **Tests of oracles.** The work: [@moore]
 
 > Moore, O. K. (1957). Divination: a new perspective. <i>American Anthropologist</i> 59, 69-74.
+
+Address: `https://doi.org/10.1525/aa.1957.59.1.02a00060`
 
 ## What it gives
 

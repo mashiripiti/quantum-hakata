@@ -1,13 +1,15 @@
 slug: library/hensen
 title: Hensen and others, Loophole-free Bell test, 2015
 part: 7 Library
-order: 202
+order: 231
 summary: The experiment at Delft with electrons 1.3 kilometres apart.
 ---
 
 **Physics and its meaning.** The work: [@hensen]
 
 > Hensen, B. et al. (2015). Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. <i>Nature</i> 526.
+
+Address: `https://arxiv.org/abs/1508.05949`
 
 ## What it gives
 

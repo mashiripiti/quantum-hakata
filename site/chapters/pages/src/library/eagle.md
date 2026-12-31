@@ -1,13 +1,15 @@
 slug: library/eagle
 title: Eagle, Chance versus randomness, 2018
 part: 7 Library
-order: 169
+order: 198
 summary: An article in the Stanford Encyclopedia.
 ---
 
 **Chance, lots and coins.** The work: [@eagle]
 
 > Eagle, A. (2018). Chance versus randomness. <i>Stanford Encyclopedia of Philosophy</i>.
+
+Address: `https://plato.stanford.edu/entries/chance-randomness/`
 
 ## What it gives
 

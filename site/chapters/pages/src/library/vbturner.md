@@ -9,6 +9,8 @@ summary: A symposium paper addressed to an anthropologist who had seen a spirit 
 
 > van Binsbergen, W. (2007). Experiential anthropology, and the reality and world history of spirit: questions for Edith Turner. Symposium paper, Radboud University Nijmegen, 30 January 2007.
 
+Address: `http://m.quest-journal.net/shikanda/african_religion/questions_for_Edith_Turner.pdf`
+
 ## What it gives
 
 His astonishment at correct readings about strangers, and in the same pages the doubt whether his rites are an elaborate placebo.

@@ -1,13 +1,15 @@
 slug: library/kerrich
 title: John Kerrich
 part: 7 Library
-order: 174
+order: 203
 summary: An encyclopaedia article on the prisoner who tossed a coin 10,000 times.
 ---
 
 **Chance, lots and coins.** The work: [@kerrich]
 
 > John Edmund Kerrich. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/John_Edmund_Kerrich`
 
 ## What it gives
 

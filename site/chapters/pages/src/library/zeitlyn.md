@@ -1,13 +1,15 @@
 slug: library/zeitlyn
 title: Zeitlyn, Divination and ontologies, 2021
 part: 7 Library
-order: 77
+order: 78
 summary: A reflection by an anthropologist who has collected more than 600 consultations in Cameroon.
 ---
 
 **Tests of oracles.** The work: [@zeitlyn]
 
 > Zeitlyn, D. (2021). Divination and ontologies: a reflection. <i>Social Analysis</i> 65 (2), 139-160.
+
+Address: `https://doi.org/10.3167/sa.2021.650208`
 
 ## What it gives
 

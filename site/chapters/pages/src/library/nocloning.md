@@ -1,13 +1,15 @@
 slug: library/nocloning
 title: No-cloning theorem
 part: 7 Library
-order: 124
+order: 125
 summary: An encyclopaedia article.
 ---
 
 **Magic and machines.** The work: [@nocloning]
 
 > No-cloning theorem. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/No-cloning_theorem`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/storm02
 title: Storm, I Ching series three, 2002
 part: 7 Library
-order: 73
+order: 74
 summary: The third series and the sum of all three.
 ---
 
 **Tests of oracles.** The work: [@storm02]
 
 > Storm, L. (2002). A parapsychological investigation of the I Ching: seeking psi in an ancient Chinese system of divination. <i>Australian Journal of Parapsychology</i> 2.
+
+Address: `https://www.aiprinc.org/documents/para-ac08_Storm_2002.pdf`
 
 ## What it gives
 

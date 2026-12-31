@@ -9,6 +9,8 @@ summary: A doctoral study of the archaeology of Khami from the University of Cap
 
 > Mukwende, T. An archaeological study of the Zimbabwe culture capital of Khami, south-western Zimbabwe. Doctoral thesis, University of Cape Town.
 
+Address: `https://open.uct.ac.za/server/api/core/bitstreams/35cccf9b-c16f-4259-a71b-9cb411e7886a/content`
+
 ## What it gives
 
 What was made and worn there. In the parts read it does not discuss the divining pieces, and that silence is information.

@@ -1,13 +1,15 @@
 slug: library/lem84
 title: Lem, Chance and order, 1984
 part: 7 Library
-order: 143
+order: 157
 summary: An autobiographical essay in The New Yorker.
 ---
 
 **Literature.** The work: [@lem84]
 
 > Lem, S. (1984). Chance and order. <i>The New Yorker</i> 59, 30 January, 88-98.
+
+Address: `https://csc.ucdavis.edu/~chaos/courses/poci/Readings/Lem_CAO_NY1984.html`
 
 ## What it gives
 

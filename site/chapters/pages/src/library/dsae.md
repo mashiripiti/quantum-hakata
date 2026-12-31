@@ -9,6 +9,8 @@ summary: The entry on the ring of grass, and on the coil of the Zulu kings.
 
 > <i>Dictionary of South African English</i>. Entry <i>inkatha</i>.
 
+Address: `https://dsae.co.za/entry/inkatha/e03290`
+
 ## What it gives
 
 A word of the same shape as hakata for a round thing, which we record as a question for a linguist.

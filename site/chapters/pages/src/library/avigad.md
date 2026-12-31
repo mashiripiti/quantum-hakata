@@ -1,13 +1,15 @@
 slug: library/avigad
 title: Avigad, Mathematics and the formal turn, 2023
 part: 7 Library
-order: 229
+order: 262
 summary: An essay by a logician.
 ---
 
 **Proof.** The work: [@avigad]
 
 > Avigad, J. (2023). Mathematics and the formal turn. arXiv:2311.00007.
+
+Address: `https://arxiv.org/abs/2311.00007`
 
 ## What it gives
 

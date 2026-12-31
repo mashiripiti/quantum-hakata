@@ -1,13 +1,15 @@
 slug: library/storm25
 title: Storm, Meaningfulness in the I Ching, 2025
 part: 7 Library
-order: 74
+order: 75
 summary: A study with 100 participants and a random number generator.
 ---
 
 **Tests of oracles.** The work: [@storm25]
 
 > Storm, L. (2025). Meaningfulness in the I Ching using a Q-sort RNG method. <i>Journal of the Society for Psychical Research</i> 89 (2), 65-93.
+
+Address: `https://www.koestler-parapsychology.psy.ed.ac.uk/Documents/KPU_1082_Published_Results.pdf`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/unesco
 title: UNESCO, Ifa divination system
 part: 7 Library
-order: 54
+order: 55
 summary: The entry in the list of the intangible heritage of humanity.
 ---
 
 **Related systems.** The work: [@unesco]
 
 > UNESCO. Ifa divination system. Representative List of the Intangible Cultural Heritage of Humanity, proclaimed 2005, inscribed 2008.
+
+Address: `https://ich.unesco.org/en/RL/ifa-divination-system-00146`
 
 ## What it gives
 

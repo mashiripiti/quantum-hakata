@@ -1,13 +1,15 @@
 slug: library/sibanda18
 title: Sibanda, The legality of witchcraft allegations, 2018
 part: 7 Library
-order: 96
+order: 97
 summary: A history of the law from 1899 to the present.
 ---
 
 **Religion, law and healing.** The work: [@sibanda18]
 
 > Sibanda, F. (2018). The legality of witchcraft allegations in colonial and postcolonial Zimbabwe. In M. C. Green, T. J. Gunn and M. Hill (eds), <i>Religion, law and security in Africa</i>, 297-313. African Sun Media.
+
+Address: `https://doi.org/10.18820/9781928314431/20`
 
 ## What it gives
 

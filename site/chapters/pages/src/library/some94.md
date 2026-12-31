@@ -1,13 +1,15 @@
 slug: library/some94
 title: Somé, Of water and the spirit, 1994
 part: 7 Library
-order: 97
+order: 98
 summary: The autobiography of a Dagara man who was taken to a seminary as a child, ran home and was initiated.
 ---
 
 **Religion, law and healing.** The work: [@some94]
 
 > Somé, M. P. (1994). <i>Of water and the spirit: ritual, magic, and initiation in the life of an African shaman</i>. Putnam, New York.
+
+Address: `https://www.everand.com/book/921209102/Of-Water-and-the-Spirit-Ritual-Magic-and-Initiation-in-the-Life-of-an-African-Shaman`
 
 ## What it gives
 

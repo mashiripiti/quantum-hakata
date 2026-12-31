@@ -1,13 +1,15 @@
 slug: library/guy
 title: Guy, The beginnings of globalisation
 part: 7 Library
-order: 171
+order: 200
 summary: A chapter for schools by a South African historian.
 ---
 
 **Chance, lots and coins.** The work: [@guy]
 
 > Guy, J. The beginnings of globalisation. South African History Online.
+
+Address: `https://sahistory.org.za/archive/book-1-ancient-civilizations-and-global-trade-chapter-2-beginnings-globalisation-jeff-guy`
 
 ## What it gives
 

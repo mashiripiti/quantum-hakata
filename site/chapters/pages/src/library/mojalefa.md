@@ -1,13 +1,15 @@
 slug: library/mojalefa
 title: Mojalefa, Poems of Johannes Mokgwadi, 2009
 part: 7 Library
-order: 41
+order: 42
 summary: A literary study of the divinatory poems of a Pedi musician, with pictures and names of the pieces.
 ---
 
 **Southern Africa.** The work: [@mojalefa]
 
 > Mojalefa, M. J. (2009). Divination expressed through poetry: the divinatory poems of Johannes Mokgwadi. <i>South African Journal of African Languages</i> 29 (1), 96-108.
+
+Address: `https://scispace.com/pdf/divination-expressed-through-poetry-the-divinatory-poems-of-508tkzprv8.pdf`
 
 ## What it gives
 

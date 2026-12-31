@@ -1,13 +1,15 @@
 slug: library/dick65
 title: Dick, Schizophrenia and the Book of Changes, 1965
 part: 7 Library
-order: 135
+order: 145
 summary: An essay.
 ---
 
 **Literature.** The work: [@dick65]
 
 > Dick, P. K. (1965). Schizophrenia and the Book of Changes.
+
+Address: `https://sibyleyes.wordpress.com/2013/02/03/schizophrenia-the-book-of-changes/`
 
 ## What it gives
 

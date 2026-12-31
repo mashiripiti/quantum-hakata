@@ -1,13 +1,15 @@
 slug: library/herodotus
 title: Herodotus, on Croesus
 part: 7 Library
-order: 243
+order: 276
 summary: Chapters 46 to 55 and 90 to 91 of the first book.
 ---
 
 **Forecasts, scores and experiments.** The work: [@herodotus]
 
 > Herodotus, <i>Histories</i>, book 1, chapters 46-55 and 90-91. Loeb edition, 1920.
+
+Address: `https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1B*.html`
 
 ## What it gives
 
@@ -26,4 +28,3 @@ A story told a century later, and to the advantage of Delphi.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[histories/oracle-test\|A king tests the oracles]] | He tested the instruments first, 1.46-49. |  |
-| [[ideas/language\|The language]] | She said the same thing again. |  |

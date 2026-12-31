@@ -1,13 +1,15 @@
 slug: library/nistbeacon
 title: NIST randomness beacon
 part: 7 Library
-order: 257
+order: 290
 summary: The page of the American standards institute.
 ---
 
 **Records and dates.** The work: [@nistbeacon]
 
 > NIST (2026). Interoperable randomness beacons: NIST randomness beacon, version 2.0. Project page.
+
+Address: `https://csrc.nist.gov/projects/interoperable-randomness-beacons/beacon-20`
 
 ## What it gives
 

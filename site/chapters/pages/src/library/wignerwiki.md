@@ -1,13 +1,15 @@
 slug: library/wignerwiki
 title: Consciousness causes collapse
 part: 7 Library
-order: 198
+order: 227
 summary: An encyclopaedia article.
 ---
 
 **Physics and its meaning.** The work: [@wignerwiki]
 
 > Consciousness causes collapse. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Consciousness_causes_collapse`
 
 ## What it gives
 

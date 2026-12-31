@@ -1,13 +1,15 @@
 slug: library/calib
 title: Calibrations of IBM machines, hour by hour
 part: 7 Library
-order: 219
+order: 252
 summary: A public collection of the manufacturer's figures.
 ---
 
 **The machine.** The work: [@calib]
 
 > Hour-by-hour calibration of IBM quantum processors. Compiled by GitHub user Flingocho from data of IBM; reading of 3 December 2026.
+
+Address: `https://github.com/Flingocho/ibm-quantum-calibration`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/kelso
 title: Kelso, Witches and healers, 1993
 part: 7 Library
-order: 89
+order: 90
 summary: A letter from an American fellow who travelled among healers.
 ---
 
 **Religion, law and healing.** The work: [@kelso]
 
 > Kelso, C. C. (1993). <i>Witches and healers in southern Africa</i>. Letter CCK-22, Institute of Current World Affairs.
+
+Address: `http://www.icwa.org/wp-content/uploads/2015/09/CCK-22.pdf`
 
 ## What it gives
 

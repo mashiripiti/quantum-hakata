@@ -1,13 +1,15 @@
 slug: library/nobelcircuits
 title: Superconducting circuits, Physics Today, 2025
 part: 7 Library
-order: 225
+order: 258
 summary: A history for physicists, on the occasion of the Nobel Prize.
 ---
 
 **The machine.** The work: [@nobelcircuits]
 
 > Superconducting quantum circuits: at the heart of the 2025 Nobel Prize in Physics (2025). <i>Physics Today</i>.
+
+Address: `https://www.physics.umd.edu/courses/Phys798C/AnlageFall25/Superconducting%20quantum%20circuits_%20At%20the%20heart%20of%20the%202025%20Nobel%20Prize%20in%20Physics%20-%20Physics%20Today.pdf`
 
 ## What it gives
 

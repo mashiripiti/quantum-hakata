@@ -1,13 +1,15 @@
 slug: library/straumann
 title: Straumann, Einstein in 1916
 part: 7 Library
-order: 210
+order: 241
 summary: An account of the paper on radiation.
 ---
 
 **Physics and its meaning.** The work: [@straumann]
 
 > Straumann, N. (2017). Einstein in 1916: "On the quantum theory of radiation". arXiv:1703.08176.
+
+Address: `https://arxiv.org/abs/1703.08176`
 
 ## What it gives
 

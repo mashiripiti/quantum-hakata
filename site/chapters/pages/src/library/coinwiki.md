@@ -1,13 +1,15 @@
 slug: library/coinwiki
 title: Coin flipping
 part: 7 Library
-order: 166
+order: 195
 summary: An encyclopaedia article.
 ---
 
 **Chance, lots and coins.** The work: [@coinwiki]
 
 > Coin flipping. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Coin_flipping`
 
 ## What it gives
 

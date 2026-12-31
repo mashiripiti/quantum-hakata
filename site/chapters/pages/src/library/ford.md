@@ -1,13 +1,15 @@
 slug: library/ford
 title: Ford, Fifty years of the dilution refrigerator, 2015
 part: 7 Library
-order: 218
+order: 251
 summary: The memories of one who worked on the attempt that failed.
 ---
 
 **The machine.** The work: [@ford]
 
 > Ford, P. (2015). On the fiftieth anniversary of the dilution refrigerator. <i>Institute of Physics, History of Physics Group Newsletter</i> 33.
+
+Address: `https://www.iop.org/sites/default/files/2020-06/HP-issue33-Dec2015.pdf`
 
 ## What it gives
 

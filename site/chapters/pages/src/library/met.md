@@ -1,13 +1,15 @@
 slug: library/met
 title: Metropolitan Museum, oracle bone
 part: 7 Library
-order: 50
+order: 51
 summary: An inscribed bone of the Shang dynasty, 67.43.14.
 ---
 
 **Related systems.** The work: [@met]
 
 > Metropolitan Museum of Art. Oracle bone, Shang dynasty, 67.43.14.
+
+Address: `https://www.metmuseum.org/art/collection/search/42045`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/bmkilwa
 title: British Museum, coin of Kilwa
 part: 7 Library
-order: 164
+order: 193
 summary: A copper with rhyming inscriptions, 1938,0210.1.
 ---
 
 **Chance, lots and coins.** The work: [@bmkilwa]
 
 > British Museum. Copper alloy coin of Kilwa with rhyming Arabic inscriptions, 1938,0210.1. Catalogue entry.
+
+Address: `https://www.britishmuseum.org/collection/object/C_1938-0210-1`
 
 ## What it gives
 

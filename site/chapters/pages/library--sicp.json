@@ -3,9 +3,9 @@
  "file": "pages/library--sicp.html",
  "title": "Abelson and Sussman, Structure and interpretation of computer programs",
  "part": "7 Library",
- "order": 117,
+ "order": 118,
  "summary": "The textbook that opens with a spell.",
- "words": 101,
+ "words": 103,
  "headings": [
   {
    "level": 3,

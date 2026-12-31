@@ -9,6 +9,8 @@ summary: The great survey of the spoken arts of the continent, in its second, op
 
 > Finnegan, R. (2012). <i>Oral literature in Africa</i>, 2nd edition. Open Book Publishers, Cambridge. Chapter 7.
 
+Address: `https://books.openbookpublishers.com/10.11647/obp.0025/ch7.xhtml`
+
 ## What it gives
 
 The three parts of a Sotho praise, the four principal bones and their positions, and the number of verses that an Ifá diviner must know.

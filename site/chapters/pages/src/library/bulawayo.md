@@ -9,6 +9,8 @@ summary: A page for visitors to Bulawayo.
 
 > Khami Ruins, a guide. Bulawayo1872.
 
+Address: `https://bulawayo1872.com/tourist/KhamiRuins.htm`
+
 ## What it gives
 
 The years of Robinson's excavations.

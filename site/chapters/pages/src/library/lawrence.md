@@ -1,13 +1,15 @@
 slug: library/lawrence
 title: Lawrence, Pointers, 2022
 part: 7 Library
-order: 204
+order: 233
 summary: A paper with a good short history of the measurement problem.
 ---
 
 **Physics and its meaning.** The work: [@lawrence]
 
 > Lawrence, J. (2022). Pointers for quantum measurement theory. arXiv:2203.11144.
+
+Address: `https://arxiv.org/html/2203.11144`
 
 ## What it gives
 

@@ -9,6 +9,8 @@ summary: A large late book that gathers forty years of work on his practice and 
 
 > van Binsbergen, W. (2021). <i>Sangoma science: from ethnography to intercultural ontology</i>. Papers in Intercultural Philosophy and Transcontinental Comparative Studies 20. Shikanda Press, Hoofddorp.
 
+Address: `http://m.quest-journal.net/shikanda/topicalities/Sangoma_Science_version_Juli_2021.pdf`
+
 ## What it gives
 
 The plain statement that he does not affirm the reality of spirits, and the phrase that veridical divination is both nonsensical and unshakably true.

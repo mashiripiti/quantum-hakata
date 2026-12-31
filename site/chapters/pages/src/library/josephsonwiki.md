@@ -1,13 +1,15 @@
 slug: library/josephsonwiki
 title: Brian Josephson
 part: 7 Library
-order: 216
+order: 248
 summary: An encyclopaedia article.
 ---
 
 **The machine.** The work: [@josephsonwiki]
 
 > Brian Josephson. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Brian_Josephson`
 
 ## What it gives
 

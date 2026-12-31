@@ -1,13 +1,15 @@
 slug: library/wikimare
 title: Dambudzo Marechera
 part: 7 Library
-order: 134
+order: 140
 summary: An encyclopaedia article.
 ---
 
 **Literature.** The work: [@wikimare]
 
 > Dambudzo Marechera. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Dambudzo_Marechera`
 
 ## What it gives
 

@@ -9,6 +9,8 @@ summary: A historical dictionary's entry on the word used by Bent and many settl
 
 > <i>Dictionary of South African English</i>. Entry <i>dolos</i>.
 
+Address: `https://dsae.co.za/entry/dolos/e02033`
+
 ## What it gives
 
 Dated quotations, and the verdict that the origin of the word is unknown.

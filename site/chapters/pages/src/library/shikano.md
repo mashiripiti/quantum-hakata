@@ -1,13 +1,15 @@
 slug: library/shikano
 title: Shikano, Tamura and Raymond, Temporal correlation, 2020
 part: 7 Library
-order: 224
+order: 257
 summary: The second paper.
 ---
 
 **The machine.** The work: [@shikano]
 
 > Shikano, Y., Tamura, K. and Raymond, R. (2020). Detecting temporal correlation via quantum random number generation. arXiv:2004.01330.
+
+Address: `https://arxiv.org/abs/2004.01330`
 
 ## What it gives
 

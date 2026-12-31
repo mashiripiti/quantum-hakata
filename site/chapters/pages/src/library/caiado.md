@@ -9,6 +9,8 @@ summary: The account by a Portuguese trader of the death of Gonçalo da Silveira
 
 > Caiado, A. (1561). Report on the death of Father Gonçalo da Silveira, passed on by L. Frois. Portuguese text and English translation in <i>Documentos sobre os Portugueses em Moçambique e na África Central, 1497-1840 / Documents on the Portuguese in Mozambique and Central Africa</i>, vol. VIII (1975), Centro de Estudos Históricos Ultramarinos, Lisbon; pp. 48-49.
 
+Address: `https://archive.org/details/dli.ernet.535585`
+
 ## What it gives
 
 The oldest statement that lots were thrown with four pieces of wood on the plateau, and the only record of a political decision that followed.

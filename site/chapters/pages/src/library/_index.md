@@ -2,14 +2,14 @@ slug: library
 title: Library
 part: 7 Library
 order: 0
-summary: Every work on which these pages rest, 260 of them, each with a page of its own: what it is, what it gives, how far it was read, and every sentence that depends on it.
+summary: Every work on which these pages rest, 293 of them, each with a page of its own: what it is, what it gives, how far it was read, and every sentence that depends on it.
 ---
 
 ## How to read an entry
 
 Three marks are used. *Read* means that the work was opened and read, in whole or in the pages cited. *In part* means an abstract, a review, a chapter or the passages found by a search. *Not seen* means that we know the work through somebody else, and the entry says through whom. A library that does not say this is showing off its spines.
 
-Of the 260 works, 197 were read, 40 were read in part and 23 have not been seen.
+Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 
 ## Hakata and the Shona
 
@@ -58,6 +58,7 @@ Of the 260 works, 197 were read, 40 were read in part and 23 have not been seen.
 | [[library/dsaedolos\|Dictionary of South African English: dolos]] | read | 1 |
 | [[library/dsae\|Dictionary of South African English: inkatha]] | read | 1 |
 | [[library/finnegan\|Finnegan, Oral literature in Africa]] | read | 3 |
+| [[library/greatzim\|Great Zimbabwe]] | read | 1 |
 | [[library/laydevant\|Laydevant, Praises of the divining bones, 1933]] | not seen | 1 |
 | [[library/masoga\|Masoga, Nel and Moleleki, 2004]] | read | 1 |
 | [[library/mojalefa\|Mojalefa, Poems of Johannes Mokgwadi, 2009]] | read | 1 |
@@ -180,28 +181,55 @@ Of the 260 works, 197 were read, 40 were read in part and 23 have not been seen.
 | Work | Seen | Passages here |
 |---|---|---|
 | [[library/dick76\|Interview with Philip K. Dick, 1976]] | read | 1 |
+| [[library/armstrong\|Armstrong, thesis on Marechera, 2010]] | in part | 4 |
+| [[library/arrephoros\|The arrephoroi]] | read | 1 |
+| [[library/binti\|Okorafor, Binti, 2015]] | in part | 1 |
 | [[library/bould\|Bould, African science fiction 101, 2015]] | read | 1 |
+| [[library/brennan\|Brennan, on Marechera]] | read | 3 |
+| [[library/winstedt\|Cicero to Atticus, 1 January 61 BC]] | in part | 1 |
 | [[library/ninebillion\|Clarke, The nine billion names of God, 1953]] | not seen | 1 |
 | [[library/dick74\|Cover, interview with Philip K. Dick, 1974]] | read | 1 |
 | [[library/wikimare\|Dambudzo Marechera]] | read | 0 |
+| [[library/mg15\|Africa's literary doppelgänger, 2015]] | read | 1 |
+| [[library/mg21\|The biggest tree in the savannah, 2021]] | read | 6 |
+| [[library/danley\|Danley, on mathematics in Binti, 2026]] | in part | 1 |
+| [[library/decker\|Decker, on The house of hunger, 2020]] | read | 2 |
 | [[library/dick65\|Dick, Schizophrenia and the Book of Changes, 1965]] | read | 1 |
 | [[library/earthseed\|Earthseed]] | read | 1 |
 | [[library/musodza\|On Musodza's first novel, 2011]] | read | 1 |
 | [[library/gagiano\|Gagiano, Marecheran postmodernism, 2002]] | read | 2 |
+| [[library/renehan\|Gilleland, Let the die be cast, 2017]] | read | 2 |
 | [[library/golem\|Golem XIV]] | read | 1 |
+| [[library/battus\|Herodotus, on Battus]] | read | 1 |
 | [[library/josephnjuzu\|Joseph, Water spirits in Southern African literature, 2022]] | in part | 1 |
 | [[library/kellynine\|Kelly, Arthur C. Clarke: two religious explorations, 2014]] | read | 0 |
+| [[library/lagoon\|Okorafor, Lagoon, 2014]] | read | 1 |
+| [[library/laing\|Laing, Major Gentl and the Achimota wars, 1992]] | not seen | 1 |
 | [[library/leguin\|Le Guin, The left hand of darkness, 1969]] | not seen | 3 |
 | [[library/lem84\|Lem, Chance and order, 1984]] | read | 2 |
-| [[library/marehun\|Marechera, The house of hunger, 1978]] | not seen | 6 |
-| [[library/maresun\|Marechera, Black sunlight, 1980]] | not seen | 7 |
+| [[library/slowglass\|Shaw, Light of other days, 1966]] | read | 1 |
+| [[library/lindfors\|Lindfors, on Tutuola's television hand]] | read | 3 |
+| [[library/marehun\|Marechera, The house of hunger, 1978]] | in part | 6 |
+| [[library/maresun\|Marechera, Black sunlight, 1980]] | in part | 7 |
 | [[library/marelec\|Marechera, The African writer's experience of European literature, 1987]] | read | 3 |
-| [[library/mareins\|Marechera, The black insider, 1990]] | not seen | 6 |
+| [[library/mareins\|Marechera, The black insider, 1990]] | in part | 7 |
+| [[library/marepenguin\|Marechera, The house of hunger, Penguin sample]] | in part | 9 |
 | [[library/menander\|Menander in a letter of Cicero]] | read | 2 |
+| [[library/wikimenander\|Menander]] | read | 1 |
+| [[library/florio\|Montaigne, translated by Florio, 1603]] | read | 1 |
+| [[library/cotton\|Montaigne, translated by Cotton, 1685]] | read | 3 |
+| [[library/frame\|Montaigne, translated by Frame, 1958]] | in part | 2 |
 | [[library/musodza16\|On Musodza's novel republished, 2016]] | read | 1 |
+| [[library/mushaka\|Mushakavanhu, on Marechera's death, 2019]] | in part | 1 |
+| [[library/mushava\|Mushava, Zimbabwe's language wars, 2021]] | read | 2 |
+| [[library/ngaboh\|Ngaboh-Smart, on Kojo Laing]] | read | 0 |
+| [[library/nicholls\|Nicholls, on doubles in Marechera, 2013]] | read | 6 |
 | [[library/pattison\|Pattison, From Rhodesia to Zimbabwe via Oxford and London, 1998]] | in part | 4 |
+| [[library/plutarch\|Plutarch, On tranquillity of mind]] | in part | 1 |
 | [[library/pordzik\|Pordzik, Not in the African image, 2012]] | read | 2 |
 | [[library/egan\|Quarantine, by Egan, 1992]] | read | 1 |
+| [[library/robertson\|Robertson, Montaigne and Shakspere, 1909]] | in part | 1 |
+| [[library/hamlet\|Hamlet, act 5, scene 2]] | in part | 1 |
 | [[library/talabi\|Talabi, Africanfuturism, 2020]] | in part | 1 |
 | [[library/lastquestion\|The last question, by Asimov, 1956]] | read | 1 |
 | [[library/litcharts\|A guide to The left hand of darkness]] | in part | 2 |
@@ -209,6 +237,7 @@ Of the 260 works, 197 were read, 40 were read in part and 23 have not been seen.
 | [[library/wikinine\|The nine billion names of God]] | read | 4 |
 | [[library/vambe\|Vambe, Black sunlight, 2000]] | read | 1 |
 | [[library/veitbul\|Veit-Wild, Words as bullets, 1987]] | read | 2 |
+| [[library/wildseed\|Butler, Wild seed, 1980]] | read | 1 |
 | [[library/ozbilen\|Özbilen, on Tutuola, 2024]] | read | 1 |
 
 ## Chance, lots and coins
@@ -264,10 +293,12 @@ Of the 260 works, 197 were read, 40 were read in part and 23 have not been seen.
 | [[library/hensen\|Hensen and others, Loophole-free Bell test, 2015]] | in part | 3 |
 | [[library/krips\|Krips, Measurement in quantum theory, 2007]] | read | 1 |
 | [[library/lawrence\|Lawrence, Pointers, 2022]] | read | 3 |
+| [[library/brightest\|Distances of the bright stars]] | read | 2 |
 | [[library/main\|Main, Research on synchronicity]] | read | 0 |
 | [[library/minev\|Minev and others, A quantum jump mid-flight, 2019]] | in part | 1 |
 | [[library/paulieffect\|Pauli effect]] | read | 1 |
 | [[library/decoherence\|Quantum decoherence]] | read | 2 |
+| [[library/esa1919\|The eclipse of 1919]] | read | 1 |
 | [[library/schucking\|Schucking, on the Pauli and Jung letters, 2002]] | read | 1 |
 | [[library/straumann\|Straumann, Einstein in 1916]] | read | 1 |
 | [[library/synch\|Synchronicity]] | read | 2 |
@@ -280,7 +311,9 @@ Of the 260 works, 197 were read, 40 were read in part and 23 have not been seen.
 | Work | Seen | Passages here |
 |---|---|---|
 | [[library/aipnobel\|The 2025 Nobel Prize, American Institute of Physics]] | read | 2 |
+| [[library/barends\|Barends and others, Stray infrared light, 2011]] | in part | 1 |
 | [[library/josephsonwiki\|Brian Josephson]] | read | 1 |
+| [[library/cosmic\|Cosmic rays and qubits, 2020]] | read | 1 |
 | [[library/dilwiki\|Dilution refrigerator]] | read | 3 |
 | [[library/ford\|Ford, Fifty years of the dilution refrigerator, 2015]] | in part | 2 |
 | [[library/calib\|Calibrations of IBM machines, hour by hour]] | read | 2 |
@@ -317,7 +350,7 @@ Of the 260 works, 197 were read, 40 were read in part and 23 have not been seen.
 | [[library/epstein\|Epstein, Ranked categories, 1969]] | not seen | 2 |
 | [[library/fisher\|Fisher, The design of experiments]] | read | 2 |
 | [[library/gneiting\|Gneiting and Raftery, Strictly proper scoring rules, 2005]] | read | 2 |
-| [[library/herodotus\|Herodotus, on Croesus]] | read | 2 |
+| [[library/herodotus\|Herodotus, on Croesus]] | read | 1 |
 | [[library/lindon\|Lindon and Malek, Anytime-valid inference, 2022]] | read | 1 |
 | [[library/fitzroy\|FitzRoy at the Met Office]] | read | 2 |
 | [[library/missingtrick\|Missing a trick]] | read | 2 |

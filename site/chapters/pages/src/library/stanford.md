@@ -1,13 +1,15 @@
 slug: library/stanford
 title: Stanford's catalogue of the annual
 part: 7 Library
-order: 258
+order: 291
 summary: The library record of the Southern Rhodesia Native Affairs Department Annual.
 ---
 
 **Records and dates.** The work: [@stanford]
 
 > Stanford University Libraries. Catalogue record of <i>Nada: the Southern Rhodesia Native Affairs Department annual</i>, nos. 1-40, 1923-63, DT962 .A25.
+
+Address: `https://searchworks.stanford.edu/view/416996`
 
 ## What it gives
 

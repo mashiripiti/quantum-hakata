@@ -1,13 +1,15 @@
 slug: library/mungwini
 title: Mungwini, Indigenous Shona philosophy, 2019
 part: 7 Library
-order: 112
+order: 113
 summary: A reconstruction of Shona thought by a philosopher from Zimbabwe.
 ---
 
 **African philosophy and knowledge.** The work: [@mungwini]
 
 > Mungwini, P. (2019). <i>Indigenous Shona philosophy: reconstructive insights</i>. NISC, Makhanda.
+
+Address: `https://nisc.com/media/docs/166684925727.pdf`
 
 ## What it gives
 

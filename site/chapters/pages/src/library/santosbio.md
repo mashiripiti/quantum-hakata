@@ -1,13 +1,15 @@
 slug: library/santosbio
 title: João dos Santos, a life
 part: 7 Library
-order: 88
+order: 89
 summary: A short article in the Catholic Encyclopedia.
 ---
 
 **Religion, law and healing.** The work: [@santosbio]
 
 > João dos Santos. <i>Catholic Encyclopedia</i>.
+
+Address: `https://newadvent.org/cathen/13464a.htm`
 
 ## What it gives
 

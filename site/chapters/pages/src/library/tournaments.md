@@ -1,13 +1,15 @@
 slug: library/tournaments
 title: Tetlock, Mellers and others, Forecasting tournaments, 2014
 part: 7 Library
-order: 251
+order: 284
 summary: The organisers' own summary.
 ---
 
 **Forecasts, scores and experiments.** The work: [@tournaments]
 
 > Tetlock, P. E., Mellers, B. A., Rohrbaugh, N. and Chen, E. (2014). Forecasting tournaments: tools for increasing transparency and improving the quality of debate. <i>Current Directions in Psychological Science</i> 23, 290-295.
+
+Address: `https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/2014---forecasting-tournaments-tools-for-increasing-transparency-and-improving-debate.pdf`
 
 ## What it gives
 

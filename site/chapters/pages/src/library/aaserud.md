@@ -1,13 +1,15 @@
 slug: library/aaserud
 title: Aaserud, Niels Bohr and Confucius
 part: 7 Library
-order: 194
+order: 223
 summary: An essay from the Bohr archive.
 ---
 
 **Physics and its meaning.** The work: [@aaserud]
 
 > Aaserud, F. Niels Bohr and Confucius. Niels Bohr Archive, Copenhagen.
+
+Address: `https://nbarchive.ku.dk/doc/Aaserud-confucius.pdf`
 
 ## What it gives
 

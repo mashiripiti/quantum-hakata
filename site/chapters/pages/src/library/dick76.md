@@ -1,13 +1,15 @@
 slug: library/dick76
 title: Interview with Philip K. Dick, 1976
 part: 7 Library
-order: 130
+order: 131
 summary: A later conversation.
 ---
 
 **Literature.** The work: [@dick76]
 
 > An interview with Philip K. Dick (1976).
+
+Address: `https://philipdick.com/mirror/websites/pkdweb/The%20Mainstream%20that%20through%20the%20ghetto%20flows.htm`
 
 ## What it gives
 

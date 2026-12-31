@@ -1,13 +1,15 @@
 slug: library/heraclitean
 title: A reader of Somé, 2010
 part: 7 Library
-order: 92
+order: 93
 summary: A review on a private site.
 ---
 
 **Religion, law and healing.** The work: [@heraclitean]
 
 > Of Water and the Spirit by Malidoma Patrice Somé. Review, Heraclitean Fire, 14 September 2010.
+
+Address: `https://heracliteanfire.net/2010/09/14/of-water-and-the-spirit-by-malidoma-patrice-some/`
 
 ## What it gives
 

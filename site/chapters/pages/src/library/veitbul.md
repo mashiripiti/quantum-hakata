@@ -1,13 +1,15 @@
 slug: library/veitbul
 title: Veit-Wild, Words as bullets, 1987
 part: 7 Library
-order: 159
+order: 187
 summary: An essay by his later biographer, in the year of his death.
 ---
 
 **Literature.** The work: [@veitbul]
 
 > Veit-Wild, F. (1987). Words as bullets: the writings of Dambudzo Marechera. <i>Zambezia</i> 14 (2), 113-120.
+
+Address: `https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol14n2%2Fjuz014002004.pdf`
 
 ## What it gives
 

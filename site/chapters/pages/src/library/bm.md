@@ -9,6 +9,8 @@ summary: The catalogue entry of a wooden tablet from Bikita, one of twelve given
 
 > British Museum. Divination tablet, Af1935,1012.5, Bikita, given by H. N. Watters. Catalogue note.
 
+Address: `https://www.britishmuseum.org/collection/object/E_Af1935-1012-5`
+
 ## What it gives
 
 One of the few measured tablets: 13 by 3.1 by 1.6 centimetres. The digital Chitokwadzima follows its crocodile.

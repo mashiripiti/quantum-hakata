@@ -31,3 +31,4 @@
 @media(min-width:701px){.machine[data-mode=open] .ghost-line,.machine[data-mode=door] .ghost-line{max-width:min(22rem,26vw)}}
 .machine[data-mode=lab] .ghost-stage>.ghost-line{position:absolute;left:clamp(18px,5.4vw,96px);top:clamp(56px,15vh,170px);max-width:min(26rem,34vw);font-size:clamp(17px,1.6vw,22px)}
 @media(max-width:700px){.machine[data-mode=lab] .ghost-stage>.ghost-line{top:9vh;max-width:86vw}}
+.ghosts .depth-bar{position:absolute;left:0;top:0;border-bottom:1.5px solid #eef2f6;border-left:1.5px solid #eef2f6;border-right:1.5px solid #eef2f6;height:7px;line-height:1;color:#eef2f6;font-size:15px;text-align:center;display:flex;justify-content:center;align-items:flex-end;padding:0 0 9px;box-sizing:content-box;white-space:nowrap;text-shadow:0 0 6px #000}

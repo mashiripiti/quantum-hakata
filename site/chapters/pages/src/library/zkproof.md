@@ -1,13 +1,15 @@
 slug: library/zkproof
 title: Zero-knowledge proof
 part: 7 Library
-order: 129
+order: 130
 summary: An encyclopaedia article.
 ---
 
 **Magic and machines.** The work: [@zkproof]
 
 > Zero-knowledge proof. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Zero-knowledge_proof`
 
 ## What it gives
 

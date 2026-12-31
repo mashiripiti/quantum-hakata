@@ -1,13 +1,15 @@
 slug: library/leanwiki
 title: Lean
 part: 7 Library
-order: 233
+order: 266
 summary: An encyclopaedia article, kept up to date.
 ---
 
 **Proof.** The work: [@leanwiki]
 
 > Lean (proof assistant). Wikipedia, English. Consulted December 2026.
+
+Address: `https://en.wikipedia.org/wiki/Lean_(proof_assistant)`
 
 ## What it gives
 

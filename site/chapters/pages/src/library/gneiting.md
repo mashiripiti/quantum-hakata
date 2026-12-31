@@ -1,13 +1,15 @@
 slug: library/gneiting
 title: Gneiting and Raftery, Strictly proper scoring rules, 2005
 part: 7 Library
-order: 242
+order: 275
 summary: The theory of honest scores.
 ---
 
 **Forecasts, scores and experiments.** The work: [@gneiting]
 
 > Gneiting, T. and Raftery, A. E. (2005). Strictly proper scoring rules, prediction, and estimation. Technical Report 463R, Department of Statistics, University of Washington; published in 2007 in the <i>Journal of the American Statistical Association</i> 102.
+
+Address: `https://apps.dtic.mil/sti/pdfs/ADA454828.pdf`
 
 ## What it gives
 

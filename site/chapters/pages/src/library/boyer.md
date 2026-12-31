@@ -1,13 +1,15 @@
 slug: library/boyer
 title: Boyer, Why divination?, 2020
 part: 7 Library
-order: 58
+order: 59
 summary: An essay from the study of cognition.
 ---
 
 **Tests of oracles.** The work: [@boyer]
 
 > Boyer, P. (2020). Why divination? Evolved psychology and strategic interaction in the production of truth. <i>Current Anthropology</i> 61 (1), 100-123.
+
+Address: `https://doi.org/10.1086/706879`
 
 ## What it gives
 

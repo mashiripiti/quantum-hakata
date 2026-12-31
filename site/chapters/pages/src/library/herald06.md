@@ -1,13 +1,15 @@
 slug: library/herald06
 title: The Herald, 10 May 2006
 part: 7 Library
-order: 102
+order: 103
 summary: A newspaper report on the change of the law.
 ---
 
 **Religion, law and healing.** The work: [@herald06]
 
 > Witchcraft Act amendment hailed. <i>The Herald</i>, Harare, 10 May 2006. Reprinted by World Wide Religious News.
+
+Address: `https://wwrn.org/articles/21496/`
 
 ## What it gives
 

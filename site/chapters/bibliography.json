@@ -6,6 +6,13 @@
   "via": null,
   "note": null
  },
+ "kibyra": {
+  "status": "part",
+  "text": "A new astragalos oracle text from Kibyra: a comparative study with southern Asia Minor parallels. <i>Gephyra</i>, 7 October 2026.",
+  "url": "https://dergipark.org.tr/en/pub/gephyra/article/2002699",
+  "via": null,
+  "note": "The abstract was read."
+ },
  "aaserud": {
   "status": "read",
   "text": "Aaserud, F. Niels Bohr and Confucius. Niels Bohr Archive, Copenhagen.",
@@ -55,6 +62,13 @@
   "via": null,
   "note": null
  },
+ "yutarxiv": {
+  "status": "read",
+  "text": "Analysis of one-dimensional Yut-Nori game: winning strategy and avalanche-size distribution (2013). arXiv:1305.2833.",
+  "url": "https://arxiv.org/abs/1305.2833",
+  "via": null,
+  "note": null
+ },
  "armstrong": {
   "status": "part",
   "text": "Armstrong, J. F. R. A. (2010). <i>Dambudzo Marechera as shamanistic doppelganger</i>. PhD thesis, University of Western Australia.",
@@ -70,11 +84,11 @@
   "note": null
  },
  "ascher": {
-  "status": "via",
-  "text": "Ascher, M. (1997). Malagasy <i>sikidy</i>: a case in ethnomathematics. <i>Historia Mathematica</i> 24.",
-  "url": "",
-  "via": "chemillier07",
-  "note": null
+  "status": "part",
+  "text": "Ascher, M. (1997). Malagasy <i>sikidy</i>: a case in ethnomathematics. <i>Historia Mathematica</i> 24, 376-395.",
+  "url": "http://bioinfo.uib.es/~joemiro/teach/labmat/Old/labmatold/sikiry.pdf",
+  "via": null,
+  "note": "Read in extracts: pp. 380-391."
  },
  "super": {
   "status": "read",
@@ -111,10 +125,31 @@
   "via": null,
   "note": null
  },
+ "bascom69": {
+  "status": "via",
+  "text": "Bascom, W. (1969). <i>Ifa divination</i>. Indiana University Press, Bloomington.",
+  "url": "",
+  "via": "threetools",
+  "note": null
+ },
+ "bascom80": {
+  "status": "via",
+  "text": "Bascom, W. (1980). <i>Sixteen cowries: Yoruba divination from Africa to the New World</i>. Indiana University Press, Bloomington.",
+  "url": "",
+  "via": "threetools",
+  "note": null
+ },
  "bent": {
   "status": "read",
   "text": "Bent, J. T. (1892). <i>The Ruined Cities of Mashonaland</i>. Longmans, Green and Co., London; pp. 38-39.",
   "url": "https://www.gutenberg.org/ebooks/69067",
+  "via": null,
+  "note": null
+ },
+ "binarylot": {
+  "status": "read",
+  "text": "Binary lot. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Binary_lot",
   "via": null,
   "note": null
  },
@@ -215,6 +250,13 @@
   "url": "https://www.britishmuseum.org/collection/object/E_Af1935-1012-5",
   "via": null,
   "note": null
+ },
+ "taiwanmd": {
+  "status": "read",
+  "text": "Bwa-chiao: hearing the voice of the gods behind a 50 per cent probability. Taiwan.md.",
+  "url": "https://taiwan.md/en/culture/jiaobei-divination-blocks/",
+  "via": null,
+  "note": "Marked by its publisher as awaiting a check of its facts."
  },
  "boesch": {
   "status": "via",
@@ -342,6 +384,20 @@
   "via": null,
   "note": null
  },
+ "costanza": {
+  "status": "read",
+  "text": "Costanza, S. (2023). Venus and astragals. <i>I quaderni del ramo d'oro on-line</i> 15, 21-42.",
+  "url": "https://www.qro.unisi.it/frontend/sites/default/files/02%20Costanza%20Venus%20and%20Astragals%20QRO.pdf",
+  "via": null,
+  "note": "In the text of the inscriptions the article follows J. Nollé, <i>Kleinasiatische Losorakel</i> (2007)."
+ },
+ "cottrell": {
+  "status": "read",
+  "text": "Cottrell, R. The Ling Qi Jing. With the odds of all 125 answers.",
+  "url": "https://www.russellcottrell.com/VirtualYarrowStalks/LingQiJing.htm",
+  "via": null,
+  "note": null
+ },
  "counterfactual": {
   "status": "read",
   "text": "Counterfactual definiteness. Wikipedia, English. With the reference to A. Peres (1978), Unperformed experiments have no results. <i>American Journal of Physics</i> 46 (7), 745-747.",
@@ -353,6 +409,13 @@
   "status": "read",
   "text": "Cover, A. B. (1974). Vertex interviews Philip K. Dick. <i>Vertex</i> 1 (6), February.",
   "url": "https://hex.ooo/library/vertex_pkd.html",
+  "via": null,
+  "note": null
+ },
+ "cowriewiki": {
+  "status": "read",
+  "text": "Cowrie-shell divination. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Cowrie-shell_divination",
   "via": null,
   "note": null
  },
@@ -489,6 +552,13 @@
   "via": null,
   "note": null
  },
+ "dotson": {
+  "status": "read",
+  "text": "Dotson, B. (2019). Three dice, four faces, and sixty-four combinations: early Tibetan dice divination by the numbers. In Maurer, P., Rossi, D. and Scheuermann, R. (eds), <i>Glimpses of Tibetan divination: past and present</i>. Brill, Leiden, pp. 11-48.",
+  "url": "https://www.academia.edu/78925667/_Three_dice_four_faces_and_sixty_four_combinations_early_Tibetan_dice_divination_by_the_numbers_",
+  "via": null,
+  "note": "Page numbers after the running heads."
+ },
  "drand": {
   "status": "read",
   "text": "drand (2026). Cryptography. Project documentation; and: quicknet is live (2023).",
@@ -515,6 +585,13 @@
   "text": "Edwards, W. In <i>Native Affairs Department Annual</i> 7, p. 16.",
   "url": "",
   "via": "gelfand64",
+  "note": null
+ },
+ "eglash": {
+  "status": "read",
+  "text": "Eglash, R. Africa in the origins of the binary code.",
+  "url": "http://www.ccru.net/digithype/Afrobinary.htm",
+  "via": null,
   "note": null
  },
  "ellert": {
@@ -559,6 +636,13 @@
   "via": "shallit92",
   "note": null
  },
+ "falokun": {
+  "status": "read",
+  "text": "Falokun Fatunmbi, A. <i>Mérìndínlógún</i>. The author's text, with the table of the seventeen results and the rule of the two hands.",
+  "url": "https://16cowrie.com/Falokun-MERINDILOGUN%201-2.pdf",
+  "via": null,
+  "note": "A manual by a practising priest."
+ },
  "finnegan": {
   "status": "read",
   "text": "Finnegan, R. (2012). <i>Oral literature in Africa</i>, 2nd edition. Open Book Publishers, Cambridge. Chapter 7.",
@@ -577,6 +661,13 @@
   "status": "read",
   "text": "Fisher, R. A. (1937). <i>The design of experiments</i>, 2nd edition. Oliver and Boyd, Edinburgh. First published 1935.",
   "url": "https://www.gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf",
+  "via": null,
+  "note": null
+ },
+ "fleeman": {
+  "status": "read",
+  "text": "Fleeman Garcia, T. (2025). Did African divination lead to computer science? Probably not. 17 March.",
+  "url": "https://tracefleemangarcia.com/trXiv/2025/03/17/did-african-divination-lead-to-computer-science-probably-not/",
   "via": null,
   "note": null
  },
@@ -647,6 +738,20 @@
   "status": "read",
   "text": "Gell, A. (1992). The technology of enchantment and the enchantment of technology. In J. Coote and A. Shelton (eds), <i>Anthropology, art and aesthetics</i>, 40-63. Clarendon Press, Oxford.",
   "url": "https://www.xenopraxis.net/readings/gell_technologyenchantment.pdf",
+  "via": null,
+  "note": null
+ },
+ "geowiki": {
+  "status": "read",
+  "text": "Geomancy. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Geomancy",
+  "via": null,
+  "note": null
+ },
+ "figwiki": {
+  "status": "read",
+  "text": "Geomantic figures. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Geomantic_figures",
   "via": null,
   "note": null
  },
@@ -832,6 +937,34 @@
   "via": "vb96",
   "note": null
  },
+ "ifawiki": {
+  "status": "read",
+  "text": "Ifá. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/If%C3%A1",
+  "via": null,
+  "note": null
+ },
+ "yutjeom": {
+  "status": "read",
+  "text": "Im Dong-gwon (1995). Yut divination. <i>Encyclopedia of Korean Culture</i>, Academy of Korean Studies.",
+  "url": "https://encykorea.aks.ac.kr/Article/E0042795",
+  "via": null,
+  "note": "In Korean."
+ },
+ "irkwiki": {
+  "status": "read",
+  "text": "Irk Bitig. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Irk_Bitig",
+  "via": null,
+  "note": null
+ },
+ "jiaowiki": {
+  "status": "read",
+  "text": "Jiaobei. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Jiaobei",
+  "via": null,
+  "note": null
+ },
  "kerrich": {
   "status": "read",
   "text": "John Edmund Kerrich. Wikipedia, English.",
@@ -986,6 +1119,13 @@
   "via": null,
   "note": null
  },
+ "leeson": {
+  "status": "read",
+  "text": "Leeson, P. T. (2014). Oracles. <i>Rationality and Society</i> 26 (2), 141-169.",
+  "url": "https://www.peterleeson.com/oracles.pdf",
+  "via": null,
+  "note": null
+ },
  "legge4": {
   "status": "read",
   "text": "Legge, J. (1882). <i>The Yî King</i>. Sacred Books of the East 16. Hexagram 4, Măng.",
@@ -1018,6 +1158,13 @@
   "status": "read",
   "text": "Lindon, M. and Malek, A. (2022). Anytime-valid inference for multinomial count data. <i>Advances in Neural Information Processing Systems</i> 35. arXiv:2011.03567.",
   "url": "https://arxiv.org/abs/2011.03567",
+  "via": null,
+  "note": null
+ },
+ "lingwiki": {
+  "status": "read",
+  "text": "Lingqijing. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Lingqijing",
   "via": null,
   "note": null
  },
@@ -1200,6 +1347,13 @@
   "status": "read",
   "text": "Missing a trick: how psychology could benefit more from the paranormal. <i>The Psychologist</i>, British Psychological Society.",
   "url": "https://www.bps.org.uk/psychologist/missing-trick-how-psychology-could-benefit-more-paranormal",
+  "via": null,
+  "note": null
+ },
+ "mowiki": {
+  "status": "read",
+  "text": "Mo (divination). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Mo_(divination)",
   "via": null,
   "note": null
  },
@@ -1392,6 +1546,13 @@
   "via": null,
   "note": null
  },
+ "obi": {
+  "status": "read",
+  "text": "Obí oracle: how to consult the coconut and its letters. Osha-Ifá.",
+  "url": "https://en.oshaeifa.com/osha-ifa/oracle-of-the-obi/",
+  "via": null,
+  "note": "By practitioners of the Cuban religion."
+ },
  "heraclitean": {
   "status": "read",
   "text": "Of Water and the Spirit by Malidoma Patrice Somé. Review, Heraclitean Fire, 14 September 2010.",
@@ -1406,6 +1567,13 @@
   "via": null,
   "note": null
  },
+ "threetools": {
+  "status": "read",
+  "text": "Opele, ikin and cowries: the three tools and what each one is. Ifá Wisdom.",
+  "url": "https://www.ifa-wisdom.com/en/blog/opele-ikin-buzios-tres-ferramentas",
+  "via": null,
+  "note": "Cites Bascom and Abimbola by page."
+ },
  "pattison": {
   "status": "part",
   "text": "Pattison, D. (1998). <i>From Rhodesia to Zimbabwe via Oxford and London: a study of the career of Dambudzo Marechera</i>. PhD thesis, University of Hull.",
@@ -1419,6 +1587,13 @@
   "url": "https://en.wikipedia.org/wiki/Pauli_effect",
   "via": null,
   "note": null
+ },
+ "pearse": {
+  "status": "read",
+  "text": "Pearse, R. (2021). Throwing dice to generate oracles in Roman times. 7 July.",
+  "url": "https://roger-pearse.com/weblog/2021/07/07/throwing-dice-to-generate-oracles-in-roman-times/",
+  "via": null,
+  "note": "After F. Graf, and Pausanias on Bura."
  },
  "plutarch": {
   "status": "part",
@@ -1461,6 +1636,13 @@
   "url": "https://africanstudies.northwestern.edu/docs/publications-research/working-papers/presholdt.pdf",
   "via": null,
   "note": "Read for the use of the word mouro."
+ },
+ "anaboura": {
+  "status": "read",
+  "text": "Prikhodko, E. V. The five astragaloi oracle from Anaboura: history of study and reconstruction of the monument. <i>Aristeas</i>. English summary.",
+  "url": "https://aristeas.ru/30_9_eng",
+  "via": null,
+  "note": null
  },
  "decoherence": {
   "status": "read",
@@ -1616,6 +1798,13 @@
   "via": null,
   "note": null
  },
+ "skinner": {
+  "status": "part",
+  "text": "Skinner, S. (1980). <i>Terrestrial astrology: divination by geomancy</i>. Routledge and Kegan Paul, London.",
+  "url": "https://www.rybn.org/ANTI/ADMXI/documentation/ADMXI/IV.ALGORITHMS/GPS-MANTIC/GEOMANCY/PAPERS/1980_Stephen_Skinner_-_Terrestrial_Astrology_Divination_Geomancy.pdf",
+  "via": null,
+  "note": null
+ },
  "some94": {
   "status": "read",
   "text": "Somé, M. P. (1994). <i>Of water and the spirit: ritual, magic, and initiation in the life of an African shaman</i>. Putnam, New York.",
@@ -1672,6 +1861,13 @@
   "via": null,
   "note": null
  },
+ "strickland": {
+  "status": "read",
+  "text": "Strickland, L. Leibniz on number systems.",
+  "url": "https://philarchive.org/archive/STRLON",
+  "via": null,
+  "note": "Page numbers after the author's copy."
+ },
  "nobelcircuits": {
   "status": "read",
   "text": "Superconducting quantum circuits: at the heart of the 2025 Nobel Prize in Physics (2025). <i>Physics Today</i>.",
@@ -1697,6 +1893,13 @@
   "status": "read",
   "text": "Tamura, K. and Shikano, Y. (2019). Quantum random numbers generated by a cloud superconducting quantum computer. arXiv:1906.04410.",
   "url": "https://arxiv.org/abs/1906.04410",
+  "via": null,
+  "note": null
+ },
+ "tekin": {
+  "status": "read",
+  "text": "Tekin, T. (1993). <i>Irk Bitig: the book of omens</i>. Turcologica 18. Harrassowitz, Wiesbaden.",
+  "url": "https://altaica.ru/LIBRARY/Tekin%20Talat/Tekin_Irk%20Bitig%20-%20The%20Book%20of%20Omens%201993.pdf",
   "via": null,
   "note": null
  },
@@ -1735,6 +1938,13 @@
   "via": null,
   "note": null
  },
+ "markov": {
+  "status": "read",
+  "text": "The Markov chain of readings. I Ching Experiments, The Original I Ching.",
+  "url": "https://experiments.theoriginaliching.com/en/experimentos/markov-consultas",
+  "via": null,
+  "note": "No author is named. We calculated the same values."
+ },
  "wikinine": {
   "status": "read",
   "text": "The nine billion names of God. Wikipedia, English.",
@@ -1746,6 +1956,13 @@
   "status": "read",
   "text": "The Online Books Page, University of Pennsylvania. Record of <i>NADA: The Southern Rhodesia Native Affairs Department Annual</i>.",
   "url": "https://onlinebooks.library.upenn.edu/webbin/serial?id=nadazw",
+  "via": null,
+  "note": null
+ },
+ "tibaldini": {
+  "status": "read",
+  "text": "Tibaldini, M. Astragalomanteion, Sortes Sanctorum, Sortes Monacenses: stratification of gaming practices and cultural traditions from early Antiquity to the Middle Ages. <i>Mirabilia Journal</i> 37.",
+  "url": "https://www.revistamirabilia.com/sites/default/files/pdfs/02._art._marco_tibaldini.pdf",
   "via": null,
   "note": null
  },
@@ -1991,6 +2208,13 @@
   "status": "read",
   "text": "Yong, E. H. and Mahadevan, L. (2011). Probability, geometry, and dynamics in the toss of a thick coin. arXiv:1008.4559.",
   "url": "https://arxiv.org/abs/1008.4559",
+  "via": null,
+  "note": null
+ },
+ "yutwiki": {
+  "status": "read",
+  "text": "Yunnori. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Yunnori",
   "via": null,
   "note": null
  },

@@ -1,13 +1,15 @@
 slug: library/simmel
 title: Simmel, The sociology of secrecy, 1906
 part: 7 Library
-order: 125
+order: 126
 summary: An essay by the German sociologist, in its first English version.
 ---
 
 **Magic and machines.** The work: [@simmel]
 
 > Simmel, G. (1906). The sociology of secrecy and of secret societies. <i>American Journal of Sociology</i> 11, 441-498.
+
+Address: `https://brocku.ca/MeadProject/Simmel/Simmel_1906.html`
 
 ## What it gives
 

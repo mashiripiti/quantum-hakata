@@ -1,13 +1,15 @@
 slug: library/egan
 title: Quarantine, by Egan, 1992
 part: 7 Library
-order: 152
+order: 178
 summary: An encyclopaedia article on a novel.
 ---
 
 **Literature.** The work: [@egan]
 
 > Quarantine (G. Egan, 1992). Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Quarantine_(Greg_Egan_novel)`
 
 ## What it gives
 

@@ -9,6 +9,8 @@ summary: A physician's book on the cult of Chaminuka and on the work of healers 
 
 > Gelfand, M. (1959). <i>Shona Ritual, with Special Reference to the Chaminuka Cult</i>. Juta, Cape Town; pp. 111-124.
 
+Address: `https://archive.org/details/shotaritualwiths0000mich`
+
 ## What it gives
 
 How sets are made, by whom and of what wood; the treatments that make a blind set see; the test with the fly; the teacher's rule never to argue with the hakata.

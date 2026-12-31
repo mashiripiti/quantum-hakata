@@ -1,13 +1,15 @@
 slug: library/musodza
 title: On Musodza's first novel, 2011
 part: 7 Library
-order: 137
+order: 147
 summary: A news report.
 ---
 
 **Literature.** The work: [@musodza]
 
 > First science fiction novel in Shona. Nehanda Radio, 7 June 2011. On M. Musodza, <i>MunaHacha maive nei?</i>
+
+Address: `https://nehandaradio.com/2011/06/07/first-science-fiction-novel-in-shona/`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/arp
 title: Arp, Collage arranged according to the laws of chance
 part: 7 Library
-order: 183
+order: 212
 summary: The museum's page on a work of 1916 and 1917.
 ---
 
 **Chance, lots and coins.** The work: [@arp]
 
 > Museum of Modern Art, New York. Jean (Hans) Arp, <i>Untitled (Collage with squares arranged according to the laws of chance)</i>, 1916-17.
+
+Address: `https://www.moma.org/collection/works/37013`
 
 ## What it gives
 

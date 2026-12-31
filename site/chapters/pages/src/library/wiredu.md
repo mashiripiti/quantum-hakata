@@ -1,13 +1,15 @@
 slug: library/wiredu
 title: Wiredu, How not to compare, 1997
 part: 7 Library
-order: 116
+order: 117
 summary: A Ghanaian philosopher's essay, first published in the 1970s.
 ---
 
 **African philosophy and knowledge.** The work: [@wiredu]
 
 > Wiredu, K. (1997). How not to compare African traditional thought with Western thought. <i>Transition</i> 75/76, 320-327.
+
+Address: `https://warwick.ac.uk/fac/soc/philosophy/research/worldphilosophies/readinggroup/wiredu-compareafricantraditional-1997.pdf`
 
 ## What it gives
 

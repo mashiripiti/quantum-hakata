@@ -1,13 +1,15 @@
 slug: library/clarke
 title: Clarke's three laws
 part: 7 Library
-order: 118
+order: 119
 summary: The history of a sentence that everyone quotes.
 ---
 
 **Magic and machines.** The work: [@clarke]
 
 > Clarke's three laws. Wikipedia, English. With the references to <i>Profiles of the future</i> (1962, revised 1973) and <i>Science</i> 159 (1968), 255.
+
+Address: `https://en.wikipedia.org/wiki/Clarke%27s_three_laws`
 
 ## What it gives
 

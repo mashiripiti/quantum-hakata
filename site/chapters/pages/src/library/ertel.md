@@ -1,13 +1,15 @@
 slug: library/ertel
 title: Ertel, Appraisal of Carlson, 2009
 part: 7 Library
-order: 63
+order: 64
 summary: A recount of Carlson's figures by a psychologist sympathetic to astrology.
 ---
 
 **Tests of oracles.** The work: [@ertel]
 
 > Ertel, S. (2009). Appraisal of Shawn Carlson's renowned astrology tests. <i>Journal of Scientific Exploration</i> 23 (2), 125-137.
+
+Address: `https://journalofscientificexploration.org/index.php/jse/article/view/99/37`
 
 ## What it gives
 

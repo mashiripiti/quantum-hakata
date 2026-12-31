@@ -9,6 +9,8 @@ summary: A short survey in the first number of the journal of the university at 
 
 > Gelfand, M. (1969). The Shona religion. <i>Zambezia</i> 1 (1), 37-45.
 
+Address: `https://d.lib.msu.edu/juz/5`
+
 ## What it gives
 
 The sentence that the spirit of the healer turns the hakata in the air.

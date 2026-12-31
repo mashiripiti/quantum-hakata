@@ -1,13 +1,15 @@
 slug: library/leanbug
 title: The kernel fault of July 2026
 part: 7 Library
-order: 235
+order: 268
 summary: The report on the fault, after its chief developer.
 ---
 
 **Proof.** The work: [@leanbug]
 
 > Postmortem for kernel soundness bug 14576 (L. de Moura, 1 August 2026), as reported.
+
+Address: `https://wpnews.pro/news/postmortem-for-kernel-soundness-bug-14576`
 
 ## What it gives
 

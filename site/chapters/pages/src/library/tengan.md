@@ -1,13 +1,15 @@
 slug: library/tengan
 title: Tengan, Of life and health, 2018
 part: 7 Library
-order: 99
+order: 100
 summary: A study of Dagara healing by a Dagara anthropologist.
 ---
 
 **Religion, law and healing.** The work: [@tengan]
 
 > Tengan, A. B. (2018). <i>Of life and health: the language of art and religion in an African medical system</i>. Berghahn, New York. Introduction.
+
+Address: `https://www.berghahnbooks.com/downloads/intros/TenganOf_intro.pdf`
 
 ## What it gives
 

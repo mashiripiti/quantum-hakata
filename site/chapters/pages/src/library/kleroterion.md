@@ -1,13 +1,15 @@
 slug: library/kleroterion
 title: Kleroterion
 part: 7 Library
-order: 177
+order: 206
 summary: An encyclopaedia article.
 ---
 
 **Chance, lots and coins.** The work: [@kleroterion]
 
 > Kleroterion. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Kleroterion`
 
 ## What it gives
 

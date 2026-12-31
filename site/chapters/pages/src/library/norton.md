@@ -1,13 +1,15 @@
 slug: library/norton
 title: Norton, Ancient randomizers
 part: 7 Library
-order: 186
+order: 215
 summary: An essay by a philosopher of science.
 ---
 
 **Chance, lots and coins.** The work: [@norton]
 
 > Norton, J. D. Lotteries, bookmaking and ancient randomizers: local and global analyses of chance. University of Pittsburgh.
+
+Address: `https://sites.pitt.edu/~jdnorton/papers/lotteries_randomizers.pdf`
 
 ## What it gives
 

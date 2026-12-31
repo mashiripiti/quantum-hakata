@@ -3,9 +3,9 @@
  "file": "pages/library--mj.html",
  "title": "MuJoCo",
  "part": "7 Library",
- "order": 222,
+ "order": 255,
  "summary": "A program that computes how rigid bodies move and collide, free since 2022.",
- "words": 131,
+ "words": 133,
  "headings": [
   {
    "level": 3,

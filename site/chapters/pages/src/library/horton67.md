@@ -1,13 +1,15 @@
 slug: library/horton67
 title: Horton, African traditional thought and Western science, 1967
 part: 7 Library
-order: 105
+order: 106
 summary: Two articles that compared African religious thought with scientific theory, and found much in common.
 ---
 
 **African philosophy and knowledge.** The work: [@horton67]
 
 > Horton, R. (1967). African traditional thought and Western science. Part II: the "closed" and "open" predicaments. <i>Africa</i> 37 (2), 155-187.
+
+Address: `http://lchc.ucsd.edu/mca/Mail/xmcamail.2012_07.dir/pdfyQ6xHy1ibQ.pdf`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/ernie
 title: Who or what was ERNIE?
 part: 7 Library
-order: 191
+order: 220
 summary: A page by an enthusiast who has rebuilt the machine in software.
 ---
 
 **Chance, lots and coins.** The work: [@ernie]
 
 > Virtual Colossus. Who or what was ERNIE?
+
+Address: `https://ernie.virtualcolossus.co.uk/history`
 
 ## What it gives
 

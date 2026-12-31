@@ -1,13 +1,15 @@
 slug: library/fitzroy
 title: FitzRoy at the Met Office
 part: 7 Library
-order: 245
+order: 278
 summary: A page from the archive of the office he founded.
 ---
 
 **Forecasts, scores and experiments.** The work: [@fitzroy]
 
 > Met Office. Robert FitzRoy and the early Met Office.
+
+Address: `https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/robert-fitzroy`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/mounce
 title: Mounce, Understanding a primitive society, 1973
 part: 7 Library
-order: 110
+order: 111
 summary: A reply to Winch.
 ---
 
 **African philosophy and knowledge.** The work: [@mounce]
 
 > Mounce, H. O. (1973). Understanding a primitive society. <i>Philosophy</i> 48, 347-362.
+
+Address: `https://www.cambridge.org/core/journals/philosophy/article/understanding-a-primitive-society/EA5612592C672622E38B19DFD2129A5A`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/chigwedere
 title: NewsDay on the Chigwedere case, 2016
 part: 7 Library
-order: 80
+order: 81
 summary: A report on a famous accusation in the family of a former minister.
 ---
 
 **Religion, law and healing.** The work: [@chigwedere]
 
 > Chigwedere witchcraft case, litmus test for the law. <i>NewsDay</i>, Harare, October 2016.
+
+Address: `https://www.newsday.co.zw/2016/10/chigwedere-witchcraft-case-litmus-test-law`
 
 ## What it gives
 

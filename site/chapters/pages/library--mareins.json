@@ -3,9 +3,9 @@
  "file": "pages/library--mareins.html",
  "title": "Marechera, The black insider, 1990",
  "part": "7 Library",
- "order": 147,
+ "order": 163,
  "summary": "A prose work edited after his death.",
- "words": 240,
+ "words": 286,
  "headings": [
   {
    "level": 3,
@@ -32,9 +32,9 @@
   "mareins"
  ],
  "links": [
-  "library/pordzik",
   "ideas/language",
-  "ideas/light"
+  "ideas/light",
+  "ideas/science-fiction"
  ],
  "figures": [],
  "tables": 0,

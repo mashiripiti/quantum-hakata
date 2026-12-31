@@ -9,6 +9,8 @@ summary: The standard ethnography of the Shona, by an anthropologist and Jesuit.
 
 > Bourdillon, M. F. C. (1976). <i>The Shona Peoples</i>. Mambo Press, Gwelo; the page on the three kinds of divining dice, about p. 183.
 
+Address: `https://archive.org/details/micro_IA41160207_0009`
+
 ## What it gives
 
 Three kinds of divining instrument; the northern rule that three sets should agree; the remark that diviners seem to have some skill in getting the throws they need.

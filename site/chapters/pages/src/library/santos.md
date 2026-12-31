@@ -9,6 +9,8 @@ summary: The report of a Portuguese Dominican who spent the years from 1586 to 1
 
 > dos Santos, J. (1609). <i>Ethiopia Oriental</i>. Évora. Portuguese text and English translation in G. M. Theal (ed.), <i>Records of South-Eastern Africa</i>, vol. VII (1901), Government of the Cape Colony; book I, chapter XIV, pp. 29-30 and 211.
 
+Address: `https://archive.org/details/recordofsoutheas07gmth`
+
 ## What it gives
 
 The first appearance of the word hakata, as chacatas, for small round pieces of wood carried on a string; and the remark that people without them used lines on the ground.

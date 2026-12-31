@@ -1,13 +1,15 @@
 slug: library/wikihigh
 title: The man in the high castle
 part: 7 Library
-order: 156
+order: 184
 summary: An encyclopaedia article.
 ---
 
 **Literature.** The work: [@wikihigh]
 
 > The man in the high castle. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/The_Man_in_the_High_Castle`
 
 ## What it gives
 

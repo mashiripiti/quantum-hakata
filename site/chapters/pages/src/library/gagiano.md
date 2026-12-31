@@ -1,13 +1,15 @@
 slug: library/gagiano
 title: Gagiano, Marecheran postmodernism, 2002
 part: 7 Library
-order: 138
+order: 148
 summary: An essay by a South African critic.
 ---
 
 **Literature.** The work: [@gagiano]
 
 > Gagiano, A. (2002). Marecheran postmodernism: mocking the bad joke of "African modernity". <i>Journal of Literary Studies</i> 18 (1-2), 61-84.
+
+Address: `https://unisapressjournals.co.za/index.php/jls/article/download/12734/6282/64278`
 
 ## What it gives
 

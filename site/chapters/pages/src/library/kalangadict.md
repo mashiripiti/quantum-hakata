@@ -9,6 +9,8 @@ summary: An online dictionary of Kalanga, the language in which the falls of thi
 
 > Kalanga dictionary, after J. T. Mathangwane. Entries <i>hakata</i>, <i>chilume</i>, <i>lulimi</i>, <i>shangu</i> and others.
 
+Address: `https://www.kalanga.org`
+
 ## What it gives
 
 The senses of ordinary words that lie behind the names of falls: horse, tongue, shoe, communal work; and chilume as an adjective, manly.

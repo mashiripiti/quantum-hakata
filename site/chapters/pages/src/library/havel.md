@@ -1,13 +1,15 @@
 slug: library/havel
 title: Havel, Schrödinger's concept of consciousness, 1994
 part: 7 Library
-order: 201
+order: 230
 summary: An essay by a Czech computer scientist.
 ---
 
 **Physics and its meaning.** The work: [@havel]
 
 > Havel, I. M. (1994). Remarks on Schrödinger's concept of consciousness. Center for Theoretical Study, Prague.
+
+Address: `https://www.cts.cuni.cz/~havel/work/schroe94.html`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/dilwiki
 title: Dilution refrigerator
 part: 7 Library
-order: 217
+order: 250
 summary: An encyclopaedia article.
 ---
 
 **The machine.** The work: [@dilwiki]
 
 > Dilution refrigerator. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Dilution_refrigerator`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/paulieffect
 title: Pauli effect
 part: 7 Library
-order: 207
+order: 237
 summary: An encyclopaedia article on the instruments that broke when he came in.
 ---
 
 **Physics and its meaning.** The work: [@paulieffect]
 
 > Pauli effect. Wikipedia, English. With references to the biographies by C. P. Enz and the published letters.
+
+Address: `https://en.wikipedia.org/wiki/Pauli_effect`
 
 ## What it gives
 

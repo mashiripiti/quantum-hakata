@@ -1,13 +1,15 @@
 slug: library/sortes
 title: My lots are in thy hands, a review
 part: 7 Library
-order: 188
+order: 217
 summary: A review of a volume on the drawing of lots in late antiquity.
 ---
 
 **Chance, lots and coins.** The work: [@sortes]
 
 > Review of A. Luijendijk and W. E. Klingshirn (eds), <i>My lots are in thy hands: sortilege and its practitioners in late antiquity</i> (Brill, 2019). <i>Bryn Mawr Classical Review</i> 2019.09.47.
+
+Address: `https://bmcr.brynmawr.edu/2019/2019.09.47`
 
 ## What it gives
 

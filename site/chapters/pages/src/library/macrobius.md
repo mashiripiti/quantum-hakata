@@ -1,13 +1,15 @@
 slug: library/macrobius
 title: Macrobius, Saturnalia 1.7.22
 part: 7 Library
-order: 179
+order: 208
 summary: A table talk of about AD 430.
 ---
 
 **Chance, lots and coins.** The work: [@macrobius]
 
 > Macrobius, <i>Saturnalia</i> 1.7.22. Latin text and translation at Sententiae Antiquae, Heads or ships?
+
+Address: `https://sententiaeantiquae.com/2016/12/30/heads-or-ships/`
 
 ## What it gives
 

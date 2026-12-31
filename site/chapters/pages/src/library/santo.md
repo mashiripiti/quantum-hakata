@@ -1,13 +1,15 @@
 slug: library/santo
 title: Espírito Santo, Divination, 2019
 part: 7 Library
-order: 84
+order: 85
 summary: An entry in the Open Encyclopedia of Anthropology.
 ---
 
 **Religion, law and healing.** The work: [@santo]
 
 > Espírito Santo, D. (2019). Divination. <i>Open Encyclopedia of Anthropology</i>.
+
+Address: `https://www.anthroencyclopedia.com/entry/divination`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/krips
 title: Krips, Measurement in quantum theory, 2007
 part: 7 Library
-order: 203
+order: 232
 summary: An article in the Stanford Encyclopedia.
 ---
 
 **Physics and its meaning.** The work: [@krips]
 
 > Krips, H. (2007). Measurement in quantum theory. <i>Stanford Encyclopedia of Philosophy</i>.
+
+Address: `https://plato.stanford.edu/archives/win2012/entries/qt-measurement/`
 
 ## What it gives
 

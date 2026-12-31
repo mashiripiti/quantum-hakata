@@ -1,13 +1,15 @@
 slug: library/kerckhoffs
 title: Kerckhoffs's principle
 part: 7 Library
-order: 122
+order: 123
 summary: An encyclopaedia article.
 ---
 
 **Magic and machines.** The work: [@kerckhoffs]
 
 > Kerckhoffs's principle. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle`
 
 ## What it gives
 

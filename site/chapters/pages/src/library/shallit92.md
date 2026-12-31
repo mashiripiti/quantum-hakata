@@ -1,13 +1,15 @@
 slug: library/shallit92
 title: Shallit, Randomized algorithms in other cultures, 1992
 part: 7 Library
-order: 71
+order: 72
 summary: A column by a computer scientist who found a random algorithm in Evans-Pritchard.
 ---
 
 **Tests of oracles.** The work: [@shallit92]
 
 > Shallit, J. (1992). Randomized algorithms in "primitive" cultures, or what is the oracle complexity of a dead chicken? <i>SIGACT News</i> 23 (4), 77-80.
+
+Address: `https://doi.org/10.1145/148080.148082`
 
 ## What it gives
 

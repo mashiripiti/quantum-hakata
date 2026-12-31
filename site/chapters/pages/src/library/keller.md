@@ -1,7 +1,7 @@
 slug: library/keller
 title: Keller, The probability of heads, 1986
 part: 7 Library
-order: 175
+order: 204
 summary: The paper that made the coin toss a problem of mechanics.
 ---
 

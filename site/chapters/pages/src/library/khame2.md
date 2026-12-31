@@ -9,6 +9,8 @@ summary: A longer page by the same guide.
 
 > Zimbabwe Field Guide. Khame (previously Khami) Ruins, a UNESCO World Heritage cultural site.
 
+Address: `https://www.zimfieldguide.com/sites/bulawayo/khame-previously-khami-ruins-unesco-world-heritage-cultural-site`
+
 ## What it gives
 
 The find place, close to the ruler's audience chamber, and the marks of burning in the passage.

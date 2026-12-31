@@ -1,13 +1,15 @@
 slug: library/kelsey
 title: Kelsey and others, A reference for randomness beacons, 2019
 part: 7 Library
-order: 256
+order: 289
 summary: The specification.
 ---
 
 **Records and dates.** The work: [@kelsey]
 
 > Kelsey, J., Brandão, L. T. A. N., Peralta, R. and Booth, H. (2019). <i>A reference for randomness beacons: format and protocol version 2</i>. NISTIR 8213, draft.
+
+Address: `https://doi.org/10.6028/NIST.IR.8213-draft`
 
 ## What it gives
 

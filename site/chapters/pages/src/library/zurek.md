@@ -1,13 +1,15 @@
 slug: library/zurek
 title: Zurek, From quantum to classical, 2002
 part: 7 Library
-order: 214
+order: 245
 summary: The best known essay on decoherence, revised after ten years.
 ---
 
 **Physics and its meaning.** The work: [@zurek]
 
 > Zurek, W. H. (2002). Decoherence and the transition from quantum to classical, revisited. <i>Los Alamos Science</i> 27. arXiv:quant-ph/0306072.
+
+Address: `https://arxiv.org/pdf/quant-ph/0306072`
 
 ## What it gives
 

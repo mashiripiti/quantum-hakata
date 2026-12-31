@@ -1,7 +1,7 @@
 slug: library/mbiti
 title: Mbiti, African religions and philosophy, 1969
 part: 7 Library
-order: 109
+order: 110
 summary: One of the most read books on African religion.
 ---
 

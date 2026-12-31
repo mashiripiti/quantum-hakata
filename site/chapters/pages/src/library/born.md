@@ -1,13 +1,15 @@
 slug: library/born
 title: Born, Collision processes, 1926
 part: 7 Library
-order: 196
+order: 225
 summary: Five pages, sent in on 25 June 1926.
 ---
 
 **Physics and its meaning.** The work: [@born]
 
 > Born, M. (1926). Zur Quantenmechanik der Stoßvorgänge. <i>Zeitschrift für Physik</i> 37, 863-867. Read in the English translation of D. H. Delphenich.
+
+Address: `https://www.neo-classical-physics.info/uploads/3/0/6/5/3065888/born_-_qm_for_collisions_i.pdf`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/turing50
 title: Turing, Computing machinery and intelligence, 1950
 part: 7 Library
-order: 128
+order: 129
 summary: The paper of the imitation game.
 ---
 
 **Magic and machines.** The work: [@turing50]
 
 > Turing, A. M. (1950). Computing machinery and intelligence. <i>Mind</i> 59, 433-460.
+
+Address: `https://cs.mcgill.ca/~dprecup/courses/AI/Materials/turing1950.pdf`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/synch
 title: Synchronicity
 part: 7 Library
-order: 211
+order: 242
 summary: An encyclopaedia article.
 ---
 
 **Physics and its meaning.** The work: [@synch]
 
 > Synchronicity. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Synchronicity`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/wheeler
 title: Wheeler, Information, physics, quantum, 1989
 part: 7 Library
-order: 213
+order: 244
 summary: The paper of the phrase it from bit.
 ---
 
 **Physics and its meaning.** The work: [@wheeler]
 
 > Wheeler, J. A. (1989). Information, physics, quantum: the search for links. <i>Proceedings of the 3rd International Symposium on the Foundations of Quantum Mechanics</i>, Tokyo.
+
+Address: `https://philarchive.org/archive/WHEIPQ`
 
 ## What it gives
 

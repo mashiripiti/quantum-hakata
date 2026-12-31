@@ -1,0 +1,35 @@
+{
+ "slug": "library/ngaboh",
+ "file": "pages/library--ngaboh.html",
+ "title": "Ngaboh-Smart, on Kojo Laing",
+ "part": "7 Library",
+ "order": 173,
+ "summary": "An article on science in the novel.",
+ "words": 79,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "ngaboh"
+ ],
+ "links": [],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

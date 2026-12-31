@@ -1,0 +1,42 @@
+{
+ "slug": "library/mg15",
+ "file": "pages/library--mg15.html",
+ "title": "Africa's literary doppelgänger, 2015",
+ "part": "7 Library",
+ "order": 141,
+ "summary": "A newspaper article on the writer’s afterlife.",
+ "words": 107,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "mg15"
+ ],
+ "links": [
+  "ideas/marechera"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

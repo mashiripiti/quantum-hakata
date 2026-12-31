@@ -1,13 +1,15 @@
 slug: library/chemillier12
 title: Chemillier, Proof in Malagasy divination, 2012
 part: 7 Library
-order: 45
+order: 46
 summary: An essay on what a diviner does when asked why something must be so.
 ---
 
 **Related systems.** The work: [@chemillier12]
 
 > Chemillier, M. (2012). La preuve dans la divination à Madagascar.
+
+Address: `https://ehess.modelisationsavoirs.fr/marc/publi/rochebrune/Preuve%20divination.pdf`
 
 ## What it gives
 

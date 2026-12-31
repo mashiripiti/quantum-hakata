@@ -1,13 +1,15 @@
 slug: library/main
 title: Main, Research on synchronicity
 part: 7 Library
-order: 205
+order: 235
 summary: A survey by a scholar of Jung.
 ---
 
 **Physics and its meaning.** The work: [@main]
 
 > Main, R. Research on synchronicity: status and prospects. University of Essex repository.
+
+Address: `https://repository.essex.ac.uk/23721/1/Roderick%20Main%20--%20Research%20on%20synchronicity.pdf`
 
 ## What it gives
 

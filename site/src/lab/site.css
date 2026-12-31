@@ -41,3 +41,4 @@ body.dark .note{max-width:46rem;margin:0 auto;padding:90px 24px 40px;font-size:1
 ul.works{list-style:none;padding:0}ul.works li{padding-left:3.2em;text-indent:-3.2em}ul.works li>b{display:inline-block;width:3.2em;text-indent:0;font-weight:400}ul.works li *{text-indent:0}
 .ob a.tofall{align-self:center;margin-left:1.2rem;font-size:1rem}.ob a.tofall[hidden]{display:none}
 .sixteenbars .mid{fill:#1a2be0;opacity:.28}table code.in{white-space:nowrap}
+.objdoor{display:block;margin:0;padding:44px var(--gut) 40px;color:inherit;text-decoration:none;border-bottom:1.5px solid #000}.objdoor b{display:block;font-size:clamp(30px,3.6vw,56px);font-weight:600;line-height:1.08;margin:0 0 8px}.objdoor span{display:block;font-size:20px;max-width:44rem}.objdoor i{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:26px 0 0}.objdoor img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}@media(max-width:900px){.objdoor i{grid-template-columns:repeat(3,1fr)}}

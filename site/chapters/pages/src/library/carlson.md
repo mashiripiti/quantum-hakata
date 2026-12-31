@@ -1,13 +1,15 @@
 slug: library/carlson
 title: Carlson, A double-blind test of astrology, 1985
 part: 7 Library
-order: 60
+order: 61
 summary: A famous test in Nature.
 ---
 
 **Tests of oracles.** The work: [@carlson]
 
 > Carlson, S. (1985). A double-blind test of astrology. <i>Nature</i> 318, 419-425.
+
+Address: `https://doi.org/10.1038/318419a0`
 
 ## What it gives
 

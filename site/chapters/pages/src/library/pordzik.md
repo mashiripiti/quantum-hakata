@@ -1,13 +1,15 @@
 slug: library/pordzik
 title: Pordzik, Not in the African image, 2012
 part: 7 Library
-order: 151
+order: 177
 summary: An essay on utopia and destruction in his work.
 ---
 
 **Literature.** The work: [@pordzik]
 
 > Pordzik, R. (2012). Not in the African image: utopia, dystopia and the politics of destructive excess in the novels of Dambudzo Marechera. <i>Spaces of Utopia</i>, second series, 1, 18-33.
+
+Address: `https://ler.letras.up.pt/uploads/ficheiros/10635.pdf`
 
 ## What it gives
 

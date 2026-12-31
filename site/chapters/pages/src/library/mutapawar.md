@@ -1,13 +1,15 @@
 slug: library/mutapawar
 title: The Portuguese wars with Mutapa
 part: 7 Library
-order: 93
+order: 94
 summary: An encyclopaedia article on the expeditions that followed Silveira's death.
 ---
 
 **Religion, law and healing.** The work: [@mutapawar]
 
 > Portuguese-Mutapa conflicts. Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Portuguese%E2%80%93Mutapa_conflicts`
 
 ## What it gives
 

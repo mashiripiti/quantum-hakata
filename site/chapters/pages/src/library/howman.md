@@ -9,6 +9,8 @@ summary: An article by a native commissioner of the Victoria district in the Sou
 
 > Howman, E. G. (1918). The traditional history and customs of the Makaranga (Warozwi). <i>South African Journal of Science</i> 15, 383-393.
 
+Address: `https://archive.org/details/southafricanjour15sout`
+
 ## What it gives
 
 The first description of the four names with meanings; the household set and the professional's set; how the pieces are held and thrown; the rule of the stranger and of silence.
@@ -56,7 +58,7 @@ He had to enforce the law against the people he questioned. Several of his meani
 | [[falls/chilume\|Chilume: the spear]] | Howman, 1918, p. 389 · Good luck, on a journey or in the search for lost property |  |
 | [[falls/kwami\|Kwami: the house that stands]] | For a hunter it is the buck that dies. | p. 389 |
 | [[falls/zvibili\|Zvibili: two men and a road]] | Howman, writing of Karanga diviners in 1918, says that Tokwadzima and Chirume are spoken of as the “two boys”, and that either of them face up promises luck on a journey. | p. 389 |
-| [[ideas/stone\|The stone]] | A Rhodesian official, Howman, wrote down in 1918 what he had been told about it: “the two stones”. |  |
+| [[ideas/stone\|The stone]] | A Rhodesian official, Howman, wrote down in 1918 the explanation current in one district: “the two stones”. |  |
 | [[tablets/chirume\|Chirume: the man]] | Howman 1918 · “The akata of males”; one of the “two boys”; good luck |  |
 | [[tablets/chitokwadzima\|Chitokwadzima: the crocodile]] | Howman has something different: “the eye it seeks out”. | p. 389 |
 | [[tablets/chitokwadzima\|Chitokwadzima: the crocodile]] | Howman 1918 · One of the “two boys”; good luck on a journey or in a search |  |

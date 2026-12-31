@@ -9,6 +9,8 @@ summary: A portrait of the traditional healer in Rhodesia, by a doctor who respe
 
 > Gelfand, M. (1964). <i>Witch Doctor: Traditional Medicine Man of Rhodesia</i>. Harvill Press, London; pp. 76-77.
 
+Address: `https://archive.org/details/witchdoctor0000mich`
+
 ## What it gives
 
 The number of combinations and their temper; three older opinions on the four names, those of Edwards, Tracey and von Sicard; and the doubt whether the diviner really reads the pieces.

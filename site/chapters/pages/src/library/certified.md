@@ -1,13 +1,15 @@
 slug: library/certified
 title: Certified randomness on an ion processor, 2025
 part: 7 Library
-order: 197
+order: 226
 summary: An experiment with a machine of 56 qubits, reached through the network.
 ---
 
 **Physics and its meaning.** The work: [@certified]
 
 > Certified randomness using a trapped-ion quantum processor (2025). <i>Nature</i> 640.
+
+Address: `https://arxiv.org/abs/2503.20498`
 
 ## What it gives
 

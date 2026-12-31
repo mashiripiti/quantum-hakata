@@ -3,9 +3,9 @@
  "file": "pages/library--marehun.html",
  "title": "Marechera, The house of hunger, 1978",
  "part": "7 Library",
- "order": 144,
+ "order": 160,
  "summary": "The first book, which won the Guardian Fiction Prize.",
- "words": 213,
+ "words": 233,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,6 @@
   "marehun"
  ],
  "links": [
-  "library/veitbul",
   "ideas/language",
   "ideas/unseen"
  ],

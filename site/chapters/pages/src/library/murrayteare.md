@@ -1,13 +1,15 @@
 slug: library/murrayteare
 title: Murray and Teare, A coin landing on edge, 1993
 part: 7 Library
-order: 182
+order: 211
 summary: A physical experiment with a model.
 ---
 
 **Chance, lots and coins.** The work: [@murrayteare]
 
 > Murray, D. B. and Teare, S. W. (1993). Probability of a tossed coin landing on edge. <i>Physical Review E</i> 48, 2547-2552.
+
+Address: `https://link.aps.org/doi/10.1103/PhysRevE.48.2547`
 
 ## What it gives
 

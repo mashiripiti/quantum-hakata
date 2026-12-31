@@ -1,13 +1,15 @@
 slug: library/roe
 title: Roe, Martin and Drennan, 2014
 part: 7 Library
-order: 70
+order: 71
 summary: An experiment with 33 participants, related in method.
 ---
 
 **Tests of oracles.** The work: [@roe]
 
 > Roe, C. A., Martin, S. and Drennan, H. (2014). Effects of participant and target system lability upon PK performance using an I Ching task. NECTAR repository, University of Northampton.
+
+Address: `https://nectar.northampton.ac.uk/id/eprint/7038/`
 
 ## What it gives
 

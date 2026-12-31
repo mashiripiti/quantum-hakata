@@ -1,13 +1,15 @@
 slug: library/counterfactual
 title: Counterfactual definiteness
 part: 7 Library
-order: 199
+order: 228
 summary: An encyclopaedia article with the reference to Peres.
 ---
 
 **Physics and its meaning.** The work: [@counterfactual]
 
 > Counterfactual definiteness. Wikipedia, English. With the reference to A. Peres (1978), Unperformed experiments have no results. <i>American Journal of Physics</i> 46 (7), 745-747.
+
+Address: `https://en.wikipedia.org/wiki/Counterfactual_definiteness`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/yong
 title: Yong and Mahadevan, The toss of a thick coin, 2011
 part: 7 Library
-order: 193
+order: 222
 summary: The full paper.
 ---
 
 **Chance, lots and coins.** The work: [@yong]
 
 > Yong, E. H. and Mahadevan, L. (2011). Probability, geometry, and dynamics in the toss of a thick coin. arXiv:1008.4559.
+
+Address: `https://arxiv.org/abs/1008.4559`
 
 ## What it gives
 

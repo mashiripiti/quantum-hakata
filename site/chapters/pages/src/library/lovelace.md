@@ -1,13 +1,15 @@
 slug: library/lovelace
 title: Lovelace, Notes on the analytical engine, 1843
 part: 7 Library
-order: 123
+order: 124
 summary: The notes that are longer than the article they explain.
 ---
 
 **Magic and machines.** The work: [@lovelace]
 
 > Lovelace, A. A. (1843). Notes to L. F. Menabrea, Sketch of the analytical engine. <i>Scientific Memoirs</i> 3. Classics in the History of Psychology, York University.
+
+Address: `https://psychclassics.yorku.ca/Lovelace/lovelace.htm`
 
 ## What it gives
 

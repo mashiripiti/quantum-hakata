@@ -1,13 +1,15 @@
 slug: library/maier
 title: Maier, Dechamps and Pflitsch, Observer effects, 2018
 part: 7 Library
-order: 68
+order: 69
 summary: A large experiment on whether people can influence a quantum source, with 12,571 participants.
 ---
 
 **Tests of oracles.** The work: [@maier]
 
 > Maier, M. A., Dechamps, M. C. and Pflitsch, M. (2018). Intentional observer effects on quantum randomness: a Bayesian analysis reveals evidence against micro-psychokinesis. <i>Frontiers in Psychology</i> 9, 379.
+
+Address: `https://pmc.ncbi.nlm.nih.gov/articles/PMC5872141`
 
 ## What it gives
 

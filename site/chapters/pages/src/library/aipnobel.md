@@ -1,13 +1,15 @@
 slug: library/aipnobel
 title: The 2025 Nobel Prize, American Institute of Physics
 part: 7 Library
-order: 215
+order: 246
 summary: A page of resources.
 ---
 
 **The machine.** The work: [@aipnobel]
 
 > American Institute of Physics (2025). 2025 Nobel Prize resources: Clarke, Devoret and Martinis.
+
+Address: `https://www.aip.org/nobel-prize-2025`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/maresun
 title: Marechera, Black sunlight, 1980
 part: 7 Library
-order: 145
+order: 161
 summary: The second book of Dambudzo Marechera, banned for a time in Zimbabwe.
 ---
 
 **Literature.** The work: [@maresun]
 
-> Marechera, D. (1980). <i>Black sunlight</i>. Heinemann, London. New edition Penguin, Johannesburg, 2009, 134 pages.
+> Marechera, D. (1980). <i>Black sunlight</i>. Heinemann, London, 117 pages. New edition Penguin, Johannesburg, 2009, 134 pages.
+
+Address: `https://archive.org/details/blacksunlight0000mare`
 
 ## What it gives
 
@@ -15,7 +17,7 @@ The passage on writing as though only one kind of reality subsisted, and the dou
 
 ## How far it was read
 
-Not seen. Known through [[library/pordzik|Pordzik, Not in the African image, 2012]]. Quoted from Pordzik (pages of 2009) and Vambe (pages of 1980). The book itself was not read.
+Read in part. Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page. Page numbers from Pordzik (2009) and Vambe (1980).
 
 ## With what care
 

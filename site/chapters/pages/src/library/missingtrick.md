@@ -1,13 +1,15 @@
 slug: library/missingtrick
 title: Missing a trick
 part: 7 Library
-order: 246
+order: 279
 summary: An article for psychologists.
 ---
 
 **Forecasts, scores and experiments.** The work: [@missingtrick]
 
 > Missing a trick: how psychology could benefit more from the paranormal. <i>The Psychologist</i>, British Psychological Society.
+
+Address: `https://www.bps.org.uk/psychologist/missing-trick-how-psychology-could-benefit-more-paranormal`
 
 ## What it gives
 

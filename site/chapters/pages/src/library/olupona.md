@@ -1,13 +1,15 @@
 slug: library/olupona
 title: Olupona, Ifa divination, 2005
 part: 7 Library
-order: 52
+order: 53
 summary: An article in the Encyclopedia of Religion by a leading historian of Yoruba religion.
 ---
 
 **Related systems.** The work: [@olupona]
 
 > Olupona, J. (2005). Divination: Ifa divination. In <i>Encyclopedia of Religion</i>.
+
+Address: `https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/divination-ifa-divination`
 
 ## What it gives
 

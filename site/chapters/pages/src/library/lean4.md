@@ -1,13 +1,15 @@
 slug: library/lean4
 title: De Moura and Ullrich, Lean 4, 2021
 part: 7 Library
-order: 230
+order: 263
 summary: The paper that presents the system.
 ---
 
 **Proof.** The work: [@lean4]
 
 > de Moura, L. and Ullrich, S. (2021). The Lean 4 theorem prover and programming language. <i>Automated Deduction, CADE 28</i>.
+
+Address: `https://lean-lang.org/papers/lean4.pdf`
 
 ## What it gives
 

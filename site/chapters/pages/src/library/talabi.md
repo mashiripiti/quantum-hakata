@@ -1,13 +1,15 @@
 slug: library/talabi
 title: Talabi, Africanfuturism, 2020
 part: 7 Library
-order: 153
+order: 181
 summary: A free anthology with a definition by Nnedi Okorafor.
 ---
 
 **Literature.** The work: [@talabi]
 
 > Talabi, W. (ed.) (2020). <i>Africanfuturism: an anthology</i>. Brittle Paper. With N. Okorafor's definitions of 2019.
+
+Address: `https://web.s3.wisc.edu/brittle-paper/prod/uploads/2020/10/Africanfuturism-An-Anthology-edited-by-Wole-Talabi.pdf`
 
 ## What it gives
 

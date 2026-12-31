@@ -9,6 +9,8 @@ summary: A study of divination in the homes of the Western Kalanga, with fieldwo
 
 > Werbner, R. P. (1973). The superabundance of understanding: Kalanga rhetoric and domestic divination. <i>American Anthropologist</i> 75 (5), 1414-1440.
 
+Address: `http://www.era.anthropology.ac.uk/Divination/Werbner/kalanga.html`
+
 ## What it gives
 
 The second complete list of sixteen falls, with praises; the reading of falls that did not come; the word for word record of how a series is argued.

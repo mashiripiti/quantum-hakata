@@ -1,13 +1,15 @@
 slug: library/nada
 title: The annual online
 part: 7 Library
-order: 259
+order: 292
 summary: The Online Books Page's record of the volumes that can be read freely.
 ---
 
 **Records and dates.** The work: [@nada]
 
 > The Online Books Page, University of Pennsylvania. Record of <i>NADA: The Southern Rhodesia Native Affairs Department Annual</i>.
+
+Address: `https://onlinebooks.library.upenn.edu/webbin/serial?id=nadazw`
 
 ## What it gives
 

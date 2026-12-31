@@ -9,6 +9,8 @@ summary: An illustrated handbook of tools, vessels, instruments and ornaments, w
 
 > Ellert, H. (1984). <i>The Material Culture of Zimbabwe</i>. Longman and Sam Gozo, Harare; pp. 21-23 and 122.
 
+Address: `https://archive.org/details/materialcultureo0000elle`
+
 ## What it gives
 
 Sets of four, eight and sixteen; the Ndebele word; the opinion that Chitokwadzima alone is an evil omen; the reference that led us to Caiado.

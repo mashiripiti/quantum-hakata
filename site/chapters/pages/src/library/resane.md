@@ -1,13 +1,15 @@
 slug: library/resane
 title: Resane, John Mbiti fifty years on, 2025
 part: 7 Library
-order: 114
+order: 115
 summary: A theological appraisal.
 ---
 
 **African philosophy and knowledge.** The work: [@resane]
 
 > Resane, K. T. (2025). John Mbiti: an African theologian fifty years and beyond. <i>Verbum et Ecclesia</i>.
+
+Address: `https://verbumetecclesia.org.za/index.php/ve/article/view/3494/8984`
 
 ## What it gives
 

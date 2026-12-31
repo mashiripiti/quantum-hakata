@@ -1,13 +1,15 @@
 slug: library/ots
 title: Todd, OpenTimestamps, 2016
 part: 7 Library
-order: 260
+order: 293
 summary: The author explains his system.
 ---
 
 **Records and dates.** The work: [@ots]
 
 > Todd, P. (2016). OpenTimestamps: scalable, trust-minimized, distributed timestamping with Bitcoin.
+
+Address: `https://petertodd.org/2016/opentimestamps-announcement`
 
 ## What it gives
 

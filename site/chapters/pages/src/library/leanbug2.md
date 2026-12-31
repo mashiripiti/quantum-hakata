@@ -1,13 +1,15 @@
 slug: library/leanbug2
 title: A false proof that two checkers passed, 2026
 part: 7 Library
-order: 228
+order: 261
 summary: A second report.
 ---
 
 **Proof.** The work: [@leanbug2]
 
 > An AI 'disproof' of Collatz slipped past two proof checkers (2026). AI Bacon.
+
+Address: `https://aibacon.net/posts/lean-kernel-soundness-bug-ai-collatz-disproof-two-checkers.html`
 
 ## What it gives
 

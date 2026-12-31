@@ -1,13 +1,15 @@
 slug: library/turing39
 title: Turing, Ordinal logics, 1939
 part: 7 Library
-order: 127
+order: 128
 summary: The doctoral thesis.
 ---
 
 **Magic and machines.** The work: [@turing39]
 
 > Turing, A. M. (1939). Systems of logic based on ordinals. <i>Proceedings of the London Mathematical Society</i> 45, 161-228.
+
+Address: `https://sites.math.rutgers.edu/~zeilberg/akherim/TuringPhd.pdf`
 
 ## What it gives
 

@@ -1,0 +1,44 @@
+{
+ "slug": "library/nicholls",
+ "file": "pages/library--nicholls.html",
+ "title": "Nicholls, on doubles in Marechera, 2013",
+ "part": "7 Library",
+ "order": 174,
+ "summary": "An article that takes doubling for the key to the man and the work.",
+ "words": 244,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "nicholls"
+ ],
+ "links": [
+  "ideas/double",
+  "ideas/stone",
+  "ideas/unseen"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

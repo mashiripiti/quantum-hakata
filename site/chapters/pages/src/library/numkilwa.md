@@ -1,13 +1,15 @@
 slug: library/numkilwa
 title: Numista, coin of Kilwa
 part: 7 Library
-order: 187
+order: 216
 summary: A collectors' catalogue entry with the inscriptions and their translation.
 ---
 
 **Chance, lots and coins.** The work: [@numkilwa]
 
 > Numista. 1 fals, al-Hasan bin Sulayman, Kilwa Sultanate. Catalogue number 141806 (Album 1183).
+
+Address: `https://en.numista.com/141806`
 
 ## What it gives
 

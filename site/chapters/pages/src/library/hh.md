@@ -1,13 +1,15 @@
 slug: library/hh
 title: Hong and Henrich, Nuosu divination, 2024
 part: 7 Library
-order: 67
+order: 68
 summary: Field work among the Nuosu of south-west China, with counts of what diviners said and what clients accepted.
 ---
 
 **Tests of oracles.** The work: [@hh]
 
 > Hong, Z. and Henrich, J. (2024). Instrumentality, empiricism, and rationality in Nuosu divination. <i>Religion, Brain &amp; Behavior</i>.
+
+Address: `https://doi.org/10.1080/2153599X.2024.2363761`
 
 ## What it gives
 

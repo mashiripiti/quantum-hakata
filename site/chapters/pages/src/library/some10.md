@@ -1,13 +1,15 @@
 slug: library/some10
 title: Goodman, interview with Somé, 2010
 part: 7 Library
-order: 86
+order: 87
 summary: A long conversation in The Sun.
 ---
 
 **Religion, law and healing.** The work: [@some10]
 
 > Goodman, L. (2010). Between two worlds: Malidoma Somé on rites of passage. Interview. <i>The Sun</i>, July 2010.
+
+Address: `https://www.thesunmagazine.org/articles/22686-between-two-worlds`
 
 ## What it gives
 

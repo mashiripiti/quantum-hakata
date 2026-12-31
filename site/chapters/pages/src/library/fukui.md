@@ -1,13 +1,15 @@
 slug: library/fukui
 title: Fukui, The referee was right, and so was Lean, 2026
 part: 7 Library
-order: 231
+order: 264
 summary: An essay on peer review and machine proof, written within days of the events.
 ---
 
 **Proof.** The work: [@fukui]
 
 > Fukui, H. (2026). The referee was right, and so was Lean: proof, peer review, and the machine, 1665-2026. arXiv:2611.38553.
+
+Address: `https://arxiv.org/pdf/2611.38553`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/vambe
 title: Vambe, Black sunlight, 2000
 part: 7 Library
-order: 158
+order: 186
 summary: An essay on carnival and nationalism.
 ---
 
 **Literature.** The work: [@vambe]
 
 > Vambe, M. T. (2000). Dambudzo Marechera's <i>Black sunlight</i>: carnivalesque and the subversion of nationalist discourse of resistance in Zimbabwean literature. <i>Journal of Literary Studies</i> 16 (3-4).
+
+Address: `https://unisapressjournals.co.za/index.php/jls/article/download/12389/6102/62261`
 
 ## What it gives
 

@@ -1,13 +1,15 @@
 slug: library/mahayong
 title: Mahadevan and Yong, Probability, physics and the coin toss, 2011
 part: 7 Library
-order: 180
+order: 209
 summary: Two pages for physicists.
 ---
 
 **Chance, lots and coins.** The work: [@mahayong]
 
 > Mahadevan, L. and Yong, E. H. (2011). Probability, physics, and the coin toss. <i>Physics Today</i> 64 (7), 66-67.
+
+Address: `https://physicstoday.aip.org/quick-study/probability-physics-and-the-coin-toss`
 
 ## What it gives
 

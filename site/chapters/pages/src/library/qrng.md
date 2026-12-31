@@ -1,13 +1,15 @@
 slug: library/qrng
 title: Herrero-Collantes and Garcia-Escartin, Quantum random number generators, 2017
 part: 7 Library
-order: 172
+order: 201
 summary: The standard review.
 ---
 
 **Chance, lots and coins.** The work: [@qrng]
 
 > Herrero-Collantes, M. and Garcia-Escartin, J. C. (2017). Quantum random number generators. <i>Reviews of Modern Physics</i> 89, 015004. arXiv:1604.03304.
+
+Address: `https://arxiv.org/abs/1604.03304`
 
 ## What it gives
 

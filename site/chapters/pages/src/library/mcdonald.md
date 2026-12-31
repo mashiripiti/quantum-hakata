@@ -1,13 +1,15 @@
 slug: library/mcdonald
 title: McDonald, The Nobel laureate versus the graduate student, 2001
 part: 7 Library
-order: 221
+order: 254
 summary: The story of Bardeen and Josephson.
 ---
 
 **The machine.** The work: [@mcdonald]
 
 > McDonald, D. G. (2001). The Nobel laureate versus the graduate student. <i>Physics Today</i> 54 (7), 46-51.
+
+Address: `https://physicstoday.aip.org/features/the-nobel-laureate-versus-the-graduate-student`
 
 ## What it gives
 

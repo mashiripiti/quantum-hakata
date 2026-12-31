@@ -1,13 +1,15 @@
 slug: library/earthseed
 title: Earthseed
 part: 7 Library
-order: 136
+order: 146
 summary: An encyclopaedia article on the religion in two novels by Octavia Butler.
 ---
 
 **Literature.** The work: [@earthseed]
 
 > Earthseed (O. E. Butler, 1993 and 1998). Wikipedia, English.
+
+Address: `https://en.wikipedia.org/wiki/Earthseed`
 
 ## What it gives
 

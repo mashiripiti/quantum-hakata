@@ -1,13 +1,15 @@
 slug: library/tzara
 title: Tzara, To make a Dadaist poem, 1920
 part: 7 Library
-order: 190
+order: 219
 summary: A recipe with a newspaper and a pair of scissors.
 ---
 
 **Chance, lots and coins.** The work: [@tzara]
 
 > Tzara, T. (1920). To make a Dadaist poem. Modernist Commons, yale:352.
+
+Address: `https://modernistcommons.ca/`
 
 ## What it gives
 
