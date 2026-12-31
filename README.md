@@ -27,6 +27,8 @@ Hakata are four carved tablets used for divination in Zimbabwe and neighbouring 
 
 ## Reproduction
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mashiripiti/quantum-hakata/blob/main/notebooks/Hakata.ipynb) `notebooks/Hakata.ipynb` repeats the main calculations in a browser, without an account of IBM. The full set of checks:
+
 ```
 cd code
 sha256sum -c ../locked/SHA256SUMS                            # the locked files
