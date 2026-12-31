@@ -1,4 +1,4 @@
-# Quantum Hakata
+# Hakata
 
 [![Proof and checks](https://github.com/mashiripiti/quantum-hakata/actions/workflows/checks.yml/badge.svg)](https://github.com/mashiripiti/quantum-hakata/actions/workflows/checks.yml)
 
