@@ -1,5 +1,5 @@
 // What the figures share: the frame with its reading line and controls, the eye that a hand can lead, and start, pause and dispose.
-import * as T from "three"; import { figure, figs, run, still } from "./stage.js"; import { lights } from "./slab.js"; import { wake as wakeSound, mute } from "./knock.js";
+import * as T from "three"; import { figure, figs, run, still } from "./stage.js"; import { lights } from "./slab.js"; import { wake as wakeSound } from "./knock.js";
 export const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), clamp = T.MathUtils.clamp, damp = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt)), smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }; let running = false;
 /* the frame. make(canvas, frame) builds the figure and returns { tick, dispose, ... } */
@@ -10,8 +10,6 @@ export function frame(host, label, { ratio = 1.42 } = {}) {
     button(t, h, to = bar) { const b = el("button", "", t); b.type = "button"; b.onclick = () => { wakeSound(); h(b); X.f?.wake(1); }; to.append(b); return b; },
     group(t) { const g = el("span", "one"); g.append(el("i", "", t)); bar.append(g); return g; },
     choice(list, h, first = 0, to = bar) { const B = list.map((t, i) => X.button(t, () => { pick(i); h(i); }, to)), pick = i => B.forEach((b, k) => b.setAttribute("aria-pressed", k === i)); pick(first); return { B, pick }; },
-    /* things sound when they strike; whoever wants silence presses here */
-    soundButton() { const b = X.button("Sound off", () => { b.textContent = mute() ? "Sound on" : "Sound off"; }); return b; },
     tag(c = "ghost-tag") { const s = el("span", c); tags.append(s); return s; },
     /* puts a tag at a point of the room */
     pin(s, p, cam, show = 1, dy = -100) { if (!show) { s.style.opacity = 0; return; } const q = p.clone().project(cam), w = canvas.clientWidth, h = canvas.clientHeight, hw = s.offsetWidth / 2 + 4; s.style.transform = `translate(${clamp((q.x + 1) / 2 * w, hw, w - hw).toFixed(1)}px,${((1 - q.y) / 2 * h).toFixed(1)}px) translate(-50%,${dy}%)`; s.style.opacity = show; },

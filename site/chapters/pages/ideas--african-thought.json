@@ -1,0 +1,100 @@
+{
+ "slug": "ideas/african-thought",
+ "file": "pages/ideas--african-thought.html",
+ "title": "African thought and science: who may compare what",
+ "part": "0 Ideas",
+ "order": 6,
+ "summary": "The long argument over whether an oracle is a failed science, a different game, or the wrong half of an unfair comparison. Shona and other African thinkers first, then Horton, Winch and Evans-Pritchard, and what the argument asks of an experiment like this one.",
+ "words": 2381,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-question-put-first",
+   "text": "The question put first"
+  },
+  {
+   "level": 3,
+   "id": "a-shona-philosophy-written-by-a-philosopher",
+   "text": "A Shona philosophy, written by a philosopher"
+  },
+  {
+   "level": 3,
+   "id": "what-counts-as-philosophy",
+   "text": "What counts as philosophy"
+  },
+  {
+   "level": 3,
+   "id": "horton-the-closed-and-the-open",
+   "text": "Horton: the closed and the open"
+  },
+  {
+   "level": 3,
+   "id": "wiredu-compare-like-with-like",
+   "text": "Wiredu: compare like with like"
+  },
+  {
+   "level": 3,
+   "id": "winch-and-evans-pritchard-is-it-a-prediction-at-all",
+   "text": "Winch and Evans-Pritchard: is it a prediction at all?"
+  },
+  {
+   "level": 3,
+   "id": "mbiti-is-there-a-future-to-be-known",
+   "text": "Mbiti: is there a future to be known?"
+  },
+  {
+   "level": 3,
+   "id": "technology-from-here",
+   "text": "Technology from here"
+  },
+  {
+   "level": 3,
+   "id": "the-binary-question",
+   "text": "The binary question"
+  },
+  {
+   "level": 3,
+   "id": "what-this-asks-of-us",
+   "text": "What this asks of us"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "mungwini",
+  "mungwini19",
+  "iephunhu",
+  "hountondji",
+  "mudimbe",
+  "horton67",
+  "wiredu",
+  "ep",
+  "winch",
+  "mounce",
+  "mbiti",
+  "resane",
+  "mavhunga14",
+  "mavhunga17",
+  "croucamp"
+ ],
+ "links": [
+  "ch4",
+  "ch3",
+  "method/questions",
+  "ch2",
+  "ideas/computer-magic",
+  "ch9"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Mungwini's section on divination and knowledge (p. 127) could not be obtained and is the most important reading still missing here.",
+  "Evans-Pritchard is known on this site only through others.",
+  "Ron Eglash's African Fractals was not read; only a critique of one of its arguments was."
+ ],
+ "data": []
+}

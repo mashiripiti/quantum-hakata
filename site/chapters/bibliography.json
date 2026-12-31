@@ -1,4 +1,25 @@
 {
+ "aaserud": {
+  "status": "read",
+  "text": "Aaserud, F. Niels Bohr and Confucius. Niels Bohr Archive, Copenhagen.",
+  "url": "https://nbarchive.ku.dk/doc/Aaserud-confucius.pdf",
+  "via": null,
+  "note": null
+ },
+ "sicp": {
+  "status": "part",
+  "text": "Abelson, H., Sussman, G. J. and Sussman, J. (1996). <i>Structure and interpretation of computer programs</i>, 2nd edition. MIT Press. Chapter 1.",
+  "url": "https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Structure_and_Interpretation_of_Computer_Programs_(Abelson_Sussman_and_Sussman)/01%3A_Building_Abstractions_with_Procedures",
+  "via": null,
+  "note": null
+ },
+ "dick76": {
+  "status": "read",
+  "text": "An interview with Philip K. Dick (1976).",
+  "url": "https://philipdick.com/mirror/websites/pkdweb/The%20Mainstream%20that%20through%20the%20ghetto%20flows.htm",
+  "via": null,
+  "note": null
+ },
  "ascher": {
   "status": "via",
   "text": "Ascher, M. (1997). Malagasy <i>sikidy</i>: a case in ethnomathematics. <i>Historia Mathematica</i> 24.",
@@ -17,6 +38,13 @@
   "status": "read",
   "text": "Avigad, J. (2023). Mathematics and the formal turn. arXiv:2311.00007.",
   "url": "https://arxiv.org/abs/2311.00007",
+  "via": null,
+  "note": null
+ },
+ "ballentine": {
+  "status": "part",
+  "text": "Ballentine, L. E. (2019). A meeting with Wigner. arXiv:1903.00392.",
+  "url": "https://arxiv.org/abs/1903.00392",
   "via": null,
   "note": null
  },
@@ -45,6 +73,13 @@
   "status": "read",
   "text": "Born, M. (1926). Zur Quantenmechanik der Stoßvorgänge. <i>Zeitschrift für Physik</i> 37, 863-867. Read in the English translation of D. H. Delphenich.",
   "url": "https://www.neo-classical-physics.info/uploads/3/0/6/5/3065888/born_-_qm_for_collisions_i.pdf",
+  "via": null,
+  "note": null
+ },
+ "bould": {
+  "status": "read",
+  "text": "Bould, M. (2015). African science fiction 101, and pages tagged Dambudzo Marechera.",
+  "url": "https://markbould.com/tag/dambudzo-marechera/",
   "via": null,
   "note": null
  },
@@ -89,6 +124,13 @@
   "url": "https://archive.org/details/dli.ernet.535585",
   "via": null,
   "note": "We read pp. 39-53. The names of the writer and of the correspondent and the date, 15 December 1561, are taken from Ellert (1984), who follows Beach (1980)."
+ },
+ "cardano": {
+  "status": "read",
+  "text": "Cardano, G. (written in the 16th century, printed 1663). <i>Liber de ludo aleae</i>. As presented by D. Bowman. Mathematical Association of America.",
+  "url": "https://old.maa.org/sites/default/files/pdf/upload_library/46/Bowman_Cardano_ed.pdf",
+  "via": null,
+  "note": null
  },
  "carlson": {
   "status": "part",
@@ -153,6 +195,13 @@
   "via": null,
   "note": null
  },
+ "ninebillion": {
+  "status": "via",
+  "text": "Clarke, A. C. (1953). The nine billion names of God. In F. Pohl (ed.), <i>Star science fiction stories</i>. Ballantine, New York.",
+  "url": "https://en.wikipedia.org/wiki/The_Nine_Billion_Names_of_God",
+  "via": "wikinine",
+  "note": "The story was not reread; its plot and closing line are taken from the article below."
+ },
  "cleveland": {
   "status": "read",
   "text": "Cleveland Museum of Art. Divination tray (<i>opon Ifá</i>), 1993.235.",
@@ -160,10 +209,52 @@
   "via": null,
   "note": null
  },
+ "wignerwiki": {
+  "status": "read",
+  "text": "Consciousness causes collapse. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Consciousness_causes_collapse",
+  "via": null,
+  "note": null
+ },
+ "dick74": {
+  "status": "read",
+  "text": "Cover, A. B. (1974). Vertex interviews Philip K. Dick. <i>Vertex</i> 1 (6), February.",
+  "url": "https://hex.ooo/library/vertex_pkd.html",
+  "via": null,
+  "note": null
+ },
  "zimcode": {
   "status": "read",
   "text": "Criminal Law (Codification and Reform) Act, Zimbabwe, no. 23 of 2004, in force from 1 July 2006. Chapter V, part VI, sections 97-102. Extract distributed by Veritas.",
   "url": "https://ntjwg.uwazi.io/api/files/1551337643509dcxw5u01idi.pdf",
+  "via": null,
+  "note": null
+ },
+ "croucamp": {
+  "status": "read",
+  "text": "Croucamp, A. Traditional African divination systems as information technology. Reprinted by herri.",
+  "url": "https://admin.herri.org.za/wp-content/uploads/2022/12/Traditional-African-divination-systems-as-information-technology_0.pdf",
+  "via": null,
+  "note": "The copy bears no date."
+ },
+ "daemon": {
+  "status": "read",
+  "text": "Daemon (computing). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Daemon_(computing)",
+  "via": null,
+  "note": null
+ },
+ "wikimare": {
+  "status": "read",
+  "text": "Dambudzo Marechera. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Dambudzo_Marechera",
+  "via": null,
+  "note": null
+ },
+ "david55": {
+  "status": "read",
+  "text": "David, F. N. (1955). Studies in the history of probability and statistics. I. Dicing and gaming. <i>Biometrika</i> 42, 1-15.",
+  "url": "https://www.esev.ipv.pt/mat1ciclo/textos/historia%20da%20matematica/Studies_in_the_History_of_Probability_and_Statistics_I._Dicing_and_Gaming.pdf",
   "via": null,
   "note": null
  },
@@ -178,6 +269,13 @@
   "status": "read",
   "text": "Diaconis, P., Holmes, S. and Montgomery, R. (2007). Dynamical bias in the coin toss. <i>SIAM Review</i> 49 (2), 211-235.",
   "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/diaconis_coinbias.pdf",
+  "via": null,
+  "note": null
+ },
+ "dick65": {
+  "status": "read",
+  "text": "Dick, P. K. (1965). Schizophrenia and the Book of Changes.",
+  "url": "https://sibyleyes.wordpress.com/2013/02/03/schizophrenia-the-book-of-changes/",
   "via": null,
   "note": null
  },
@@ -209,6 +307,13 @@
   "via": null,
   "note": null
  },
+ "mavhunga14": {
+  "status": "read",
+  "text": "Dizikes, P. (2014). The overlooked history of African technology. MIT News, 6 October 2014. On C. C. Mavhunga, <i>Transient workspaces</i>.",
+  "url": "https://news.mit.edu/2014/clapperton-mavhunga-book-african-technology-1006",
+  "via": null,
+  "note": null
+ },
  "santos": {
   "status": "read",
   "text": "dos Santos, J. (1609). <i>Ethiopia Oriental</i>. Évora. Portuguese text and English translation in G. M. Theal (ed.), <i>Records of South-Eastern Africa</i>, vol. VII (1901), Government of the Cape Colony; book I, chapter XIV, pp. 29-30 and 211.",
@@ -227,6 +332,13 @@
   "status": "read",
   "text": "Eagle, A. (2018). Chance versus randomness. <i>Stanford Encyclopedia of Philosophy</i>.",
   "url": "https://plato.stanford.edu/entries/chance-randomness/",
+  "via": null,
+  "note": null
+ },
+ "earthseed": {
+  "status": "read",
+  "text": "Earthseed (O. E. Butler, 1993 and 1998). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Earthseed",
   "via": null,
   "note": null
  },
@@ -265,11 +377,25 @@
   "via": null,
   "note": null
  },
+ "santo": {
+  "status": "read",
+  "text": "Espírito Santo, D. (2019). Divination. <i>Open Encyclopedia of Anthropology</i>.",
+  "url": "https://www.anthroencyclopedia.com/entry/divination",
+  "via": null,
+  "note": null
+ },
  "ep": {
   "status": "via",
   "text": "Evans-Pritchard, E. E. (1937). <i>Witchcraft, Oracles and Magic among the Azande</i>. Clarendon Press, Oxford; pp. 260, 299-302.",
   "url": "",
   "via": "shallit92",
+  "note": null
+ },
+ "musodza": {
+  "status": "read",
+  "text": "First science fiction novel in Shona. Nehanda Radio, 7 June 2011. On M. Musodza, <i>MunaHacha maive nei?</i>",
+  "url": "https://nehandaradio.com/2011/06/07/first-science-fiction-novel-in-shona/",
+  "via": null,
   "note": null
  },
  "fisher": {
@@ -278,6 +404,20 @@
   "url": "https://www.gwern.net/doc/statistics/decision/1937-fisher-thedesignofexperiments.pdf",
   "via": null,
   "note": null
+ },
+ "qbism": {
+  "status": "part",
+  "text": "Fuchs, C. A. and Stacey, B. C. (2016). QBism: quantum theory as a hero's handbook. arXiv:1612.07308.",
+  "url": "https://arxiv.org/abs/1612.07308",
+  "via": null,
+  "note": null
+ },
+ "gagiano": {
+  "status": "read",
+  "text": "Gagiano, A. (2002). Marecheran postmodernism: mocking the bad joke of \"African modernity\". <i>Journal of Literary Studies</i> 18 (1-2), 61-84.",
+  "url": "https://unisapressjournals.co.za/index.php/jls/article/download/12734/6282/64278",
+  "via": null,
+  "note": "Quotes Marechera from Veit-Wild's source book of 1992."
  },
  "gelfand59": {
   "status": "part",
@@ -314,10 +454,24 @@
   "via": null,
   "note": null
  },
+ "xenakis": {
+  "status": "read",
+  "text": "Gibson, B. (2022). The use of stochastic distributions in the instrumental works of Iannis Xenakis: between chance and intuition. University of Évora.",
+  "url": "https://rdpc.uevora.pt/handle/10174/34491",
+  "via": null,
+  "note": null
+ },
  "gneiting": {
   "status": "read",
   "text": "Gneiting, T. and Raftery, A. E. (2005). Strictly proper scoring rules, prediction, and estimation. Technical Report 463R, Department of Statistics, University of Washington; published in 2007 in the <i>Journal of the American Statistical Association</i> 102.",
   "url": "https://apps.dtic.mil/sti/pdfs/ADA454828.pdf",
+  "via": null,
+  "note": null
+ },
+ "golem": {
+  "status": "read",
+  "text": "Golem XIV (S. Lem, 1973 and 1981). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Golem_XIV",
   "via": null,
   "note": null
  },
@@ -349,6 +503,13 @@
   "via": null,
   "note": null
  },
+ "havel": {
+  "status": "read",
+  "text": "Havel, I. M. (1994). Remarks on Schrödinger's concept of consciousness. Center for Theoretical Study, Prague.",
+  "url": "https://www.cts.cuni.cz/~havel/work/schroe94.html",
+  "via": null,
+  "note": "Source of the passages from <i>What is life?</i> and <i>My view of the world</i>."
+ },
  "hensen": {
   "status": "part",
   "text": "Hensen, B. et al. (2015). Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. <i>Nature</i> 526.",
@@ -377,6 +538,20 @@
   "via": null,
   "note": null
  },
+ "horton67": {
+  "status": "part",
+  "text": "Horton, R. (1967). African traditional thought and Western science. Part II: the \"closed\" and \"open\" predicaments. <i>Africa</i> 37 (2), 155-187.",
+  "url": "http://lchc.ucsd.edu/mca/Mail/xmcamail.2012_07.dir/pdfyQ6xHy1ibQ.pdf",
+  "via": null,
+  "note": "Part II was read; Part I was not."
+ },
+ "hountondji": {
+  "status": "part",
+  "text": "Hountondji, P. J. (1996). <i>African philosophy: myth and reality</i>, 2nd edition. Indiana University Press, Bloomington.",
+  "url": "https://plato.stanford.edu/entries/africana/",
+  "via": null,
+  "note": "The prefaces were read."
+ },
  "calib": {
   "status": "read",
   "text": "Hour-by-hour calibration of IBM quantum processors. Compiled by GitHub user Flingocho from data of IBM; reading of 3 December 2026.",
@@ -391,6 +566,20 @@
   "via": null,
   "note": "Read pp. 383 and 388-391."
  },
+ "huchunjuzu": {
+  "status": "read",
+  "text": "Huchu, T. L. (2018). Njuzu. In I. W. Hartmann (ed.), <i>AfroSFv3</i>. Storytime. Printed in <i>The Johannesburg Review of Books</i>, 14 January 2019.",
+  "url": "https://johannesburgreviewofbooks.com/2019/01/14/new-short-fiction-njuzu-by-tl-huchu-excerpted-from-the-pan-african-science-fiction-anthology-afrosfv3/",
+  "via": null,
+  "note": null
+ },
+ "huchulib": {
+  "status": "read",
+  "text": "Huchu, T. L. (2021). The Zimbabwean magic behind <i>The library of the dead</i>. Pan Macmillan.",
+  "url": "https://www.panmacmillan.com/blogs/young-adult/library-of-the-dead-inspiration-t-l-huchu",
+  "via": null,
+  "note": null
+ },
  "hunt": {
   "status": "via",
   "text": "Hunt, N. A. (1950, 1954, 1962). On hakata, in <i>Native Affairs Department Annual</i> 27, 40-46; 31, 16-23; 39, 14-16.",
@@ -398,10 +587,24 @@
   "via": "vb96",
   "note": null
  },
+ "josephnjuzu": {
+  "status": "part",
+  "text": "Joseph, C. (2022). <i>Of water and water spirits in Southern African literature</i>. Thesis, University of the Witwatersrand, Johannesburg.",
+  "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/f0b42a5a-d43c-4276-95c6-8b63c7352469/content",
+  "via": null,
+  "note": null
+ },
  "kalangadict": {
   "status": "read",
   "text": "Kalanga dictionary, after J. T. Mathangwane. Entries <i>hakata</i>, <i>chilume</i>, <i>lulimi</i>, <i>shangu</i> and others.",
   "url": "https://www.kalanga.org",
+  "via": null,
+  "note": null
+ },
+ "kellynine": {
+  "status": "read",
+  "text": "Kelly, M. R. (2014). Arthur C. Clarke: two religious explorations.",
+  "url": "https://www.markrkelly.com/Blog/2014/10/29/arthur-c-clarke-two-religious-explorations/",
   "via": null,
   "note": null
  },
@@ -419,10 +622,24 @@
   "via": null,
   "note": null
  },
+ "kerckhoffs": {
+  "status": "read",
+  "text": "Kerckhoffs's principle. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle",
+  "via": null,
+  "note": null
+ },
  "bulawayo": {
   "status": "read",
   "text": "Khami Ruins, a guide. Bulawayo1872.",
   "url": "https://bulawayo1872.com/tourist/KhamiRuins.htm",
+  "via": null,
+  "note": null
+ },
+ "kleroterion": {
+  "status": "read",
+  "text": "Kleroterion. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Kleroterion",
   "via": null,
   "note": null
  },
@@ -433,10 +650,31 @@
   "via": null,
   "note": null
  },
+ "leguin": {
+  "status": "via",
+  "text": "Le Guin, U. K. (1969). <i>The left hand of darkness</i>. Ace, New York. With an introduction added in 1976.",
+  "url": "https://libarynth.org/the_left_hand_of_darkness",
+  "via": "litcharts",
+  "note": "Quoted from two published selections of passages. Pages as given by LitCharts, which does not name its edition."
+ },
+ "lem84": {
+  "status": "read",
+  "text": "Lem, S. (1984). Chance and order. <i>The New Yorker</i> 59, 30 January, 88-98.",
+  "url": "https://csc.ucdavis.edu/~chaos/courses/poci/Readings/Lem_CAO_NY1984.html",
+  "via": null,
+  "note": null
+ },
  "lindon": {
   "status": "read",
   "text": "Lindon, M. and Malek, A. (2022). Anytime-valid inference for multinomial count data. <i>Advances in Neural Information Processing Systems</i> 35. arXiv:2011.03567.",
   "url": "https://arxiv.org/abs/2011.03567",
+  "via": null,
+  "note": null
+ },
+ "lovelace": {
+  "status": "read",
+  "text": "Lovelace, A. A. (1843). Notes to L. F. Menabrea, Sketch of the analytical engine. <i>Scientific Memoirs</i> 3. Classics in the History of Psychology, York University.",
+  "url": "https://psychclassics.yorku.ca/Lovelace/lovelace.htm",
   "via": null,
   "note": null
  },
@@ -454,6 +692,13 @@
   "via": null,
   "note": null
  },
+ "main": {
+  "status": "read",
+  "text": "Main, R. Research on synchronicity: status and prospects. University of Essex repository.",
+  "url": "https://repository.essex.ac.uk/23721/1/Roderick%20Main%20--%20Research%20on%20synchronicity.pdf",
+  "via": null,
+  "note": null
+ },
  "wikisome": {
   "status": "read",
   "text": "Malidoma Patrice Somé. Wikipedia, English.",
@@ -467,6 +712,62 @@
   "url": "https://people.bu.edu/manfredi/MetaphysicalMigrations.pdf",
   "via": null,
   "note": "A draft by its author."
+ },
+ "iephunhu": {
+  "status": "read",
+  "text": "Mangena, F. Hunhu/ubuntu in the traditional thought of Southern Africa. <i>Internet Encyclopedia of Philosophy</i>.",
+  "url": "https://iep.utm.edu/hunhu-ubuntu-southern-african-thought/",
+  "via": null,
+  "note": null
+ },
+ "marehun": {
+  "status": "via",
+  "text": "Marechera, D. (1978). <i>The house of hunger</i>. Heinemann, London.",
+  "url": "https://en.wikipedia.org/wiki/The_House_of_Hunger",
+  "via": "veitbul",
+  "note": "The story Protista is known here through Veit-Wild and Joseph."
+ },
+ "maresun": {
+  "status": "via",
+  "text": "Marechera, D. (1980). <i>Black sunlight</i>. Heinemann, London. New edition Penguin, Johannesburg, 2009, 134 pages.",
+  "url": "https://archive.org/details/blacksunlight0000mare",
+  "via": "pordzik",
+  "note": "Quoted from Pordzik (pages of 2009) and Vambe (pages of 1980). The book itself was not read."
+ },
+ "marelec": {
+  "status": "read",
+  "text": "Marechera, D. (1987). The African writer's experience of European literature. <i>Zambezia</i> 14 (2), 99-105.",
+  "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol14n2%2Fjuz014002003.pdf",
+  "via": null,
+  "note": "Page numbers from the running heads of a scan; they may be one out."
+ },
+ "mareins": {
+  "status": "via",
+  "text": "Marechera, D. (1990). <i>The black insider</i>. Edited by F. Veit-Wild. Baobab, Harare.",
+  "url": "https://archive.org/details/blackinsider00mare",
+  "via": "pordzik",
+  "note": "Quoted from Pordzik and Pattison. The book itself was not read."
+ },
+ "mavhunga17": {
+  "status": "part",
+  "text": "Mavhunga, C. C. (ed.) (2017). <i>What do science, technology, and innovation mean from Africa?</i> MIT Press, Cambridge, Massachusetts. Introduction.",
+  "url": "https://direct.mit.edu/books/oa-edited-volume/3757/What-Do-Science-Technology-and-Innovation-Mean",
+  "via": null,
+  "note": null
+ },
+ "mbiti": {
+  "status": "via",
+  "text": "Mbiti, J. S. (1969). <i>African religions and philosophy</i>. Heinemann, London.",
+  "url": "",
+  "via": "resane",
+  "note": "Pages are those of the edition of 2010 used by Resane."
+ },
+ "menander": {
+  "status": "read",
+  "text": "Menander, <i>Monostichoi</i> 726, in Cicero, <i>Letters to Atticus</i> 1.12.1. Database of code-switching in Roman literature, University of Cambridge.",
+  "url": "https://csrl.classics.cam.ac.uk/detail.php?id=790",
+  "via": null,
+  "note": null
  },
  "met": {
   "status": "read",
@@ -482,6 +783,20 @@
   "via": "vs",
   "note": null
  },
+ "mounce": {
+  "status": "read",
+  "text": "Mounce, H. O. (1973). Understanding a primitive society. <i>Philosophy</i> 48, 347-362.",
+  "url": "https://www.cambridge.org/core/journals/philosophy/article/understanding-a-primitive-society/EA5612592C672622E38B19DFD2129A5A",
+  "via": null,
+  "note": "Read for its account of Winch."
+ },
+ "mudimbe": {
+  "status": "part",
+  "text": "Mudimbe, V. Y. (1988). <i>The invention of Africa: gnosis, philosophy, and the order of knowledge</i>. Indiana University Press, Bloomington.",
+  "url": "https://en.wikipedia.org/wiki/V._Y._Mudimbe",
+  "via": null,
+  "note": "The introduction was read."
+ },
  "mj": {
   "status": "read",
   "text": "MuJoCo, version 4.2. Google DeepMind.",
@@ -489,10 +804,45 @@
   "via": null,
   "note": "Rigid-body dynamics of the falls."
  },
+ "musodza16": {
+  "status": "read",
+  "text": "MunaHacha maive nei? The first speculative fiction novel in ChiShona re-published. Bulawayo24, 2016.",
+  "url": "https://bulawayo24.com/index-id-entertainment-sc-arts-byo-87555.html",
+  "via": null,
+  "note": null
+ },
+ "mungwini": {
+  "status": "part",
+  "text": "Mungwini, P. (2019). <i>Indigenous Shona philosophy: reconstructive insights</i>. NISC, Makhanda.",
+  "url": "https://nisc.com/media/docs/166684925727.pdf",
+  "via": null,
+  "note": "Contents, preface and the first pages were read. The section on divination and knowledge, p. 127, was not available."
+ },
+ "mungwini19": {
+  "status": "part",
+  "text": "Mungwini, P. et al. (2019). The question of epistemic decolonization: a symposium. <i>Journal of World Philosophies</i> 4, 70-105.",
+  "url": "https://scholarworks.iu.edu/iupjournals/index.php/jwp/article/view/3116",
+  "via": null,
+  "note": null
+ },
+ "arp": {
+  "status": "read",
+  "text": "Museum of Modern Art, New York. Jean (Hans) Arp, <i>Untitled (Collage with squares arranged according to the laws of chance)</i>, 1916-17.",
+  "url": "https://www.moma.org/collection/works/37013",
+  "via": null,
+  "note": null
+ },
  "moyer": {
   "status": "read",
   "text": "Museum of Witchcraft and Magic, Boscastle. Object 3874, with a description of the procedure by E. Moyer.",
   "url": "https://museumofwitchcraftandmagic.co.uk/object/opon-ifa-or-geomantic-divination-tray-from-nigeria/",
+  "via": null,
+  "note": null
+ },
+ "cagewiki": {
+  "status": "read",
+  "text": "Music of Changes. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Changes",
   "via": null,
   "note": null
  },
@@ -502,6 +852,20 @@
   "url": "https://csrc.nist.gov/projects/interoperable-randomness-beacons/beacon-20",
   "via": null,
   "note": null
+ },
+ "nocloning": {
+  "status": "read",
+  "text": "No-cloning theorem. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/No-cloning_theorem",
+  "via": null,
+  "note": null
+ },
+ "norton": {
+  "status": "read",
+  "text": "Norton, J. D. Lotteries, bookmaking and ancient randomizers: local and global analyses of chance. University of Pittsburgh.",
+  "url": "https://sites.pitt.edu/~jdnorton/papers/lotteries_randomizers.pdf",
+  "via": null,
+  "note": "Page numbers of the author's manuscript."
  },
  "nosek": {
   "status": "read",
@@ -521,6 +885,55 @@
   "status": "read",
   "text": "Olupona, J. (2005). Divination: Ifa divination. In <i>Encyclopedia of Religion</i>.",
   "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/divination-ifa-divination",
+  "via": null,
+  "note": null
+ },
+ "pattison": {
+  "status": "part",
+  "text": "Pattison, D. (1998). <i>From Rhodesia to Zimbabwe via Oxford and London: a study of the career of Dambudzo Marechera</i>. PhD thesis, University of Hull.",
+  "url": "https://hull-repository.worktribe.com/OutputFile/4210602",
+  "via": null,
+  "note": null
+ },
+ "paulieffect": {
+  "status": "read",
+  "text": "Pauli effect. Wikipedia, English. With references to the biographies by C. P. Enz and the published letters.",
+  "url": "https://en.wikipedia.org/wiki/Pauli_effect",
+  "via": null,
+  "note": null
+ },
+ "pordzik": {
+  "status": "read",
+  "text": "Pordzik, R. (2012). Not in the African image: utopia, dystopia and the politics of destructive excess in the novels of Dambudzo Marechera. <i>Spaces of Utopia</i>, second series, 1, 18-33.",
+  "url": "https://ler.letras.up.pt/uploads/ficheiros/10635.pdf",
+  "via": null,
+  "note": null
+ },
+ "decoherence": {
+  "status": "read",
+  "text": "Quantum decoherence. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_decoherence",
+  "via": null,
+  "note": null
+ },
+ "egan": {
+  "status": "read",
+  "text": "Quarantine (G. Egan, 1992). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Quarantine_(Greg_Egan_novel)",
+  "via": null,
+  "note": null
+ },
+ "resane": {
+  "status": "read",
+  "text": "Resane, K. T. (2025). John Mbiti: an African theologian fifty years and beyond. <i>Verbum et Ecclesia</i>.",
+  "url": "https://verbumetecclesia.org.za/index.php/ve/article/view/3494/8984",
+  "via": null,
+  "note": null
+ },
+ "sortes": {
+  "status": "read",
+  "text": "Review of A. Luijendijk and W. E. Klingshirn (eds), <i>My lots are in thy hands: sortilege and its practitioners in late antiquity</i> (Brill, 2019). <i>Bryn Mawr Classical Review</i> 2019.09.47.",
+  "url": "https://bmcr.brynmawr.edu/2019/2019.09.47",
   "via": null,
   "note": null
  },
@@ -550,6 +963,13 @@
   "text": "Sanderson, J. (1860). In <i>Journal of the Royal Geographical Society</i> 30, p. 243.",
   "url": "",
   "via": "dsaedolos",
+  "note": null
+ },
+ "schucking": {
+  "status": "read",
+  "text": "Schucking, E. (2002). Review of C. A. Meier (ed.), <i>Atom and archetype: the Pauli/Jung letters, 1932-1958</i>. <i>Physics Today</i> 55 (9), 62.",
+  "url": "https://physicstoday.aip.org/reviews/atom-and-archetype-the-pauli-jung-letters-1932-1958",
+  "via": null,
   "note": null
  },
  "shallit92": {
@@ -591,6 +1011,13 @@
   "status": "read",
   "text": "Sibanda, F. (2018). The legality of witchcraft allegations in colonial and postcolonial Zimbabwe. In M. C. Green, T. J. Gunn and M. Hill (eds), <i>Religion, law and security in Africa</i>, 297-313. African Sun Media.",
   "url": "https://doi.org/10.18820/9781928314431/20",
+  "via": null,
+  "note": null
+ },
+ "simmel": {
+  "status": "read",
+  "text": "Simmel, G. (1906). The sociology of secrecy and of secret societies. <i>American Journal of Sociology</i> 11, 441-498.",
+  "url": "https://brocku.ca/MeadProject/Simmel/Simmel_1906.html",
   "via": null,
   "note": null
  },
@@ -636,6 +1063,27 @@
   "via": null,
   "note": null
  },
+ "strlew": {
+  "status": "part",
+  "text": "Strickland, L. and Lewis, H. R. (2022). <i>Leibniz on binary: the invention of computer arithmetic</i>. MIT Press, Cambridge, Massachusetts.",
+  "url": "https://philarchive.org/archive/STRLOB",
+  "via": null,
+  "note": null
+ },
+ "synch": {
+  "status": "read",
+  "text": "Synchronicity. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Synchronicity",
+  "via": null,
+  "note": null
+ },
+ "talabi": {
+  "status": "part",
+  "text": "Talabi, W. (ed.) (2020). <i>Africanfuturism: an anthology</i>. Brittle Paper. With N. Okorafor's definitions of 2019 and T. L. Huchu's story Egoli.",
+  "url": "https://web.s3.wisc.edu/brittle-paper/prod/uploads/2020/10/Africanfuturism-An-Anthology-edited-by-Wole-Talabi.pdf",
+  "via": null,
+  "note": null
+ },
  "tamura": {
   "status": "read",
   "text": "Tamura, K. and Shikano, Y. (2019). Quantum random numbers generated by a cloud superconducting quantum computer. arXiv:1906.04410.",
@@ -647,6 +1095,34 @@
   "status": "read",
   "text": "Tengan, A. B. (2018). <i>Of life and health: the language of art and religion in an African medical system</i>. Berghahn, New York. Introduction.",
   "url": "https://www.berghahnbooks.com/downloads/intros/TenganOf_intro.pdf",
+  "via": null,
+  "note": null
+ },
+ "lastquestion": {
+  "status": "read",
+  "text": "The last question (I. Asimov, 1956). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_Last_Question",
+  "via": null,
+  "note": null
+ },
+ "litcharts": {
+  "status": "part",
+  "text": "<i>The left hand of darkness</i>: quotations, and chapter 5. LitCharts.",
+  "url": "https://www.litcharts.com/lit/the-left-hand-of-darkness/quotes",
+  "via": null,
+  "note": null
+ },
+ "wikihigh": {
+  "status": "read",
+  "text": "The man in the high castle. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_Man_in_the_High_Castle",
+  "via": null,
+  "note": null
+ },
+ "wikinine": {
+  "status": "read",
+  "text": "The nine billion names of God. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_Nine_Billion_Names_of_God",
   "via": null,
   "note": null
  },
@@ -678,6 +1154,20 @@
   "via": "gelfand64",
   "note": null
  },
+ "turing39": {
+  "status": "part",
+  "text": "Turing, A. M. (1939). Systems of logic based on ordinals. <i>Proceedings of the London Mathematical Society</i> 45, 161-228.",
+  "url": "https://sites.math.rutgers.edu/~zeilberg/akherim/TuringPhd.pdf",
+  "via": null,
+  "note": null
+ },
+ "turing50": {
+  "status": "read",
+  "text": "Turing, A. M. (1950). Computing machinery and intelligence. <i>Mind</i> 59, 433-460.",
+  "url": "https://cs.mcgill.ca/~dprecup/courses/AI/Materials/turing1950.pdf",
+  "via": null,
+  "note": null
+ },
  "tutani": {
   "status": "read",
   "text": "Tutani, C. (2013). Chavunduka was a complete humanist. <i>NewsDay</i>, Harare, January 2013.",
@@ -685,10 +1175,24 @@
   "via": null,
   "note": null
  },
+ "tzara": {
+  "status": "read",
+  "text": "Tzara, T. (1920). To make a Dadaist poem. Modernist Commons, yale:352.",
+  "url": "https://modernistcommons.ca/",
+  "via": null,
+  "note": null
+ },
  "unesco": {
   "status": "read",
   "text": "UNESCO. Ifa divination system. Representative List of the Intangible Cultural Heritage of Humanity, proclaimed 2005, inscribed 2008.",
   "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146",
+  "via": null,
+  "note": null
+ },
+ "vambe": {
+  "status": "read",
+  "text": "Vambe, M. T. (2000). Dambudzo Marechera's <i>Black sunlight</i>: carnivalesque and the subversion of nationalist discourse of resistance in Zimbabwean literature. <i>Journal of Literary Studies</i> 16 (3-4).",
+  "url": "https://unisapressjournals.co.za/index.php/jls/article/download/12389/6102/62261",
   "via": null,
   "note": null
  },
@@ -706,10 +1210,24 @@
   "via": null,
   "note": "Read in the author's version."
  },
+ "veitbul": {
+  "status": "read",
+  "text": "Veit-Wild, F. (1987). Words as bullets: the writings of Dambudzo Marechera. <i>Zambezia</i> 14 (2), 113-120.",
+  "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol14n2%2Fjuz014002004.pdf",
+  "via": null,
+  "note": null
+ },
  "vs": {
   "status": "read",
   "text": "Vollweiler, L. G. and Sanchez, A. B. (1983). Divination: \"adaptive\" from whose perspective? <i>Ethnology</i> 22, 193-209.",
   "url": "https://doi.org/10.2307/3773462",
+  "via": null,
+  "note": null
+ },
+ "vonneumann": {
+  "status": "read",
+  "text": "von Neumann, J. (1951). Various techniques used in connection with random digits. Reprinted in <i>Collected works</i> V, 768-770.",
+  "url": "https://mcnpx.lanl.gov/pdf_files/InBook_Computing_1961_Neumann_JohnVonNeumannCollectedWorks_VariousTechniquesUsedinConnectionwithRandomDigits.pdf",
   "via": null,
   "note": null
  },
@@ -726,6 +1244,13 @@
   "url": "http://www.era.anthropology.ac.uk/Divination/Werbner/kalanga.html",
   "via": null,
   "note": null
+ },
+ "wheeler": {
+  "status": "read",
+  "text": "Wheeler, J. A. (1989). Information, physics, quantum: the search for links. <i>Proceedings of the 3rd International Symposium on the Foundations of Quantum Mechanics</i>, Tokyo.",
+  "url": "https://philarchive.org/archive/WHEIPQ",
+  "via": null,
+  "note": "Pages as printed in the copy read, 309-336."
  },
  "commons": {
   "status": "read",
@@ -748,6 +1273,20 @@
   "via": null,
   "note": "Used for dates that we could not check at their sources."
  },
+ "winch": {
+  "status": "via",
+  "text": "Winch, P. (1964). Understanding a primitive society. <i>American Philosophical Quarterly</i> 1, 307-324.",
+  "url": "",
+  "via": "mounce",
+  "note": null
+ },
+ "wiredu": {
+  "status": "read",
+  "text": "Wiredu, K. (1997). How not to compare African traditional thought with Western thought. <i>Transition</i> 75/76, 320-327.",
+  "url": "https://warwick.ac.uk/fac/soc/philosophy/research/worldphilosophies/readinggroup/wiredu-compareafricantraditional-1997.pdf",
+  "via": null,
+  "note": null
+ },
  "herald06": {
   "status": "read",
   "text": "Witchcraft Act amendment hailed. <i>The Herald</i>, Harare, 10 May 2006. Reprinted by World Wide Religious News.",
@@ -769,10 +1308,24 @@
   "via": null,
   "note": null
  },
+ "zkproof": {
+  "status": "read",
+  "text": "Zero-knowledge proof. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
+  "via": null,
+  "note": null
+ },
  "khami": {
   "status": "read",
   "text": "Zimbabwe Field Guide. Khami (Khame) Ruins.",
   "url": "https://www.zimfieldguide.com/node/53",
+  "via": null,
+  "note": null
+ },
+ "ozbilen": {
+  "status": "read",
+  "text": "Özbilen, D. K. (2024). Exploring Afrojujuism in Amos Tutuola's <i>My life in the bush of ghosts</i>. <i>Disiplinlerarası Afrika Çalışmaları Dergisi</i> 2 (2), 95-114.",
+  "url": "https://afrikacalismalari.com/index.php/pub/article/download/37/29",
   "via": null,
   "note": null
  }

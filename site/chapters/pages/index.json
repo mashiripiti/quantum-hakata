@@ -27,6 +27,42 @@
   "words": 1282
  },
  {
+  "slug": "ideas/marechera",
+  "file": "pages/ideas--marechera.html",
+  "title": "Dambudzo Marechera: chance decides better than we do",
+  "part": "0 Ideas",
+  "order": 4,
+  "summary": "The Zimbabwean writer who refused both the ancestors and the empire, and in doing so left the best sentences anyone has written about what this study does. Chance, doubles, metamorphosis, time, and the man-fish in the river.",
+  "words": 2241
+ },
+ {
+  "slug": "ideas/science-fiction",
+  "file": "pages/ideas--science-fiction.html",
+  "title": "Science fiction, or the wedding",
+  "part": "0 Ideas",
+  "order": 5,
+  "summary": "Monks who rent a computer to finish the names of God, foretellers who show how useless a right answer is, a novelist who let an oracle write his plot, and three Zimbabwean writers who carried one water spirit from a river to a laboratory and then to Ceres.",
+  "words": 3345
+ },
+ {
+  "slug": "ideas/african-thought",
+  "file": "pages/ideas--african-thought.html",
+  "title": "African thought and science: who may compare what",
+  "part": "0 Ideas",
+  "order": 6,
+  "summary": "The long argument over whether an oracle is a failed science, a different game, or the wrong half of an unfair comparison. Shona and other African thinkers first, then Horton, Winch and Evans-Pritchard, and what the argument asks of an experiment like this one.",
+  "words": 2381
+ },
+ {
+  "slug": "ideas/physicists",
+  "file": "pages/ideas--physicists.html",
+  "title": "Physicists at the border",
+  "part": "0 Ideas",
+  "order": 7,
+  "summary": "Pauli and his dreams, Bohr and his coat of arms, Schrödinger and the one mind, Wheeler’s twenty questions, Wigner and what he took back. What each said, when, and what physics has kept.",
+  "words": 2081
+ },
+ {
   "slug": "method",
   "file": "pages/method.html",
   "title": "The method, step by step",

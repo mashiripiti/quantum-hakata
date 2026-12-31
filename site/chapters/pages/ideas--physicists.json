@@ -1,0 +1,90 @@
+{
+ "slug": "ideas/physicists",
+ "file": "pages/ideas--physicists.html",
+ "title": "Physicists at the border",
+ "part": "0 Ideas",
+ "order": 7,
+ "summary": "Pauli and his dreams, Bohr and his coat of arms, Schrödinger and the one mind, Wheeler’s twenty questions, Wigner and what he took back. What each said, when, and what physics has kept.",
+ "words": 2081,
+ "headings": [
+  {
+   "level": 3,
+   "id": "why-the-border-exists",
+   "text": "Why the border exists"
+  },
+  {
+   "level": 3,
+   "id": "pauli-the-critic-who-dreamt",
+   "text": "Pauli: the critic who dreamt"
+  },
+  {
+   "level": 4,
+   "id": "what-synchronicity-says-about-hakata",
+   "text": "What synchronicity says about hakata"
+  },
+  {
+   "level": 3,
+   "id": "bohr-opposites-are-complementary",
+   "text": "Bohr: opposites are complementary"
+  },
+  {
+   "level": 3,
+   "id": "schr-dinger-one-mind",
+   "text": "Schrödinger: one mind"
+  },
+  {
+   "level": 3,
+   "id": "wheeler-twenty-questions",
+   "text": "Wheeler: twenty questions"
+  },
+  {
+   "level": 3,
+   "id": "wigner-and-what-he-took-back",
+   "text": "Wigner: and what he took back"
+  },
+  {
+   "level": 3,
+   "id": "later-the-state-as-somebody-s-expectation",
+   "text": "Later: the state as somebody's expectation"
+  },
+  {
+   "level": 3,
+   "id": "fifteen-results-that-do-not-exist",
+   "text": "Fifteen results that do not exist"
+  },
+  {
+   "level": 3,
+   "id": "what-we-make-of-it",
+   "text": "What we make of it"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "schucking",
+  "synch",
+  "paulieffect",
+  "aaserud",
+  "havel",
+  "wheeler",
+  "wignerwiki",
+  "decoherence",
+  "qbism"
+ ],
+ "links": [
+  "ch7",
+  "ch4"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The letters of Pauli and Jung were read only in a review and in reference works.",
+  "Bohr's reasons for choosing the yin and yang are unsettled among historians.",
+  "Peres's sentence of 1978 is quoted from memory of the literature and its page was not checked."
+ ],
+ "data": []
+}

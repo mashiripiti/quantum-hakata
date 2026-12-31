@@ -1,0 +1,2 @@
+// The way back: an arrow in the corner, there only while the eye is near something.
+export function arrow(stage, go) { const b = document.createElement("button"); b.type = "button"; b.className = "way-back"; b.setAttribute("aria-label", "Back"); b.innerHTML = '<svg viewBox="0 0 40 24" width="40" height="24" aria-hidden="true"><path d="M38 12H3M12 3 3 12l9 9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>'; b.hidden = true; b.onclick = e => { e.stopPropagation(); go(); }; stage.append(b); return on => { if (b.hidden === on) b.hidden = !on; }; }

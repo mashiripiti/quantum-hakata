@@ -22,3 +22,5 @@ details summary{cursor:pointer;margin-top:12px}
 @media(max-width:900px){#strip{gap:8px;padding:5px 14px;flex-wrap:nowrap;font-size:15px}.crumbs{flex-wrap:nowrap;overflow:hidden;white-space:nowrap}#strip .out{gap:6px}#strip .out a{padding:4px 9px 5px}#toc{position:static;flex-wrap:wrap;padding:12px 14px}#menu{display:block;border:1px solid #000;padding:3px 11px 4px;font-size:15px}#toc .list{display:none}#toc.open .list{display:block;width:100%;padding-top:10px}#toc #status{display:none}.behind dl{grid-template-columns:1fr;gap:0}.behind dd{margin-bottom:9px}.src span{padding-left:52px}.src span::before{width:38px}.twinstage{height:46svh}.twinstage.b{height:40svh}.ph .lead,.homewords p{font-size:19px}}
 
 #menu{display:none}@media(max-width:900px){#menu{display:block}}
+.cited{margin-top:56px!important}.cited h2{font-size:19px}.cited ol{margin:0;padding-left:2.6em;font-size:15.5px;max-width:52rem}.cited li{margin:6px 0}
+.object.big{margin:76px 0 0!important;padding:0!important;max-width:none}.object.big>.cap{margin:12px var(--gut) 0}.object.big .ob>:not(canvas):not(:first-child){margin-left:var(--gut);margin-right:var(--gut)}

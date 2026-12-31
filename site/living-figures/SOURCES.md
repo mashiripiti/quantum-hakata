@@ -13,7 +13,7 @@
 
 **Simplified, and said so here.** The detector loses nothing (efficiency 1; Murch and others had 0.49). The strength rises smoothly at the start, as a resonator fills; its rate is chosen for the eye. A readout on an IBM machine takes about 1.7 microseconds (example value in the [IBM documentation](https://quantum.cloud.ibm.com/docs/en/guides/qpu-information)), here about 2.9 seconds. Real qubits also decay and are misread; that belongs to figure 15.
 
-**Our choice, not physics.** Glass, bone and granite. Optical depth 11 P. Glass floats 1.15 cm above the slab, bone lies on it.
+**Our choice, not physics.** Glass, bone and granite. Optical depth 11 P. The passing hand lifts the glass; it falls by its weight and rings as glass, louder where the probability is greater.
 
 **Interpretation.** The caption says that the amplitudes belong to one state. It does not say that sixteen worlds exist.
 
@@ -21,7 +21,7 @@
 - 40,000 measurements each from z = 0, 0.6 and -0.3: P(0) = 0.500, 0.800, 0.347 against 0.500, 0.800, 0.350. Deviations 0.2, 0.2 and 1.3 standard errors.
 - 64,000 fourfold measurements: chi-squared 4.5 on 15 degrees of freedom. 1,200 in the finished figure: 14.2 (99 per cent lie below 30.6).
 - The mean of z stays where it was during a measurement (0.599 for 0.6). Probabilities add to 1 within 1e-15 during a pulse.
-- Smallest gap between two tablets 0.70 cm, whatever the pointer does: they move only up and down. A tablet turned in the hand stays 1.3 cm above its neighbours.
+- A tablet turned in the hand stays 1.3 cm above its neighbours.
 
 ## 13. The cube in four dimensions
 - Sixteen corners, 32 edges, an edge where one tablet differs: counted in `tests/four.mjs`. Rotations are exact to 1e-15 over 60,000 random turns. Two corners never touch: at least 0.004 cm in 10,000 random positions, since a corner is drawn smaller when another comes near.
@@ -42,3 +42,32 @@
 **Set by judgement, not by calculation.** The slab is 8 dB louder than calculated, as for a microphone near it. Small blows are lifted against great ones (the power 0.68 instead of 1). Five faint reflections stand for the room. Loss in wood.
 
 **Not done.** No openly licensed recording of a bone tablet on stone could be reached from the cloud computer, so the spectra have not been compared with a real one.
+
+## The tablet table
+- Rigid bodies, solved by MuJoCo in steps of 0.2 ms. Bone of 2,000 kg/m3 on granite; friction 0.3 and rebound are estimates, not measured on real hakata.
+- Tests, 31 December 2026, 60 throws of four: no tablet left the frame, none entered another, deepest contact with the stone 0.03 mm, all sixteen falls occurred. About 9 tablets in 100 come to rest on an edge or leaning. They are left so.
+- This is a table of thrown bone, not a quantum throw. Its falls say nothing about the study.
+
+## The spheres
+| Claim | Source or check |
+|---|---|
+| The state of one qubit is a point of a sphere; P(1) = (1 - z)/2 | Nielsen and Chuang, 1.2 (cited from knowledge) |
+| After a measurement the arrow stands at the pole that was found | same, 2.2 |
+
+- Test, 1 January 2027: 14,208 measurements of states drawn evenly from the sphere gave 7,124 ones against 7,115.8 expected (0.2 standard deviations). 14,208 runs of a thousand copies: chi-squared 0.989 per state (1 ± 0.036 allowed).
+- 240 tablets came down on the balls: all with the measured side up, none fell off.
+- Our choice: that the arrow follows the pointer. In a machine a microwave pulse turns it. Glass for a state that is open, bone for one that is measured.
+
+## 10. Two coins
+| Claim | Source or check |
+|---|---|
+| Janus and the prow, bronze, 32 mm, 38.925 g, after 211 BC, Crawford 56/2 | [Museums Victoria NU 2313](https://collections.museumsvictoria.com.au/items/62790), photographs by Justine Philip, CC BY 4.0. Colour and relief of our coin come from them |
+| Roman boys called heads or ships | Macrobius, Saturnalia 1.7.22 |
+| al-Hasan ibn Sulaiman, copper, 21 mm, about 2.4 g, the words on both sides | [Numista 141806](https://en.numista.com/141806); Fitzwilliam CM.471-1996 (2.46 g). The die of our coin is drawn anew |
+| An Arab coin was found at Great Zimbabwe | Huffman, An Arab Coin from Zimbabwe, Arnoldia 5 (32) 1972. Known from reference lists, **not read** |
+| H H = 1; T T = T | multiplied out; in 40 double tosses the copper came back 40 times, the bronze 19 times |
+| A tossed coin lands as it lay in 50.8 of 100 cases | Bartoš and others, 350,757 tosses, [arXiv 2310.04153](https://arxiv.org/abs/2310.04153). It comes from the hand; our simulated thumb is not a measurement of it |
+
+- **Disputed:** which al-Hasan ibn Sulaiman struck the coin. Numista and the Fitzwilliam give the sultan of the fifteenth century, others the ruler of the 1320s who built Husuni Kubwa. The page names him without a century.
+- Thickness follows from weight, width and metal: 5.5 mm and 0.8 mm. Tones from the theory of round plates (Leissa 1969): the bronze above 16 kHz, so it is heard as a click; the copper from 7.1 kHz. Computed, not compared with a recording.
+- The glass between the halves is there so that the bronze stays on its side.

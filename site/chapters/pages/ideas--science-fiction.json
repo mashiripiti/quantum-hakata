@@ -1,0 +1,120 @@
+{
+ "slug": "ideas/science-fiction",
+ "file": "pages/ideas--science-fiction.html",
+ "title": "Science fiction, or the wedding",
+ "part": "0 Ideas",
+ "order": 5,
+ "summary": "Monks who rent a computer to finish the names of God, foretellers who show how useless a right answer is, a novelist who let an oracle write his plot, and three Zimbabwean writers who carried one water spirit from a river to a laboratory and then to Ceres.",
+ "words": 3345,
+ "headings": [
+  {
+   "level": 3,
+   "id": "why-this-page-exists",
+   "text": "Why this page exists"
+  },
+  {
+   "level": 3,
+   "id": "the-monks-and-the-computer",
+   "text": "The monks and the computer"
+  },
+  {
+   "level": 3,
+   "id": "its-arithmetic",
+   "text": "Its arithmetic"
+  },
+  {
+   "level": 3,
+   "id": "what-the-story-really-does",
+   "text": "What the story really does"
+  },
+  {
+   "level": 3,
+   "id": "the-question-that-outlasts-the-questioner",
+   "text": "The question that outlasts the questioner"
+  },
+  {
+   "level": 3,
+   "id": "the-perfect-uselessness",
+   "text": "The perfect uselessness"
+  },
+  {
+   "level": 3,
+   "id": "the-oracle-as-co-author",
+   "text": "The oracle as co-author"
+  },
+  {
+   "level": 3,
+   "id": "lem-chance-was-fate",
+   "text": "Lem: chance was fate"
+  },
+  {
+   "level": 3,
+   "id": "measurement-as-a-plot",
+   "text": "Measurement as a plot"
+  },
+  {
+   "level": 3,
+   "id": "god-is-change",
+   "text": "God is change"
+  },
+  {
+   "level": 3,
+   "id": "before-the-name-existed",
+   "text": "Before the name existed"
+  },
+  {
+   "level": 3,
+   "id": "one-spirit-three-writers",
+   "text": "One spirit, three writers"
+  },
+  {
+   "level": 3,
+   "id": "what-the-wedding-is-worth",
+   "text": "What the wedding is worth"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "ninebillion",
+  "wikinine",
+  "lastquestion",
+  "litcharts",
+  "leguin",
+  "wikihigh",
+  "dick74",
+  "dick76",
+  "dick65",
+  "lem84",
+  "golem",
+  "egan",
+  "earthseed",
+  "ozbilen",
+  "talabi",
+  "musodza",
+  "musodza16",
+  "huchunjuzu",
+  "huchulib"
+ ],
+ "links": [
+  "ideas/physicists",
+  "method/questions",
+  "method/reading",
+  "ch7",
+  "ideas/marechera"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [
+  "n_questions"
+ ],
+ "open_questions": [
+  "Most of the novels are discussed from summaries and published excerpts, not from a new reading; the bibliography says which.",
+  "The claim that Musodza's novel is the first science fiction in Shona is his publisher's and has not been checked against library catalogues.",
+  "Whether any earlier fiction puts hakata and a computer in one room was not established."
+ ],
+ "data": []
+}

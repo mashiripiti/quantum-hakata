@@ -5,9 +5,16 @@ Every figure is an object: it answers the pointer without a press, turns, and is
 ## Ready
 | No. | Object | Take | Mount |
 |---|---|---|---|
-| 1 | The sixteen ghosts | `src/sixteen-ghosts.js` and what it imports, `src/figures.css` | `mount(host)` |
-| 13 | The cube in four dimensions | `src/four-cube.js` | `mount(host)` |
-| | **The sound of the tablets, for the whole project** | `src/knock.js`, `src/modes.js`, `src/blows.js` | see below |
+| **front** | **The spheres with the four hakata on top. Large, in the middle of the front page.** | `src/spheres.js` | `mount(host)` |
+| **heart** | **The tablet table: free physics, take one, throw it, hit the others** | `src/tablet-table.js` | `mount(host)` |
+| 1 | The sixteen ghosts, now heard on every touch | `src/sixteen-ghosts.js` | `mount(host)` |
+| 10 | Two coins | `src/two-coins.js`, `assets/coins/` | `mount(host)`, still being polished |
+| 13 | The cube in four dimensions | `src/four-cube.js` | `mount(host)`, two mends to come |
+| | **The sound, for the whole project** | `src/knock.js`, `src/modes.js`, `src/blows.js` | see below |
+
+Each needs what it imports from `src/`, and `src/figures.css`. The older demonstration that lays the tablets face up may stay, apart and under its own name.
+
+**Three rules of the author for every figure.** There is no sound button and no sign for sleeping sound: the sound belongs to the page. A figure answers as soon as the pointer comes near, without a press. What falls is not put back.
 
 The caption of each figure stands in `index.html`. Sources and tests: `SOURCES.md`.
 
@@ -20,7 +27,7 @@ g.api.measure();  g.api.measure([1]);  g.api.pulse();  g.api.turn(true);  g.api.
 ```
 - `start` is needed once. After that a figure is drawn only while it is on the screen and something in it moves.
 - Someone who asks for less motion gets the same states without the movement between them.
-- Things sound when they strike, once the visitor has pressed anything (browsers allow no sound before that). "Sound off" silences the page.
+- Things sound when they strike. Browsers allow no sound before the visitor has pressed something once, anywhere; `knock.js` waits for that press and wakes by itself, also on the pages that follow.
 - `mount(host, { random })` takes another source of numbers between 0 and 1. By default: `crypto.getRandomValues`.
 
 ## The shared engine
@@ -29,18 +36,23 @@ g.api.measure();  g.api.measure([1]);  g.api.pulse();  g.api.turn(true);  g.api.
 - `shape.js`: outlines from `physics.js`. `lamp.glsl.js`: the light. `glass.js`: glass tablets, ray by ray. `slab.js`: granite with engraved places and an engraved underside. `quantum.js`, `four.js`: the mathematics, without drawing. `niche.js`, `beam.js`, `base.js`: the stage, the lines of light, and the frame that the figures share.
 - Pictures come from the site's own `assets/` (`lo/`, `1k/`, `2k/`, fonts). `window.ASSETS` moves the folder, as on the site.
 
+- `rigid.js`: solid bodies on granite. Uses the site's own MuJoCo (`assets/mujoco/`). `rigid(bodies, { ground, still, walls })` gives `put`, `pose`, `pull`, `hold`, `push`, `step`, `hits`. Centimetres outside, metres inside.
+- `facts.js`: every figure writes its state and equations as text under itself and as JSON in the page (`script[type="application/json"]`), for readers that are machines. The numbers change with the figure.
+- `arrow.js`: the arrow that leads back when something has been brought near.
+- `physics.js` is the site's own file, unchanged.
+
 ## To look at them
 `node serve.mjs`, then http://localhost:8090. To build: `npx esbuild look.js --bundle --minify --format=esm --outfile=look.bundle.js` with three 0.188.
 
 ## The sound: knock.js
 It replaces the sine tones of `fall.js`. Every blow is worked out from the solver, none is a recording, none is played twice.
 ```js
-import { strike, slide, wake, mute } from "./knock.js";
+import { strike, slide, wake } from "./knock.js";
 import { blows } from "./blows.js";
 const B = blows(m, d, { first: g0, ground: 0, count: 4 });      // the MuJoCo model and data of world.js; g0 is the geom of tablet 0
 // after every mj_step, or every second one:
 const { hits, slides } = B.look(dt);
-for (const h of hits) strike({ ...h, stuff: "bone" });          // "bone" or "wood"
+for (const h of hits) strike({ ...h, stuff: "bone" });          // "bone", "wood" or "glass"
 for (const s of slides) slide(s.i, "bone", s.speed, 1, s.x);
 ```
 - Without `blows.js`: `strike({ i, v, stuff, x })` takes a corner at random. That works, but the ear loses the difference between a slap, an edge and a corner.
