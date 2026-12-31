@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 5,
  "summary": "A second tablet from the same gift, with interlocking zigzags.",
- "words": 109,
+ "words": 131,
  "headings": [
   {
    "level": 3,
@@ -32,6 +32,7 @@
   "bm12"
  ],
  "links": [
+  "numbers/hakata",
   "tablets"
  ],
  "figures": [],

@@ -1,0 +1,42 @@
+{
+ "slug": "library/taiwanmd",
+ "file": "pages/library--taiwanmd.html",
+ "title": "Moon blocks in Taiwan",
+ "part": "7 Library",
+ "order": 50,
+ "summary": "An article for general readers from a Taiwanese project.",
+ "words": 158,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "taiwanmd"
+ ],
+ "links": [
+  "systems/moon-blocks"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

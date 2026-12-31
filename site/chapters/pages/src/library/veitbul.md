@@ -1,7 +1,7 @@
 slug: library/veitbul
 title: Veit-Wild, Words as bullets, 1987
 part: 7 Library
-order: 187
+order: 236
 summary: An essay by his later biographer, in the year of his death.
 ---
 
@@ -24,4 +24,6 @@ Opened and read, in whole or in the pages cited.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[ideas/marechera\|Dambudzo Marechera, the door]] | He turned away from his Shona inheritance; Veit-Wild says so in the year of his death. | p. 114 |
+| [[ideas/poems\|The poems]] | Mindblast, of 1984, is made of plays, a story in several parts, poems, and a diary that he kept on park benches in Harare. | p. 118 |
+| [[ideas/poems\|The poems]] | A poet in it, called Buddy, asks why every revolution ends in the alienation of its artists (p. 58 of the book, in. | p. 118 |
 | [[ideas/unseen\|The unseen]] | Flora Veit-Wild calls the story a lyrical fairy-tale that takes its magic from the myths of his people. | p. 115 |

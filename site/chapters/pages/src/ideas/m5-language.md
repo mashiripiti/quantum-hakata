@@ -1,7 +1,7 @@
 slug: ideas/language
 title: The language
 part: 0 Ideas
-order: 0
+order: -4
 summary: A boy loses his speech and reads of a prince who asked an oracle for his. What the oracle answered, what Marechera did to English, why he is learning to speak when he should learn to be silent, and in what language four tablets talk.
 open: His remarks on Shona and English are quoted from essays that do not always name the interview. // The Shona play in Scrapiron Blues was not read.
 ---

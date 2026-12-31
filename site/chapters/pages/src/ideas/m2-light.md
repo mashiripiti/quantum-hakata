@@ -1,9 +1,9 @@
 slug: ideas/light
 title: The light
 part: 0 Ideas
-order: -3
+order: -7
 summary: What was the state of the universe at the moment the shutter fell? Marechera asked it in a novel written in 1978, and the answer runs through Rigel, an eclipse seen from an African island, Clarke's extinguished stars, and a machine that must be kept in the dark.
-open: The passages from The Black Insider were read in the public full-text search of the Internet Archive; the search does not show who speaks or, except once, the page. // What follows the words about "more menacing discoveries" was cut off. // Whether Marechera knew Clarke's story is not known; nothing we read says so.
+open: The passages from The Black Insider were read in the public full-text search of the Internet Archive; the search does not show who speaks or, except once, the page. // What follows the words "have to live under the shadow of" was cut off. // Whether Marechera knew Clarke's story is not known; nothing we read says so.
 ---
 ## The shutter
 

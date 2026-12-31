@@ -1,0 +1,63 @@
+{
+ "slug": "glossary/hakata",
+ "file": "pages/glossary--hakata.html",
+ "title": "Words of the hakata",
+ "part": "8 Numbers and words",
+ "order": 11,
+ "summary": "Names of the instrument, the four tablets, the people and the powers, with who printed each form.",
+ "words": 467,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-instrument",
+   "text": "The instrument"
+  },
+  {
+   "level": 3,
+   "id": "the-four",
+   "text": "The four"
+  },
+  {
+   "level": 3,
+   "id": "the-falls",
+   "text": "The falls"
+  },
+  {
+   "level": 3,
+   "id": "people-and-powers",
+   "text": "People and powers"
+  }
+ ],
+ "references": [
+  "kalangadict",
+  "santos",
+  "howman",
+  "ellert",
+  "shoko",
+  "gelfand59",
+  "bent",
+  "werbner"
+ ],
+ "links": [
+  "accounts/1609",
+  "accounts/ditaola",
+  "systems/half-stones",
+  "tablets/chitokwadzima",
+  "tablets/kwami",
+  "tablets/chirume",
+  "tablets/nhokwara",
+  "falls",
+  "ideas/chavunduka",
+  "accounts/gombe",
+  "accounts/khami",
+  "ideas/marechera",
+  "ideas/african-thought"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Tones and lengths are not marked, except where the dictionary gives them."
+ ],
+ "data": []
+}

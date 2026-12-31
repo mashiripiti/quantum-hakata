@@ -3,9 +3,9 @@
  "file": "pages/library--certified.html",
  "title": "Certified randomness on an ion processor, 2025",
  "part": "7 Library",
- "order": 226,
+ "order": 278,
  "summary": "An experiment with a machine of 56 qubits, reached through the network.",
- "words": 124,
+ "words": 161,
  "headings": [
   {
    "level": 3,
@@ -33,7 +33,9 @@
  ],
  "links": [
   "ch7",
-  "histories/random-machines"
+  "histories/random-machines",
+  "ideas/lottery",
+  "numbers/machine"
  ],
  "figures": [],
  "tables": 0,

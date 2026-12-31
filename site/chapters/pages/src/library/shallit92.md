@@ -1,7 +1,7 @@
 slug: library/shallit92
 title: Shallit, Randomized algorithms in other cultures, 1992
 part: 7 Library
-order: 72
+order: 102
 summary: A column by a computer scientist who found a random algorithm in Evans-Pritchard.
 ---
 
@@ -28,3 +28,6 @@ He took it for error correction, and was corrected.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[ch4\|Earlier research]] | In 1992 the computer scientist Jeffrey Shallit printed this passage as an early example of the use of chance in computing, with the second test as a way of growing more certain. |  |
+| [[glossary/oracles\|Words of other oracles]] | The first and the second test of the poison oracle. |  |
+| [[systems/two-fowls\|Two fowls]] | “In the two tests one fowl must die and the other must live if the verdict is to be accepted as valid” (Evans-Pritchard, quoted in. |  |
+| [[systems/two-fowls\|Two fowls]] | They were, he wrote, “treating randomness (or, more properly, chickens) as a scarce resource”. |  |

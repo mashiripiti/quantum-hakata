@@ -1,7 +1,7 @@
 slug: library/leanbug
 title: The kernel fault of July 2026
 part: 7 Library
-order: 268
+order: 322
 summary: The report on the fault, after its chief developer.
 ---
 

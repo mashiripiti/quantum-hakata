@@ -1,7 +1,7 @@
 slug: library/robertson
 title: Robertson, Montaigne and Shakspere, 1909
 part: 7 Library
-order: 179
+order: 224
 summary: A study of what Shakespeare owed to Montaigne.
 ---
 

@@ -1,0 +1,48 @@
+{
+ "slug": "systems/binary",
+ "file": "pages/systems--binary.html",
+ "title": "Did the computer come out of the sand?",
+ "part": "6 Related systems",
+ "order": 15,
+ "summary": "A well known claim leads from African divination through Llull and Leibniz to the digital circuit. The links examined one by one, and what may be said with more right.",
+ "words": 794,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-claim",
+   "text": "The claim"
+  },
+  {
+   "level": 3,
+   "id": "the-links",
+   "text": "The links"
+  },
+  {
+   "level": 3,
+   "id": "what-may-be-said",
+   "text": "What may be said"
+  },
+  {
+   "level": 3,
+   "id": "convergence-is-the-more-interesting-result",
+   "text": "Convergence is the more interesting result"
+  }
+ ],
+ "references": [
+  "eglash",
+  "fleeman",
+  "strickland"
+ ],
+ "links": [
+  "systems/geomancy",
+  "systems/sikidy-checks"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The history of geomancy before its first Arabic writers.",
+  "Whether Leibniz took anything from the art beyond the one dismissive mention reported."
+ ],
+ "data": []
+}

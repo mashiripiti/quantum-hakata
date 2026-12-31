@@ -1,0 +1,42 @@
+{
+ "slug": "library/yutjeom",
+ "file": "pages/library--yutjeom.html",
+ "title": "Im Dong-gwon, Yut divination, 1995",
+ "part": "7 Library",
+ "order": 63,
+ "summary": "An entry in the Korean encyclopaedia of culture by a folklorist.",
+ "words": 144,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "yutjeom"
+ ],
+ "links": [
+  "systems/four-sticks"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

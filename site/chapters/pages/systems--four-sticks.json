@@ -1,0 +1,55 @@
+{
+ "slug": "systems/four-sticks",
+ "file": "pages/systems--four-sticks.html",
+ "title": "Four sticks: obi and yut",
+ "part": "6 Related systems",
+ "order": 9,
+ "summary": "Four two-faced pieces are thrown in Korea for play and for fortune, and in the Yoruba world and Cuba for a yes or a no. In both the four are alike, and in both the extremes are thrown again.",
+ "words": 725,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-hakata-without-their-names",
+   "text": "The hakata without their names"
+  },
+  {
+   "level": 3,
+   "id": "balance-is-the-answer",
+   "text": "Balance is the answer"
+  },
+  {
+   "level": 3,
+   "id": "the-extremes-throw-again",
+   "text": "The extremes throw again"
+  },
+  {
+   "level": 3,
+   "id": "from-four-plain-sticks-to-64-signs",
+   "text": "From four plain sticks to 64 signs"
+  },
+  {
+   "level": 3,
+   "id": "what-the-comparison-shows",
+   "text": "What the comparison shows"
+  }
+ ],
+ "references": [
+  "obi",
+  "yutarxiv",
+  "yutwiki",
+  "yutjeom"
+ ],
+ "links": [
+  "systems/marks"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The odds of real yut sticks have been discussed and not, as far as we know, published from a large count.",
+  "The kola nut has its own rules, which the source we read leaves to a separate study."
+ ],
+ "data": [
+  "pages/data/systems.json"
+ ]
+}

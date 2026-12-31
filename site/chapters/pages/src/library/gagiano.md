@@ -1,7 +1,7 @@
 slug: library/gagiano
 title: Gagiano, Marecheran postmodernism, 2002
 part: 7 Library
-order: 148
+order: 184
 summary: An essay by a South African critic.
 ---
 

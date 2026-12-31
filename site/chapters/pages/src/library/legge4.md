@@ -1,7 +1,7 @@
 slug: library/legge4
 title: Legge, The Yî King, 1882: the fourth hexagram
 part: 7 Library
-order: 49
+order: 66
 summary: The classical English translation of the I Ching by a missionary and scholar.
 ---
 

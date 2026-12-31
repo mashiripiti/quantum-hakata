@@ -1,7 +1,7 @@
 slug: library/winch
 title: Winch, Understanding a primitive society, 1964
 part: 7 Library
-order: 116
+order: 148
 summary: The essay that denied that the Zande oracle can be measured by our standards.
 ---
 

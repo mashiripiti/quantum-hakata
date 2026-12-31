@@ -1,7 +1,7 @@
 slug: ideas/double
 title: The double
 part: 0 Ideas
-order: -2
+order: -6
 summary: "I think I am the doppelganger." A man who walks into his own manuscript, twins who ran an office on a rubbish dump, the fifteen falls that did not happen, and two particles which are often called twins and are something stranger.
 open: The Writer's Grain and the scene of the tape recorder were read only in snippets and in quotations. // Who is meant by "you" in the passage on the fraction of an inch was cut off by the search.
 ---
@@ -9,7 +9,7 @@ open: The Writer's Grain and the scene of the tape recorder were read only in sn
 
 "I think I am the doppelganger whom, until I appeared, African literature had not yet met", he said of himself (Veit-Wild's source book, p. 221, quoted in [@armstrong; @pattison]).
 
-A doppelganger is the image of a living person who walks about by himself, and whoever meets his own should put his affairs in order. It is a German word and a Romantic taste. Marechera uses it for a place in the history of books. African literature had been looking for its face in the mirror, and he offers it the wrong one: a face that is also African, and that it does not wish to have.
+A doppelganger is the image of a living person that walks about on its own, and those who meet theirs should put their affairs in order. It is a German word and a Romantic taste. Marechera uses it for a place in the history of books. African literature had been looking for its face in the mirror, and he offers it the wrong one: a face that is also African, and that it does not wish to have.
 
 ## My double walks in
 

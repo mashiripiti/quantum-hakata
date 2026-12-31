@@ -3,9 +3,9 @@
  "file": "pages/library--hensen.html",
  "title": "Hensen and others, Loophole-free Bell test, 2015",
  "part": "7 Library",
- "order": 231,
+ "order": 284,
  "summary": "The experiment at Delft with electrons 1.3 kilometres apart.",
- "words": 128,
+ "words": 171,
  "headings": [
   {
    "level": 3,
@@ -33,7 +33,8 @@
  ],
  "links": [
   "ch7",
-  "histories/measurement"
+  "histories/measurement",
+  "numbers/machine"
  ],
  "figures": [],
  "tables": 0,

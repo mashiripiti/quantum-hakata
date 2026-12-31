@@ -1,7 +1,7 @@
 slug: library/calib
 title: Calibrations of IBM machines, hour by hour
 part: 7 Library
-order: 252
+order: 306
 summary: A public collection of the manufacturer's figures.
 ---
 
@@ -28,4 +28,5 @@ Compiled by a private person from published data.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[ch7\|Quantum measurement]] | In a collection of these figures taken on 3 December 2026 the median error of the machines then open to the public lay between 0.40 and 1.93 per cent. |  |
-| [[method/throw\|The throw]] | A reading goes wrong about once in a hundred on present machines, far more often than a single gate, and it often errs in one direction, since a qubit in the state 1 can fall to 0 while it is being read. method/alternation shows what is done about it. |  |
+| [[method/throw\|The throw]] | A reading goes wrong about once in a hundred on present machines, far more often than a single gate, and it often errs in one direction, since a qubit in the state 1 can fall to 0 while it is being read. |  |
+| [[numbers/machine\|Numbers: the machine]] | 0.40 to 1.93 per cent · Median error of reading on the machines open to the public, 3 December 2026 · Chapter 7 |  |

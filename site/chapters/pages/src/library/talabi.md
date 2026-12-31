@@ -1,7 +1,7 @@
 slug: library/talabi
 title: Talabi, Africanfuturism, 2020
 part: 7 Library
-order: 181
+order: 228
 summary: A free anthology with a definition by Nnedi Okorafor.
 ---
 

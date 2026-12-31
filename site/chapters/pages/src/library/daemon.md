@@ -1,7 +1,7 @@
 slug: library/daemon
 title: Daemon
 part: 7 Library
-order: 120
+order: 152
 summary: An encyclopaedia article.
 ---
 

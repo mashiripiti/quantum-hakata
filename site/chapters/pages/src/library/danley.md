@@ -1,7 +1,7 @@
 slug: library/danley
 title: Danley, on mathematics in Binti, 2026
 part: 7 Library
-order: 143
+order: 179
 summary: An article that sets the books beside Ifá and sikidy.
 ---
 

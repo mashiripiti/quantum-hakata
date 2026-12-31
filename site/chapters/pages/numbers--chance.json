@@ -1,0 +1,32 @@
+{
+ "slug": "numbers/chance",
+ "file": "pages/numbers--chance.html",
+ "title": "Numbers: coins, tablets and falling",
+ "part": "8 Numbers and words",
+ "order": 2,
+ "summary": "What has been measured on coins, and what we computed for tablets of bone.",
+ "words": 463,
+ "headings": [],
+ "references": [
+  "bartos",
+  "diaconis",
+  "murrayteare",
+  "mahayong",
+  "janusas",
+  "bmkilwa",
+  "numkilwa",
+  "riemer"
+ ],
+ "links": [
+  "histories/coin",
+  "ch6",
+  "histories/measurement"
+ ],
+ "figures": [],
+ "tables": 2,
+ "values_to_fill": [],
+ "open_questions": [
+  "All numbers on falling tablets come from a physical model. No count of real tablets has been published."
+ ],
+ "data": []
+}

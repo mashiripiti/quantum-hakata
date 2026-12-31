@@ -3,9 +3,9 @@
  "file": "pages/library--murrayteare.html",
  "title": "Murray and Teare, A coin landing on edge, 1993",
  "part": "7 Library",
- "order": 211,
+ "order": 263,
  "summary": "A physical experiment with a model.",
- "words": 92,
+ "words": 110,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,8 @@
   "murrayteare"
  ],
  "links": [
-  "histories/coin"
+  "histories/coin",
+  "numbers/chance"
  ],
  "figures": [],
  "tables": 0,

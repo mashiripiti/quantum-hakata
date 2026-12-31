@@ -1,7 +1,7 @@
 slug: library/qbism
 title: Fuchs and Stacey, QBism, 2016
 part: 7 Library
-order: 229
+order: 282
 summary: A programme in which a quantum state is somebody's expectation.
 ---
 

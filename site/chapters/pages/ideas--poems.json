@@ -1,0 +1,71 @@
+{
+ "slug": "ideas/poems",
+ "file": "pages/ideas--poems.html",
+ "title": "The poems",
+ "part": "0 Ideas",
+ "order": -3,
+ "summary": "An oracle who sees only what is there and ends by selling her vision in the bars. Lorries that vanish between two points. A god who keeps the centre of the circle for himself. What eleven of Marechera’s poems, and what is said of Mindblast, add to the study.",
+ "words": 1624,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-oracle-of-the-povo",
+   "text": "The oracle of the povo"
+  },
+  {
+   "level": 3,
+   "id": "between-departure-point-and-destination",
+   "text": "Between departure point and destination"
+  },
+  {
+   "level": 3,
+   "id": "the-centre-of-the-circle",
+   "text": "The centre of the circle"
+  },
+  {
+   "level": 3,
+   "id": "lilies-sickles-meteorites",
+   "text": "Lilies, sickles, meteorites"
+  },
+  {
+   "level": 3,
+   "id": "the-reorientation-officer",
+   "text": "The Reorientation Officer"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "marepovo",
+  "maredracula",
+  "xxiv",
+  "lindahall",
+  "keefer",
+  "cmb",
+  "marebettina",
+  "mareshock",
+  "veitbul",
+  "vwsource",
+  "readingm"
+ ],
+ "links": [
+  "ideas/chavunduka",
+  "ideas/physicists",
+  "ideas/language",
+  "method/throw",
+  "ideas/light",
+  "histories/refrigerator",
+  "ideas/lottery"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Eleven poems were read, those that magazines and anthologies have put online. The book Cemetery of Mind and Mindblast itself were not read.",
+  "In the poems read there are no hakata. Whether there are any in the others was not established."
+ ],
+ "data": []
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "glossary/score",
+ "file": "pages/glossary--score.html",
+ "title": "Words of scores and proofs",
+ "part": "8 Numbers and words",
+ "order": 14,
+ "summary": "Terms of statistics, of the public record and of formal proof, each in one or two sentences.",
+ "words": 511,
+ "headings": [
+  {
+   "level": 3,
+   "id": "questions-and-answers",
+   "text": "Questions and answers"
+  },
+  {
+   "level": 3,
+   "id": "luck",
+   "text": "Luck"
+  },
+  {
+   "level": 3,
+   "id": "scores",
+   "text": "Scores"
+  },
+  {
+   "level": 3,
+   "id": "the-public-record",
+   "text": "The public record"
+  },
+  {
+   "level": 3,
+   "id": "proof",
+   "text": "Proof"
+  }
+ ],
+ "references": [],
+ "links": [
+  "method/ranges",
+  "method/observation",
+  "method/analysis",
+  "method/power",
+  "systems",
+  "ch8",
+  "method/score",
+  "histories/preregistration",
+  "histories/lean",
+  "ch9"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

@@ -1,0 +1,47 @@
+{
+ "slug": "numbers",
+ "file": "pages/numbers.html",
+ "title": "Every number, and who says so",
+ "part": "8 Numbers and words",
+ "order": 0,
+ "summary": "The figures on which the study leans, in five tables, each with its source or the word “ours”. A reader who wants to attack the work should begin here.",
+ "words": 417,
+ "headings": [
+  {
+   "level": 3,
+   "id": "why-a-register",
+   "text": "Why a register"
+  },
+  {
+   "level": 3,
+   "id": "the-five-tables",
+   "text": "The five tables"
+  },
+  {
+   "level": 3,
+   "id": "seven-numbers-to-remember",
+   "text": "Seven numbers to remember"
+  }
+ ],
+ "references": [
+  "bartos",
+  "werbner",
+  "vb95",
+  "caiado"
+ ],
+ "links": [
+  "library",
+  "numbers/hakata",
+  "numbers/chance",
+  "numbers/oracles",
+  "numbers/machine",
+  "numbers/score"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The numbers of the set of questions change with the protocol and are filled in by the site. They stand only on the page of the protocol."
+ ],
+ "data": []
+}

@@ -13,6 +13,13 @@
   "via": null,
   "note": "The abstract was read."
  },
+ "vacuum": {
+  "status": "read",
+  "text": "A perfect vacuum (S. Lem, 1971). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/A_Perfect_Vacuum",
+  "via": null,
+  "note": null
+ },
  "aaserud": {
   "status": "read",
   "text": "Aaserud, F. Niels Bohr and Confucius. Niels Bohr Archive, Copenhagen.",
@@ -174,6 +181,13 @@
   "via": null,
   "note": null
  },
+ "xxiv": {
+  "status": "read",
+  "text": "Book of the 24 philosophers. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Book_of_the_24_Philosophers",
+  "via": null,
+  "note": null
+ },
  "born": {
   "status": "read",
   "text": "Born, M. (1926). Zur Quantenmechanik der Stoßvorgänge. <i>Zeitschrift für Physik</i> 37, 863-867. Read in the English translation of D. H. Delphenich.",
@@ -271,6 +285,20 @@
   "url": "https://archive.org/details/dli.ernet.535585",
   "via": null,
   "note": "We read pp. 39-53. The names of the writer and of the correspondent and the date, 15 December 1561, are taken from Ellert (1984), who follows Beach (1980)."
+ },
+ "caludeback": {
+  "status": "part",
+  "text": "Calude, C. S. (2017). Quantum randomness: from practice to theory and back. In <i>The incomputable</i>. Springer, 169-181.",
+  "url": "https://link.springer.com/chapter/10.1007/978-3-319-43669-2_11",
+  "via": null,
+  "note": "Abstract, first note and list of references."
+ },
+ "caludeind": {
+  "status": "read",
+  "text": "Calude, C. S. Indeterminism and randomness. Department of Computer Science, University of Auckland.",
+  "url": "https://www.cs.auckland.ac.nz/~cristian/crispapers/IR_caludeFinal.pdf",
+  "via": null,
+  "note": "Undated copy; the latest work that it cites is of 2015."
  },
  "cardano": {
   "status": "read",
@@ -374,6 +402,13 @@
   "status": "read",
   "text": "Consciousness causes collapse. Wikipedia, English.",
   "url": "https://en.wikipedia.org/wiki/Consciousness_causes_collapse",
+  "via": null,
+  "note": null
+ },
+ "cmb": {
+  "status": "part",
+  "text": "Cosmic microwave background. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
   "via": null,
   "note": null
  },
@@ -895,6 +930,13 @@
   "via": null,
   "note": null
  },
+ "homwiki": {
+  "status": "read",
+  "text": "Hong-Ou-Mandel effect. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Hong%E2%80%93Ou%E2%80%93Mandel_effect",
+  "via": null,
+  "note": null
+ },
  "horton67": {
   "status": "part",
   "text": "Horton, R. (1967). African traditional thought and Western science. Part II: the \"closed\" and \"open\" predicaments. <i>Africa</i> 37 (2), 155-187.",
@@ -993,6 +1035,13 @@
   "via": null,
   "note": null
  },
+ "keefer": {
+  "status": "read",
+  "text": "Keefer, M. The world turned inside out: revolutions of the infinite sphere from Hermes to Pascal.",
+  "url": "https://michael-keefer.squarespace.com/blog/2015/9/10/the-world-turned-inside-out-revolutions-of-the-infinite-sphere-from-hermes-to-pascal",
+  "via": null,
+  "note": "Quotes Bruno after J. Lindsay's translation, pp. 137 and 139, and Borges after <i>Labyrinths</i>, p. 227."
+ },
  "keller": {
   "status": "via",
   "text": "Keller, J. B. (1986). The probability of heads. <i>American Mathematical Monthly</i> 93, 191-197.",
@@ -1077,6 +1126,13 @@
   "via": null,
   "note": null
  },
+ "lai": {
+  "status": "read",
+  "text": "Lai, J. T. P. (2024). Abyss and oppression: I Ching symbolisms in Philip K. Dick's <i>The man in the high castle</i>. <i>Cowrie: Comparative and World Literature</i> 1 (2), 227-249.",
+  "url": "https://www.degruyterbrill.com/document/doi/10.1515/cwl-2024-2010/html",
+  "via": null,
+  "note": "Reports the count of twelve consultations by P. Mountfort (2016)."
+ },
  "laing": {
   "status": "via",
   "text": "Laing, K. B. (1992). <i>Major Gentl and the Achimota wars</i>. Heinemann, Oxford.",
@@ -1130,6 +1186,13 @@
   "status": "read",
   "text": "Legge, J. (1882). <i>The Yî King</i>. Sacred Books of the East 16. Hexagram 4, Măng.",
   "url": "https://sacred-texts.com/ich/ic04.htm",
+  "via": null,
+  "note": null
+ },
+ "lemodds": {
+  "status": "read",
+  "text": "Lem, S. (1978). Odds. <i>The New Yorker</i> 54, 11 December, 38-54. English version of the review of Kouska in <i>A perfect vacuum</i>.",
+  "url": "https://csc.ucdavis.edu/~chaos/courses/poci/Readings/Lem_Odds_NY1978.html",
   "via": null,
   "note": null
  },
@@ -1266,12 +1329,40 @@
   "via": null,
   "note": "Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page. Other pages from Pordzik and Pattison."
  },
+ "marepovo": {
+  "status": "read",
+  "text": "Marechera, D. (1992). Oracle of the povo. In <i>Cemetery of mind</i>. Baobab, Harare. Online at Poetry International, with an editor's note; compared with a second copy at PoemHunter.",
+  "url": "https://poetryinternationalweb.org/pi/site/poem/item/5858/auto/0/ORACLE-OF-THE-POVO",
+  "via": null,
+  "note": null
+ },
  "marepenguin": {
   "status": "part",
   "text": "Marechera, D. (2022). <i>The house of hunger</i>. Penguin Classics, London. The publisher's free sample: introduction and the first pages of An interview with himself.",
   "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241544259/9780241544259-sample.pdf",
   "via": null,
   "note": "The introduction, pp. vii-viii, and the interview, pp. 1-4, were read."
+ },
+ "maredracula": {
+  "status": "read",
+  "text": "Marechera, D. Comrade Dracula joins the revolution: a wedding of minds. Online at Poetry International and <i>Brittle Paper</i>, 5 July 2013.",
+  "url": "https://brittlepaper.com/2013/07/comrade-dracula-joins-revolution-wedding-minds-dambudzo-marechera/",
+  "via": null,
+  "note": null
+ },
+ "marebettina": {
+  "status": "read",
+  "text": "Marechera, D. For Bettina, a Tuesday prologue. PoemHunter.",
+  "url": "https://www.poemhunter.com/poem/for-bettina-a-tuesday-prologue/",
+  "via": null,
+  "note": "Not compared with a printed edition."
+ },
+ "mareshock": {
+  "status": "read",
+  "text": "Marechera, D. Shock: for Bettina. PoemHunter.",
+  "url": "https://www.poemhunter.com/poem/shock-for-bettina/",
+  "via": null,
+  "note": "Not compared with a printed edition."
  },
  "masoga": {
   "status": "read",
@@ -1384,6 +1475,13 @@
   "url": "https://archive.org/details/completeessaysof00mont",
   "via": null,
   "note": "Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page."
+ },
+ "moonsamy": {
+  "status": "read",
+  "text": "Moonsamy, N. (2020). African science fiction: rereading the classic Nigerian novel The palm-wine drinkard. <i>The Conversation</i>, 12 November.",
+  "url": "https://theconversation.com/african-science-fiction-rereading-the-classic-nigerian-novel-the-palm-wine-drinkard-145768",
+  "via": null,
+  "note": null
  },
  "moore": {
   "status": "via",
@@ -1574,6 +1672,13 @@
   "via": null,
   "note": "Cites Bascom and Abimbola by page."
  },
+ "oshoosi": {
+  "status": "part",
+  "text": "Orisha-Ifa vs. mathematics. Oshoosi.com.",
+  "url": "https://oshoosi.com/orisha-ifa-v-math/",
+  "via": null,
+  "note": "By practitioners. Five sixths of the text was read."
+ },
  "pattison": {
   "status": "part",
   "text": "Pattison, D. (1998). <i>From Rhodesia to Zimbabwe via Oxford and London: a study of the career of Dambudzo Marechera</i>. PhD thesis, University of Hull.",
@@ -1665,6 +1770,20 @@
   "via": null,
   "note": null
  },
+ "rani": {
+  "status": "read",
+  "text": "Rani, S. I. and Elangovan, M. (2026). Refining the relationship between reality and infinity through the magical realistic vision of Jorge Luis Borges' The lottery in the Babylon and The Zahir. Journal article, vol. 20 (1), 344-346.",
+  "url": "https://arimanokku.com/wp-content/uploads/2026/01/75-S.-Ilakkiya-Rani-Dr.-M.-Elangovan.pdf",
+  "via": null,
+  "note": "Used only for the sentences of Borges that it quotes."
+ },
+ "readingm": {
+  "status": "part",
+  "text": "<i>Reading Marechera</i>. Essays by several hands.",
+  "url": "https://archive.org/details/readingmarechera0000unse",
+  "via": null,
+  "note": "Five short passages, read as snippets in the public full-text search of the Internet Archive."
+ },
  "esa1919": {
   "status": "read",
   "text": "Relativity and the 1919 eclipse. European Space Agency.",
@@ -1735,10 +1854,24 @@
   "via": "dsaedolos",
   "note": null
  },
+ "sarlo": {
+  "status": "read",
+  "text": "Sarlo, B. <i>Borges, a writer on the edge</i>, chapter 5. Borges Center, University of Pittsburgh.",
+  "url": "https://www.borges.pitt.edu/bsol/bsi5.php",
+  "via": null,
+  "note": null
+ },
  "schucking": {
   "status": "read",
   "text": "Schucking, E. (2002). Review of C. A. Meier (ed.), <i>Atom and archetype: the Pauli/Jung letters, 1932-1958</i>. <i>Physics Today</i> 55 (9), 62.",
   "url": "https://physicstoday.aip.org/reviews/atom-and-archetype-the-pauli-jung-letters-1932-1958",
+  "via": null,
+  "note": null
+ },
+ "lindahall": {
+  "status": "read",
+  "text": "Scientist of the day: Jorge Luis Borges. Linda Hall Library, Kansas City.",
+  "url": "https://lindahall.org/jorge-luis-borges",
   "via": null,
   "note": null
  },
@@ -1931,6 +2064,13 @@
   "via": null,
   "note": null
  },
+ "babylon": {
+  "status": "read",
+  "text": "The lottery in Babylon (J. L. Borges, <i>Sur</i>, 1941). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_Lottery_in_Babylon",
+  "via": null,
+  "note": null
+ },
  "wikihigh": {
   "status": "read",
   "text": "The man in the high castle. Wikipedia, English.",
@@ -1956,6 +2096,13 @@
   "status": "read",
   "text": "The Online Books Page, University of Pennsylvania. Record of <i>NADA: The Southern Rhodesia Native Affairs Department Annual</i>.",
   "url": "https://onlinebooks.library.upenn.edu/webbin/serial?id=nadazw",
+  "via": null,
+  "note": null
+ },
+ "drinkard": {
+  "status": "read",
+  "text": "The palm-wine drinkard and his dead palm-wine tapster in the Deads' Town (A. Tutuola, 1952). Encyclopedia.com.",
+  "url": "https://www.encyclopedia.com/arts/culture-magazines/palm-wine-drinkard-and-his-dead-palm-wine-tapster-deads-town",
   "via": null,
   "note": null
  },
@@ -2091,6 +2238,13 @@
   "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol14n2%2Fjuz014002004.pdf",
   "via": null,
   "note": null
+ },
+ "vwsource": {
+  "status": "part",
+  "text": "Veit-Wild, F. (ed.) (2004). <i>Dambudzo Marechera: a source book on his life and work</i>. Africa World Press, Trenton. First edition 1992.",
+  "url": "https://archive.org/details/dambudzomarecher0000flor",
+  "via": null,
+  "note": "One sentence, read as a snippet in the public full-text search of the Internet Archive."
  },
  "ernie": {
   "status": "read",

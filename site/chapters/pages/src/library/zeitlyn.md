@@ -1,7 +1,7 @@
 slug: library/zeitlyn
 title: Zeitlyn, Divination and ontologies, 2021
 part: 7 Library
-order: 78
+order: 108
 summary: A reflection by an anthropologist who has collected more than 600 consultations in Cameroon.
 ---
 
@@ -24,3 +24,4 @@ Opened and read, in whole or in the pages cited.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[ch4\|Earlier research]] | Divination is for Zeitlyn a boundary object, a thing that people can use together without agreeing on what it is. | pp. 140 and 150-152 |
+| [[numbers/oracles\|Numbers: other oracles, and tests of oracles]] | more than 600 · Consultations among the Mambila collected by Zeitlyn · Chapter 4 |  |

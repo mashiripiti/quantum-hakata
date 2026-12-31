@@ -1,7 +1,7 @@
 slug: library/tournaments
 title: Tetlock, Mellers and others, Forecasting tournaments, 2014
 part: 7 Library
-order: 284
+order: 338
 summary: The organisers' own summary.
 ---
 
@@ -28,3 +28,4 @@ By the winners.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[histories/forecasts\|Forecasts that can be wrong]] | Philip Tetlock collected some 29,000 predictions on politics from 284 experts over many years, promising them that they would not be named. | p. 291 |
+| [[numbers/score\|Numbers: luck, scores and power]] | 284 experts, some 29,000 predictions · Tetlock’s first study · Forecasts | p. 291 |

@@ -1,7 +1,7 @@
 slug: library/cardano
 title: Cardano, Book on games of chance
 part: 7 Library
-order: 194
+order: 246
 summary: Written by a physician and gambler in the sixteenth century, and printed in 1663.
 ---
 

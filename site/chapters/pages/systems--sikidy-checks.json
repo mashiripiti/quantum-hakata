@@ -1,0 +1,53 @@
+{
+ "slug": "systems/sikidy-checks",
+ "file": "pages/systems--sikidy-checks.html",
+ "title": "The checks of the sikidy, as a code",
+ "part": "6 Related systems",
+ "order": 3,
+ "summary": "The diviners of Madagascar test a table before they read it. We tried every wrong mark in every computed figure. A single wrong mark is caught without exception.",
+ "words": 946,
+ "headings": [
+  {
+   "level": 3,
+   "id": "hamming-and-the-ombiasy",
+   "text": "Hamming and the ombiasy"
+  },
+  {
+   "level": 3,
+   "id": "the-trial",
+   "text": "The trial"
+  },
+  {
+   "level": 3,
+   "id": "what-gets-through",
+   "text": "What gets through"
+  },
+  {
+   "level": 3,
+   "id": "the-table-is-a-strong-code",
+   "text": "The table is a strong code"
+  },
+  {
+   "level": 3,
+   "id": "for-the-experiment",
+   "text": "For the experiment"
+  }
+ ],
+ "references": [
+  "ascher",
+  "wikisikidy"
+ ],
+ "links": [
+  "histories/lean",
+  "method/control"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "How often diviners make errors, and of what kind, has not been counted by anyone we have read."
+ ],
+ "data": [
+  "pages/data/systems.py // pages/data/systems.json"
+ ]
+}

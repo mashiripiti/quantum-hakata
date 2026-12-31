@@ -1,7 +1,7 @@
 slug: library/brightest
 title: Distances of the bright stars
 part: 7 Library
-order: 234
+order: 288
 summary: An encyclopaedia's list.
 ---
 

@@ -3,9 +3,9 @@
  "file": "pages/library--finley.html",
  "title": "Murphy, The Finley affair, 1996",
  "part": "7 Library",
- "order": 280,
+ "order": 334,
  "summary": "The history of one table of four numbers.",
- "words": 95,
+ "words": 153,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "finley"
  ],
  "links": [
-  "histories/forecasts"
+  "histories/forecasts",
+  "numbers/score"
  ],
  "figures": [],
  "tables": 0,

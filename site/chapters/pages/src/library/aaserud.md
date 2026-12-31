@@ -1,7 +1,7 @@
 slug: library/aaserud
 title: Aaserud, Niels Bohr and Confucius
 part: 7 Library
-order: 223
+order: 275
 summary: An essay from the Bohr archive.
 ---
 

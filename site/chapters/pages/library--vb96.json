@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 25,
  "summary": "The sequel to the article of 1995. It compares the names of the tablets among some fifteen peoples and sets the falls beside the figures of Arabic geomancy.",
- "words": 759,
+ "words": 806,
  "headings": [
   {
    "level": 3,
@@ -40,6 +40,7 @@
   "falls/lumwe",
   "falls/mashangula",
   "falls/mbunga",
+  "numbers/hakata",
   "tablets/chirume",
   "tablets/chitokwadzima",
   "tablets/kwami",

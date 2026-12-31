@@ -1,7 +1,7 @@
 slug: library/marelec
 title: Marechera, The African writer's experience of European literature, 1987
 part: 7 Library
-order: 162
+order: 200
 summary: A lecture given in Harare in 1986.
 ---
 

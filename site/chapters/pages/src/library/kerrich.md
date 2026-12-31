@@ -1,7 +1,7 @@
 slug: library/kerrich
 title: John Kerrich
 part: 7 Library
-order: 203
+order: 255
 summary: An encyclopaedia article on the prisoner who tossed a coin 10,000 times.
 ---
 

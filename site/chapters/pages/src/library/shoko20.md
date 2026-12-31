@@ -1,7 +1,7 @@
 slug: library/shoko20
 title: Shoko, Religion and healing, 2020
 part: 7 Library
-order: 96
+order: 126
 summary: An article on healers and prophets in Zimbabwe.
 ---
 

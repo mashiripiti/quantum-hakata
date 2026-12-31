@@ -1,7 +1,7 @@
 slug: library/missingtrick
 title: Missing a trick
 part: 7 Library
-order: 279
+order: 333
 summary: An article for psychologists.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/earthseed
 title: Earthseed
 part: 7 Library
-order: 146
+order: 182
 summary: An encyclopaedia article on the religion in two novels by Octavia Butler.
 ---
 

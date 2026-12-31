@@ -1,7 +1,7 @@
 slug: library/mcdonald
 title: McDonald, The Nobel laureate versus the graduate student, 2001
 part: 7 Library
-order: 254
+order: 308
 summary: The story of Bardeen and Josephson.
 ---
 

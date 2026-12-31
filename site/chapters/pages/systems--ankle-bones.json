@@ -1,0 +1,57 @@
+{
+ "slug": "systems/ankle-bones",
+ "file": "pages/systems--ankle-bones.html",
+ "title": "Ankle bones: the oracle of five throws",
+ "part": "6 Related systems",
+ "order": 13,
+ "summary": "In the cities of Roman Asia Minor a pillar answered whoever threw five ankle bones. The bones have two likely sides and two unlikely ones, so that seven of the fifty-six answers did more than half of the work.",
+ "words": 718,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-pillar",
+   "text": "The pillar"
+  },
+  {
+   "level": 3,
+   "id": "the-four-sides",
+   "text": "The four sides"
+  },
+  {
+   "level": 3,
+   "id": "seven-answers",
+   "text": "Seven answers"
+  },
+  {
+   "level": 3,
+   "id": "the-throw-of-venus",
+   "text": "The throw of Venus"
+  },
+  {
+   "level": 3,
+   "id": "beside-the-hakata",
+   "text": "Beside the hakata"
+  }
+ ],
+ "references": [
+  "tibaldini",
+  "kibyra",
+  "david55",
+  "costanza",
+  "pearse"
+ ],
+ "links": [
+  "accounts/ditaola"
+ ],
+ "figures": [
+  "systems/ankles.svg"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The odds are those that David gives for modern bones, rounded to a tenth. Ancient bones, and bones that were filed or filled, may differ."
+ ],
+ "data": [
+  "figures/systems/ankles.svg // tools/systems_figures.py // pages/data/systems.json"
+ ]
+}

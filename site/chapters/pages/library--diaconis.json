@@ -3,9 +3,9 @@
  "file": "pages/library--diaconis.html",
  "title": "Diaconis, Holmes and Montgomery, Dynamical bias, 2007",
  "part": "7 Library",
- "order": 197,
+ "order": 249,
  "summary": "Mathematicians and a film camera.",
- "words": 131,
+ "words": 172,
  "headings": [
   {
    "level": 3,
@@ -28,7 +28,8 @@
  ],
  "links": [
   "ch6",
-  "histories/coin"
+  "histories/coin",
+  "numbers/chance"
  ],
  "figures": [],
  "tables": 0,

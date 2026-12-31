@@ -32,3 +32,5 @@ He describes discs and not tablets, gives no number and mentions no carving. Man
 | [[ch2\|Hakata]] | The chacatas that dos Santos saw were “small round flat pieces of wood, pierced in the middle, and smaller than playing draughts”. | p. 211 |
 | [[ch2\|Hakata]] | He gives the name and the use, and he describes a different thing: small round pieces of wood, flattened and pierced in the middle, smaller than the pieces of the game of draughts, which each man carried threaded on a string and threw several times, as dice are thrown. | pp. 29-30 and 211 |
 | [[accounts/1609\|1609: chacatas on a string]] | When a person is in doubt about something, the pieces are taken off and thrown several times, as one throws dice, to learn whether the matter will go well. | pp. 29-30 and 211 |
+| [[glossary/hakata\|Words of the hakata]] | The form in which the word first appears, for small round pierced pieces of wood. |  |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 1609 · The word chacatas in print, for round pierced pieces · 1609 |  |

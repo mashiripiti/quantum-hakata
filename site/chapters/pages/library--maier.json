@@ -3,9 +3,9 @@
  "file": "pages/library--maier.html",
  "title": "Maier, Dechamps and Pflitsch, Observer effects, 2018",
  "part": "7 Library",
- "order": 69,
+ "order": 99,
  "summary": "A large experiment on whether people can influence a quantum source, with 12,571 participants.",
- "words": 158,
+ "words": 189,
  "headings": [
   {
    "level": 3,
@@ -28,7 +28,8 @@
  ],
  "links": [
   "ch7",
-  "accounts/van-binsbergen"
+  "accounts/van-binsbergen",
+  "numbers/machine"
  ],
  "figures": [],
  "tables": 0,

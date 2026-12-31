@@ -1,7 +1,7 @@
 slug: library/vs
 title: Vollweiler and Sanchez, 1983
 part: 7 Library
-order: 77
+order: 107
 summary: A critical return to the ethnography on which Moore relied.
 ---
 
@@ -25,3 +25,4 @@ Opened and read, in whole or in the pages cited.
 |---|---|---|
 | [[ch4\|Earlier research]] | A pattern that breaks “hunting habits in a random fashion”, in the summary of two of Moore’s critics, “has survival value”. | p. 193 |
 | [[ch4\|Earlier research]] | Vollweiler and Sanchez went back to the ethnography and counted. |  |
+| [[numbers/oracles\|Numbers: other oracles, and tests of oracles]] | 4.1 and 7.6 per cent · Cultures in a world sample with divination by shoulder blade, and with any divination of the place of game · Chapter 4 |  |

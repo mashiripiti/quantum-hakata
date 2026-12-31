@@ -1,7 +1,7 @@
 slug: library/lovelace
 title: Lovelace, Notes on the analytical engine, 1843
 part: 7 Library
-order: 124
+order: 158
 summary: The notes that are longer than the article they explain.
 ---
 

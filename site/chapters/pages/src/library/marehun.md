@@ -1,7 +1,7 @@
 slug: library/marehun
 title: Marechera, The house of hunger, 1978
 part: 7 Library
-order: 160
+order: 198
 summary: The first book, which won the Guardian Fiction Prize.
 ---
 

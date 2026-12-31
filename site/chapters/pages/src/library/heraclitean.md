@@ -1,7 +1,7 @@
 slug: library/heraclitean
 title: A reader of Somé, 2010
 part: 7 Library
-order: 93
+order: 123
 summary: A review on a private site.
 ---
 

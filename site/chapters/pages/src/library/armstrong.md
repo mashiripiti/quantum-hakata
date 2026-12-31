@@ -1,7 +1,7 @@
 slug: library/armstrong
 title: Armstrong, thesis on Marechera, 2010
 part: 7 Library
-order: 132
+order: 168
 summary: A dissertation that reads Marechera as a kind of shaman.
 ---
 

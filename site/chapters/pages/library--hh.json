@@ -3,9 +3,9 @@
  "file": "pages/library--hh.html",
  "title": "Hong and Henrich, Nuosu divination, 2024",
  "part": "7 Library",
- "order": 68,
+ "order": 97,
  "summary": "Field work among the Nuosu of south-west China, with counts of what diviners said and what clients accepted.",
- "words": 224,
+ "words": 251,
  "headings": [
   {
    "level": 3,
@@ -33,7 +33,8 @@
  ],
  "links": [
   "ch1",
-  "ch4"
+  "ch4",
+  "numbers/oracles"
  ],
  "figures": [],
  "tables": 0,

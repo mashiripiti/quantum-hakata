@@ -1,7 +1,7 @@
 slug: library/lagoon
 title: Okorafor, Lagoon, 2014
 part: 7 Library
-order: 154
+order: 190
 summary: An encyclopaedia article on the novel.
 ---
 

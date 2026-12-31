@@ -1,7 +1,7 @@
 slug: library/chemillier07
 title: Chemillier, Mathematics of oral tradition, 2007
 part: 7 Library
-order: 45
+order: 51
 summary: An article by an ethnomathematician who has worked with diviners in the south-west of Madagascar.
 ---
 
@@ -33,3 +33,7 @@ In French; the translations are ours.
 | [[ch5\|Sikidy, Ifá and the I Ching]] | There is a second such trio, 2 and 16, 10 and 13, and 12 and 15, which Ascher mentions and the diviners seem not to use. | p. 32 |
 | [[ch5\|Sikidy, Ifá and the I Ching]] | Chemillier counted 15,125 of them for one regional system and 12,496 for another. | p. 32 |
 | [[ch5\|Sikidy, Ifá and the I Ching]] | Chemillier says that sikidy is borrowed directly from Arabic geomancy. |  |
+| [[numbers/oracles\|Numbers: other oracles, and tests of oracles]] | 15,125 and 12,496 · Tables with a single representative of a region, in two regional systems · Sikidy | p. 32 |
+| [[systems/sikidy\|Sikidy: four rows of seed]] | The rule for joining two figures, one seed and one seed make two, two and two make two, one and two make one, is then addition without carrying: | p. 25 |
+| [[systems/sikidy\|Sikidy: four rows of seed]] | Positions after Chemillier. |  |
+| [[systems/sikidy\|Sikidy: four rows of seed]] | Chemillier has counted them for two regional systems: 15,125 and 12,496. | p. 32 |

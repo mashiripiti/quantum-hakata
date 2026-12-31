@@ -32,4 +32,5 @@ The meanings on the card come from Edwards and were not collected with the piece
 | [[ch2\|Hakata]] | For Edwards the tablet is manhood and strength, and the note in the British Museum repeats his words. |  |
 | [[ch2\|Hakata]] | Which tablet carries the crocodile? · Kwami: Howman 1918 · Chitokwadzima: British Museum, Ellert, Bird |  |
 | [[ch6\|The physics of a thrown tablet]] | Bikita, British Museum · 13 × 3.1 × 1.6 · 15% |  |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 13.0 × 3.1 × 1.6 cm · A wooden tablet from Bikita · The four tablets |  |
 | [[tablets\|The tablets as things]] | British Museum Af1935,1012.5, Bikita · 13.0 · 3.1 · 1.6 · Wood |  |

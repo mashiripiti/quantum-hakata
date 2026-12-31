@@ -1,7 +1,7 @@
 slug: library/nicholls
 title: Nicholls, on doubles in Marechera, 2013
 part: 7 Library
-order: 174
+order: 217
 summary: An article that takes doubling for the key to the man and the work.
 ---
 

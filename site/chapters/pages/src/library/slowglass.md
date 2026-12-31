@@ -1,7 +1,7 @@
 slug: library/slowglass
 title: Shaw, Light of other days, 1966
 part: 7 Library
-order: 158
+order: 196
 summary: An article on a story about glass that light takes years to cross.
 ---
 

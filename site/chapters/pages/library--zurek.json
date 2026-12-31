@@ -3,9 +3,9 @@
  "file": "pages/library--zurek.html",
  "title": "Zurek, From quantum to classical, 2002",
  "part": "7 Library",
- "order": 245,
+ "order": 299,
  "summary": "The best known essay on decoherence, revised after ten years.",
- "words": 148,
+ "words": 175,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,8 @@
   "zurek"
  ],
  "links": [
-  "histories/measurement"
+  "histories/measurement",
+  "numbers/machine"
  ],
  "figures": [],
  "tables": 0,

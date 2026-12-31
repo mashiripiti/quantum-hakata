@@ -1,7 +1,7 @@
 slug: library/super
 title: Superforecasters, 2015
 part: 7 Library
-order: 271
+order: 325
 summary: A report on the tournament.
 ---
 
@@ -24,3 +24,4 @@ Opened and read, in whole or in the pages cited.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[ch8\|Forecasts and their scores]] | Training, working in teams and a readiness to change one’s mind were among the things that helped. |  |
+| [[numbers/score\|Numbers: luck, scores and power]] | almost 30 per cent · Lead of the best amateur forecasters over professional analysts · Chapter 8 |  |

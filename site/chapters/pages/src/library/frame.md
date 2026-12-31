@@ -1,7 +1,7 @@
 slug: library/frame
 title: Montaigne, translated by Frame, 1958
 part: 7 Library
-order: 169
+order: 211
 summary: The complete essays in the English of Donald Frame.
 ---
 

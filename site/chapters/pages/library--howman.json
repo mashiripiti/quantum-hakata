@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 15,
  "summary": "An article by a native commissioner of the Victoria district in the South African Journal of Science.",
- "words": 975,
+ "words": 1113,
  "headings": [
   {
    "level": 3,
@@ -41,7 +41,10 @@
   "falls/chilume",
   "falls/kwami",
   "falls/zvibili",
+  "glossary/hakata",
   "ideas/stone",
+  "numbers/hakata",
+  "systems/half-stones",
   "tablets/chirume",
   "tablets/chitokwadzima",
   "tablets/kwami",

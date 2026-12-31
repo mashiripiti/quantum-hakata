@@ -27,3 +27,4 @@ One interview. What Zunga is remains unexplained.
 |---|---|---|
 | [[ch2\|Hakata]] | gata · Howman 1918; Ellert 1984; Shoko and Chiwara 2015 · For Howman the whole set of a professional; for the two later sources one tablet among the others |  |
 | [[ch2\|Hakata]] | Shoko and Chiwara list six Karanga names, Mabwe, Gata, Chirume, Chitokwadzima, Kwami and Zunga, from an interview of 1990. |  |
+| [[glossary/hakata\|Words of the hakata]] | For others one tablet among the four. |  |

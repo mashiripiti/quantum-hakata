@@ -1,7 +1,7 @@
 slug: ideas/unseen
 title: The unseen
 part: 0 Ideas
-order: -1
+order: -5
 summary: The man-fish in the river, a family's account of a healer and an illness, and the laughter of a writer who believed in none of it and could not leave it alone. What witchcraft is in his books, told with the caution that the living and the dead deserve.
 open: The story of the n'anga and the mother rests on one brother's account, given after a death and read here at second and third hand. // His own words about witchcraft, apart from the stories, were not found. // The article An Afro-cosmological approach to The house of hunger, in Matatu 55 (2024), could not be opened.
 ---
@@ -23,7 +23,7 @@ He should not be made to nod at our mat. In *The House of Hunger* there is a lis
 
 When a medicine man enters the stories he does what they do in stories. He examines somebody "and shook his head". A black frog is cast into something, "and the medicine man said he would seed its ashes" somewhere [@marehun]. It is told with a straight face, and one listens for the laughter and cannot be sure of it.
 
-Those who spoke in the name of the ancestors in the new Zimbabwe got worse from him than the missionaries ([[ideas/marechera]]). He would have had a word for a study that puts hakata on a quantum computer. We have tried to imagine it, and to leave out whatever it would have struck.
+Nor did he spare those who wished to make a flag of tradition. A narrator of his counts culture and tradition among the parasites that enter a mind through books ([[ideas/marechera]]). He would have had a word for a study that puts hakata on a quantum computer. We have tried to imagine it, and to leave out whatever it would have struck.
 
 ## The family's account
 
@@ -31,7 +31,7 @@ One story ties him directly to divination, and it is a dark one. It must be said
 
 Michael Marechera said this. Towards the end of 1969 their mother fell ill in her mind. She went to a n'anga, who told her that she could be rid of the illness only by passing it on to one of her children. "She chose Dambudzo", who was then seventeen. In 1971 his own delusions began ([@armstrong], pp. 22-23; [@pattison], p. 1). The brother also spoke of a great-grandmother who was held to be a dangerous witch, and whom her community put to death [@armstrong], p. 22.
 
-We do not know what the n'anga said. The healer's side is not recorded, and neither, in what we have read, is the mother's, and both had a right to be heard. Illness of the mind runs in families without anybody's choosing. In that house a father had been killed, a home had been lost, and there were nine children. Nothing in the account needs a curse to be explained, and nothing shows that the family did not suffer from the belief in one.
+We do not know what the n'anga said. The healer's side is not recorded, and neither, in what we have read, is the mother's, and both had a right to be heard. Illness of the mind runs in families without anybody's choosing. In that house a father had been killed, a home had been lost, and there were nine children [@brennan]. Nothing in the account needs a curse to be explained, and nothing shows that the family did not suffer from the belief in one.
 
 One may be tempted to compare the story with entangled particles: something passed at a distance from one to another. We considered it and dropped it. Entanglement passes nothing on. No illness, message or guilt can be sent by it. And a mother and her son are not an illustration.
 
@@ -41,7 +41,7 @@ It is one of the reasons for a rule of this study that may look trivial. No ques
 
 ## His name
 
-*Dambudzo* means trouble: "the one who brings trouble", in one rendering [@nicholls]. He was baptised Charles William and took up the Shona name later [@mg21]. A name of that kind is not a curse laid upon a child. Many Shona names record what a family was going through when the child came, as a letter carries its date. But he knew what it said, and in *The House of Hunger* somebody remarks: "I think Trouble is knocking on our door" (p. 82, quoted in [@nicholls], p. 14). He put himself on the wrong side of the door, and knocked.
+*Dambudzo* means trouble: "the one who brings trouble", in one rendering [@nicholls]. He was baptised Charles William and took up the Shona name later [@mg21]; another account has it that he was first called Tambudzai, with the same meaning [@brennan]. A name of that kind is not a curse laid upon a child. Many Shona names record what a family was going through when the child came, as a letter carries its date. But he knew what it said, and in *The House of Hunger* somebody remarks: "I think Trouble is knocking on our door" (p. 82, quoted in [@nicholls], p. 14). He put himself on the wrong side of the door, and knocked.
 
 After his death Tinashe Muchuri explained how, by custom, a man who dies without children is not expected to come back as a spirit and guide the living [@mushaka], pp. 10-12. He left none. There are the books, and they come back without being called.
 

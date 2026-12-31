@@ -1,7 +1,7 @@
 slug: library/sibanda18
 title: Sibanda, The legality of witchcraft allegations, 2018
 part: 7 Library
-order: 97
+order: 127
 summary: A history of the law from 1899 to the present.
 ---
 

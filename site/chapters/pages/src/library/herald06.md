@@ -1,7 +1,7 @@
 slug: library/herald06
 title: The Herald, 10 May 2006
 part: 7 Library
-order: 103
+order: 133
 summary: A newspaper report on the change of the law.
 ---
 

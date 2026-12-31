@@ -1,7 +1,7 @@
 slug: library/someenc
 title: Somé in Encyclopedia.com
 part: 7 Library
-order: 99
+order: 129
 summary: A biographical entry.
 ---
 

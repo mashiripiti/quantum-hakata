@@ -1,7 +1,7 @@
 slug: library/silveirabio
 title: Gonçalo da Silveira
 part: 7 Library
-order: 86
+order: 116
 summary: An encyclopaedia article with references to Mudenge, Rea and Roufe.
 ---
 

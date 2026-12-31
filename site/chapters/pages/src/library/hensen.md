@@ -1,7 +1,7 @@
 slug: library/hensen
 title: Hensen and others, Loophole-free Bell test, 2015
 part: 7 Library
-order: 231
+order: 284
 summary: The experiment at Delft with electrons 1.3 kilometres apart.
 ---
 
@@ -30,3 +30,5 @@ The abstract and the main figures.
 | [[ch7\|Quantum measurement]] | In 245 trials they found 2.42 ± 0.20. |  |
 | [[ch7\|Quantum measurement]] | Measured value from Hensen and others; the red bar is one standard error to each side. |  |
 | [[histories/measurement\|The measurement problem]] | In 2015 the limit was broken in the laboratory with every known excuse removed. |  |
+| [[numbers/machine\|Numbers: the machine]] | 2 · Greatest value of S if the outcomes were written beforehand · Bell; see · Chapter 7 |  |
+| [[numbers/machine\|Numbers: the machine]] | 2.42 ± 0.20 · Value measured in Delft in 2015, in 245 trials, over 1.3 km · Chapter 7 |  |

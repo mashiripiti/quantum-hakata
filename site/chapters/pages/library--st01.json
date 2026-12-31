@@ -3,9 +3,9 @@
  "file": "pages/library--st01.html",
  "title": "Storm and Thalbourne, I Ching I, 2001",
  "part": "7 Library",
- "order": 76,
+ "order": 106,
  "summary": "The first two of three series in which people threw coins and a hit was defined beforehand.",
- "words": 155,
+ "words": 182,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,8 @@
   "st01"
  ],
  "links": [
-  "ch4"
+  "ch4",
+  "numbers/oracles"
  ],
  "figures": [],
  "tables": 0,

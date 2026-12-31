@@ -1,7 +1,7 @@
 slug: library/numkilwa
 title: Numista, coin of Kilwa
 part: 7 Library
-order: 216
+order: 268
 summary: A collectors' catalogue entry with the inscriptions and their translation.
 ---
 
@@ -29,3 +29,4 @@ It ascribes the type to the later sultan of the same name.
 |---|---|---|
 | [[histories/coin\|The coin]] | The second coin is a small copper of Kilwa Kisiwani, an island off the coast of what is now Tanzania: 21 millimetres and 2.4 grams, in the pieces that have been published. |  |
 | [[histories/coin\|The coin]] | Numista gives coppers of this type to a later sultan of the same name, of the late fifteenth century. |  |
+| [[numbers/chance\|Numbers: coins, tablets and falling]] | 21 mm, 2.4 g · Copper of al-Hasan ibn Sulaiman of Kilwa · The coin |  |

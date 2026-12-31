@@ -1,7 +1,7 @@
 slug: library/kerckhoffs
 title: Kerckhoffs's principle
 part: 7 Library
-order: 123
+order: 157
 summary: An encyclopaedia article.
 ---
 

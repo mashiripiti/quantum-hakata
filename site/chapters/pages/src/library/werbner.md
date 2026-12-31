@@ -88,8 +88,14 @@ Two sittings out of an unknown number. The English names of the falls are Werbne
 | [[falls/vuba\|Vuba: the bellows]] | His praise for it was spoken when the fall had not come: “There is no Bellows from the day that people were born”. | p. 1433 |
 | [[falls/zvibili\|Zvibili: two men and a road]] | Name and gloss, Western Kalanga, 1964 to 1969 · Zhibili, Duetto |  |
 | [[falls/zvibili\|Zvibili: two men and a road]] | Werbner’s Western Kalanga say Zhibili, “It goes where it goes”, and think of the two feet of a sorcerer who comes and goes unseen. | p. 1433 |
-| [[falls\|The sixteen falls as a system]] | The names and senses are those recorded in Francistown by Wim van Binsbergen from 1988 onward, beside those which Richard Werbner recorded among the Western Kalanga between 1964 and 1969. ch3 explains why the names are Kalanga although the tablets of this study are Shona. |  |
+| [[falls\|The sixteen falls as a system]] | The names and senses are those recorded in Francistown by Wim van Binsbergen from 1988 onward, beside those which Richard Werbner recorded among the Western Kalanga between 1964 and 1969. |  |
 | [[falls\|The sixteen falls as a system]] | The falls that stayed away are, in Werbner’s phrase, “hypothetical outcomes”, and the reasoning “may be pursued as if it were an exhaustive search among alternatives”. | p. 1418 |
+| [[glossary/hakata\|Words of the hakata]] | A set phrase that belongs to a fall and is spoken when it lies there. |  |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 1964 to 1969 · Fieldwork behind the first full list of falls · Werbner |  |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 1973 · That list in print · Werbner |  |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 13 · Falls with the same name in the same place, if tablets are paired by their own names · Ours, exact, from and · Chapter 3 |  |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | about 7 · Casts in a domestic session among the Kalanga · Werbner |  |
+| [[numbers\|Every number, and who says so]] | The best evidence that the falls are a real system and not an invention for visitors · Ours, exact, from and |  |
 | [[tablets/chirume\|Chirume: the man]] | Werbner, 1964 to 1969 · The young man; his fall is Stabbing |  |
 | [[tablets/kwami\|Kwami: the one whose sex depends on where you stand]] | Werbner, 1964 to 1969 · The old man, “the foremost” |  |
 | [[tablets/nhokwara\|Nhokwara: the one on whom all agree]] | Werbner, 1964 to 1969 · The older woman; her fall is Panting |  |

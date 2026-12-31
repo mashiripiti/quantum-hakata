@@ -1,0 +1,53 @@
+{
+ "slug": "systems/i-ching",
+ "file": "pages/systems--i-ching.html",
+ "title": "The I Ching: a sign that moves",
+ "part": "6 Related systems",
+ "order": 7,
+ "summary": "Every line may be about to turn. With coins the turning is even, with stalks it leans, and if each answer were the next question the stalks would drift towards the hexagram of pure yielding.",
+ "words": 701,
+ "headings": [
+  {
+   "level": 3,
+   "id": "four-kinds-of-line",
+   "text": "Four kinds of line"
+  },
+  {
+   "level": 3,
+   "id": "the-second-hexagram",
+   "text": "The second hexagram"
+  },
+  {
+   "level": 3,
+   "id": "if-every-answer-became-the-next-question",
+   "text": "If every answer became the next question"
+  },
+  {
+   "level": 3,
+   "id": "what-the-hakata-do-with-change",
+   "text": "What the hakata do with change"
+  },
+  {
+   "level": 3,
+   "id": "an-objection-from-the-stalks",
+   "text": "An objection from the stalks"
+  }
+ ],
+ "references": [
+  "markov"
+ ],
+ "links": [
+  "ch5",
+  "accounts/werbner",
+  "method/score"
+ ],
+ "figures": [],
+ "tables": 2,
+ "values_to_fill": [],
+ "open_questions": [
+  "No measurement of the way in which practised hands part the stalks is known to us. The result depends on it."
+ ],
+ "data": [
+  "pages/data/systems.json"
+ ]
+}

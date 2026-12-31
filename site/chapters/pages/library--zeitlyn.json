@@ -3,9 +3,9 @@
  "file": "pages/library--zeitlyn.html",
  "title": "Zeitlyn, Divination and ontologies, 2021",
  "part": "7 Library",
- "order": 78,
+ "order": 108,
  "summary": "A reflection by an anthropologist who has collected more than 600 consultations in Cameroon.",
- "words": 119,
+ "words": 140,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "zeitlyn"
  ],
  "links": [
-  "ch4"
+  "ch4",
+  "numbers/oracles"
  ],
  "figures": [],
  "tables": 0,

@@ -3,9 +3,9 @@
  "file": "pages/library--numkilwa.html",
  "title": "Numista, coin of Kilwa",
  "part": "7 Library",
- "order": 216,
+ "order": 268,
  "summary": "A collectors’ catalogue entry with the inscriptions and their translation.",
- "words": 146,
+ "words": 166,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,8 @@
   "numkilwa"
  ],
  "links": [
-  "histories/coin"
+  "histories/coin",
+  "numbers/chance"
  ],
  "figures": [],
  "tables": 0,

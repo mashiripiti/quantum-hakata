@@ -1,0 +1,57 @@
+{
+ "slug": "systems/sikidy",
+ "file": "pages/systems--sikidy.html",
+ "title": "Sikidy: four rows of seed",
+ "part": "6 Related systems",
+ "order": 2,
+ "summary": "The Malagasy oracle draws sixteen marks by chance and computes forty-eight more. The algebra of the table, all 65,536 of them counted, and why no table can be complete.",
+ "words": 855,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-operation",
+   "text": "The operation"
+  },
+  {
+   "level": 3,
+   "id": "the-algebra",
+   "text": "The algebra"
+  },
+  {
+   "level": 3,
+   "id": "all-of-them",
+   "text": "All of them"
+  },
+  {
+   "level": 3,
+   "id": "how-many-seeds",
+   "text": "How many seeds"
+  },
+  {
+   "level": 3,
+   "id": "the-hunt-for-rare-tables",
+   "text": "The hunt for rare tables"
+  },
+  {
+   "level": 3,
+   "id": "beside-the-hakata",
+   "text": "Beside the hakata"
+  }
+ ],
+ "references": [
+  "ascher",
+  "chemillier07"
+ ],
+ "links": [
+  "ch5"
+ ],
+ "figures": [],
+ "tables": 2,
+ "values_to_fill": [],
+ "open_questions": [
+  "The numbers of unique tables were counted by Chemillier for two regional systems. For the others no count is known to us."
+ ],
+ "data": [
+  "pages/data/systems.py // pages/data/systems.json"
+ ]
+}

@@ -1,7 +1,7 @@
 slug: library/maier
 title: Maier, Dechamps and Pflitsch, Observer effects, 2018
 part: 7 Library
-order: 69
+order: 99
 summary: A large experiment on whether people can influence a quantum source, with 12,571 participants.
 ---
 
@@ -25,3 +25,4 @@ Opened and read, in whole or in the pages cited.
 |---|---|---|
 | [[ch7\|Quantum measurement]] | The mean was 50.02 per cent where 50 was expected, and the data favoured the absence of an effect by a factor of ten. |  |
 | [[accounts/van-binsbergen\|From 1988: van Binsbergen, or the scholar who threw]] | A large preregistered study of this kind, with a quantum generator, found strong evidence for no effect of the observer. |  |
+| [[numbers/machine\|Numbers: the machine]] | 50.02 per cent · Mean of 12,571 participants in one large experiment with a quantum source; the data favoured no effect by ten to one · Chapter 7 |  |

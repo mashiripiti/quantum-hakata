@@ -1,7 +1,7 @@
 slug: library/laing
 title: Laing, Major Gentl and the Achimota wars, 1992
 part: 7 Library
-order: 155
+order: 192
 summary: A novel from Ghana, set in 2020.
 ---
 

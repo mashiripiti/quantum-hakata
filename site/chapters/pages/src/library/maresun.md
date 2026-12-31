@@ -1,7 +1,7 @@
 slug: library/maresun
 title: Marechera, Black sunlight, 1980
 part: 7 Library
-order: 161
+order: 199
 summary: The second book of Dambudzo Marechera, banned for a time in Zimbabwe.
 ---
 
@@ -29,6 +29,7 @@ Quoted through critics, with the page of the edition that they used.
 |---|---|---|
 | [[ideas/double\|The double]] | It depends, he supposes, “on that fraction of an inch which separates you” from something that the search cuts off. |  |
 | [[ideas/double\|The double]] | He comes back with a tape recorder and sees to its knobs, “my fantastic twin”. |  |
+| [[ideas/impossible-professor\|The impossible professor]] | Marechera’s narrator, before he comes to Hamlet, writes of a child’s mind “clenching itself against the blow of sudden life”. |  |
 | [[ideas/language\|The language]] | Words are an empty bag”. |  |
 | [[ideas/marechera\|Dambudzo Marechera, the door]] | Dambudzo Marechera, Black Sunlight, page 134 of an edition that has 134 pages,. |  |
 | [[ideas/marechera\|Dambudzo Marechera, the door]] | Just before, he has written of “the inaudible sound of a child’s mind clenching itself against the blow of sudden life”. |  |

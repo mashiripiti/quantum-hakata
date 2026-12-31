@@ -1,7 +1,7 @@
 slug: library/cotton
 title: Montaigne, translated by Cotton, 1685
 part: 7 Library
-order: 168
+order: 210
 summary: The two essays from which the end of Black sunlight is made, in an old translation, with Montaigne's Greek and Latin.
 ---
 

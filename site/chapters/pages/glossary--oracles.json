@@ -1,0 +1,59 @@
+{
+ "slug": "glossary/oracles",
+ "file": "pages/glossary--oracles.html",
+ "title": "Words of other oracles",
+ "part": "8 Numbers and words",
+ "order": 12,
+ "summary": "The terms of the sixteen related systems, in one place.",
+ "words": 423,
+ "headings": [
+  {
+   "level": 3,
+   "id": "africa-and-its-diaspora",
+   "text": "Africa and its diaspora"
+  },
+  {
+   "level": 3,
+   "id": "arabia-and-europe",
+   "text": "Arabia and Europe"
+  },
+  {
+   "level": 3,
+   "id": "asia",
+   "text": "Asia"
+  },
+  {
+   "level": 3,
+   "id": "words-of-our-own",
+   "text": "Words of our own"
+  }
+ ],
+ "references": [
+  "leeson",
+  "shallit92",
+  "geowiki"
+ ],
+ "links": [
+  "systems/ifa",
+  "systems/two-fowls",
+  "systems/sikidy-checks",
+  "systems/cowries",
+  "systems/four-sticks",
+  "systems/sikidy",
+  "systems/ankle-bones",
+  "systems/geomancy",
+  "ideas/chance",
+  "systems/dice-books",
+  "systems/i-ching",
+  "systems/moon-blocks",
+  "systems",
+  "systems/marks"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Spellings follow the source that was read, with few accents."
+ ],
+ "data": []
+}

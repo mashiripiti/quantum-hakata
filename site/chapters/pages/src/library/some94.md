@@ -1,7 +1,7 @@
 slug: library/some94
 title: Somé, Of water and the spirit, 1994
 part: 7 Library
-order: 98
+order: 128
 summary: The autobiography of a Dagara man who was taken to a seminary as a child, ran home and was initiated.
 ---
 

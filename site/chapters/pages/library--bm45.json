@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 4,
  "summary": "A thin piece of ivory with ornament of points, one of thirteen given by Vanda M. Jackson.",
- "words": 130,
+ "words": 155,
  "headings": [
   {
    "level": 3,
@@ -32,6 +32,7 @@
   "bm45"
  ],
  "links": [
+  "numbers/hakata",
   "tablets"
  ],
  "figures": [],

@@ -1,7 +1,7 @@
 slug: ideas/stone
 title: The stone
 part: 0 Ideas
-order: -4
+order: -8
 summary: A man throws at a dog and hits something else. A child sees a stone coming and is asked whether he observed it. Two stones in Marechera, two stones on a Shona tablet, and what they teach about chance and about measurement.
 open: The passage on the "lucky" chance in The House of Hunger was seen only in a cut snippet and is not interpreted here. // Whether kwami as "the two stones" is more than one official's note of 1918 is not known.
 ---

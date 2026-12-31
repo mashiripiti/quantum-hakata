@@ -1,7 +1,7 @@
 slug: library/shikano
 title: Shikano, Tamura and Raymond, Temporal correlation, 2020
 part: 7 Library
-order: 257
+order: 311
 summary: The second paper.
 ---
 

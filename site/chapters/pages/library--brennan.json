@@ -3,9 +3,9 @@
  "file": "pages/library--brennan.html",
  "title": "Brennan, on Marechera",
  "part": "7 Library",
- "order": 136,
+ "order": 172,
  "summary": "An entry in a dictionary of biography.",
- "words": 133,
+ "words": 181,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "brennan"
  ],
  "links": [
-  "ideas/marechera"
+  "ideas/marechera",
+  "ideas/unseen"
  ],
  "figures": [],
  "tables": 0,

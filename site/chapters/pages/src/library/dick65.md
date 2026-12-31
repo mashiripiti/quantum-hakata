@@ -1,7 +1,7 @@
 slug: library/dick65
 title: Dick, Schizophrenia and the Book of Changes, 1965
 part: 7 Library
-order: 145
+order: 181
 summary: An essay.
 ---
 

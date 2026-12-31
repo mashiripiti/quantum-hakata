@@ -40,4 +40,6 @@ A dictionary gives the word and not the name. That a fall's name has the sense o
 | [[falls/mpululu\|Mpululu: the cry of joy and of mourning]] | Kalanga has pululu, ululation, and pululudza, to ululate. |  |
 | [[falls/ntagwana\|Ntagwana: the father’s sister]] | In the dictionary the father’s sister is mahadzi. |  |
 | [[falls/take\|Take: the shoe]] | The Kalanga dictionary has shangu, “shoes; boots; sandals”. |  |
+| [[glossary/hakata\|Words of the hakata]] | A Kalanga dictionary gives a low, high, low pattern of tone and the gloss “divining bones”. |  |
+| [[glossary/hakata\|Words of the hakata]] | Source of a table or a figure |  |
 | [[tablets/chirume\|Chirume: the man]] | The Kalanga dictionary has chilume as an ordinary adjective, “pertaining to man; manly”. |  |

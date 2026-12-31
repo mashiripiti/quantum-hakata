@@ -1,7 +1,7 @@
 slug: library/turing50
 title: Turing, Computing machinery and intelligence, 1950
 part: 7 Library
-order: 129
+order: 164
 summary: The paper of the imitation game.
 ---
 

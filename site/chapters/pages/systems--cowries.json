@@ -1,0 +1,51 @@
+{
+ "slug": "systems/cowries",
+ "file": "pages/systems--cowries.html",
+ "title": "Sixteen cowries",
+ "part": "6 Related systems",
+ "order": 6,
+ "summary": "Sixteen shells are thrown and the open ones are counted. The rank of the signs is not the order of their chances, and the rule of the two hands is generous to one side.",
+ "words": 807,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-count",
+   "text": "The count"
+  },
+  {
+   "level": 3,
+   "id": "rank-and-rarity",
+   "text": "Rank and rarity"
+  },
+  {
+   "level": 3,
+   "id": "the-rule-of-the-two-hands",
+   "text": "The rule of the two hands"
+  },
+  {
+   "level": 3,
+   "id": "beside-the-four-tablets",
+   "text": "Beside the four tablets"
+  }
+ ],
+ "references": [
+  "threetools",
+  "cowriewiki",
+  "falokun"
+ ],
+ "links": [
+  "method/alternation",
+  "systems/marks"
+ ],
+ "figures": [
+  "systems/cowries.svg"
+ ],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The chance that a cowrie falls open differs with the shell and the way it was cut. We have found no measurement for shells used in divination."
+ ],
+ "data": [
+  "figures/systems/cowries.svg // tools/systems_figures.py // pages/data/systems.json"
+ ]
+}

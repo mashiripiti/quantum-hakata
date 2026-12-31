@@ -1,7 +1,7 @@
 slug: library/lcrh
 title: divination-bench, 2026
 part: 7 Library
-order: 62
+order: 91
 summary: A program and its results: language models forecast with and without tarot and the I Ching.
 ---
 
@@ -31,3 +31,4 @@ The judge was a language model too.
 | [[ch4\|Earlier research]] | The author’s comment is that the cards act as noise. |  |
 | [[ch4\|Earlier research]] | Source of a table or a figure |  |
 | [[ch4\|Earlier research]] | Language models · A program · A language model · Another language model ranks the text, with the outcome before it |  |
+| [[numbers/oracles\|Numbers: other oracles, and tests of oracles]] | 66, 46, 38 per cent · Pairwise wins of a language model’s forecasts made directly, with tarot, and with the I Ching · Chapter 4 |  |

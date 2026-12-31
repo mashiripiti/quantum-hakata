@@ -3,9 +3,9 @@
  "file": "pages/library--bmkilwa.html",
  "title": "British Museum, coin of Kilwa",
  "part": "7 Library",
- "order": 193,
+ "order": 243,
  "summary": "A copper with rhyming inscriptions, 1938,0210.1.",
- "words": 117,
+ "words": 137,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,8 @@
   "bmkilwa"
  ],
  "links": [
-  "histories/coin"
+  "histories/coin",
+  "numbers/chance"
  ],
  "figures": [],
  "tables": 0,

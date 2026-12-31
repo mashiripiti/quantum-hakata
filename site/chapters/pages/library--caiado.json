@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 7,
  "summary": "The account by a Portuguese trader of the death of Gonçalo da Silveira, passed on in a letter of Luís Fróis and printed with a translation in the Documentos.",
- "words": 283,
+ "words": 328,
  "headings": [
   {
    "level": 3,
@@ -34,7 +34,9 @@
  "links": [
   "ch1",
   "ch2",
-  "accounts/1561"
+  "accounts/1561",
+  "numbers/hakata",
+  "numbers"
  ],
  "figures": [],
  "tables": 0,

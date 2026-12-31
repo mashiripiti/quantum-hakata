@@ -1,0 +1,42 @@
+{
+ "slug": "library/pearse",
+ "file": "pages/library--pearse.html",
+ "title": "Pearse, Dice oracles in Roman times, 2021",
+ "part": "7 Library",
+ "order": 76,
+ "summary": "A note by an editor of ancient texts, after Fritz Graf.",
+ "words": 122,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "pearse"
+ ],
+ "links": [
+  "systems/ankle-bones"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

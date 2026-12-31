@@ -1,7 +1,7 @@
 slug: library/decker
 title: Decker, on The house of hunger, 2020
 part: 7 Library
-order: 144
+order: 180
 summary: An article that reads the novella beside the lecture of 1986.
 ---
 

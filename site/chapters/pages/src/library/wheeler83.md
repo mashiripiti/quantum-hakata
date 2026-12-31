@@ -1,7 +1,7 @@
 slug: library/wheeler83
 title: Wheeler, Law without law, 1983
 part: 7 Library
-order: 243
+order: 297
 summary: A long essay in the collection on measurement that he edited with Zurek.
 ---
 

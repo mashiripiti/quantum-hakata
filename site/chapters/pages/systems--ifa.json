@@ -1,0 +1,57 @@
+{
+ "slug": "systems/ifa",
+ "file": "pages/systems--ifa.html",
+ "title": "Ifá: eight choices and a library",
+ "part": "6 Related systems",
+ "order": 5,
+ "summary": "Two instruments for one list of 256 signs, a method that throws away its own failures, and why an oracle with many signs needs a memory of a different order.",
+ "words": 894,
+ "headings": [
+  {
+   "level": 3,
+   "id": "two-instruments",
+   "text": "Two instruments"
+  },
+  {
+   "level": 3,
+   "id": "the-grab-as-a-machine-for-chance",
+   "text": "The grab, as a machine for chance"
+  },
+  {
+   "level": 3,
+   "id": "the-order-of-the-list",
+   "text": "The order of the list"
+  },
+  {
+   "level": 3,
+   "id": "where-the-meaning-is",
+   "text": "Where the meaning is"
+  },
+  {
+   "level": 3,
+   "id": "relation-to-its-neighbours",
+   "text": "Relation to its neighbours"
+  }
+ ],
+ "references": [
+  "threetools",
+  "oshoosi",
+  "ifawiki",
+  "skinner",
+  "manfredi"
+ ],
+ "links": [
+  "ch5",
+  "method/reading"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "No counts of real palm nut or chain throws are known to us.",
+  "The number of verses is not fixed, and no source gives one."
+ ],
+ "data": [
+  "pages/data/systems.json"
+ ]
+}

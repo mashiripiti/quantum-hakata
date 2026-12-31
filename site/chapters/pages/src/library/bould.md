@@ -1,7 +1,7 @@
 slug: library/bould
 title: Bould, African science fiction 101, 2015
 part: 7 Library
-order: 135
+order: 171
 summary: Notes by a critic of science fiction.
 ---
 

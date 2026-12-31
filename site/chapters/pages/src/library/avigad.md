@@ -1,7 +1,7 @@
 slug: library/avigad
 title: Avigad, Mathematics and the formal turn, 2023
 part: 7 Library
-order: 262
+order: 316
 summary: An essay by a logician.
 ---
 

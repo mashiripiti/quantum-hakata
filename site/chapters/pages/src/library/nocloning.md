@@ -1,7 +1,7 @@
 slug: library/nocloning
 title: No-cloning theorem
 part: 7 Library
-order: 125
+order: 159
 summary: An encyclopaedia article.
 ---
 

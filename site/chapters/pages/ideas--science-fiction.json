@@ -3,9 +3,9 @@
  "file": "pages/ideas--science-fiction.html",
  "title": "Science fiction, or the wedding",
  "part": "0 Ideas",
- "order": 0,
+ "order": -2,
  "summary": "Entered through Marechera’s starlight. A ghost with a television in her palm, a water spirit in a laboratory, Lagos and Achimota, and then Clarke’s monks, Asimov, Le Guin’s foretellers, Dick and the I Ching, Lem, Egan and Butler.",
- "words": 3757,
+ "words": 4110,
  "headings": [
   {
    "level": 3,
@@ -87,6 +87,8 @@
   "mareins",
   "ozbilen",
   "lindfors",
+  "drinkard",
+  "moonsamy",
   "musodza",
   "musodza16",
   "laing",
@@ -101,6 +103,7 @@
   "leguin",
   "wikihigh",
   "dick74",
+  "lai",
   "dick76",
   "dick65",
   "lem84",
@@ -116,6 +119,8 @@
   "ideas/physicists",
   "method/questions",
   "method/reading",
+  "ideas/impossible-professor",
+  "ideas/lottery",
   "ch7"
  ],
  "figures": [],

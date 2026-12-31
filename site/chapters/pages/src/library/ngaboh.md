@@ -1,7 +1,7 @@
 slug: library/ngaboh
 title: Ngaboh-Smart, on Kojo Laing
 part: 7 Library
-order: 173
+order: 216
 summary: An article on science in the novel.
 ---
 

@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 24,
  "summary": "An article by an anthropologist who learned to divine at Francistown and was given his set in 1989. It treats the oracle as a medical technology that has spread across peoples and languages.",
- "words": 1269,
+ "words": 1354,
  "headings": [
   {
    "level": 3,
@@ -53,6 +53,8 @@
   "falls/vuba",
   "falls/zvibili",
   "falls",
+  "numbers/hakata",
+  "numbers",
   "tablets/chirume",
   "tablets/kwami",
   "tablets/nhokwara",

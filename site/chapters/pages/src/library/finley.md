@@ -1,7 +1,7 @@
 slug: library/finley
 title: Murphy, The Finley affair, 1996
 part: 7 Library
-order: 280
+order: 334
 summary: The history of one table of four numbers.
 ---
 
@@ -24,3 +24,6 @@ Opened and read, in whole or in the pages cited.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[histories/forecasts\|Forecasts that can be wrong]] | Source of a table or a figure | table 3 |
+| [[numbers/score\|Numbers: luck, scores and power]] | 96.6 per cent · Success that Finley claimed for his tornado forecasts of 1884 · Forecasts |  |
+| [[numbers/score\|Numbers: luck, scores and power]] | 98.2 per cent · Success of always saying “no tornado” on the same days · Forecasts |  |
+| [[numbers/score\|Numbers: luck, scores and power]] | 28 of 100 · His alarms that came true · Forecasts |  |

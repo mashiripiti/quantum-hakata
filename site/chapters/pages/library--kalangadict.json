@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 17,
  "summary": "An online dictionary of Kalanga, the language in which the falls of this study are named.",
- "words": 378,
+ "words": 409,
  "headings": [
   {
    "level": 3,
@@ -39,6 +39,7 @@
   "falls/mpululu",
   "falls/ntagwana",
   "falls/take",
+  "glossary/hakata",
   "tablets/chirume"
  ],
  "figures": [],

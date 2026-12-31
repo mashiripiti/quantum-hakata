@@ -1,0 +1,42 @@
+{
+ "slug": "library/tekin",
+ "file": "pages/library--tekin.html",
+ "title": "Tekin, Irk Bitig, 1993",
+ "part": "7 Library",
+ "order": 80,
+ "summary": "The edition and translation of the oldest book in Old Turkic script.",
+ "words": 139,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "tekin"
+ ],
+ "links": [
+  "systems/dice-books"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

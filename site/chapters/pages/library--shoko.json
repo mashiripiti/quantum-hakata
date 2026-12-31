@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 20,
  "summary": "A text on Karanga healing that gives names of divining pieces from an interview of 9 January 1990.",
- "words": 165,
+ "words": 176,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,8 @@
   "shoko"
  ],
  "links": [
-  "ch2"
+  "ch2",
+  "glossary/hakata"
  ],
  "figures": [],
  "tables": 0,

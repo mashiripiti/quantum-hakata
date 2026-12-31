@@ -1,7 +1,7 @@
 slug: library/kelso
 title: Kelso, Witches and healers, 1993
 part: 7 Library
-order: 90
+order: 120
 summary: A letter from an American fellow who travelled among healers.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/kilwawiki
 title: Kilwa Sultanate
 part: 7 Library
-order: 205
+order: 257
 summary: An encyclopaedia article.
 ---
 

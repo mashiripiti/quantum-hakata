@@ -1,7 +1,7 @@
 slug: library/lindon
 title: Lindon and Malek, Anytime-valid inference, 2022
 part: 7 Library
-order: 277
+order: 331
 summary: A paper on tests that may be watched while they run.
 ---
 

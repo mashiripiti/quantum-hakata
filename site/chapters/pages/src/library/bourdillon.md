@@ -30,5 +30,7 @@ One page was read, on a scanned fiche. The next one, on the four tablets, could 
 | [[ch3\|The sixteen falls]] | The meanings of the throws, he writes of the half stones used in the north, are well enough known for a client to check the diviner’s interpretation. |  |
 | [[ch4\|Earlier research]] | The meanings of the throws are known well enough for a client to check the diviner, but diviners “do in practice appear to exercise some skill in obtaining the throws they require”. |  |
 | [[ch6\|The physics of a thrown tablet]] | Bourdillon thought that diviners show some skill in getting the throws they want. |  |
-| [[accounts/ditaola\|Ditaola: the falls that are poems]] | That is Gelfand’s healer with three sets thrown at once (tablets), and it is Bourdillon’s rule for the half stones of the north, that a good divination ought to be confirmed by all three. |  |
+| [[accounts/ditaola\|Ditaola: the falls that are poems]] | That is Gelfand’s healer with three sets thrown at once (The tablets as things), and it is Bourdillon’s rule for the half stones of the north, that a good divination ought to be confirmed by all three. |  |
 | [[accounts/van-binsbergen\|From 1988: van Binsbergen, or the scholar who threw]] | This is Bourdillon’s observation, that diviners “appear to exercise some skill in obtaining the throws they require”, confessed by a diviner about himself. |  |
+| [[systems/half-stones\|The half stones of the north]] | A good divination ought to be confirmed by all three sets. |  |
+| [[systems/half-stones\|The half stones of the north]] | The meanings of the falls are well enough known for a client to check the diviner, he adds, and diviners appear to have some skill in getting the falls that they need. |  |

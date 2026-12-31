@@ -1,7 +1,7 @@
 slug: library/wikisome
 title: Malidoma Patrice Somé
 part: 7 Library
-order: 92
+order: 122
 summary: An encyclopaedia article.
 ---
 

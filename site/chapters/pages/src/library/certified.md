@@ -1,7 +1,7 @@
 slug: library/certified
 title: Certified randomness on an ion processor, 2025
 part: 7 Library
-order: 226
+order: 278
 summary: An experiment with a machine of 56 qubits, reached through the network.
 ---
 
@@ -29,3 +29,5 @@ The abstract.
 |---|---|---|
 | [[ch7\|Quantum measurement]] | In 2025 a group used a machine of 56 qubits, reached over the internet, and certified 71,313 bits, on assumptions that they state. |  |
 | [[histories/random-machines\|Machines that make chance]] | In 2025 a different method, made for a single remote quantum computer, certified 71,313 bits. |  |
+| [[ideas/lottery\|The Company]] | The client can conclude from this, without trusting the operator, that fresh randomness was in the answers. |  |
+| [[numbers/machine\|Numbers: the machine]] | 71,313 · Bits certified as random on a machine of 56 qubits · Chapter 7 |  |

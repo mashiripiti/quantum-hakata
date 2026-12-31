@@ -1,7 +1,7 @@
 slug: library/cagewiki
 title: Music of Changes
 part: 7 Library
-order: 214
+order: 266
 summary: An encyclopaedia article on John Cage's piece of 1951.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/sortes
 title: My lots are in thy hands, a review
 part: 7 Library
-order: 217
+order: 269
 summary: A review of a volume on the drawing of lots in late antiquity.
 ---
 

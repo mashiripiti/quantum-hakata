@@ -1,0 +1,57 @@
+{
+ "slug": "systems/dice-books",
+ "file": "pages/systems--dice-books.html",
+ "title": "Dice books: from Dunhuang to the Lots of the Saints",
+ "part": "6 Related systems",
+ "order": 14,
+ "summary": "Books of answers opened by dice. Two of them reach the number 56 from opposite sides, by a small identity, and the oldest of them are weighted towards good news.",
+ "words": 998,
+ "headings": [
+  {
+   "level": 3,
+   "id": "sixty-four-with-the-order-kept",
+   "text": "Sixty-four, with the order kept"
+  },
+  {
+   "level": 3,
+   "id": "copies-that-were-counted",
+   "text": "Copies that were counted"
+  },
+  {
+   "level": 3,
+   "id": "good-news",
+   "text": "Good news"
+  },
+  {
+   "level": 3,
+   "id": "fifty-six-from-both-sides",
+   "text": "Fifty-six, from both sides"
+  },
+  {
+   "level": 3,
+   "id": "mo",
+   "text": "Mo"
+  }
+ ],
+ "references": [
+  "irkwiki",
+  "tekin",
+  "dotson",
+  "tibaldini",
+  "mowiki"
+ ],
+ "links": [
+  "falls",
+  "method/score",
+  "systems/ankle-bones"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The long dice are not even in shape. Nobody has published their odds, as far as we know."
+ ],
+ "data": [
+  "pages/data/systems.json"
+ ]
+}

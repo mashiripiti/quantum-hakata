@@ -3,9 +3,9 @@
  "file": "pages/library--manfredi.html",
  "title": "Manfredi, Icons and oracles across the confluence, 2021",
  "part": "7 Library",
- "order": 50,
+ "order": 68,
  "summary": "A draft by a linguist on the divination systems between the Niger and the Benue.",
- "words": 158,
+ "words": 190,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,8 @@
   "manfredi"
  ],
  "links": [
-  "ch5"
+  "ch5",
+  "systems/ifa"
  ],
  "figures": [],
  "tables": 0,

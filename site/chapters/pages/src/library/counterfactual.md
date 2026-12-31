@@ -1,7 +1,7 @@
 slug: library/counterfactual
 title: Counterfactual definiteness
 part: 7 Library
-order: 228
+order: 281
 summary: An encyclopaedia article with the reference to Peres.
 ---
 

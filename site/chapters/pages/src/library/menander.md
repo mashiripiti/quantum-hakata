@@ -1,7 +1,7 @@
 slug: library/menander
 title: Menander in a letter of Cicero
 part: 7 Library
-order: 165
+order: 207
 summary: One line of Greek comedy, quoted by half.
 ---
 

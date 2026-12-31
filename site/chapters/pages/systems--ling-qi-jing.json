@@ -1,0 +1,49 @@
+{
+ "slug": "systems/ling-qi-jing",
+ "file": "pages/systems--ling-qi-jing.html",
+ "title": "Twelve discs: the Ling Qi Jing",
+ "part": "6 Related systems",
+ "order": 8,
+ "summary": "A Chinese oracle that throws three sets of four two-faced pieces, and counts each set. It comes closer to the hakata in its instrument than any other, and shows by contrast what the carving is for.",
+ "words": 574,
+ "headings": [
+  {
+   "level": 3,
+   "id": "three-times-four",
+   "text": "Three times four"
+  },
+  {
+   "level": 3,
+   "id": "the-nearest-instrument",
+   "text": "The nearest instrument"
+  },
+  {
+   "level": 3,
+   "id": "a-world-with-a-middle",
+   "text": "A world with a middle"
+  },
+  {
+   "level": 3,
+   "id": "zero",
+   "text": "Zero"
+  }
+ ],
+ "references": [
+  "lingwiki",
+  "cottrell"
+ ],
+ "links": [
+  "tablets",
+  "systems/half-stones",
+  "systems/dice-books"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "Its date and author are unknown."
+ ],
+ "data": [
+  "pages/data/systems.json"
+ ]
+}

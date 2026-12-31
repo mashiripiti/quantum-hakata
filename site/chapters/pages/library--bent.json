@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 1,
  "summary": "The book in which Theodore Bent reported his excavations at Great Zimbabwe, and argued that the ruins had been built by strangers from the north. On that he was wrong.",
- "words": 259,
+ "words": 287,
  "headings": [
   {
    "level": 3,
@@ -34,6 +34,8 @@
  "links": [
   "ch2",
   "accounts/bent",
+  "glossary/hakata",
+  "numbers/hakata",
   "tablets/chitokwadzima",
   "tablets"
  ],

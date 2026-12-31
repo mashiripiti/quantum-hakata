@@ -3,9 +3,9 @@
  "file": "pages/library--ascher.html",
  "title": "Ascher, Malagasy sikidy, 1997",
  "part": "7 Library",
- "order": 44,
+ "order": 46,
  "summary": "The article that brought the algebra of sikidy to the notice of mathematicians.",
- "words": 105,
+ "words": 330,
  "headings": [
   {
    "level": 3,
@@ -32,8 +32,10 @@
   "ascher"
  ],
  "links": [
-  "library/chemillier07",
-  "ch5"
+  "ch5",
+  "numbers/oracles",
+  "systems/sikidy-checks",
+  "systems/sikidy"
  ],
  "figures": [],
  "tables": 0,

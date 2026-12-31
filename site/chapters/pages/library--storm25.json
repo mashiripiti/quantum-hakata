@@ -3,9 +3,9 @@
  "file": "pages/library--storm25.html",
  "title": "Storm, Meaningfulness in the I Ching, 2025",
  "part": "7 Library",
- "order": 75,
+ "order": 105,
  "summary": "A study with 100 participants and a random number generator.",
- "words": 170,
+ "words": 199,
  "headings": [
   {
    "level": 3,
@@ -28,7 +28,8 @@
  ],
  "links": [
   "ch1",
-  "ch4"
+  "ch4",
+  "numbers/oracles"
  ],
  "figures": [],
  "tables": 0,

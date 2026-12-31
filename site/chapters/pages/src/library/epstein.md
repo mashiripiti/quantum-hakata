@@ -1,7 +1,7 @@
 slug: library/epstein
 title: Epstein, Ranked categories, 1969
 part: 7 Library
-order: 273
+order: 327
 summary: The score that we use, in its first form.
 ---
 

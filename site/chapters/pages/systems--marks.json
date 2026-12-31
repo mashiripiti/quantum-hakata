@@ -1,0 +1,50 @@
+{
+ "slug": "systems/marks",
+ "file": "pages/systems--marks.html",
+ "title": "What a mark is worth",
+ "part": "6 Related systems",
+ "order": 1,
+ "summary": "Four tablets that can be told apart say more in one throw than sixteen shells that cannot. To equal them with plain shells one would need sixty.",
+ "words": 743,
+ "headings": [
+  {
+   "level": 3,
+   "id": "two-ways-of-throwing-four",
+   "text": "Two ways of throwing four"
+  },
+  {
+   "level": 3,
+   "id": "the-law",
+   "text": "The law"
+  },
+  {
+   "level": 3,
+   "id": "three-solutions",
+   "text": "Three solutions"
+  },
+  {
+   "level": 3,
+   "id": "the-same-distinction-in-physics",
+   "text": "The same distinction in physics"
+  }
+ ],
+ "references": [
+  "homwiki"
+ ],
+ "links": [
+  "systems/sikidy",
+  "tablets",
+  "method/throw"
+ ],
+ "figures": [
+  "systems/marks.svg"
+ ],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether the carving of the hakata was ever explained by a diviner as a way to tell the pieces apart. We have found no such remark."
+ ],
+ "data": [
+  "figures/systems/marks.svg // tools/systems_figures.py"
+ ]
+}

@@ -3,9 +3,9 @@
  "file": "pages/library--hh21.html",
  "title": "Hong and Henrich, Epistemic practices, 2021",
  "part": "7 Library",
- "order": 67,
+ "order": 96,
  "summary": "A theory of why practices that do not work survive, with a survey.",
- "words": 128,
+ "words": 154,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "hh21"
  ],
  "links": [
-  "ch4"
+  "ch4",
+  "numbers/oracles"
  ],
  "figures": [],
  "tables": 0,

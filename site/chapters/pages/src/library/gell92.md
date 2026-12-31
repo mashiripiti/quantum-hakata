@@ -1,7 +1,7 @@
 slug: library/gell92
 title: Gell, The technology of enchantment, 1992
 part: 7 Library
-order: 122
+order: 156
 summary: An essay on why carved canoe boards dazzle.
 ---
 

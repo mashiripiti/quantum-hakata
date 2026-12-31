@@ -1,7 +1,7 @@
 slug: library/pattison
 title: Pattison, From Rhodesia to Zimbabwe via Oxford and London, 1998
 part: 7 Library
-order: 175
+order: 218
 summary: A doctoral study of his career.
 ---
 

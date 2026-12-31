@@ -58,7 +58,14 @@ He had to enforce the law against the people he questioned. Several of his meani
 | [[falls/chilume\|Chilume: the spear]] | Howman, 1918, p. 389 · Good luck, on a journey or in the search for lost property |  |
 | [[falls/kwami\|Kwami: the house that stands]] | For a hunter it is the buck that dies. | p. 389 |
 | [[falls/zvibili\|Zvibili: two men and a road]] | Howman, writing of Karanga diviners in 1918, says that Tokwadzima and Chirume are spoken of as the “two boys”, and that either of them face up promises luck on a journey. | p. 389 |
+| [[glossary/hakata\|Words of the hakata]] | The form noted by Howman in the Victoria district. |  |
+| [[glossary/hakata\|Words of the hakata]] | For Howman the whole set of a professional. |  |
+| [[glossary/hakata\|Words of the hakata]] | Howman’s name for the household set of four. |  |
 | [[ideas/stone\|The stone]] | A Rhodesian official, Howman, wrote down in 1918 the explanation current in one district: “the two stones”. |  |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 12.7 × 5.1 × 1.3 cm · Karanga tablets, “about five inches by two by half an inch” · The four tablets | p. 389 |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | about 20 · Pieces at one throw of a professional in 1918 · Howman | pp. 389-390 |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 1918 · The four names with their meanings · Howman |  |
+| [[systems/half-stones\|The half stones of the north]] | Mungoma, or mongoma: six half stones of a fruit, used by the Shangaan and in the north of the Shona country. |  |
 | [[tablets/chirume\|Chirume: the man]] | Howman 1918 · “The akata of males”; one of the “two boys”; good luck |  |
 | [[tablets/chitokwadzima\|Chitokwadzima: the crocodile]] | Howman has something different: “the eye it seeks out”. | p. 389 |
 | [[tablets/chitokwadzima\|Chitokwadzima: the crocodile]] | Howman 1918 · One of the “two boys”; good luck on a journey or in a search |  |

@@ -3,9 +3,9 @@
  "file": "pages/library--dilwiki.html",
  "title": "Dilution refrigerator",
  "part": "7 Library",
- "order": 250,
+ "order": 304,
  "summary": "An encyclopaedia article.",
- "words": 117,
+ "words": 154,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "dilwiki"
  ],
  "links": [
-  "histories/refrigerator"
+  "histories/refrigerator",
+  "numbers/machine"
  ],
  "figures": [],
  "tables": 0,

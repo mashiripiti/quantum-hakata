@@ -3,9 +3,9 @@
  "file": "pages/library--shallit92.html",
  "title": "Shallit, Randomized algorithms in other cultures, 1992",
  "part": "7 Library",
- "order": 72,
+ "order": 102,
  "summary": "A column by a computer scientist who found a random algorithm in Evans-Pritchard.",
- "words": 139,
+ "words": 196,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,9 @@
   "shallit92"
  ],
  "links": [
-  "ch4"
+  "ch4",
+  "glossary/oracles",
+  "systems/two-fowls"
  ],
  "figures": [],
  "tables": 0,

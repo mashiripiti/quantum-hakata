@@ -1,7 +1,7 @@
 slug: library/pindula
 title: Pindula, Gordon Chavunduka
 part: 7 Library
-order: 88
+order: 118
 summary: The article of a Zimbabwean encyclopaedia.
 ---
 

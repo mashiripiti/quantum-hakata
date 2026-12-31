@@ -1,7 +1,7 @@
 slug: library/bmkilwa
 title: British Museum, coin of Kilwa
 part: 7 Library
-order: 193
+order: 243
 summary: A copper with rhyming inscriptions, 1938,0210.1.
 ---
 
@@ -28,3 +28,4 @@ The museum assigns it to Sulaiman ibn al-Hasan and not to al-Hasan ibn Sulaiman.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[histories/coin\|The coin]] | The second coin is a small copper of Kilwa Kisiwani, an island off the coast of what is now Tanzania: 21 millimetres and 2.4 grams, in the pieces that have been published. |  |
+| [[numbers/chance\|Numbers: coins, tablets and falling]] | 21 mm, 2.4 g · Copper of al-Hasan ibn Sulaiman of Kilwa · The coin |  |

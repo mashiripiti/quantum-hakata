@@ -3,9 +3,9 @@
  "file": "pages/library--david55.html",
  "title": "David, Dicing and gaming, 1955",
  "part": "7 Library",
- "order": 196,
+ "order": 248,
  "summary": "A statistician’s history of ancient chance.",
- "words": 95,
+ "words": 222,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,10 @@
   "david55"
  ],
  "links": [
-  "ideas/chance"
+  "ideas/chance",
+  "numbers/oracles",
+  "systems/ankle-bones",
+  "systems"
  ],
  "figures": [],
  "tables": 0,

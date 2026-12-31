@@ -1,7 +1,7 @@
 slug: library/xenakis
 title: Gibson, Stochastic distributions in Xenakis, 2022
 part: 7 Library
-order: 199
+order: 251
 summary: A technical study.
 ---
 

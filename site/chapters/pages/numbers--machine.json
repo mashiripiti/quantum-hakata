@@ -1,0 +1,38 @@
+{
+ "slug": "numbers/machine",
+ "file": "pages/numbers--machine.html",
+ "title": "Numbers: the machine",
+ "part": "8 Numbers and words",
+ "order": 4,
+ "summary": "Temperatures, times, errors and the experiments that say what a quantum result is.",
+ "words": 437,
+ "headings": [],
+ "references": [
+  "krantz",
+  "heron",
+  "calib",
+  "dilwiki",
+  "hensen",
+  "certified",
+  "tamura",
+  "zurek",
+  "boesch",
+  "maier"
+ ],
+ "links": [
+  "histories/qubit",
+  "ch7",
+  "ch9",
+  "method/throw",
+  "method/alternation",
+  "histories/refrigerator",
+  "histories/measurement"
+ ],
+ "figures": [],
+ "tables": 4,
+ "values_to_fill": [],
+ "open_questions": [
+  "The errors of a machine change from hour to hour. Those that matter will be the ones recorded with the job."
+ ],
+ "data": []
+}

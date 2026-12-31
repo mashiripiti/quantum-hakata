@@ -1,0 +1,37 @@
+{
+ "slug": "library/vacuum",
+ "file": "pages/library--vacuum.html",
+ "title": "Lem, A perfect vacuum, 1971",
+ "part": "7 Library",
+ "order": 166,
+ "summary": "An encyclopaedia article on the book of reviews of books that do not exist.",
+ "words": 102,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "vacuum"
+ ],
+ "links": [
+  "ideas/impossible-professor"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

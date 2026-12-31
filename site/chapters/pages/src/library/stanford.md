@@ -1,7 +1,7 @@
 slug: library/stanford
 title: Stanford's catalogue of the annual
 part: 7 Library
-order: 291
+order: 345
 summary: The library record of the Southern Rhodesia Native Affairs Department Annual.
 ---
 

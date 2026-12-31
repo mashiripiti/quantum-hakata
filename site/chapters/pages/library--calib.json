@@ -3,9 +3,9 @@
  "file": "pages/library--calib.html",
  "title": "Calibrations of IBM machines, hour by hour",
  "part": "7 Library",
- "order": 252,
+ "order": 306,
  "summary": "A public collection of the manufacturer’s figures.",
- "words": 176,
+ "words": 195,
  "headings": [
   {
    "level": 3,
@@ -33,7 +33,8 @@
  ],
  "links": [
   "ch7",
-  "method/throw"
+  "method/throw",
+  "numbers/machine"
  ],
  "figures": [],
  "tables": 0,

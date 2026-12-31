@@ -1,7 +1,7 @@
 slug: library/barends
 title: Barends and others, Stray infrared light, 2011
 part: 7 Library
-order: 247
+order: 301
 summary: A laboratory report on the light that leaks into a refrigerator.
 ---
 

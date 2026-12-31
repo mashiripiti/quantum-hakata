@@ -1,7 +1,7 @@
 slug: library/mareins
 title: Marechera, The black insider, 1990
 part: 7 Library
-order: 163
+order: 201
 summary: A prose work edited after his death.
 ---
 
@@ -33,4 +33,4 @@ Quoted from searches in the scanned book and through critics.
 | [[ideas/light\|The light]] | “We are denied the security of a medieval ignorance”, the novel goes on, “and have to live under the shadow of” something that the search cuts off. |  |
 | [[ideas/light\|The light]] | “The comet that blasted us in that old twentieth century”: so the people in the ruined faculty look back on our own time, in. | p. 31 |
 | [[ideas/light\|The light]] | Page 74 has this, addressed to somebody called insider: “A sorrow of atoms spins us unaware through void and limit”. |  |
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | The sentence stands in The Black Insider, a novel by Dambudzo Marechera, written in 1978 in a ruin that looks back on our century. |  |
+| [[ideas/science-fiction\|Science fiction, or the wedding]] | The sentence stands in The Black Insider, a novel of 1978 by Dambudzo Marechera, whose people sit in a ruin and look back on the twentieth century. |  |

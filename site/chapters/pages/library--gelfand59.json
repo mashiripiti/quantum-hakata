@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 11,
  "summary": "A physician’s book on the cult of Chaminuka and on the work of healers in Mashonaland.",
- "words": 439,
+ "words": 502,
  "headings": [
   {
    "level": 3,
@@ -34,6 +34,9 @@
  "links": [
   "ch2",
   "accounts/gelfand",
+  "glossary/hakata",
+  "numbers/hakata",
+  "systems/half-stones",
   "tablets"
  ],
  "figures": [],

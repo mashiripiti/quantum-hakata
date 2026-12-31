@@ -3,9 +3,9 @@
  "file": "pages/library--heron.html",
  "title": "PostQuantum, IBM's Heron r3, 2025",
  "part": "7 Library",
- "order": 256,
+ "order": 310,
  "summary": "A report on three generations of one processor.",
- "words": 135,
+ "words": 157,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,8 @@
   "heron"
  ],
  "links": [
-  "histories/qubit"
+  "histories/qubit",
+  "numbers/machine"
  ],
  "figures": [],
  "tables": 0,

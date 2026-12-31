@@ -1,7 +1,7 @@
 slug: library/manfredi
 title: Manfredi, Icons and oracles across the confluence, 2021
 part: 7 Library
-order: 50
+order: 68
 summary: A draft by a linguist on the divination systems between the Niger and the Benue.
 ---
 
@@ -29,3 +29,4 @@ A draft, and marked as such by its author.
 |---|---|---|
 | [[ch5\|Sikidy, Ifá and the I Ching]] | Eight repetitions give two columns of four marks. |  |
 | [[ch5\|Sikidy, Ifá and the I Ching]] | They point to the country near the meeting of the Niger and the Benue, about five centuries ago, and the direct Arabian descent is “false to assert”. | pp. 2-7 |
+| [[systems/ifa\|Ifá: eight choices and a library]] | Manfredi, comparing the names of the signs in twelve places, finds no likeness to those of the Sahel and calls the direct derivation “false to assert”. |  |

@@ -1,7 +1,7 @@
 slug: library/janusas
 title: The bronze of Janus
 part: 7 Library
-order: 213
+order: 265
 summary: The museum record of a Roman as, NU 2313, in Melbourne.
 ---
 
@@ -24,3 +24,4 @@ Opened and read, in whole or in the pages cited.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[histories/coin\|The coin]] | The first coin is a bronze as of the Roman Republic, struck after 211 BC: 32 millimetres, 38.9 grams, now in Melbourne. |  |
+| [[numbers/chance\|Numbers: coins, tablets and falling]] | 32 mm, 38.9 g · A bronze as with the head of Janus · The coin |  |

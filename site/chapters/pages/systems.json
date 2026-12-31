@@ -1,0 +1,59 @@
+{
+ "slug": "systems",
+ "file": "pages/systems.html",
+ "title": "The relatives",
+ "part": "6 Related systems",
+ "order": 0,
+ "summary": "Sixteen pages on oracles that make a finite list of signs out of chance, with the arithmetic of each. What the hakata share with them, and the one thing that is theirs alone.",
+ "words": 685,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-class",
+   "text": "The class"
+  },
+  {
+   "level": 3,
+   "id": "the-list",
+   "text": "The list"
+  },
+  {
+   "level": 3,
+   "id": "what-only-the-hakata-do",
+   "text": "What only the hakata do"
+  },
+  {
+   "level": 3,
+   "id": "how-to-read-these-pages",
+   "text": "How to read these pages"
+  }
+ ],
+ "references": [
+  "david55"
+ ],
+ "links": [
+  "method/analysis",
+  "systems/moon-blocks",
+  "systems/two-fowls",
+  "systems/four-sticks",
+  "systems/half-stones",
+  "systems/cowries",
+  "falls",
+  "systems/ankle-bones",
+  "systems/dice-books",
+  "systems/ling-qi-jing",
+  "systems/ifa",
+  "systems/i-ching",
+  "systems/sikidy",
+  "systems/marks"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "No count of real throws has been found for any system in this part except the Zande oracle. The odds are calculated from stated assumptions."
+ ],
+ "data": [
+  "pages/data/systems.py // pages/data/systems.json"
+ ]
+}

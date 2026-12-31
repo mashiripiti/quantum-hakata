@@ -1,7 +1,7 @@
 slug: library/brier
 title: Brier, Verification of forecasts, 1950
 part: 7 Library
-order: 272
+order: 326
 summary: Three pages from the weather bureau.
 ---
 

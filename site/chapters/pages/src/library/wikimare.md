@@ -1,7 +1,7 @@
 slug: library/wikimare
 title: Dambudzo Marechera
 part: 7 Library
-order: 140
+order: 176
 summary: An encyclopaedia article.
 ---
 

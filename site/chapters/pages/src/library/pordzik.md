@@ -1,7 +1,7 @@
 slug: library/pordzik
 title: Pordzik, Not in the African image, 2012
 part: 7 Library
-order: 177
+order: 220
 summary: An essay on utopia and destruction in his work.
 ---
 

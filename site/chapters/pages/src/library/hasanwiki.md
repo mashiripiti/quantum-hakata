@@ -1,7 +1,7 @@
 slug: library/hasanwiki
 title: Al-Hasan ibn Sulaiman
 part: 7 Library
-order: 191
+order: 241
 summary: An encyclopaedia article.
 ---
 

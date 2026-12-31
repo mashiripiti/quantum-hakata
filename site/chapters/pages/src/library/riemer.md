@@ -1,7 +1,7 @@
 slug: library/riemer
 title: Riemer, Stoyan and Obreschkow, Cuboidal dice, 2014
 part: 7 Library
-order: 218
+order: 270
 summary: Experiments with blocks of unequal sides.
 ---
 
@@ -24,3 +24,5 @@ Opened and read, in whole or in the pages cited.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[ch6\|The physics of a thrown tablet]] | In their experiments it lay between 2.7 for blocks rolled from a cup and 5.6 for blocks dropped from a metre onto steel. |  |
+| [[numbers/chance\|Numbers: coins, tablets and falling]] | 2, 10 and 15 per cent · Tablets on the long edge, for the proportions of Howman, of our set and of Bikita · Ours, by the rule of · Chapter 6 |  |
+| [[numbers/chance\|Numbers: coins, tablets and falling]] | Measured range for blocks: 2.7 to 5.6 · Ours; · Chapter 6 |  |

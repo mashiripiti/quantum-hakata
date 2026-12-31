@@ -3,9 +3,9 @@
  "file": "pages/library--mahayong.html",
  "title": "Mahadevan and Yong, Probability, physics and the coin toss, 2011",
  "part": "7 Library",
- "order": 209,
+ "order": 261,
  "summary": "Two pages for physicists.",
- "words": 114,
+ "words": 138,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "mahayong"
  ],
  "links": [
-  "histories/coin"
+  "histories/coin",
+  "numbers/chance"
  ],
  "figures": [],
  "tables": 0,

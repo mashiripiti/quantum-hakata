@@ -1,7 +1,7 @@
 slug: library/vambe
 title: Vambe, Black sunlight, 2000
 part: 7 Library
-order: 186
+order: 235
 summary: An essay on carnival and nationalism.
 ---
 

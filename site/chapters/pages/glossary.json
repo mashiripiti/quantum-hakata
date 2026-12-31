@@ -1,0 +1,44 @@
+{
+ "slug": "glossary",
+ "file": "pages/glossary.html",
+ "title": "The words of this study",
+ "part": "8 Numbers and words",
+ "order": 10,
+ "summary": "Four lists of words, each with its sense here and a door to the page where it works. Where a word has two senses in two trades, both are given.",
+ "words": 363,
+ "headings": [
+  {
+   "level": 3,
+   "id": "words-that-change-sides",
+   "text": "Words that change sides"
+  },
+  {
+   "level": 3,
+   "id": "the-lists",
+   "text": "The lists"
+  }
+ ],
+ "references": [],
+ "links": [
+  "method/reading",
+  "method/alternation",
+  "accounts/howman",
+  "histories/measurement",
+  "ch7",
+  "method/analysis",
+  "histories/lean",
+  "method/control",
+  "ideas/computer-magic",
+  "glossary/hakata",
+  "glossary/oracles",
+  "glossary/machine",
+  "glossary/score"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "Many Shona and Kalanga words are given as printed by outsiders. A speaker of the language may correct them."
+ ],
+ "data": []
+}

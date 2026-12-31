@@ -3,9 +3,9 @@
  "file": "pages/library--vonneumann.html",
  "title": "Von Neumann, Various techniques, 1951",
  "part": "7 Library",
- "order": 221,
+ "order": 273,
  "summary": "Three pages that every programmer half remembers.",
- "words": 150,
+ "words": 164,
  "headings": [
   {
    "level": 3,
@@ -28,7 +28,8 @@
  ],
  "links": [
   "histories/random-machines",
-  "ideas/chance"
+  "ideas/chance",
+  "systems/two-fowls"
  ],
  "figures": [],
  "tables": 0,

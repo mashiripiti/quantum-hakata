@@ -1,0 +1,55 @@
+{
+ "slug": "systems/two-fowls",
+ "file": "pages/systems--two-fowls.html",
+ "title": "Two fowls",
+ "part": "6 Related systems",
+ "order": 12,
+ "summary": "The poison oracle of the Azande, taken as an engineer would take it. How the second fowl removes an unknown lean, how much it costs, and the forty-nine tests that Evans-Pritchard watched.",
+ "words": 765,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-rule",
+   "text": "The rule"
+  },
+  {
+   "level": 3,
+   "id": "removing-the-lean",
+   "text": "Removing the lean"
+  },
+  {
+   "level": 3,
+   "id": "what-was-seen",
+   "text": "What was seen"
+  },
+  {
+   "level": 3,
+   "id": "thrift",
+   "text": "Thrift"
+  },
+  {
+   "level": 3,
+   "id": "fair-is-not-true",
+   "text": "Fair is not true"
+  }
+ ],
+ "references": [
+  "shallit92",
+  "vonneumann",
+  "leeson"
+ ],
+ "links": [
+  "ch4",
+  "method/alternation",
+  "method/control"
+ ],
+ "figures": [],
+ "tables": 2,
+ "values_to_fill": [],
+ "open_questions": [
+  "The forty-nine tests are given in the article we read as totals. We have not seen them in their order."
+ ],
+ "data": [
+  "pages/data/systems.json"
+ ]
+}

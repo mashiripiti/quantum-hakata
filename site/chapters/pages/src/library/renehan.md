@@ -1,7 +1,7 @@
 slug: library/renehan
 title: Gilleland, Let the die be cast, 2017
 part: 7 Library
-order: 149
+order: 185
 summary: The ancient passages on Caesar at the Rubicon, printed side by side.
 ---
 
@@ -27,5 +27,5 @@ The post does not name the play; the encyclopaedia does.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/marechera\|Dambudzo Marechera, the door]] | “Let the die be cast” stands in a fragment of his lost comedy The Arrephoros, where a man speaks of getting married. |  |
+| [[ideas/marechera\|Dambudzo Marechera, the door]] | “Let the die be cast” stands in a fragment of his lost comedy The Arrephoros, where a man speaks of getting married,. |  |
 | [[ideas/marechera\|Dambudzo Marechera, the door]] | Plutarch, who tells it, calls the words a phrase that people commonly use before a plunge into the unknown, and names no poet. |  |

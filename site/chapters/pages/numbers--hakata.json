@@ -1,0 +1,44 @@
+{
+ "slug": "numbers/hakata",
+ "file": "pages/numbers--hakata.html",
+ "title": "Numbers: the tablets, the names and the sources",
+ "part": "8 Numbers and words",
+ "order": 1,
+ "summary": "Sizes, dates, counts of names and of throws in the ethnography.",
+ "words": 403,
+ "headings": [],
+ "references": [
+  "howman",
+  "bm",
+  "bm12",
+  "bm45",
+  "gelfand59",
+  "caiado",
+  "santos",
+  "bent",
+  "werbner",
+  "vb95",
+  "vb96"
+ ],
+ "links": [
+  "tablets",
+  "ch6",
+  "accounts/howman",
+  "accounts/1561",
+  "accounts/1609",
+  "accounts/bent",
+  "accounts/werbner",
+  "accounts/van-binsbergen",
+  "falls",
+  "ch3",
+  "tablets/kwami",
+  "tablets/chirume"
+ ],
+ "figures": [],
+ "tables": 3,
+ "values_to_fill": [],
+ "open_questions": [
+  "Van Binsbergen's twenty to forty throws and Werbner's seven are descriptions of what they saw. Nobody has sampled sessions."
+ ],
+ "data": []
+}

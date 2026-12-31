@@ -3,9 +3,9 @@
  "file": "pages/library--bartos.html",
  "title": "Bartoš and others, Fair coins, 2023",
  "part": "7 Library",
- "order": 192,
+ "order": 242,
  "summary": "Forty-eight people and 350,757 tosses.",
- "words": 133,
+ "words": 251,
  "headings": [
   {
    "level": 3,
@@ -28,7 +28,9 @@
  ],
  "links": [
   "ch6",
-  "histories/coin"
+  "histories/coin",
+  "numbers/chance",
+  "numbers"
  ],
  "figures": [],
  "tables": 0,

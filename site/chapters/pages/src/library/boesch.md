@@ -1,7 +1,7 @@
 slug: library/boesch
 title: Bösch, Steinkamp and Boller, 2006
 part: 7 Library
-order: 60
+order: 89
 summary: A review of 380 experiments on influencing random generators.
 ---
 
@@ -26,3 +26,4 @@ Known through others.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[ch7\|Quantum measurement]] | A review of 380 of them found a very small average effect, together with the pattern that small studies showed large effects and large studies small ones, which is what one sees when failures stay in the drawer. |  |
+| [[numbers/machine\|Numbers: the machine]] | 380 · Experiments on intention and random generators in one review; a very small effect, with the pattern of missing studies · Chapter 7 |  |

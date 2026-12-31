@@ -1,7 +1,7 @@
 slug: library/ninebillion
 title: Clarke, The nine billion names of God, 1953
 part: 7 Library
-order: 138
+order: 174
 summary: A story of some ten pages. A computer finishes the work of a monastery, and the stars go out.
 ---
 

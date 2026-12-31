@@ -1,7 +1,7 @@
 slug: library/tmpa
 title: Traditional Medical Practitioners Act, 1981
 part: 7 Library
-order: 101
+order: 131
 summary: The law that gave healers a council and a register.
 ---
 

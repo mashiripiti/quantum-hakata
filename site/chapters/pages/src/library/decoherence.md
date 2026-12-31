@@ -1,7 +1,7 @@
 slug: library/decoherence
 title: Quantum decoherence
 part: 7 Library
-order: 238
+order: 292
 summary: An encyclopaedia article.
 ---
 

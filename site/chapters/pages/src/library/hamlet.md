@@ -1,7 +1,7 @@
 slug: library/hamlet
 title: Hamlet, act 5, scene 2
 part: 7 Library
-order: 180
+order: 227
 summary: The scene in which the prince stops planning.
 ---
 

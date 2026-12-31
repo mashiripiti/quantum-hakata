@@ -1,7 +1,7 @@
 slug: library/battus
 title: Herodotus, on Battus
 part: 7 Library
-order: 151
+order: 187
 summary: One chapter of the fourth book.
 ---
 

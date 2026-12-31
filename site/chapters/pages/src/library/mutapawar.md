@@ -1,7 +1,7 @@
 slug: library/mutapawar
 title: The Portuguese wars with Mutapa
 part: 7 Library
-order: 94
+order: 124
 summary: An encyclopaedia article on the expeditions that followed Silveira's death.
 ---
 

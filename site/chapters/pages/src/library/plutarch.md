@@ -1,7 +1,7 @@
 slug: library/plutarch
 title: Plutarch, On tranquillity of mind
 part: 7 Library
-order: 176
+order: 219
 summary: Two paragraphs on making the best of what falls to one.
 ---
 

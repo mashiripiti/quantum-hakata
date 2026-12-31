@@ -3,9 +3,9 @@
  "file": "pages/library--wikisikidy.html",
  "title": "Sikidy",
  "part": "7 Library",
- "order": 58,
+ "order": 86,
  "summary": "An encyclopaedia article with a large bibliography.",
- "words": 110,
+ "words": 138,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "wikisikidy"
  ],
  "links": [
-  "ch5"
+  "ch5",
+  "systems/sikidy-checks"
  ],
  "figures": [],
  "tables": 0,

@@ -1,0 +1,42 @@
+{
+ "slug": "library/jiaowiki",
+ "file": "pages/library--jiaowiki.html",
+ "title": "Jiaobei",
+ "part": "7 Library",
+ "order": 65,
+ "summary": "An encyclopaedia article on the moon blocks.",
+ "words": 118,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "jiaowiki"
+ ],
+ "links": [
+  "systems/moon-blocks"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

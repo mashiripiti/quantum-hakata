@@ -1,0 +1,48 @@
+{
+ "slug": "systems/moon-blocks",
+ "file": "pages/systems--moon-blocks.html",
+ "title": "Moon blocks: two that must differ",
+ "part": "6 Related systems",
+ "order": 10,
+ "summary": "Two crescents of wood say yes when they fall unlike. No lean in the wood can raise that chance above one half, and this short theorem settles a claim that is often printed.",
+ "words": 745,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-three-answers",
+   "text": "The three answers"
+  },
+  {
+   "level": 3,
+   "id": "the-theorem",
+   "text": "The theorem"
+  },
+  {
+   "level": 3,
+   "id": "seventeen-in-a-row",
+   "text": "Seventeen in a row"
+  },
+  {
+   "level": 3,
+   "id": "three-in-a-row",
+   "text": "Three in a row"
+  }
+ ],
+ "references": [
+  "jiaowiki",
+  "taiwanmd"
+ ],
+ "links": [
+  "method/alternation",
+  "method/observation"
+ ],
+ "figures": [],
+ "tables": 2,
+ "values_to_fill": [],
+ "open_questions": [
+  "No large published count of thrown blocks is known to us."
+ ],
+ "data": [
+  "pages/data/systems.json"
+ ]
+}

@@ -30,3 +30,5 @@ The writer had lost a friend and had enemies at the court. He does not describe 
 | [[ch1\|Introduction]] | An older witness, of 1561, gives no name but gives the number: diviners at the court of the Munhumutapa who “cast lots with four pieces of wood”, in our translation from the Portuguese. | p. 48 |
 | [[ch2\|Hakata]] | Dixerão lhe os engangas mouros que são os maiores feiticeiros da terra os quaes deitao sortes com quatro paos. | p. 48 |
 | [[accounts/1561\|1561: four pieces of wood and a dead priest]] | Report of António Caiado, 1561 | p. 48 |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 1561 · Lots with four pieces of wood at the court of the Munhumutapa · 1561 |  |
+| [[numbers\|Every number, and who says so]] | 1561 · The first record of four pieces of wood thrown at the Munhumutapa’s court |  |

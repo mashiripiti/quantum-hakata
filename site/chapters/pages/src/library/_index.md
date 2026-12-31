@@ -2,50 +2,50 @@ slug: library
 title: Library
 part: 7 Library
 order: 0
-summary: Every work on which these pages rest, 293 of them, each with a page of its own: what it is, what it gives, how far it was read, and every sentence that depends on it.
+summary: Every work on which these pages rest, 347 of them, each with a page of its own: what it is, what it gives, how far it was read, and every sentence that depends on it.
 ---
 
 ## How to read an entry
 
 Three marks are used. *Read* means that the work was opened and read, in whole or in the pages cited. *In part* means an abstract, a review, a chapter or the passages found by a search. *Not seen* means that we know the work through somebody else, and the entry says through whom. A library that does not say this is showing off its spines.
 
-Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
+Of the 347 works, 263 were read, 62 were read in part and 22 have not been seen.
 
 ## Hakata and the Shona
 
 | Work | Seen | Passages here |
 |---|---|---|
-| [[library/bent\|Bent, The ruined cities of Mashonaland, 1892]] | read | 6 |
+| [[library/bent\|Bent, The ruined cities of Mashonaland, 1892]] | read | 8 |
 | [[library/bird\|Bird, The hakata oracle, 2004]] | in part | 16 |
-| [[library/bourdillon\|Bourdillon, The Shona peoples, 1976]] | in part | 5 |
-| [[library/bm45\|British Museum, ivory tablet Af1945,03.2]] | read | 1 |
-| [[library/bm12\|British Museum, tablet Af1935,1012.12]] | read | 1 |
-| [[library/bm\|British Museum, tablet Af1935,1012.5]] | read | 6 |
-| [[library/caiado\|Caiado, report of 1561]] | read | 3 |
-| [[library/santos\|Dos Santos, Ethiopia Oriental, 1609]] | read | 5 |
+| [[library/bourdillon\|Bourdillon, The Shona peoples, 1976]] | in part | 7 |
+| [[library/bm45\|British Museum, ivory tablet Af1945,03.2]] | read | 2 |
+| [[library/bm12\|British Museum, tablet Af1935,1012.12]] | read | 2 |
+| [[library/bm\|British Museum, tablet Af1935,1012.5]] | read | 7 |
+| [[library/caiado\|Caiado, report of 1561]] | read | 5 |
+| [[library/santos\|Dos Santos, Ethiopia Oriental, 1609]] | read | 7 |
 | [[library/edwards\|Edwards, in the Native Affairs Department Annual]] | not seen | 9 |
-| [[library/ellert\|Ellert, The material culture of Zimbabwe, 1984]] | read | 18 |
-| [[library/gelfand59\|Gelfand, Shona ritual, 1959]] | in part | 15 |
+| [[library/ellert\|Ellert, The material culture of Zimbabwe, 1984]] | read | 20 |
+| [[library/gelfand59\|Gelfand, Shona ritual, 1959]] | in part | 18 |
 | [[library/gelfand64\|Gelfand, Witch doctor, 1964]] | in part | 7 |
 | [[library/gelfand69\|Gelfand, The Shona religion, 1969]] | read | 3 |
 | [[library/gombe\|Gombe, Tsika dzaVaShona, 1986]] | read | 9 |
-| [[library/howman\|Howman, History and customs of the Makaranga, 1918]] | read | 39 |
+| [[library/howman\|Howman, History and customs of the Makaranga, 1918]] | read | 46 |
 | [[library/hunt\|Hunt, on hakata, 1950 to 1962]] | not seen | 1 |
-| [[library/kalangadict\|Kalanga dictionary, after Mathangwane]] | read | 14 |
+| [[library/kalangadict\|Kalanga dictionary, after Mathangwane]] | read | 16 |
 | [[library/bulawayo\|Khami, a guide]] | read | 1 |
 | [[library/mukwende\|Mukwende, thesis on Khami]] | in part | 1 |
-| [[library/shoko\|Shoko and Chiwara, 2015]] | read | 2 |
+| [[library/shoko\|Shoko and Chiwara, 2015]] | read | 3 |
 | [[library/tracey63\|Tracey, contribution of 1963]] | not seen | 1 |
 | [[library/tracey\|Tracey, in the Native Affairs Department Annual, volume 12]] | not seen | 4 |
 | [[library/vb91\|Van Binsbergen, Becoming a sangoma, 1991]] | read | 3 |
-| [[library/vb95\|Van Binsbergen, Four-tablet divination, 1995]] | read | 60 |
-| [[library/vb96\|Van Binsbergen, Regional and historical connections, 1996]] | read | 26 |
+| [[library/vb95\|Van Binsbergen, Four-tablet divination, 1995]] | read | 64 |
+| [[library/vb96\|Van Binsbergen, Regional and historical connections, 1996]] | read | 28 |
 | [[library/vbturner\|Van Binsbergen, Questions for Edith Turner, 2007]] | in part | 2 |
 | [[library/vbform\|Van Binsbergen, consultation form, 2012]] | read | 1 |
 | [[library/vb13\|Van Binsbergen, Divination across time and space, 2013]] | in part | 1 |
 | [[library/sangomasci\|Van Binsbergen, Sangoma science, 2021]] | in part | 1 |
 | [[library/sicard\|Von Sicard, The hakata names, 1959]] | not seen | 8 |
-| [[library/werbner\|Werbner, The superabundance of understanding, 1973]] | read | 67 |
+| [[library/werbner\|Werbner, The superabundance of understanding, 1973]] | read | 73 |
 | [[library/bentbm\|The Bents' gifts to the British Museum]] | read | 1 |
 | [[library/khame2\|Khame, second guide]] | read | 2 |
 | [[library/khami\|Khami, field guide]] | read | 5 |
@@ -68,46 +68,76 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 
 | Work | Seen | Passages here |
 |---|---|---|
-| [[library/ascher\|Ascher, Malagasy sikidy, 1997]] | not seen | 1 |
-| [[library/chemillier07\|Chemillier, Mathematics of oral tradition, 2007]] | read | 6 |
+| [[library/kibyra\|A new oracle from Kibyra, 2026]] | in part | 1 |
+| [[library/yutarxiv\|Yut-Nori on a line, 2013]] | read | 2 |
+| [[library/ascher\|Ascher, Malagasy sikidy, 1997]] | in part | 10 |
+| [[library/bascom69\|Bascom, Ifa divination, 1969]] | not seen | 0 |
+| [[library/bascom80\|Bascom, Sixteen cowries, 1980]] | not seen | 0 |
+| [[library/binarylot\|Binary lot]] | read | 0 |
+| [[library/taiwanmd\|Moon blocks in Taiwan]] | read | 2 |
+| [[library/chemillier07\|Chemillier, Mathematics of oral tradition, 2007]] | read | 10 |
 | [[library/chemillier12\|Chemillier, Proof in Malagasy divination, 2012]] | read | 1 |
 | [[library/cleveland\|Cleveland Museum of Art, divination tray]] | read | 1 |
+| [[library/costanza\|Costanza, Venus and astragals, 2023]] | read | 1 |
+| [[library/cottrell\|Cottrell, The Ling Qi Jing]] | read | 2 |
+| [[library/cowriewiki\|Cowrie-shell divination]] | read | 3 |
+| [[library/dotson\|Dotson, Three dice, four faces, 2019]] | read | 7 |
+| [[library/falokun\|Falokun Fatunmbi, Mérìndínlógún]] | read | 5 |
+| [[library/geowiki\|Geomancy]] | read | 4 |
+| [[library/figwiki\|Geomantic figures]] | read | 4 |
 | [[library/guinn\|Guinn, The statistics of the I Ching]] | read | 1 |
+| [[library/ifawiki\|Ifá]] | read | 3 |
+| [[library/yutjeom\|Im Dong-gwon, Yut divination, 1995]] | read | 2 |
+| [[library/irkwiki\|Irk Bitig]] | read | 3 |
+| [[library/jiaowiki\|Jiaobei]] | read | 3 |
 | [[library/legge4\|Legge, The Yî King, 1882: the fourth hexagram]] | read | 1 |
-| [[library/manfredi\|Manfredi, Icons and oracles across the confluence, 2021]] | read | 2 |
+| [[library/lingwiki\|Lingqijing]] | read | 3 |
+| [[library/manfredi\|Manfredi, Icons and oracles across the confluence, 2021]] | read | 3 |
 | [[library/met\|Metropolitan Museum, oracle bone]] | read | 1 |
+| [[library/mowiki\|Mo]] | read | 1 |
 | [[library/moyer\|Museum of Witchcraft and Magic, object 3874]] | read | 1 |
+| [[library/obi\|The oracle of the obí]] | read | 2 |
 | [[library/olupona\|Olupona, Ifa divination, 2005]] | read | 1 |
+| [[library/threetools\|Opele, ikin and cowries]] | read | 5 |
+| [[library/oshoosi\|Orisha-Ifa vs. mathematics]] | in part | 2 |
+| [[library/pearse\|Pearse, Dice oracles in Roman times, 2021]] | read | 1 |
+| [[library/anaboura\|The oracle from Anaboura]] | read | 0 |
 | [[library/robinson\|Robinson, Divination in ancient China, 1975]] | in part | 1 |
+| [[library/skinner\|Skinner, Terrestrial astrology, 1980]] | in part | 6 |
+| [[library/tekin\|Tekin, Irk Bitig, 1993]] | read | 2 |
+| [[library/markov\|The Markov chain of readings]] | read | 2 |
+| [[library/tibaldini\|Tibaldini, Astragalomanteion and Sortes]] | read | 4 |
 | [[library/unesco\|UNESCO, Ifa divination system]] | read | 1 |
 | [[library/commons\|Photograph of sikidy, 1895]] | read | 1 |
 | [[library/wikigeo\|Arabic geomancy]] | read | 1 |
-| [[library/wikisikidy\|Sikidy]] | read | 2 |
+| [[library/wikisikidy\|Sikidy]] | read | 3 |
+| [[library/yutwiki\|Yunnori]] | read | 1 |
 
 ## Tests of oracles
 
 | Work | Seen | Passages here |
 |---|---|---|
 | [[library/boyer\|Boyer, Why divination?, 2020]] | in part | 1 |
-| [[library/boesch\|Bösch, Steinkamp and Boller, 2006]] | not seen | 1 |
+| [[library/boesch\|Bösch, Steinkamp and Boller, 2006]] | not seen | 2 |
 | [[library/carlson\|Carlson, A double-blind test of astrology, 1985]] | in part | 2 |
-| [[library/lcrh\|divination-bench, 2026]] | read | 4 |
-| [[library/dowsing\|Enright and Betz, Exchange on dowsing, 1999]] | read | 1 |
-| [[library/ertel\|Ertel, Appraisal of Carlson, 2009]] | read | 4 |
+| [[library/lcrh\|divination-bench, 2026]] | read | 5 |
+| [[library/dowsing\|Enright and Betz, Exchange on dowsing, 1999]] | read | 2 |
+| [[library/ertel\|Ertel, Appraisal of Carlson, 2009]] | read | 5 |
 | [[library/ep\|Evans-Pritchard, Witchcraft, oracles and magic among the Azande, 1937]] | not seen | 3 |
 | [[library/hong\|Hong, Moore's hypothesis revisited, 2025]] | read | 1 |
-| [[library/hh21\|Hong and Henrich, Epistemic practices, 2021]] | read | 2 |
-| [[library/hh\|Hong and Henrich, Nuosu divination, 2024]] | read | 5 |
-| [[library/maier\|Maier, Dechamps and Pflitsch, Observer effects, 2018]] | read | 2 |
+| [[library/hh21\|Hong and Henrich, Epistemic practices, 2021]] | read | 3 |
+| [[library/hh\|Hong and Henrich, Nuosu divination, 2024]] | read | 6 |
+| [[library/leeson\|Leeson, Oracles, 2014]] | read | 4 |
+| [[library/maier\|Maier, Dechamps and Pflitsch, Observer effects, 2018]] | read | 3 |
 | [[library/moore\|Moore, Divination: a new perspective, 1957]] | not seen | 1 |
 | [[library/roe\|Roe, Martin and Drennan, 2014]] | read | 1 |
-| [[library/shallit92\|Shallit, Randomized algorithms in other cultures, 1992]] | read | 1 |
+| [[library/shallit92\|Shallit, Randomized algorithms in other cultures, 1992]] | read | 4 |
 | [[library/shallit93\|Shallit, letter of 1993]] | read | 1 |
-| [[library/storm02\|Storm, I Ching series three, 2002]] | read | 3 |
-| [[library/storm25\|Storm, Meaningfulness in the I Ching, 2025]] | read | 2 |
-| [[library/st01\|Storm and Thalbourne, I Ching I, 2001]] | read | 3 |
-| [[library/vs\|Vollweiler and Sanchez, 1983]] | read | 2 |
-| [[library/zeitlyn\|Zeitlyn, Divination and ontologies, 2021]] | read | 1 |
+| [[library/storm02\|Storm, I Ching series three, 2002]] | read | 5 |
+| [[library/storm25\|Storm, Meaningfulness in the I Ching, 2025]] | read | 3 |
+| [[library/st01\|Storm and Thalbourne, I Ching I, 2001]] | read | 4 |
+| [[library/vs\|Vollweiler and Sanchez, 1983]] | read | 3 |
+| [[library/zeitlyn\|Zeitlyn, Divination and ontologies, 2021]] | read | 2 |
 
 ## Religion, law and healing
 
@@ -144,9 +174,11 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 
 | Work | Seen | Passages here |
 |---|---|---|
+| [[library/xxiv\|The book of the 24 philosophers]] | read | 1 |
 | [[library/mavhunga14\|On Mavhunga's Transient workspaces, 2014]] | read | 1 |
 | [[library/horton67\|Horton, African traditional thought and Western science, 1967]] | in part | 1 |
 | [[library/hountondji\|Hountondji, African philosophy: myth and reality]] | in part | 1 |
+| [[library/keefer\|Keefer, on the infinite sphere]] | read | 2 |
 | [[library/iephunhu\|Mangena, Hunhu and ubuntu]] | read | 1 |
 | [[library/mavhunga17\|Mavhunga, What do science, technology and innovation mean from Africa?, 2017]] | in part | 1 |
 | [[library/mbiti\|Mbiti, African religions and philosophy, 1969]] | not seen | 1 |
@@ -165,6 +197,8 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | [[library/sicp\|Abelson and Sussman, Structure and interpretation of computer programs]] | in part | 1 |
 | [[library/clarke\|Clarke's three laws]] | read | 2 |
 | [[library/daemon\|Daemon]] | read | 1 |
+| [[library/eglash\|Eglash, Africa in the origins of the binary code]] | read | 2 |
+| [[library/fleeman\|Fleeman Garcia, Did African divination lead to computer science?, 2025]] | read | 2 |
 | [[library/gell88\|Gell, Technology and magic, 1988]] | in part | 0 |
 | [[library/gell92\|Gell, The technology of enchantment, 1992]] | read | 1 |
 | [[library/kerckhoffs\|Kerckhoffs's principle]] | read | 1 |
@@ -172,6 +206,7 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | [[library/nocloning\|No-cloning theorem]] | read | 1 |
 | [[library/simmel\|Simmel, The sociology of secrecy, 1906]] | read | 1 |
 | [[library/strlew\|Strickland and Lewis, Leibniz on binary, 2022]] | in part | 2 |
+| [[library/strickland\|Strickland, Leibniz on number systems]] | read | 2 |
 | [[library/turing39\|Turing, Ordinal logics, 1939]] | in part | 2 |
 | [[library/turing50\|Turing, Computing machinery and intelligence, 1950]] | read | 1 |
 | [[library/zkproof\|Zero-knowledge proof]] | read | 1 |
@@ -180,12 +215,13 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 
 | Work | Seen | Passages here |
 |---|---|---|
+| [[library/vacuum\|Lem, A perfect vacuum, 1971]] | read | 1 |
 | [[library/dick76\|Interview with Philip K. Dick, 1976]] | read | 1 |
 | [[library/armstrong\|Armstrong, thesis on Marechera, 2010]] | in part | 4 |
 | [[library/arrephoros\|The arrephoroi]] | read | 1 |
 | [[library/binti\|Okorafor, Binti, 2015]] | in part | 1 |
 | [[library/bould\|Bould, African science fiction 101, 2015]] | read | 1 |
-| [[library/brennan\|Brennan, on Marechera]] | read | 3 |
+| [[library/brennan\|Brennan, on Marechera]] | read | 5 |
 | [[library/winstedt\|Cicero to Atticus, 1 January 61 BC]] | in part | 1 |
 | [[library/ninebillion\|Clarke, The nine billion names of God, 1953]] | not seen | 1 |
 | [[library/dick74\|Cover, interview with Philip K. Dick, 1974]] | read | 1 |
@@ -204,21 +240,28 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | [[library/josephnjuzu\|Joseph, Water spirits in Southern African literature, 2022]] | in part | 1 |
 | [[library/kellynine\|Kelly, Arthur C. Clarke: two religious explorations, 2014]] | read | 0 |
 | [[library/lagoon\|Okorafor, Lagoon, 2014]] | read | 1 |
+| [[library/lai\|Lai, on Dick and the I Ching, 2024]] | read | 2 |
 | [[library/laing\|Laing, Major Gentl and the Achimota wars, 1992]] | not seen | 1 |
 | [[library/leguin\|Le Guin, The left hand of darkness, 1969]] | not seen | 3 |
-| [[library/lem84\|Lem, Chance and order, 1984]] | read | 2 |
+| [[library/lemodds\|Lem, Odds, 1978]] | read | 7 |
+| [[library/lem84\|Lem, Chance and order, 1984]] | read | 3 |
 | [[library/slowglass\|Shaw, Light of other days, 1966]] | read | 1 |
 | [[library/lindfors\|Lindfors, on Tutuola's television hand]] | read | 3 |
 | [[library/marehun\|Marechera, The house of hunger, 1978]] | in part | 6 |
-| [[library/maresun\|Marechera, Black sunlight, 1980]] | in part | 7 |
+| [[library/maresun\|Marechera, Black sunlight, 1980]] | in part | 8 |
 | [[library/marelec\|Marechera, The African writer's experience of European literature, 1987]] | read | 3 |
 | [[library/mareins\|Marechera, The black insider, 1990]] | in part | 7 |
+| [[library/marepovo\|Marechera, Oracle of the povo]] | read | 4 |
 | [[library/marepenguin\|Marechera, The house of hunger, Penguin sample]] | in part | 9 |
+| [[library/maredracula\|Marechera, Comrade Dracula joins the revolution]] | read | 2 |
+| [[library/marebettina\|Marechera, For Bettina, a Tuesday prologue]] | read | 1 |
+| [[library/mareshock\|Marechera, Shock: for Bettina]] | read | 1 |
 | [[library/menander\|Menander in a letter of Cicero]] | read | 2 |
-| [[library/wikimenander\|Menander]] | read | 1 |
+| [[library/wikimenander\|Menander]] | read | 2 |
 | [[library/florio\|Montaigne, translated by Florio, 1603]] | read | 1 |
 | [[library/cotton\|Montaigne, translated by Cotton, 1685]] | read | 3 |
 | [[library/frame\|Montaigne, translated by Frame, 1958]] | in part | 2 |
+| [[library/moonsamy\|Moonsamy, on The palm-wine drinkard, 2020]] | read | 1 |
 | [[library/musodza16\|On Musodza's novel republished, 2016]] | read | 1 |
 | [[library/mushaka\|Mushakavanhu, on Marechera's death, 2019]] | in part | 1 |
 | [[library/mushava\|Mushava, Zimbabwe's language wars, 2021]] | read | 2 |
@@ -228,15 +271,22 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | [[library/plutarch\|Plutarch, On tranquillity of mind]] | in part | 1 |
 | [[library/pordzik\|Pordzik, Not in the African image, 2012]] | read | 2 |
 | [[library/egan\|Quarantine, by Egan, 1992]] | read | 1 |
+| [[library/rani\|Rani and Elangovan, on Borges, 2026]] | read | 1 |
+| [[library/readingm\|Reading Marechera]] | in part | 1 |
 | [[library/robertson\|Robertson, Montaigne and Shakspere, 1909]] | in part | 1 |
+| [[library/sarlo\|Sarlo, on Borges]] | read | 6 |
+| [[library/lindahall\|Borges as scientist of the day]] | read | 1 |
 | [[library/hamlet\|Hamlet, act 5, scene 2]] | in part | 1 |
 | [[library/talabi\|Talabi, Africanfuturism, 2020]] | in part | 1 |
 | [[library/lastquestion\|The last question, by Asimov, 1956]] | read | 1 |
 | [[library/litcharts\|A guide to The left hand of darkness]] | in part | 2 |
+| [[library/babylon\|Borges, The lottery in Babylon, 1941]] | read | 5 |
 | [[library/wikihigh\|The man in the high castle]] | read | 1 |
 | [[library/wikinine\|The nine billion names of God]] | read | 4 |
+| [[library/drinkard\|Tutuola, The palm-wine drinkard, 1952]] | read | 1 |
 | [[library/vambe\|Vambe, Black sunlight, 2000]] | read | 1 |
-| [[library/veitbul\|Veit-Wild, Words as bullets, 1987]] | read | 2 |
+| [[library/veitbul\|Veit-Wild, Words as bullets, 1987]] | read | 4 |
+| [[library/vwsource\|Veit-Wild, Marechera: a source book]] | in part | 1 |
 | [[library/wildseed\|Butler, Wild seed, 1980]] | read | 1 |
 | [[library/ozbilen\|Özbilen, on Tutuola, 2024]] | read | 1 |
 
@@ -246,12 +296,14 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 |---|---|---|
 | [[library/randmillion\|A million random digits]] | read | 1 |
 | [[library/hasanwiki\|Al-Hasan ibn Sulaiman]] | read | 1 |
-| [[library/bartos\|Bartoš and others, Fair coins, 2023]] | read | 3 |
-| [[library/bmkilwa\|British Museum, coin of Kilwa]] | read | 1 |
+| [[library/bartos\|Bartoš and others, Fair coins, 2023]] | read | 9 |
+| [[library/bmkilwa\|British Museum, coin of Kilwa]] | read | 2 |
+| [[library/caludeback\|Calude, Quantum randomness, 2017]] | in part | 1 |
+| [[library/caludeind\|Calude, Indeterminism and randomness]] | read | 2 |
 | [[library/cardano\|Cardano, Book on games of chance]] | read | 1 |
 | [[library/coinwiki\|Coin flipping]] | read | 1 |
-| [[library/david55\|David, Dicing and gaming, 1955]] | read | 1 |
-| [[library/diaconis\|Diaconis, Holmes and Montgomery, Dynamical bias, 2007]] | read | 2 |
+| [[library/david55\|David, Dicing and gaming, 1955]] | read | 7 |
+| [[library/diaconis\|Diaconis, Holmes and Montgomery, Dynamical bias, 2007]] | read | 4 |
 | [[library/eagle\|Eagle, Chance versus randomness, 2018]] | read | 1 |
 | [[library/xenakis\|Gibson, Stochastic distributions in Xenakis, 2022]] | read | 2 |
 | [[library/guy\|Guy, The beginnings of globalisation]] | read | 1 |
@@ -263,19 +315,19 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | [[library/kleroterion\|Kleroterion]] | read | 1 |
 | [[library/lecuyer\|L'Ecuyer, Random number generation, 2017]] | read | 5 |
 | [[library/macrobius\|Macrobius, Saturnalia 1.7.22]] | read | 1 |
-| [[library/mahayong\|Mahadevan and Yong, Probability, physics and the coin toss, 2011]] | read | 1 |
+| [[library/mahayong\|Mahadevan and Yong, Probability, physics and the coin toss, 2011]] | read | 2 |
 | [[library/kilwacoins\|The Kilwa coins in their historical context]] | read | 1 |
-| [[library/murrayteare\|Murray and Teare, A coin landing on edge, 1993]] | in part | 1 |
+| [[library/murrayteare\|Murray and Teare, A coin landing on edge, 1993]] | in part | 2 |
 | [[library/arp\|Arp, Collage arranged according to the laws of chance]] | read | 1 |
-| [[library/janusas\|The bronze of Janus]] | read | 1 |
+| [[library/janusas\|The bronze of Janus]] | read | 2 |
 | [[library/cagewiki\|Music of Changes]] | read | 1 |
 | [[library/norton\|Norton, Ancient randomizers]] | read | 1 |
-| [[library/numkilwa\|Numista, coin of Kilwa]] | read | 2 |
+| [[library/numkilwa\|Numista, coin of Kilwa]] | read | 3 |
 | [[library/sortes\|My lots are in thy hands, a review]] | read | 1 |
-| [[library/riemer\|Riemer, Stoyan and Obreschkow, Cuboidal dice, 2014]] | read | 1 |
+| [[library/riemer\|Riemer, Stoyan and Obreschkow, Cuboidal dice, 2014]] | read | 3 |
 | [[library/tzara\|Tzara, To make a Dadaist poem, 1920]] | read | 1 |
 | [[library/ernie\|Who or what was ERNIE?]] | read | 2 |
-| [[library/vonneumann\|Von Neumann, Various techniques, 1951]] | read | 2 |
+| [[library/vonneumann\|Von Neumann, Various techniques, 1951]] | read | 3 |
 | [[library/yong\|Yong and Mahadevan, The toss of a thick coin, 2011]] | read | 1 |
 
 ## Physics and its meaning
@@ -285,12 +337,14 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | [[library/aaserud\|Aaserud, Niels Bohr and Confucius]] | read | 1 |
 | [[library/ballentine\|Ballentine, A meeting with Wigner, 2019]] | in part | 0 |
 | [[library/born\|Born, Collision processes, 1926]] | read | 2 |
-| [[library/certified\|Certified randomness on an ion processor, 2025]] | in part | 2 |
+| [[library/certified\|Certified randomness on an ion processor, 2025]] | in part | 4 |
 | [[library/wignerwiki\|Consciousness causes collapse]] | read | 2 |
+| [[library/cmb\|The cosmic microwave background]] | in part | 2 |
 | [[library/counterfactual\|Counterfactual definiteness]] | read | 1 |
 | [[library/qbism\|Fuchs and Stacey, QBism, 2016]] | in part | 1 |
 | [[library/havel\|Havel, Schrödinger's concept of consciousness, 1994]] | read | 1 |
-| [[library/hensen\|Hensen and others, Loophole-free Bell test, 2015]] | in part | 3 |
+| [[library/hensen\|Hensen and others, Loophole-free Bell test, 2015]] | in part | 5 |
+| [[library/homwiki\|The Hong-Ou-Mandel effect]] | read | 1 |
 | [[library/krips\|Krips, Measurement in quantum theory, 2007]] | read | 1 |
 | [[library/lawrence\|Lawrence, Pointers, 2022]] | read | 3 |
 | [[library/brightest\|Distances of the bright stars]] | read | 2 |
@@ -304,7 +358,7 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | [[library/synch\|Synchronicity]] | read | 2 |
 | [[library/wheeler83\|Wheeler, Law without law, 1983]] | read | 1 |
 | [[library/wheeler\|Wheeler, Information, physics, quantum, 1989]] | read | 1 |
-| [[library/zurek\|Zurek, From quantum to classical, 2002]] | read | 2 |
+| [[library/zurek\|Zurek, From quantum to classical, 2002]] | read | 3 |
 
 ## The machine
 
@@ -314,16 +368,16 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | [[library/barends\|Barends and others, Stray infrared light, 2011]] | in part | 1 |
 | [[library/josephsonwiki\|Brian Josephson]] | read | 1 |
 | [[library/cosmic\|Cosmic rays and qubits, 2020]] | read | 1 |
-| [[library/dilwiki\|Dilution refrigerator]] | read | 3 |
+| [[library/dilwiki\|Dilution refrigerator]] | read | 5 |
 | [[library/ford\|Ford, Fifty years of the dilution refrigerator, 2015]] | in part | 2 |
-| [[library/calib\|Calibrations of IBM machines, hour by hour]] | read | 2 |
-| [[library/krantz\|Krantz and others, A quantum engineer's guide, 2019]] | in part | 3 |
+| [[library/calib\|Calibrations of IBM machines, hour by hour]] | read | 3 |
+| [[library/krantz\|Krantz and others, A quantum engineer's guide, 2019]] | in part | 6 |
 | [[library/mcdonald\|McDonald, The Nobel laureate versus the graduate student, 2001]] | read | 1 |
 | [[library/mj\|MuJoCo]] | read | 2 |
-| [[library/heron\|PostQuantum, IBM's Heron r3, 2025]] | read | 3 |
+| [[library/heron\|PostQuantum, IBM's Heron r3, 2025]] | read | 4 |
 | [[library/shikano\|Shikano, Tamura and Raymond, Temporal correlation, 2020]] | read | 2 |
 | [[library/nobelcircuits\|Superconducting circuits, Physics Today, 2025]] | read | 3 |
-| [[library/tamura\|Tamura and Shikano, Random numbers from a cloud quantum computer, 2019]] | read | 2 |
+| [[library/tamura\|Tamura and Shikano, Random numbers from a cloud quantum computer, 2019]] | read | 3 |
 | [[library/insidefridge\|What a quantum computer looks like inside, 2026]] | read | 2 |
 
 ## Proof
@@ -345,7 +399,7 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | Work | Seen | Passages here |
 |---|---|---|
 | [[library/aiforecast\|AI forecasting in 2026]] | read | 1 |
-| [[library/super\|Superforecasters, 2015]] | read | 1 |
+| [[library/super\|Superforecasters, 2015]] | read | 2 |
 | [[library/brier\|Brier, Verification of forecasts, 1950]] | not seen | 2 |
 | [[library/epstein\|Epstein, Ranked categories, 1969]] | not seen | 2 |
 | [[library/fisher\|Fisher, The design of experiments]] | read | 2 |
@@ -354,11 +408,11 @@ Of the 293 works, 218 were read, 54 were read in part and 21 have not been seen.
 | [[library/lindon\|Lindon and Malek, Anytime-valid inference, 2022]] | read | 1 |
 | [[library/fitzroy\|FitzRoy at the Met Office]] | read | 2 |
 | [[library/missingtrick\|Missing a trick]] | read | 2 |
-| [[library/finley\|Murphy, The Finley affair, 1996]] | read | 1 |
+| [[library/finley\|Murphy, The Finley affair, 1996]] | read | 4 |
 | [[library/nosek\|Nosek and others, The preregistration revolution, 2018]] | read | 1 |
 | [[library/fitzword\|The word forecast]] | read | 1 |
 | [[library/underpressure\|Under pressure, 2026]] | read | 1 |
-| [[library/tournaments\|Tetlock, Mellers and others, Forecasting tournaments, 2014]] | read | 1 |
+| [[library/tournaments\|Tetlock, Mellers and others, Forecasting tournaments, 2014]] | read | 2 |
 | [[library/wiseman19\|Wiseman, Watt and Kornbrot, Registered reports, 2019]] | in part | 1 |
 
 ## Records and dates

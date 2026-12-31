@@ -1,0 +1,42 @@
+{
+ "slug": "library/lai",
+ "file": "pages/library--lai.html",
+ "title": "Lai, on Dick and the I Ching, 2024",
+ "part": "7 Library",
+ "order": 191,
+ "summary": "An article on the hexagrams in The man in the high castle.",
+ "words": 151,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "lai"
+ ],
+ "links": [
+  "ideas/science-fiction"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

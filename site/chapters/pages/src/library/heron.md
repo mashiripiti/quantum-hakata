@@ -1,7 +1,7 @@
 slug: library/heron
 title: PostQuantum, IBM's Heron r3, 2025
 part: 7 Library
-order: 256
+order: 310
 summary: A report on three generations of one processor.
 ---
 
@@ -30,3 +30,4 @@ A trade site; the figures are the maker's.
 | [[histories/qubit\|A circuit that is an atom]] | 2023 onwards · Processors with 133 and 156 such qubits, open to the public through the internet |  |
 | [[histories/qubit\|A circuit that is an atom]] | The makers of a processor of 2025 cite about 350 for a related measure. |  |
 | [[histories/qubit\|A circuit that is an atom]] | Source of a table or a figure |  |
+| [[numbers/machine\|Numbers: the machine]] | 133 and 156 · Qubits on the Heron processors of 2023 and of 2024 and 2025 · The qubit |  |

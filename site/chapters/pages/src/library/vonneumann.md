@@ -1,7 +1,7 @@
 slug: library/vonneumann
 title: Von Neumann, Various techniques, 1951
 part: 7 Library
-order: 221
+order: 273
 summary: Three pages that every programmer half remembers.
 ---
 
@@ -25,3 +25,4 @@ Opened and read, in whole or in the pages cited.
 |---|---|---|
 | [[histories/random-machines\|Machines that make chance]] | He knew what he was doing, and said that anyone who produces random digits by arithmetic is “in a state of sin”. |  |
 | [[ideas/chance\|Chance as a voice]] | John von Neumann described the ways of manufacturing them by arithmetic, and passed sentence on them: “Any one who considers arithmetical methods of producing random digits is, of course, in a state of sin”. | p. 768 |
+| [[systems/two-fowls\|Two fowls]] | Von Neumann published the same procedure for a lopsided coin in 1951. |  |

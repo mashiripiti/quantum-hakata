@@ -3,9 +3,9 @@
  "file": "pages/library--storm02.html",
  "title": "Storm, I Ching series three, 2002",
  "part": "7 Library",
- "order": 74,
+ "order": 104,
  "summary": "The third series and the sum of all three.",
- "words": 181,
+ "words": 228,
  "headings": [
   {
    "level": 3,
@@ -33,7 +33,8 @@
  ],
  "links": [
   "ch1",
-  "ch4"
+  "ch4",
+  "numbers/oracles"
  ],
  "figures": [],
  "tables": 0,

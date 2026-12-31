@@ -1,0 +1,33 @@
+{
+ "slug": "numbers/score",
+ "file": "pages/numbers--score.html",
+ "title": "Numbers: luck, scores and power",
+ "part": "8 Numbers and words",
+ "order": 5,
+ "summary": "What luck earns, how far it strays, and how large an ability must be before a study of a given size can see it.",
+ "words": 429,
+ "headings": [],
+ "references": [
+  "finley",
+  "tournaments",
+  "super"
+ ],
+ "links": [
+  "method/questions",
+  "method/score",
+  "ch9",
+  "histories/forecasts",
+  "method/reading",
+  "ch8",
+  "method/analysis",
+  "method/power",
+  "method/control"
+ ],
+ "figures": [],
+ "tables": 3,
+ "values_to_fill": [],
+ "open_questions": [
+  "The last value of a test is known only when the last answer is in."
+ ],
+ "data": []
+}

@@ -1,7 +1,7 @@
 slug: library/arrephoros
 title: The arrephoroi
 part: 7 Library
-order: 133
+order: 169
 summary: Two encyclopaedia articles on the girls who served Athena on the Acropolis.
 ---
 

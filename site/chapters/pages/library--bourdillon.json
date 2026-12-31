@@ -5,7 +5,7 @@
  "part": "7 Library",
  "order": 3,
  "summary": "The standard ethnography of the Shona, by an anthropologist and Jesuit. Many editions.",
- "words": 287,
+ "words": 345,
  "headings": [
   {
    "level": 3,
@@ -36,7 +36,8 @@
   "ch4",
   "ch6",
   "accounts/ditaola",
-  "accounts/van-binsbergen"
+  "accounts/van-binsbergen",
+  "systems/half-stones"
  ],
  "figures": [],
  "tables": 0,

@@ -3,9 +3,9 @@
  "file": "pages/library--riemer.html",
  "title": "Riemer, Stoyan and Obreschkow, Cuboidal dice, 2014",
  "part": "7 Library",
- "order": 218,
+ "order": 270,
  "summary": "Experiments with blocks of unequal sides.",
- "words": 111,
+ "words": 165,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "riemer"
  ],
  "links": [
-  "ch6"
+  "ch6",
+  "numbers/chance"
  ],
  "figures": [],
  "tables": 0,

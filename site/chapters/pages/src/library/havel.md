@@ -1,7 +1,7 @@
 slug: library/havel
 title: Havel, Schrödinger's concept of consciousness, 1994
 part: 7 Library
-order: 230
+order: 283
 summary: An essay by a Czech computer scientist.
 ---
 

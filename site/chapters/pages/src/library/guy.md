@@ -1,7 +1,7 @@
 slug: library/guy
 title: Guy, The beginnings of globalisation
 part: 7 Library
-order: 200
+order: 252
 summary: A chapter for schools by a South African historian.
 ---
 

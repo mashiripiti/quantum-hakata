@@ -91,6 +91,8 @@ def count(b, y, m): return json.loads(b)["count"]
 def cad(b, y, m): return int(json.loads(b)["total"])
 def number(b, y, m): return int(T(b))
 def lines(b, y, m): return len([l for l in T(b).splitlines() if l and l[0] != "#"])
+def emsc_max(b, y, m):
+    h, *t = [l.lstrip("#").split("|") for l in T(b).splitlines() if l]; k = [x.strip() for x in h].index("Magnitude"); return max(float(l[k]) for l in t)
 def silso(b, y, m):
     for l in T(b).splitlines():
         x = [a.strip() for a in l.split(";")]
@@ -237,6 +239,8 @@ B = {
  "kev": (lambda y, m: "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json", kev),
  "launches": (lambda y, m: f"https://ll.thespacedevs.com/2.3.0/launches/previous/?net__gte={ends(y, m)[0]}&net__lt={after(y, m)}&include_suborbital=false&limit=1&mode=list", count),
  "satellites": (lambda y, m: "https://planet4589.org/space/gcat/tsv/derived/launchlog.tsv", gcat_sat),
+ "strongest": (lambda y, m: f"https://www.seismicportal.eu/fdsnws/event/1/query?format=text&starttime={y}-01-01&endtime={y + 1}-01-01&minmagnitude=7&limit=20000", emsc_max),
+ "major": (lambda y, m: f"https://www.seismicportal.eu/fdsnws/event/1/query?format=text&starttime={y}-01-01&endtime={y + 1}-01-01&minmagnitude=7&limit=20000", lines),
  "quakes": (lambda y, m: f"https://www.seismicportal.eu/fdsnws/event/1/query?format=text&starttime={ends(y, m)[0]}&endtime={after(y, m)}&minmagnitude=5&limit=20000", lines),
  "sunspots": (lambda y, m: "https://services.swpc.noaa.gov/json/solar-cycle/observed-solar-cycle-indices.json", swpc),
  "euroinflation": (lambda y, m: "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?startPeriod=2010-01&format=csvdata", ecb_one),

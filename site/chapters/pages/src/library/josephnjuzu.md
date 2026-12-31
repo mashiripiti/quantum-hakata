@@ -1,7 +1,7 @@
 slug: library/josephnjuzu
 title: Joseph, Water spirits in Southern African literature, 2022
 part: 7 Library
-order: 152
+order: 188
 summary: A thesis.
 ---
 

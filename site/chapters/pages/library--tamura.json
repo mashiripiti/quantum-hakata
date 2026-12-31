@@ -3,9 +3,9 @@
  "file": "pages/library--tamura.html",
  "title": "Tamura and Shikano, Random numbers from a cloud quantum computer, 2019",
  "part": "7 Library",
- "order": 259,
+ "order": 313,
  "summary": "A test of a machine with 20 qubits by the very circuit that we use.",
- "words": 138,
+ "words": 151,
  "headings": [
   {
    "level": 3,
@@ -33,7 +33,8 @@
  ],
  "links": [
   "ch7",
-  "histories/random-machines"
+  "histories/random-machines",
+  "numbers/machine"
  ],
  "figures": [],
  "tables": 0,

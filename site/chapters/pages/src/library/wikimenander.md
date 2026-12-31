@@ -1,7 +1,7 @@
 slug: library/wikimenander
 title: Menander
 part: 7 Library
-order: 166
+order: 208
 summary: An encyclopaedia article.
 ---
 
@@ -28,3 +28,4 @@ It says that Plutarch names Menander as the source of Caesar's words. In the pas
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[ideas/marechera\|Dambudzo Marechera, the door]] | The verse comes down to us as number 726 in a collection of single lines that schoolboys copied, and such collections took in lines by other poets. |  |
+| [[ideas/marechera\|Dambudzo Marechera, the door]] | “Let the die be cast” stands in a fragment of his lost comedy The Arrephoros, where a man speaks of getting married,. |  |

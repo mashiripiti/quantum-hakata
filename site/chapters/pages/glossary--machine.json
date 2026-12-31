@@ -1,0 +1,46 @@
+{
+ "slug": "glossary/machine",
+ "file": "pages/glossary--machine.html",
+ "title": "Words of the machine",
+ "part": "8 Numbers and words",
+ "order": 13,
+ "summary": "Terms of the processor, and of the physics on which it rests, in the order in which one needs them.",
+ "words": 515,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-throw",
+   "text": "The throw"
+  },
+  {
+   "level": 3,
+   "id": "the-apparatus",
+   "text": "The apparatus"
+  },
+  {
+   "level": 3,
+   "id": "what-goes-wrong",
+   "text": "What goes wrong"
+  },
+  {
+   "level": 3,
+   "id": "chance",
+   "text": "Chance"
+  }
+ ],
+ "references": [],
+ "links": [
+  "ch7",
+  "histories/qubit",
+  "histories/measurement",
+  "histories/refrigerator",
+  "method/alternation",
+  "method/throw",
+  "method/order"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

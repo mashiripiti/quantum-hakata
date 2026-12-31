@@ -39,6 +39,9 @@ Read by us in the passages that a search of the scanned copy brings up, and not 
 | [[ch2\|Hakata]] | Gelfand records the rule that the horn of medicines and the hakata are not used together: the one is for healing, the other for divining. | p. 112 |
 | [[ch2\|Hakata]] | He also records an instruction given to a pupil with his first set, which could stand at the head of any protocol: “when you divine you must never argue with them”. | p. 123 |
 | [[accounts/gelfand\|1959 to 1969: Gelfand, or the physician]] | Gelfand collected the methods as a pharmacologist would, each with its ingredients;. | pp. 112-113 |
+| [[glossary/hakata\|Words of the hakata]] | True animal bones, in the eastern highlands. |  |
+| [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | half a crown · Price of a set in the 1950s · The four tablets | pp. 116-117 |
+| [[systems/half-stones\|The half stones of the north]] | Mungoma, or mongoma: six half stones of a fruit, used by the Shangaan and in the north of the Shona country. |  |
 | [[tablets\|The tablets as things]] | A diviner who owned three sets would fit Gelfand’s report that some threw several together. | p. 116 |
 | [[tablets\|The tablets as things]] | Gelfand’s informants named the mutohwe and the muparamhosva, because their wood is hard and does not split. | p. 117 |
 | [[tablets\|The tablets as things]] | In the 1950s a set cost half a crown. | pp. 116-117 |

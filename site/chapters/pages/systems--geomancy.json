@@ -1,0 +1,52 @@
+{
+ "slug": "systems/geomancy",
+ "file": "pages/systems--geomancy.html",
+ "title": "The science of the sand",
+ "part": "6 Related systems",
+ "order": 4,
+ "summary": "The table of the sikidy in its Arabic and Latin dress. The Judge who can only ever be one of eight, and a great historian who held that no technique can reveal what is hidden.",
+ "words": 969,
+ "headings": [
+  {
+   "level": 3,
+   "id": "marks-without-counting",
+   "text": "Marks without counting"
+  },
+  {
+   "level": 3,
+   "id": "the-shield",
+   "text": "The shield"
+  },
+  {
+   "level": 3,
+   "id": "ibn-khaldun-s-objection",
+   "text": "Ibn Khaldun’s objection"
+  },
+  {
+   "level": 3,
+   "id": "the-road",
+   "text": "The road"
+  }
+ ],
+ "references": [
+  "geowiki",
+  "skinner",
+  "figwiki"
+ ],
+ "links": [
+  "systems/sikidy",
+  "method/reading",
+  "method/threats",
+  "ch5",
+  "accounts/van-binsbergen"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether the marks that a hand makes in haste are odd as often as even. No measurement is known to us."
+ ],
+ "data": [
+  "pages/data/systems.json"
+ ]
+}

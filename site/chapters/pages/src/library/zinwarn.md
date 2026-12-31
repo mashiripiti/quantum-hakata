@@ -1,7 +1,7 @@
 slug: library/zinwarn
 title: NewsDay on the healers' council
 part: 7 Library
-order: 104
+order: 134
 summary: A report on the registration of healers.
 ---
 

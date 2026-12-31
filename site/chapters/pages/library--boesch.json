@@ -3,9 +3,9 @@
  "file": "pages/library--boesch.html",
  "title": "Bösch, Steinkamp and Boller, 2006",
  "part": "7 Library",
- "order": 60,
+ "order": 89,
  "summary": "A review of 380 experiments on influencing random generators.",
- "words": 131,
+ "words": 158,
  "headings": [
   {
    "level": 3,
@@ -33,7 +33,8 @@
  ],
  "links": [
   "library/maier",
-  "ch7"
+  "ch7",
+  "numbers/machine"
  ],
  "figures": [],
  "tables": 0,

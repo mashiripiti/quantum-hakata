@@ -1,7 +1,7 @@
 slug: library/florio
 title: Montaigne, translated by Florio, 1603
 part: 7 Library
-order: 167
+order: 209
 summary: The essay on fortune and reason in the English that Shakespeare could have read.
 ---
 

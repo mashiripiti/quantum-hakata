@@ -1,7 +1,7 @@
 slug: library/hong
 title: Hong, Moore's hypothesis revisited, 2025
 part: 7 Library
-order: 66
+order: 95
 summary: A review of sixty years of dispute over the Naskapi shoulder blades.
 ---
 

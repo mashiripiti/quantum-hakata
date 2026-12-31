@@ -1,7 +1,7 @@
 slug: library/tamura
 title: Tamura and Shikano, Random numbers from a cloud quantum computer, 2019
 part: 7 Library
-order: 259
+order: 313
 summary: A test of a machine with 20 qubits by the very circuit that we use.
 ---
 
@@ -29,3 +29,4 @@ The machine is out of use.
 |---|---|---|
 | [[ch7\|Quantum measurement]] | “None of the qubits cleared the standards of the test suite” that is used for random numbers. |  |
 | [[histories/random-machines\|Machines that make chance]] | Qubit · The theory says so · Bits that lean and remember |  |
+| [[numbers/machine\|Numbers: the machine]] | None passed the standards for random numbers · Chapter 7 |  |

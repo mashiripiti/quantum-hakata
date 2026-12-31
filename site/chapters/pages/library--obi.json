@@ -1,0 +1,42 @@
+{
+ "slug": "library/obi",
+ "file": "pages/library--obi.html",
+ "title": "The oracle of the obí",
+ "part": "7 Library",
+ "order": 72,
+ "summary": "A guide by practitioners of the Afro-Cuban religion.",
+ "words": 123,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "obi"
+ ],
+ "links": [
+  "systems/four-sticks"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

@@ -42,6 +42,8 @@ Informants are not named. He prints two sets of meanings which contradict each o
 | [[ch3\|The sixteen falls]] | Ellert says only that Kwami alone has a meaning of its own. | p. 22 |
 | [[ch3\|The sixteen falls]] | For Ellert it is “a bad or evil omen”. | p. 22 |
 | [[falls/chilume\|Chilume: the spear]] | Ellert, 1984, p. 22 · “A bad or evil omen when revealed in combination with three blanks” |  |
+| [[glossary/hakata\|Words of the hakata]] | For others one tablet among the four. |  |
+| [[glossary/hakata\|Words of the hakata]] | Ndebele, literally bones. |  |
 | [[tablets/chitokwadzima\|Chitokwadzima: the crocodile]] | Ellert 1984 · Bad luck; alone, “a bad or evil omen” |  |
 | [[tablets/kwami\|Kwami: the one whose sex depends on where you stand]] | Ellert 1984 · “Yet another meaning”, which he does not give |  |
 | [[tablets/nhokwara\|Nhokwara: the one on whom all agree]] | Ellert 1984 · Good luck |  |

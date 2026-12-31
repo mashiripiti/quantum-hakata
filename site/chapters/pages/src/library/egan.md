@@ -1,7 +1,7 @@
 slug: library/egan
 title: Quarantine, by Egan, 1992
 part: 7 Library
-order: 178
+order: 221
 summary: An encyclopaedia article on a novel.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/dilwiki
 title: Dilution refrigerator
 part: 7 Library
-order: 250
+order: 304
 summary: An encyclopaedia article.
 ---
 
@@ -26,3 +26,5 @@ Opened and read, in whole or in the pages cited.
 | [[histories/refrigerator\|The coldest place]] | Source of a table or a figure |  |
 | [[histories/refrigerator\|The coldest place]] | The heavy one below is helium 4 with a little helium 3 dissolved in it, and here is the oddity: however cold it gets, about six per cent of helium 3 stays dissolved. |  |
 | [[histories/refrigerator\|The coldest place]] | In Leiden, Das, de Bruyn Ouboter and Taconis had one running in 1964 and published in 1965. |  |
+| [[numbers/machine\|Numbers: the machine]] | 0.87 K · Below this the two heliums part · The coldest place |  |
+| [[numbers/machine\|Numbers: the machine]] | about 6 per cent · Helium 3 that stays dissolved however cold it gets · The coldest place |  |

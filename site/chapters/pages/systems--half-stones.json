@@ -1,0 +1,49 @@
+{
+ "slug": "systems/half-stones",
+ "file": "pages/systems--half-stones.html",
+ "title": "The half stones of the north",
+ "part": "6 Related systems",
+ "order": 11,
+ "summary": "The nearest relative of the hakata in Zimbabwe itself is thrown in six halves and three sets. What agreement of the three would mean by chance, and what the missing description hides.",
+ "words": 635,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-recorded",
+   "text": "What is recorded"
+  },
+  {
+   "level": 3,
+   "id": "two-instruments-under-one-name",
+   "text": "Two instruments under one name"
+  },
+  {
+   "level": 3,
+   "id": "the-rule-of-three-as-a-test",
+   "text": "The rule of three, as a test"
+  },
+  {
+   "level": 3,
+   "id": "why-the-experiment-does-not-repeat",
+   "text": "Why the experiment does not repeat"
+  }
+ ],
+ "references": [
+  "howman",
+  "gelfand59",
+  "bourdillon"
+ ],
+ "links": [
+  "method/power"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether the six halves are marked, so that one is known from another. The sources that we could read do not say.",
+  "What counts as agreement between the sets."
+ ],
+ "data": [
+  "pages/data/systems.json"
+ ]
+}

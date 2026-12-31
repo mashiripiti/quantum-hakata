@@ -1,7 +1,7 @@
 slug: library/brennan
 title: Brennan, on Marechera
 part: 7 Library
-order: 136
+order: 172
 summary: An entry in a dictionary of biography.
 ---
 
@@ -26,3 +26,5 @@ Opened and read, in whole or in the pages cited.
 | [[ideas/marechera\|Dambudzo Marechera, the door]] | He was born on 4 June 1952 in Vengere township, Rusape, in what was then Southern Rhodesia. |  |
 | [[ideas/marechera\|Dambudzo Marechera, the door]] | He studied at the University of Rhodesia in 1972 and 1973 and was expelled after the student protests,. |  |
 | [[ideas/marechera\|Dambudzo Marechera, the door]] | He went back in February 1982, with a television crew,, and published Mindblast in 1984. |  |
+| [[ideas/unseen\|The unseen]] | In that house a father had been killed, a home had been lost, and there were nine children. |  |
+| [[ideas/unseen\|The unseen]] | He was baptised Charles William and took up the Shona name later; another account has it that he was first called Tambudzai, with the same meaning. |  |
