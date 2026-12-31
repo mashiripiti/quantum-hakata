@@ -2,11 +2,21 @@ name: Read what has come true
 on:
   schedule: [{cron: "30 9 * * *"}]
   workflow_dispatch: {}
-permissions: {contents: write}
+permissions: {contents: write, id-token: write, attestations: write}
+concurrency: {group: collect}
 jobs:
   read:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: cd code && python3 collect.py
-      - run: git config user.name 'github-actions[bot]' && git config user.email '41898282+github-actions[bot]@users.noreply.github.com' && git add results && (git diff --cached --quiet || (git commit -m "Readings" && git push))
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install -q -r code/requirements.txt -r code/requirements-ledger.txt
+      - id: read
+        run: cd code && python3 collect.py && python3 score.py --json && if [ -n "$(git status --porcelain ../results)" ]; then echo "new=yes" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.read.outputs.new == 'yes'
+        uses: actions/attest@v4
+        with: {subject-path: "results/readings.csv, results/score.json"}
+      - run: if [ "$NEW" = yes ]; then python3 code/ledger.py "Answers read, score worked out"; else python3 code/ledger.py --upgrade; fi && sh code/save.sh "Answers and stamps"
+        env: {NEW: "${{ steps.read.outputs.new }}"}

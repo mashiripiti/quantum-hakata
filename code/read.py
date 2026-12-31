@@ -1,17 +1,29 @@
-"""Turns a fall into its answer. The answer is always the band, as a plain range. prompt.md tells the AI how to add the one line of reading."""
-import hashlib, json
-from bands import NAMES, HERE
-def show(v, unit, dec=None):
-    if unit == "h:mm:ss": return f"{v//3600}:{v%3600//60:02d}:{v%60:02d}"
-    return f"{v:,.{0 if isinstance(v, int) else dec or 1}f}"
-def answer(q, band):
-    c, u = q["cuts"], q["unit"].split(",")[0]; pre = ""
-    if u.startswith("US$"): pre, u = "US$", u[3:].strip()
-    tail = "" if u in ("h:mm:ss", "", "magnitude") else " " + u; dec = max(len(repr(x).split(".")[1]) if "." in repr(x) else 0 for x in c); f = lambda v: pre + show(v, u, dec)
-    if band == 1: return f"{f(c[0])}{tail} or less"
-    if band == 16: return f"More than {f(c[14])}{tail}"
-    return f"More than {f(c[band-2])}, up to {f(c[band-1])}{tail}"
-def decoy(value, qid, band):
-    """Another fall for the same question, never scored. If its reading suits the outcome just as well, the reading was only words."""
-    d = 1 + int(hashlib.sha256(f"decoy|{value}|{qid}".encode()).hexdigest(), 16) % 15
-    return d + (d >= band)
+"""The reading, in Python: the twin of lean/Reading.lean, which is the interpreter. Both must print the same line for every fall of every question.
+  python3 read.py table                      every possible reading of every question
+  python3 read.py picked.json throw.json     the hundred readings of a throw"""
+import csv, json, sys
+from bands import HERE, band_of_fall
+FALLS = {int(r["range"]): (r["name"], r["meaning"]) for r in csv.DictReader(open(HERE + "/../pool/falls.csv"))}
+def parts(q):
+    """What is printed before and after the number, and how many decimals it has."""
+    u = q["unit"].split(",")[0]; pre = "US$" if u.startswith("US$") else ""; u = u[len(pre):].strip()
+    dec = 0 if isinstance(q["cuts"][0], int) else max(1, *(len(repr(x).split(".")[1]) for x in q["cuts"]))
+    return pre, "" if u in ("", "magnitude") else " " + u, dec
+def answer(q, r):
+    pre, tail, dec = parts(q); v = lambda i: f"{pre}{q['cuts'][i]:,.{dec}f}"
+    return f"{v(0)}{tail} or less" if r == 1 else f"More than {v(14)}{tail}" if r == 16 else f"More than {v(r-2)}, up to {v(r-1)}{tail}"
+def fall(place, raw):
+    """On questions 2, 4, 6 and so on every tablet is turned over, so that a machine that leans one way cannot push every answer the same way."""
+    return [int(b) if place % 2 else 1 - int(b) for b in raw]
+def line(q, place, raw):
+    r = band_of_fall(*fall(place, raw)); n, m = FALLS[r]
+    return f"{place}\t{q['id']}\t{raw}\t{r}\t{q['question']}: {answer(q, r)}. The fall is {n} ({m})."
+if __name__ == "__main__":
+    pool = json.load(open(HERE + "/../pool/pool.json"))
+    if sys.argv[1:] == ["table"]:
+        for q in pool:
+            for place in (1, 2):
+                for b in range(16): print(line(q, place, f"{b:04b}"))
+    else:
+        by = {q["id"]: q for q in pool}; order = json.load(open(sys.argv[1]))["order"]; shots = json.load(open(sys.argv[2]))["falls"]; assert len(order) == len(shots) == 100
+        for i, (q, f) in enumerate(zip(order, shots), 1): print(line(by[q], i, f["measured"]))

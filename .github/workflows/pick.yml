@@ -2,12 +2,21 @@ name: The pick
 on:
   schedule: [{cron: "5 6,18 1-7 1 *"}, {cron: "10 7,19 1-7 1 *"}]     # after each possible pulse, and again after an hour for the stand-in
   workflow_dispatch: {}
-permissions: {contents: write}
+permissions: {contents: write, id-token: write, attestations: write}
+concurrency: {group: pick}
 jobs:
   pick:                              # does nothing until the files are public and their pulse has come, and nothing after the one pick
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: cd code && sha256sum -c ../locked/SHA256SUMS && python3 pick.py
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - id: pick
+        run: cd code && sha256sum -c ../locked/SHA256SUMS && had=$([ -f ../locked/picked.json ] && echo yes || echo no) && python3 pick.py && if [ $had = no ] && [ -f ../locked/picked.json ]; then echo "new=yes" >> "$GITHUB_OUTPUT"; fi
         env: {GITHUB_TOKEN: "${{ github.token }}"}
-      - run: git config user.name 'github-actions[bot]' && git config user.email '41898282+github-actions[bot]@users.noreply.github.com' && git add locked && (git diff --cached --quiet || (git commit -m "The pick" && git push))
+      - if: steps.pick.outputs.new == 'yes'
+        uses: actions/attest@v4
+        with: {subject-path: locked/picked.json}
+      - if: steps.pick.outputs.new == 'yes'
+        run: pip install -q -r code/requirements-ledger.txt && python3 code/ledger.py "The pick" && sh code/save.sh "The pick"

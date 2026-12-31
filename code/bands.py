@@ -29,7 +29,7 @@ def round_strict(cuts, dec):
     step = 10 ** -dec; k = [round(c / step) for c in cuts]
     for i in range(8, 15): k[i] = max(k[i], k[i - 1] + 1)
     for i in range(6, -1, -1): k[i] = min(k[i], k[i + 1] - 1)
-    return [round(x * step, dec) if dec > 0 else int(x * step) for x in k]
+    return [round(x * step, dec) if dec > 0 else x * 10 ** -dec for x in k]
 
 def normal_cuts(centre, sd, dec, tr="id"):
     inv = F[tr][1]

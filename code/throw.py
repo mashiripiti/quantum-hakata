@@ -4,14 +4,14 @@
 Tablet order in every four-letter reading: S Chitokwadzima, K Kwami, C Chirume, N Nhokwara."""
 import json, os, random, sys, datetime
 from bands import HERE, band_of_fall
+from read import fall
 L = os.path.join(HERE, "../locked/"); N = 100; TEST = 4000
 
 def falls(raw):
-    """raw[i] = 'skcn' as measured. On every second question a 0 counts as marked side up, so a lazy qubit cannot lean the whole throw one way."""
+    """Each r is four bits as measured, in the order S K C N."""
     out = []
-    for i, r in enumerate(raw):
-        bits = [int(b) if i % 2 == 0 else 1 - int(b) for b in r]
-        out.append({"measured": r, "open": bits, "band": band_of_fall(*bits)})
+    for i, r in enumerate(raw, 1):
+        up = fall(i, r); out.append({"measured": r, "open": up, "band": band_of_fall(*up)})
     return out
 
 def pretend(seed):

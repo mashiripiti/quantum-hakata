@@ -1,16 +1,36 @@
 name: The throw
-on: {workflow_dispatch: {}}            # pressed once, after the pick is published; pressed again only if IBM's queue outlasts the run, to fetch the same job
-permissions: {contents: write}
+on:                                   # follows the pick by itself, as soon as the key to IBM's machine is there; no hand needed
+  workflow_run: {workflows: [The pick], types: [completed]}
+  schedule: [{cron: "40 */3 1-31 1 *"}]
+  workflow_dispatch: {}
+permissions: {contents: write, id-token: write, attestations: write}
+concurrency: {group: throw}
 jobs:
   throw:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+        with: {ref: main}
+      - id: ready
+        run: if [ -f locked/picked.json ] && [ ! -f locked/throw.json ] && [ -n "$KEY" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "Nothing to do. Picked:" $([ -f locked/picked.json ] && echo yes || echo no) "Thrown:" $([ -f locked/throw.json ] && echo yes || echo no) "Key:" $([ -n "$KEY" ] && echo yes || echo no); fi
+        env: {KEY: "${{ secrets.IBM_QUANTUM_TOKEN }}"}
+      - if: steps.ready.outputs.go == 'yes'
+        uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install qiskit==2.6.3 qiskit-ibm-runtime==0.53.0
-      - run: cd code && sha256sum -c ../locked/SHA256SUMS && ([ -f ../locked/control_throw.json ] || python3 rivals.py --real) && python3 throw.py --real
+      - if: steps.ready.outputs.go == 'yes'
+        name: Lean first. No reading, no throw
+        run: curl -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain "$(cat lean/lean-toolchain)" && echo "$HOME/.elan/bin" >> "$GITHUB_PATH" && PATH="$HOME/.elan/bin:$PATH" sh code/check_reading.sh
+      - if: steps.ready.outputs.go == 'yes'
+        run: pip install -q qiskit==2.6.3 qiskit-ibm-runtime==0.53.0 && cd code && sha256sum -c ../locked/SHA256SUMS && python3 throw.py --real
         env: {IBM_QUANTUM_TOKEN: "${{ secrets.IBM_QUANTUM_TOKEN }}"}
-      - if: always()
-        run: git config user.name 'github-actions[bot]' && git config user.email '41898282+github-actions[bot]@users.noreply.github.com' && git add locked && (git diff --cached --quiet || (git commit -m "The throw" && git push))
+      - if: always() && steps.ready.outputs.go == 'yes'
+        run: sh code/save.sh "The throw"          # the job's number is kept even if IBM's queue outlasts this run
+      - if: steps.ready.outputs.go == 'yes'
+        name: Lean reads the hundred falls
+        run: cd lean && LEAN_PATH=. lean --run Reading.lean ../locked/picked.json ../locked/throw.json > ../locked/reading.tsv && cd ../code && python3 read.py ../locked/picked.json ../locked/throw.json | cmp - ../locked/reading.tsv
+      - if: steps.ready.outputs.go == 'yes'
+        uses: actions/attest@v4
+        with: {subject-path: "locked/throw.json, locked/job.json, locked/reading.tsv"}
+      - if: steps.ready.outputs.go == 'yes'
+        run: pip install -q -r code/requirements-ledger.txt && python3 code/ledger.py "The throw and its reading" && sh code/save.sh "The reading"

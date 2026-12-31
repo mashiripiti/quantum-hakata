@@ -1,0 +1,25 @@
+name: Proof and checks
+on: {push: {branches: [main]}, pull_request: {}, workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - name: Install Lean 4, the version named in lean/lean-toolchain
+        run: curl -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain "$(cat lean/lean-toolchain)" && echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: pip install -q -r code/requirements.txt
+      - name: The fingerprints match
+        run: cd code && sha256sum -c ../locked/SHA256SUMS
+      - name: The questions come out of the past numbers again, to the last figure
+        run: cd code && python3 build_pool.py && python3 build_dmn.py && git diff --exit-code ../pool
+      - name: Lean proves the reading, and three languages agree
+        run: sh code/check_reading.sh
+      - name: A DMN engine and the prover Z3 check the same table
+        run: cd code && python3 check_table.py
+      - name: Pick, throw and score on pretend data
+        run: cd code && python3 test_pick.py && python3 test_wait.py && python3 test_all.py && python3 test_holdout.py && python3 collect.py --selftest

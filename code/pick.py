@@ -1,6 +1,6 @@
 """One machine picks. A pulse of the NIST beacon, one that did not exist when these files went public, chooses 100 of the 300 questions.
 Which pulse is settled by the hour the files went public, as GitHub's own log records it: see SLOTS."""
-import datetime as D, hashlib, json, os, sys, urllib.request
+import datetime as D, hashlib, json, os, sys, urllib.error, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); L = os.path.join(HERE, "../locked/")
 UTC = D.timezone.utc
 SLOTS = [D.datetime(2027, 1, 1, 6, tzinfo=UTC)] + [D.datetime(2027, 1, d, 18, tzinfo=UTC) for d in range(1, 8)]   # 06:00 on 1 January, else the next 18:00, up to 7 January
@@ -22,16 +22,34 @@ def pick(value, pool):
         out += sorted(ids[:QUOTA[m]])
     return out                      # question 1 of the throw is out[0], and so on
 
+def control(value):
+    """The control: a hundred throws by an ordinary calculation, from the same public pulse, so that nobody chooses them and anyone can repeat them."""
+    return [1 + int(hashlib.sha256(f"control|{value}|{i}".encode()).hexdigest(), 16) % 16 for i in range(1, 101)]
+
 def get(u):
     h = {"User-Agent": "quantum-hakata"}; key = os.environ.get("GITHUB_TOKEN")
     if key and u.startswith("https://api.github.com/"): h["Authorization"] = "Bearer " + key   # shared machines soon run out of anonymous requests
     return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=30))
 def when(s): return D.datetime.fromisoformat(s.replace("Z", "+00:00"))
+def raw(repo, commit):
+    u = f"https://raw.githubusercontent.com/{repo}/{commit}/locked/SHA256SUMS"
+    try: return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "quantum-hakata"}), timeout=30).read().decode()
+    except urllib.error.HTTPError: return ""
 def went_public():
-    repo = os.environ.get("GITHUB_REPOSITORY"); t = []
-    if repo: t = [when(e["created_at"]) for e in get(f"https://api.github.com/repos/{repo}/events?per_page=100") if e["type"] == "PublicEvent"]
-    if not t: raise SystemExit("GitHub's log does not show these files as public, so nothing is picked.")
-    return max(t)                   # if they were ever hidden again, only the last time counts
+    """The hour at which GitHub first received these very fingerprints, by GitHub's clock and not by the date written in a commit.
+    A later version cannot borrow the hour of an earlier one: any change to a locked file changes the fingerprints."""
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not repo: raise SystemExit("Only GitHub's log can say when these files went public, so nothing is picked here.")
+    api = f"https://api.github.com/repos/{repo}/"; mine = open(L + "SHA256SUMS").read(); ev = [e for p in (1, 2, 3) for e in get(f"{api}events?per_page=100&page={p}")]
+    opened = [when(e["created_at"]) for e in ev if e["type"] == "PublicEvent"]
+    came = [(when(e["created_at"]), e["payload"].get("head")) for e in ev if e["type"] == "PushEvent" and e["payload"].get("ref") == "refs/heads/main"]
+    came += [(when(r["created_at"]), r["head_sha"]) for r in get(f"{api}actions/runs?event=push&branch=main&per_page=100")["workflow_runs"]]     # the same pushes, seen by another part of GitHub
+    first = None
+    for t, commit in sorted(came, reverse=True):       # from the newest back, for as long as the fingerprints are the same
+        if not commit or raw(repo, commit) != mine: break
+        first = t
+    if not first or not opened: raise SystemExit("GitHub's log does not yet show these files as public, so nothing is picked.")
+    return max([first] + opened)    # if they were ever hidden again, only the last time counts
 
 def value_at(s, now):
     ms = int(s.timestamp()) * 1000; stamp = s.strftime("%Y-%m-%dT%H:%M:%S.000Z")
@@ -50,4 +68,4 @@ if __name__ == "__main__":
     public = went_public(); s = slot(public); now = D.datetime.now(UTC)
     if now < s: print(f"Public since {public:%d %B %H:%M} UTC. The pick is the pulse of {s:%d %B %H:%M} UTC, which has not come yet."); sys.exit()
     value, src = value_at(s, now); pool = json.load(open(HERE + "/../pool/pool.json"))
-    json.dump({"source": src, "files_public_since": public.isoformat(), "value": value, "order": pick(value, pool)}, open(out, "w"), indent=1); print(src)
+    json.dump({"source": src, "files_public_since": public.isoformat(), "value": value, "order": pick(value, pool), "control": control(value)}, open(out, "w"), indent=1); print(src)

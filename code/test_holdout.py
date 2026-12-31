@@ -4,7 +4,7 @@ from bands import *
 from build_pool import S, H
 rows = []
 for key, v in S.items():
-    if key in ("kariba", "asteroids", "quakes", "enwiki", "wikizim"): continue   # too little history before 2026
+    if key in ("kariba", "asteroids", "quakes", "enwiki"): continue   # too little history before 2026
     how = dict(v[3]); cut = 2025 * 12 + 11
     for t in range(2026 * 12, 2026 * 12 + 11):
         if t not in H[key]: continue
