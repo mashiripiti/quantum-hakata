@@ -1,7 +1,7 @@
 slug: library/some10
 title: Goodman, interview with Somé, 2010
 part: 7 Library
-order: 117
+order: 116
 summary: A long conversation in The Sun.
 ---
 

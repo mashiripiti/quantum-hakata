@@ -1,7 +1,7 @@
 slug: library/chemillier12
 title: Chemillier, Proof in Malagasy divination, 2012
 part: 7 Library
-order: 52
+order: 51
 summary: An essay on what a diviner does when asked why something must be so.
 ---
 

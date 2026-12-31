@@ -1,7 +1,7 @@
 slug: library/dick74
 title: Cover, interview with Philip K. Dick, 1974
 part: 7 Library
-order: 175
+order: 168
 summary: A conversation in Vertex.
 ---
 

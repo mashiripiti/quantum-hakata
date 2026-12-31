@@ -1,7 +1,7 @@
 slug: library/kleroterion
 title: Kleroterion
 part: 7 Library
-order: 258
+order: 217
 summary: An encyclopaedia article.
 ---
 

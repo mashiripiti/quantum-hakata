@@ -1,7 +1,7 @@
 slug: library/leeson
 title: Leeson, Oracles, 2014
 part: 7 Library
-order: 98
+order: 97
 summary: An economist's theory of why reasonable people let a random device settle a quarrel.
 ---
 

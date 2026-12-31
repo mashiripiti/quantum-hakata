@@ -1,7 +1,7 @@
 slug: library/tekin
 title: Tekin, Irk Bitig, 1993
 part: 7 Library
-order: 80
+order: 79
 summary: The edition and translation of the oldest book in Old Turkic script.
 ---
 

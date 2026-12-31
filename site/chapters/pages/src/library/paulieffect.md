@@ -1,7 +1,7 @@
 slug: library/paulieffect
 title: Pauli effect
 part: 7 Library
-order: 291
+order: 248
 summary: An encyclopaedia article on the instruments that broke when he came in.
 ---
 

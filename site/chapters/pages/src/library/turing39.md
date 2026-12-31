@@ -1,7 +1,7 @@
 slug: library/turing39
 title: Turing, Ordinal logics, 1939
 part: 7 Library
-order: 163
+order: 160
 summary: The doctoral thesis.
 ---
 

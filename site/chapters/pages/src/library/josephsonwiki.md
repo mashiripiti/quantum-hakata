@@ -1,7 +1,7 @@
 slug: library/josephsonwiki
 title: Brian Josephson
 part: 7 Library
-order: 302
+order: 257
 summary: An encyclopaedia article.
 ---
 

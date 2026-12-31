@@ -1,7 +1,7 @@
 slug: library/diaconis
 title: Diaconis, Holmes and Montgomery, Dynamical bias, 2007
 part: 7 Library
-order: 249
+order: 208
 summary: Mathematicians and a film camera.
 ---
 

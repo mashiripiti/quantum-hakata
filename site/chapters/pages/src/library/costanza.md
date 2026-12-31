@@ -1,7 +1,7 @@
 slug: library/costanza
 title: Costanza, Venus and astragals, 2023
 part: 7 Library
-order: 54
+order: 53
 summary: A philological study of the oracles that belong to Aphrodite among the ankle bone inscriptions.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/homwiki
 title: The Hong-Ou-Mandel effect
 part: 7 Library
-order: 285
+order: 243
 summary: An encyclopaedia article on two photons that meet at a half silvered mirror.
 ---
 

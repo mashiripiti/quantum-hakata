@@ -1,7 +1,7 @@
 slug: library/kelsey
 title: Kelsey and others, A reference for randomness beacons, 2019
 part: 7 Library
-order: 343
+order: 297
 summary: The specification.
 ---
 

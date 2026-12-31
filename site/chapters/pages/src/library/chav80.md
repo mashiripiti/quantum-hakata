@@ -1,7 +1,7 @@
 slug: library/chav80
 title: Chavunduka, Witchcraft and the law, 1980
 part: 7 Library
-order: 109
+order: 108
 summary: The inaugural lecture of a sociologist at the new university of Harare.
 ---
 

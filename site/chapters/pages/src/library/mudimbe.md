@@ -1,7 +1,7 @@
 slug: library/mudimbe
 title: Mudimbe, The invention of Africa, 1988
 part: 7 Library
-order: 144
+order: 141
 summary: A history of the knowledge that made Africa into an object.
 ---
 

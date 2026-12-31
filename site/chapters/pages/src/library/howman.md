@@ -61,7 +61,6 @@ He had to enforce the law against the people he questioned. Several of his meani
 | [[glossary/hakata\|Words of the hakata]] | The form noted by Howman in the Victoria district. |  |
 | [[glossary/hakata\|Words of the hakata]] | For Howman the whole set of a professional. |  |
 | [[glossary/hakata\|Words of the hakata]] | Howman’s name for the household set of four. |  |
-| [[ideas/stone\|The stone]] | A Rhodesian official, Howman, wrote down in 1918 the explanation current in one district: “the two stones”. |  |
 | [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 12.7 × 5.1 × 1.3 cm · Karanga tablets, “about five inches by two by half an inch” · The four tablets | p. 389 |
 | [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | about 20 · Pieces at one throw of a professional in 1918 · Howman | pp. 389-390 |
 | [[numbers/hakata\|Numbers: the tablets, the names and the sources]] | 1918 · The four names with their meanings · Howman |  |

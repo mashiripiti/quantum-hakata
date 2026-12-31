@@ -1,7 +1,7 @@
 slug: library/blum
 title: Blum, Coin flipping by telephone, 1981
 part: 7 Library
-order: 340
+order: 294
 summary: A short paper that founded a branch of cryptography.
 ---
 

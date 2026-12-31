@@ -3,9 +3,9 @@
  "file": "pages/library--winstedt.html",
  "title": "Cicero to Atticus, 1 January 61 BC",
  "part": "7 Library",
- "order": 173,
+ "order": 166,
  "summary": "The letter in which Cicero quotes the beginning of the verse, with the translator’s note.",
- "words": 105,
+ "words": 89,
  "headings": [
   {
    "level": 3,
@@ -26,9 +26,7 @@
  "references": [
   "winstedt"
  ],
- "links": [
-  "ideas/marechera"
- ],
+ "links": [],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],

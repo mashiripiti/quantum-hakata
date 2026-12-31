@@ -1,7 +1,7 @@
 slug: library/vs
 title: Vollweiler and Sanchez, 1983
 part: 7 Library
-order: 107
+order: 106
 summary: A critical return to the ethnography on which Moore relied.
 ---
 

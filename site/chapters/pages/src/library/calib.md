@@ -1,7 +1,7 @@
 slug: library/calib
 title: Calibrations of IBM machines, hour by hour
 part: 7 Library
-order: 306
+order: 260
 summary: A public collection of the manufacturer's figures.
 ---
 

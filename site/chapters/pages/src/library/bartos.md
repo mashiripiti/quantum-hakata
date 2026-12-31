@@ -1,7 +1,7 @@
 slug: library/bartos
 title: Bartoš and others, Fair coins, 2023
 part: 7 Library
-order: 242
+order: 201
 summary: Forty-eight people and 350,757 tosses.
 ---
 

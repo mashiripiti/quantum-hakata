@@ -1,7 +1,7 @@
 slug: library/litcharts
 title: A guide to The left hand of darkness
 part: 7 Library
-order: 230
+order: 192
 summary: Quotations and a summary of chapter 5.
 ---
 

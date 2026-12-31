@@ -1,7 +1,7 @@
 slug: library/yong
 title: Yong and Mahadevan, The toss of a thick coin, 2011
 part: 7 Library
-order: 274
+order: 233
 summary: The full paper.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/dotson
 title: Dotson, Three dice, four faces, 2019
 part: 7 Library
-order: 57
+order: 56
 summary: A study of the oldest Tibetan dice books by their numbers and not by their poetry.
 ---
 

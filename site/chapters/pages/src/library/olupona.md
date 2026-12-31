@@ -1,7 +1,7 @@
 slug: library/olupona
 title: Olupona, Ifa divination, 2005
 part: 7 Library
-order: 73
+order: 72
 summary: An article in the Encyclopedia of Religion by a leading historian of Yoruba religion.
 ---
 

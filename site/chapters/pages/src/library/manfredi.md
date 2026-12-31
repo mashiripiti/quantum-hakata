@@ -1,7 +1,7 @@
 slug: library/manfredi
 title: Manfredi, Icons and oracles across the confluence, 2021
 part: 7 Library
-order: 68
+order: 67
 summary: A draft by a linguist on the divination systems between the Niger and the Benue.
 ---
 

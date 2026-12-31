@@ -1,7 +1,7 @@
 slug: library/tournaments
 title: Tetlock, Mellers and others, Forecasting tournaments, 2014
 part: 7 Library
-order: 338
+order: 292
 summary: The organisers' own summary.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/tutani
 title: Tutani, Chavunduka was a complete humanist, 2013
 part: 7 Library
-order: 132
+order: 131
 summary: An obituary by a former student.
 ---
 

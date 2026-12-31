@@ -1,7 +1,7 @@
 slug: library/zinatha
 title: Chavunduka, ZINATHA, 1986
 part: 7 Library
-order: 110
+order: 109
 summary: A chapter on the national association of healers by its president.
 ---
 

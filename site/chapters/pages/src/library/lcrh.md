@@ -1,7 +1,7 @@
 slug: library/lcrh
 title: divination-bench, 2026
 part: 7 Library
-order: 91
+order: 90
 summary: A program and its results: language models forecast with and without tarot and the I Ching.
 ---
 

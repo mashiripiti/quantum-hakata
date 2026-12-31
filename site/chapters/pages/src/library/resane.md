@@ -1,7 +1,7 @@
 slug: library/resane
 title: Resane, John Mbiti fifty years on, 2025
 part: 7 Library
-order: 147
+order: 144
 summary: A theological appraisal.
 ---
 

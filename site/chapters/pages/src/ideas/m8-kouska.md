@@ -65,7 +65,7 @@ So one may live in a world where nothing but the improbable happens, and still f
 
 ## The motto once more
 
-"Chance decides matters better than ourselves" ([[ideas/marechera]]). Better at what, though? Kouska shows one possible sense. If his parents had decided the matter with care, by all the reasons that they had, each would have married somebody else. It was a wrong door that made him, and then the fuse and the paprika. Marechera's narrator, before he comes to Hamlet, writes of a child's mind "clenching itself against the blow of sudden life" [@maresun]. The two would have understood one another. One of them laughed.
+"Chance decides matters better than ourselves". Better at what, though? Kouska shows one possible sense. If his parents had decided the matter with care, by all the reasons that they had, each would have married somebody else. It was a wrong door that made him, and then the fuse and the paprika.
 
 Here the road through the books ends. It goes on among people who throw tablets for a living, with the sociologist who spoke up for them ([[ideas/chavunduka]]).
 

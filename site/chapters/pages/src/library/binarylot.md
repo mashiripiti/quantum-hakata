@@ -1,7 +1,7 @@
 slug: library/binarylot
 title: Binary lot
 part: 7 Library
-order: 49
+order: 48
 summary: An encyclopaedia article that brings together coins, shells, sticks, seeds and tablets as one class of object.
 ---
 

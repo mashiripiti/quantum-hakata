@@ -1,7 +1,7 @@
 slug: library/tengan
 title: Tengan, Of life and health, 2018
 part: 7 Library
-order: 130
+order: 129
 summary: A study of Dagara healing by a Dagara anthropologist.
 ---
 

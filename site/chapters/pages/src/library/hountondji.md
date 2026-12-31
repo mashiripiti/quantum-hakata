@@ -1,7 +1,7 @@
 slug: library/hountondji
 title: Hountondji, African philosophy: myth and reality
 part: 7 Library
-order: 138
+order: 136
 summary: The attack on ethnophilosophy by a philosopher from Benin.
 ---
 

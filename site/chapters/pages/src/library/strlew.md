@@ -1,7 +1,7 @@
 slug: library/strlew
 title: Strickland and Lewis, Leibniz on binary, 2022
 part: 7 Library
-order: 161
+order: 158
 summary: Leibniz's writings on the binary system in translation.
 ---
 

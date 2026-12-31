@@ -1,7 +1,7 @@
 slug: library/lem84
 title: Lem, Chance and order, 1984
 part: 7 Library
-order: 195
+order: 181
 summary: An autobiographical essay in The New Yorker.
 ---
 

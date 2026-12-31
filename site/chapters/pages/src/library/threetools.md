@@ -1,7 +1,7 @@
 slug: library/threetools
 title: Opele, ikin and cowries
 part: 7 Library
-order: 74
+order: 73
 summary: An article that compares the three instruments and cites Bascom and Abimbola by page.
 ---
 

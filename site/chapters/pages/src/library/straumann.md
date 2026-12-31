@@ -1,7 +1,7 @@
 slug: library/straumann
 title: Straumann, Einstein in 1916
 part: 7 Library
-order: 295
+order: 251
 summary: An account of the paper on radiation.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/wildseed
 title: Butler, Wild seed, 1980
 part: 7 Library
-order: 238
+order: 197
 summary: An encyclopaedia article on the novel.
 ---
 

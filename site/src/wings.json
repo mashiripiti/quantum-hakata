@@ -6,7 +6,6 @@
   "first": [
    "ideas/chavunduka",
    "ideas/some",
-   "ideas/marechera",
    "ideas/technology-and-magic",
    "ideas/african-thought",
    "ideas/physicists",
@@ -29,21 +28,19 @@
   "ideas/lottery": "fiction/lottery",
   "ideas/impossible-professor": "fiction/impossible-professor"
  },
- "unlisted": [
+ "as": {
+  "fiction": {
+   "title": "Science fiction",
+   "summary": "A ghost with a television in her palm, a water spirit in a laboratory, Lagos and Achimota, and then Clarke’s monks, Asimov, Le Guin’s foretellers, Dick and the I Ching, Lem, Egan and Butler."
+  }
+ },
+ "drop": [
+  "ideas/marechera",
   "ideas/stone",
   "ideas/light",
   "ideas/double",
   "ideas/unseen",
   "ideas/language",
   "ideas/poems"
- ],
- "as": {
-  "fiction": {
-   "title": "Science fiction",
-   "summary": "A ghost with a television in her palm, a water spirit in a laboratory, Lagos and Achimota, and then Clarke’s monks, Asimov, Le Guin’s foretellers, Dick and the I Ching, Lem, Egan and Butler."
-  },
-  "ideas/marechera": {
-   "title": "Dambudzo Marechera"
-  }
- }
+ ]
 }

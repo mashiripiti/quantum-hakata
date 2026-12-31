@@ -1,7 +1,7 @@
 slug: library/sanderson
 title: Sanderson, 1860
 part: 7 Library
-order: 43
+order: 42
 summary: A travel report from the Transvaal in the Journal of the Royal Geographical Society.
 ---
 

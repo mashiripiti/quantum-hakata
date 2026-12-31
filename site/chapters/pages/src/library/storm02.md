@@ -1,7 +1,7 @@
 slug: library/storm02
 title: Storm, I Ching series three, 2002
 part: 7 Library
-order: 104
+order: 103
 summary: The third series and the sum of all three.
 ---
 

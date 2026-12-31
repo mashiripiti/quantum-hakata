@@ -1,7 +1,7 @@
 slug: library/krantz
 title: Krantz and others, A quantum engineer's guide, 2019
 part: 7 Library
-order: 307
+order: 261
 summary: A textbook article for those who build the machines.
 ---
 

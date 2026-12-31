@@ -1,7 +1,7 @@
 slug: library/iephunhu
 title: Mangena, Hunhu and ubuntu
 part: 7 Library
-order: 140
+order: 137
 summary: An encyclopaedia entry by a Zimbabwean philosopher.
 ---
 

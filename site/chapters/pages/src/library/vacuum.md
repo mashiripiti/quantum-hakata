@@ -1,7 +1,7 @@
 slug: library/vacuum
 title: Lem, A perfect vacuum, 1971
 part: 7 Library
-order: 166
+order: 163
 summary: An encyclopaedia article on the book of reviews of books that do not exist.
 ---
 

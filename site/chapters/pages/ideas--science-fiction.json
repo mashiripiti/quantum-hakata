@@ -5,12 +5,12 @@
  "part": "0 Ideas",
  "order": -2,
  "summary": "Entered through Marechera’s starlight. A ghost with a television in her palm, a water spirit in a laboratory, Lagos and Achimota, and then Clarke’s monks, Asimov, Le Guin’s foretellers, Dick and the I Ching, Lem, Egan and Butler.",
- "words": 4110,
+ "words": 3878,
  "headings": [
   {
    "level": 3,
-   "id": "through-the-light",
-   "text": "Through the light"
+   "id": "where-the-two-can-meet",
+   "text": "Where the two can meet"
   },
   {
    "level": 3,
@@ -84,7 +84,6 @@
   }
  ],
  "references": [
-  "mareins",
   "ozbilen",
   "lindfors",
   "drinkard",
@@ -113,9 +112,7 @@
   "wildseed"
  ],
  "links": [
-  "ideas/light",
   "method/alternatives",
-  "ideas/marechera",
   "ideas/physicists",
   "method/questions",
   "method/reading",

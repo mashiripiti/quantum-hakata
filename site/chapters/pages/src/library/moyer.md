@@ -1,7 +1,7 @@
 slug: library/moyer
 title: Museum of Witchcraft and Magic, object 3874
 part: 7 Library
-order: 71
+order: 70
 summary: The record of an Ifá object in Boscastle, with a description of the procedure.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/super
 title: Superforecasters, 2015
 part: 7 Library
-order: 325
+order: 279
 summary: A report on the tournament.
 ---
 

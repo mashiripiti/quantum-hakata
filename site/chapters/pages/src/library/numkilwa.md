@@ -1,7 +1,7 @@
 slug: library/numkilwa
 title: Numista, coin of Kilwa
 part: 7 Library
-order: 268
+order: 227
 summary: A collectors' catalogue entry with the inscriptions and their translation.
 ---
 

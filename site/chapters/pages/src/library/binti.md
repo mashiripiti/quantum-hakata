@@ -1,7 +1,7 @@
 slug: library/binti
 title: Okorafor, Binti, 2015
 part: 7 Library
-order: 170
+order: 165
 summary: A study guide with quotations.
 ---
 

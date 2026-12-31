@@ -1,7 +1,7 @@
 slug: library/leanwiki
 title: Lean
 part: 7 Library
-order: 320
+order: 274
 summary: An encyclopaedia article, kept up to date.
 ---
 

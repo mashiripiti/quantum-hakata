@@ -1,7 +1,7 @@
 slug: library/boyer
 title: Boyer, Why divination?, 2020
 part: 7 Library
-order: 88
+order: 87
 summary: An essay from the study of cognition.
 ---
 

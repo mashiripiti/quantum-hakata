@@ -1,7 +1,7 @@
 slug: library/mungwini
 title: Mungwini, Indigenous Shona philosophy, 2019
 part: 7 Library
-order: 145
+order: 142
 summary: A reconstruction of Shona thought by a philosopher from Zimbabwe.
 ---
 

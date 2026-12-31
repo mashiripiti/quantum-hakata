@@ -1,7 +1,7 @@
 slug: library/dick76
 title: Interview with Philip K. Dick, 1976
 part: 7 Library
-order: 167
+order: 164
 summary: A later conversation.
 ---
 

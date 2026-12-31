@@ -1,7 +1,7 @@
 slug: library/qrng
 title: Herrero-Collantes and Garcia-Escartin, Quantum random number generators, 2017
 part: 7 Library
-order: 253
+order: 212
 summary: The standard review.
 ---
 

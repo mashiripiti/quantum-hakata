@@ -1,7 +1,7 @@
 slug: library/caludeback
 title: Calude, Quantum randomness, 2017
 part: 7 Library
-order: 244
+order: 203
 summary: A chapter on whether quantum generators deserve the word true.
 ---
 

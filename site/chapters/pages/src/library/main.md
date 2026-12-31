@@ -1,7 +1,7 @@
 slug: library/main
 title: Main, Research on synchronicity
 part: 7 Library
-order: 289
+order: 246
 summary: A survey by a scholar of Jung.
 ---
 

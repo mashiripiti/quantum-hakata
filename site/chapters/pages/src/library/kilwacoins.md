@@ -1,7 +1,7 @@
 slug: library/kilwacoins
 title: The Kilwa coins in their historical context
 part: 7 Library
-order: 262
+order: 221
 summary: A long illustrated article by a collector, with a bibliography.
 ---
 

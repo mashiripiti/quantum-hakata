@@ -1,7 +1,7 @@
 slug: library/sarlo
 title: Sarlo, on Borges
 part: 7 Library
-order: 225
+order: 189
 summary: A chapter from a book on Borges.
 ---
 

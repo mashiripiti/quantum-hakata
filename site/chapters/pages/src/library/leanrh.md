@@ -1,7 +1,7 @@
 slug: library/leanrh
 title: Verification of the Riemann hypothesis, 2026
 part: 7 Library
-order: 321
+order: 275
 summary: The statement of the two organisations that look after Lean.
 ---
 

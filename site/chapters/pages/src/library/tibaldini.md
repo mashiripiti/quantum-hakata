@@ -1,7 +1,7 @@
 slug: library/tibaldini
 title: Tibaldini, Astragalomanteion and Sortes
 part: 7 Library
-order: 82
+order: 81
 summary: An article that follows books of lots from Greek Asia Minor to medieval monasteries.
 ---
 

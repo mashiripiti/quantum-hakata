@@ -1,7 +1,7 @@
 slug: library/caludeind
 title: Calude, Indeterminism and randomness
 part: 7 Library
-order: 245
+order: 204
 summary: An essay on what can be proved about random sequences.
 ---
 

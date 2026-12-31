@@ -1,7 +1,7 @@
 slug: library/carlson
 title: Carlson, A double-blind test of astrology, 1985
 part: 7 Library
-order: 90
+order: 89
 summary: A famous test in Nature.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/wiredu
 title: Wiredu, How not to compare, 1997
 part: 7 Library
-order: 149
+order: 146
 summary: A Ghanaian philosopher's essay, first published in the 1970s.
 ---
 

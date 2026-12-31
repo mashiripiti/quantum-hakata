@@ -1,7 +1,7 @@
 slug: library/drand
 title: drand
 part: 7 Library
-order: 341
+order: 295
 summary: The documentation of a beacon run by many parties.
 ---
 

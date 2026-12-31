@@ -1,7 +1,7 @@
 slug: library/chigwedere
 title: NewsDay on the Chigwedere case, 2016
 part: 7 Library
-order: 111
+order: 110
 summary: A report on a famous accusation in the family of a former minister.
 ---
 

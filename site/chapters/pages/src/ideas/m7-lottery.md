@@ -3,11 +3,11 @@ title: The Company
 part: 0 Ideas
 order: -1
 summary: In a story by Borges a city hands everything over to a lottery, run by a Company that nobody sees. It is the best description we know of a world ruled by honest chance, and of a doubt that this study shares, since its lots too are drawn far away by a firm.
-open: The story was not reread as a whole for this page. Its plot and the quotations are taken from studies that cite it, and the bibliography says which. // Whether Marechera had read Borges was not established.
+open: The story was not reread as a whole for this page. Its plot and the quotations are taken from studies that cite it, and the bibliography says which.
 ---
 ## From a circle to a city
 
-Marechera's god sits at the centre of a circle whose edge is everywhere ([[ideas/poems]]). Jorge Luis Borges, who wrote the history of that circle, had ten years before described a city with no centre at all, or with one that nobody could find. "The Lottery in Babylon" appeared in a magazine in Buenos Aires in 1941 [@babylon].
+Jorge Luis Borges wrote the history of a circle whose centre is everywhere. He had also described a city with no centre at all, or with one that nobody could find. "The Lottery in Babylon" appeared in a magazine in Buenos Aires in 1941 [@babylon].
 
 It belongs on this site more than any other story in the world, for it takes our motto at its word. Chance decides matters better than ourselves. Very well, says Babylon. Let it.
 
@@ -55,7 +55,7 @@ It is a loss of meaning and not of evidence. Babylonians would call that the onl
 
 Beatriz Sarlo quotes the sentence in which the lottery is called "an intensification of chance, a periodical infusion of chaos in the cosmos", and observes that once everything is left to chance, chance is no longer chance but necessity [@sarlo]. A fate which nobody chose, which cannot be appealed against, and which touches everyone, has all the properties of a government.
 
-There the Shona practice parts company with Babylon. Nobody who consults hakata hands over his life to them. They are asked when people are stuck. They say something that nobody present has chosen, and it is then discussed, by people, who go home and decide ([[ideas/language]]). It is chance in a small dose, within a conversation. Babylon kept the dose rising and lost the conversation.
+There the Shona practice parts company with Babylon. Nobody who consults hakata hands over his life to them. They are asked when people are stuck. They say something that nobody present has chosen, and it is then discussed, by people, who go home and decide. It is chance in a small dose, within a conversation. Babylon kept the dose rising and lost the conversation.
 
 One may take the measure of any institution by this. Not whether it uses lots, but whether one can still talk afterwards.
 

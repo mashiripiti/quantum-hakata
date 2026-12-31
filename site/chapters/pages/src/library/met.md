@@ -1,7 +1,7 @@
 slug: library/met
 title: Metropolitan Museum, oracle bone
 part: 7 Library
-order: 69
+order: 68
 summary: An inscribed bone of the Shang dynasty, 67.43.14.
 ---
 

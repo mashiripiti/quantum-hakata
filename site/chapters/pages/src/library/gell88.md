@@ -1,7 +1,7 @@
 slug: library/gell88
 title: Gell, Technology and magic, 1988
 part: 7 Library
-order: 155
+order: 152
 summary: A short earlier essay.
 ---
 

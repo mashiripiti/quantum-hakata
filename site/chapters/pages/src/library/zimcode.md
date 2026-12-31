@@ -1,7 +1,7 @@
 slug: library/zimcode
 title: Criminal Law Code of Zimbabwe
 part: 7 Library
-order: 113
+order: 112
 summary: The statute that replaced the Act of 1899 on 1 July 2006.
 ---
 

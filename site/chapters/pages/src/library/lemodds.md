@@ -1,7 +1,7 @@
 slug: library/lemodds
 title: Lem, Odds, 1978
 part: 7 Library
-order: 194
+order: 180
 summary: The review of Professor Kouska's two volumes, in English.
 ---
 

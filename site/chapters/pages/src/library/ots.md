@@ -1,7 +1,7 @@
 slug: library/ots
 title: Todd, OpenTimestamps, 2016
 part: 7 Library
-order: 347
+order: 301
 summary: The author explains his system.
 ---
 

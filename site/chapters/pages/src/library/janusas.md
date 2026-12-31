@@ -1,7 +1,7 @@
 slug: library/janusas
 title: The bronze of Janus
 part: 7 Library
-order: 265
+order: 224
 summary: The museum record of a Roman as, NU 2313, in Melbourne.
 ---
 

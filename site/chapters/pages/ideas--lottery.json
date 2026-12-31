@@ -5,7 +5,7 @@
  "part": "0 Ideas",
  "order": -1,
  "summary": "In a story by Borges a city hands everything over to a lottery, run by a Company that nobody sees. It is the best description we know of a world ruled by honest chance, and of a doubt that this study shares, since its lots too are drawn far away by a firm.",
- "words": 1553,
+ "words": 1534,
  "headings": [
   {
    "level": 3,
@@ -47,19 +47,16 @@
   "certified"
  ],
  "links": [
-  "ideas/poems",
   "method/analysis",
   "ideas/physicists",
   "method/throw",
-  "histories/random-machines",
-  "ideas/language"
+  "histories/random-machines"
  ],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],
  "open_questions": [
-  "The story was not reread as a whole for this page. Its plot and the quotations are taken from studies that cite it, and the bibliography says which.",
-  "Whether Marechera had read Borges was not established."
+  "The story was not reread as a whole for this page. Its plot and the quotations are taken from studies that cite it, and the bibliography says which."
  ],
  "data": []
 }

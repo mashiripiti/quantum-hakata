@@ -1,7 +1,7 @@
 slug: library/cleveland
 title: Cleveland Museum of Art, divination tray
 part: 7 Library
-order: 53
+order: 52
 summary: A carved tray of the Yoruba, 1993.235, with a free photograph.
 ---
 

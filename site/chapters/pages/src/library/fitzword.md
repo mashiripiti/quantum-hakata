@@ -1,7 +1,7 @@
 slug: library/fitzword
 title: The word forecast
 part: 7 Library
-order: 336
+order: 290
 summary: A note by a lexicographer.
 ---
 

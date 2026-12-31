@@ -1,7 +1,7 @@
 slug: library/randmillion
 title: A million random digits
 part: 7 Library
-order: 240
+order: 199
 summary: An encyclopaedia article on the book of 1955.
 ---
 

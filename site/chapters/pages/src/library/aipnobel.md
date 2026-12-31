@@ -1,7 +1,7 @@
 slug: library/aipnobel
 title: The 2025 Nobel Prize, American Institute of Physics
 part: 7 Library
-order: 300
+order: 256
 summary: A page of resources.
 ---
 

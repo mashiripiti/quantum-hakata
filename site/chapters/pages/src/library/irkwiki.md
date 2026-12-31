@@ -1,7 +1,7 @@
 slug: library/irkwiki
 title: Irk Bitig
 part: 7 Library
-order: 64
+order: 63
 summary: An encyclopaedia article on the Old Turkic book of omens.
 ---
 

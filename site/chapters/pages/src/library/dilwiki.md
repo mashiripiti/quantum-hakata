@@ -1,7 +1,7 @@
 slug: library/dilwiki
 title: Dilution refrigerator
 part: 7 Library
-order: 304
+order: 258
 summary: An encyclopaedia article.
 ---
 

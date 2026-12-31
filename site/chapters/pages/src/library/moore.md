@@ -1,7 +1,7 @@
 slug: library/moore
 title: Moore, Divination: a new perspective, 1957
 part: 7 Library
-order: 100
+order: 99
 summary: Six pages that changed the subject: divination might work because it is random.
 ---
 

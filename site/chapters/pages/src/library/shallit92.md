@@ -1,7 +1,7 @@
 slug: library/shallit92
 title: Shallit, Randomized algorithms in other cultures, 1992
 part: 7 Library
-order: 102
+order: 101
 summary: A column by a computer scientist who found a random algorithm in Evans-Pritchard.
 ---
 

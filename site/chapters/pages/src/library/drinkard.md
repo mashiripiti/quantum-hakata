@@ -1,7 +1,7 @@
 slug: library/drinkard
 title: Tutuola, The palm-wine drinkard, 1952
 part: 7 Library
-order: 234
+order: 196
 summary: A reference article on the novel.
 ---
 

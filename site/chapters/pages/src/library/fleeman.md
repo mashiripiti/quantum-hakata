@@ -1,7 +1,7 @@
 slug: library/fleeman
 title: Fleeman Garcia, Did African divination lead to computer science?, 2025
 part: 7 Library
-order: 154
+order: 151
 summary: A critical essay that checks each link of Eglash's argument.
 ---
 

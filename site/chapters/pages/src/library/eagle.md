@@ -1,7 +1,7 @@
 slug: library/eagle
 title: Eagle, Chance versus randomness, 2018
 part: 7 Library
-order: 250
+order: 209
 summary: An article in the Stanford Encyclopedia.
 ---
 

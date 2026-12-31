@@ -1,7 +1,7 @@
 slug: library/wikihigh
 title: The man in the high castle
 part: 7 Library
-order: 232
+order: 194
 summary: An encyclopaedia article.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/babylon
 title: Borges, The lottery in Babylon, 1941
 part: 7 Library
-order: 231
+order: 193
 summary: An encyclopaedia article on the story.
 ---
 

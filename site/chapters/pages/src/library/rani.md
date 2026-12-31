@@ -1,7 +1,7 @@
 slug: library/rani
 title: Rani and Elangovan, on Borges, 2026
 part: 7 Library
-order: 222
+order: 188
 summary: A short article.
 ---
 

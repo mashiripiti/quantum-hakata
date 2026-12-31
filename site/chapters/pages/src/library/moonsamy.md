@@ -1,7 +1,7 @@
 slug: library/moonsamy
 title: Moonsamy, on The palm-wine drinkard, 2020
 part: 7 Library
-order: 212
+order: 184
 summary: An essay that claims the novel for science fiction.
 ---
 

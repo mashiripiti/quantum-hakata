@@ -1,7 +1,7 @@
 slug: library/obi
 title: The oracle of the obí
 part: 7 Library
-order: 72
+order: 71
 summary: A guide by practitioners of the Afro-Cuban religion.
 ---
 

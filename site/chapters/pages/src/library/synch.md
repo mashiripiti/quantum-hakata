@@ -1,7 +1,7 @@
 slug: library/synch
 title: Synchronicity
 part: 7 Library
-order: 296
+order: 252
 summary: An encyclopaedia article.
 ---
 

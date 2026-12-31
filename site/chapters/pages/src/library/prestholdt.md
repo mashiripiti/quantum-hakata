@@ -1,7 +1,7 @@
 slug: library/prestholdt
 title: Prestholdt, Consumption in the Swahili world, 1998
 part: 7 Library
-order: 125
+order: 124
 summary: A study of trade, cloth and status on the coast between 1450 and 1600, from Portuguese sources.
 ---
 

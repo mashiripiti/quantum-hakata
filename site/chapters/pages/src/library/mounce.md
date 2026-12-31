@@ -1,7 +1,7 @@
 slug: library/mounce
 title: Mounce, Understanding a primitive society, 1973
 part: 7 Library
-order: 143
+order: 140
 summary: A reply to Winch.
 ---
 

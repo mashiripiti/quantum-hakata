@@ -1,7 +1,7 @@
 slug: library/chav86
 title: Mafico and Chavunduka, a debate, 1986
 part: 7 Library
-order: 121
+order: 120
 summary: A theologian and a sociologist on whether witches exist.
 ---
 

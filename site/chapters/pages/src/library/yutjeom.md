@@ -1,7 +1,7 @@
 slug: library/yutjeom
 title: Im Dong-gwon, Yut divination, 1995
 part: 7 Library
-order: 63
+order: 62
 summary: An entry in the Korean encyclopaedia of culture by a folklorist.
 ---
 

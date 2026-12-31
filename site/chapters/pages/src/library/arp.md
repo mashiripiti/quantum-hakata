@@ -1,7 +1,7 @@
 slug: library/arp
 title: Arp, Collage arranged according to the laws of chance
 part: 7 Library
-order: 264
+order: 223
 summary: The museum's page on a work of 1916 and 1917.
 ---
 

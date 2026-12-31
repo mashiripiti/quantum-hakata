@@ -1,7 +1,7 @@
 slug: library/heron
 title: PostQuantum, IBM's Heron r3, 2025
 part: 7 Library
-order: 310
+order: 264
 summary: A report on three generations of one processor.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/bmkilwa
 title: British Museum, coin of Kilwa
 part: 7 Library
-order: 243
+order: 202
 summary: A copper with rhyming inscriptions, 1938,0210.1.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/musodza
 title: On Musodza's first novel, 2011
 part: 7 Library
-order: 183
+order: 173
 summary: A news report.
 ---
 

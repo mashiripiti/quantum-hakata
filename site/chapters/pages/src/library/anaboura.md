@@ -1,7 +1,7 @@
 slug: library/anaboura
 title: The oracle from Anaboura
 part: 7 Library
-order: 77
+order: 76
 summary: A study of one monument whose blocks were found, lost and published over a century.
 ---
 

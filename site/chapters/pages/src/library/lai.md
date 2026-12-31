@@ -1,7 +1,7 @@
 slug: library/lai
 title: Lai, on Dick and the I Ching, 2024
 part: 7 Library
-order: 191
+order: 177
 summary: An article on the hexagrams in The man in the high castle.
 ---
 

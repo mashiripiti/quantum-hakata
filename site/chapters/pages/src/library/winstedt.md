@@ -1,7 +1,7 @@
 slug: library/winstedt
 title: Cicero to Atticus, 1 January 61 BC
 part: 7 Library
-order: 173
+order: 166
 summary: The letter in which Cicero quotes the beginning of the verse, with the translator's note.
 ---
 
@@ -21,6 +21,4 @@ Read in part.
 
 ## What rests on it here
 
-| Page | Passage | Place in the work |
-|---|---|---|
-| [[ideas/marechera\|Dambudzo Marechera, the door]] | Cicero writes only the first two words and does not name an author; the rest is supplied by scholars,. |  |
+It was read as background. No sentence of the site depends on it.

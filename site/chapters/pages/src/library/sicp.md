@@ -1,7 +1,7 @@
 slug: library/sicp
 title: Abelson and Sussman, Structure and interpretation of computer programs
 part: 7 Library
-order: 150
+order: 147
 summary: The textbook that opens with a spell.
 ---
 

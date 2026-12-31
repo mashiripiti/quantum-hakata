@@ -1,7 +1,7 @@
 slug: library/zkproof
 title: Zero-knowledge proof
 part: 7 Library
-order: 165
+order: 162
 summary: An encyclopaedia article.
 ---
 

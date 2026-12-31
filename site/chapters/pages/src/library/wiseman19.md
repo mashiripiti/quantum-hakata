@@ -1,7 +1,7 @@
 slug: library/wiseman19
 title: Wiseman, Watt and Kornbrot, Registered reports, 2019
 part: 7 Library
-order: 339
+order: 293
 summary: A look back at a journal of parapsychology.
 ---
 

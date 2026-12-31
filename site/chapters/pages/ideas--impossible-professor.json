@@ -5,7 +5,7 @@
  "part": "0 Ideas",
  "order": 0,
  "summary": "Stanisław Lem reviews a book that does not exist, in which a professor proves by the theory of probability that he does not exist either. Where the proof goes wrong is the whole art of testing an oracle.",
- "words": 1489,
+ "words": 1445,
  "headings": [
   {
    "level": 3,
@@ -51,8 +51,7 @@
  "references": [
   "vacuum",
   "lemodds",
-  "lem84",
-  "maresun"
+  "lem84"
  ],
  "links": [
   "ideas/lottery",
@@ -61,7 +60,6 @@
   "ideas/science-fiction",
   "method/score",
   "histories/forecasts",
-  "ideas/marechera",
   "ideas/chavunduka"
  ],
  "figures": [],

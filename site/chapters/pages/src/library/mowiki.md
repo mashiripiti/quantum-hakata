@@ -1,7 +1,7 @@
 slug: library/mowiki
 title: Mo
 part: 7 Library
-order: 70
+order: 69
 summary: An encyclopaedia article on Tibetan divination with dice.
 ---
 

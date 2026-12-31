@@ -1,7 +1,7 @@
 slug: library/certified
 title: Certified randomness on an ion processor, 2025
 part: 7 Library
-order: 278
+order: 237
 summary: An experiment with a machine of 56 qubits, reached through the network.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/yutarxiv
 title: Yut-Nori on a line, 2013
 part: 7 Library
-order: 45
+order: 44
 summary: A paper by physicists who simulate the Korean game of four sticks on a simplified board.
 ---
 

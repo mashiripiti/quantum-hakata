@@ -1,17 +1,12 @@
 {
  "slug": "ideas/chavunduka",
  "file": "pages/ideas--chavunduka.html",
- "title": "Gordon Chavunduka and the question that would not go away",
+ "title": "Can a law forbid witchcraft?",
  "part": "0 Ideas",
  "order": 1,
- "summary": "A sociologist from Penhalonga, later head of the University of Zimbabwe and president of its healers, asked his colleagues whether some witchcraft might be real, and asked the law to stop pretending. What he said, what he did, and what the law now says about throwing hakata.",
- "words": 1876,
+ "summary": "An Act of 1899 took it for granted that there are no witches, and the courts of the villages that there are. What was argued about it in 1980 and 1986, what the code of 2006 says, and on which side of its line a throw of hakata falls.",
+ "words": 1650,
  "headings": [
-  {
-   "level": 3,
-   "id": "a-life-between-two-courts",
-   "text": "A life between two courts"
-  },
   {
    "level": 3,
    "id": "the-lecture-of-1980",
@@ -39,8 +34,8 @@
   },
   {
    "level": 3,
-   "id": "his-question-turned-on-this-study",
-   "text": "His question, turned on this study"
+   "id": "the-question-turned-on-this-study",
+   "text": "The question, turned on this study"
   },
   {
    "level": 3,
@@ -49,10 +44,7 @@
   }
  ],
  "references": [
-  "pindula",
-  "zinatha",
   "shoko20",
-  "tutani",
   "chav80",
   "chav86",
   "kelso",

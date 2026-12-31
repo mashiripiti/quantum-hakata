@@ -1,7 +1,7 @@
 slug: library/leguin
 title: Le Guin, The left hand of darkness, 1969
 part: 7 Library
-order: 193
+order: 179
 summary: A novel with a chapter on foretelling.
 ---
 

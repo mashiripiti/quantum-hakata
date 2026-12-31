@@ -1,75 +1,12 @@
 [
  {
-  "slug": "ideas/marechera",
-  "file": "pages/ideas--marechera.html",
-  "title": "Dambudzo Marechera, the door",
-  "part": "0 Ideas",
-  "order": -9,
-  "summary": "The Zimbabwean writer who takes us in. A sentence about Hamlet on the last numbered page of his second novel, the thrown stone it comes from, and why a man who mocked every ancestor and every empire is the right person to open a study of four tablets and a quantum computer.",
-  "words": 2418
- },
- {
-  "slug": "ideas/stone",
-  "file": "pages/ideas--stone.html",
-  "title": "The stone",
-  "part": "0 Ideas",
-  "order": -8,
-  "summary": "A man throws at a dog and hits something else. A child sees a stone coming and is asked whether he observed it. Two stones in Marechera, two stones on a Shona tablet, and what they teach about chance and about measurement.",
-  "words": 1070
- },
- {
-  "slug": "ideas/light",
-  "file": "pages/ideas--light.html",
-  "title": "The light",
-  "part": "0 Ideas",
-  "order": -7,
-  "summary": "What was the state of the universe at the moment the shutter fell? Marechera asked it in a novel written in 1978, and the answer runs through Rigel, an eclipse seen from an African island, Clarke’s extinguished stars, and a machine that must be kept in the dark.",
-  "words": 1649
- },
- {
-  "slug": "ideas/double",
-  "file": "pages/ideas--double.html",
-  "title": "The double",
-  "part": "0 Ideas",
-  "order": -6,
-  "summary": "“I think I am the doppelganger.” A man who walks into his own manuscript, twins who ran an office on a rubbish dump, the fifteen falls that did not happen, and two particles which are often called twins and are something stranger.",
-  "words": 1316
- },
- {
-  "slug": "ideas/unseen",
-  "file": "pages/ideas--unseen.html",
-  "title": "The unseen",
-  "part": "0 Ideas",
-  "order": -5,
-  "summary": "The man-fish in the river, a family’s account of a healer and an illness, and the laughter of a writer who believed in none of it and could not leave it alone. What witchcraft is in his books, told with the caution that the living and the dead deserve.",
-  "words": 1327
- },
- {
-  "slug": "ideas/language",
-  "file": "pages/ideas--language.html",
-  "title": "The language",
-  "part": "0 Ideas",
-  "order": -4,
-  "summary": "A boy loses his speech and reads of a prince who asked an oracle for his. What the oracle answered, what Marechera did to English, why he is learning to speak when he should learn to be silent, and in what language four tablets talk.",
-  "words": 1009
- },
- {
-  "slug": "ideas/poems",
-  "file": "pages/ideas--poems.html",
-  "title": "The poems",
-  "part": "0 Ideas",
-  "order": -3,
-  "summary": "An oracle who sees only what is there and ends by selling her vision in the bars. Lorries that vanish between two points. A god who keeps the centre of the circle for himself. What eleven of Marechera’s poems, and what is said of Mindblast, add to the study.",
-  "words": 1624
- },
- {
   "slug": "ideas/science-fiction",
   "file": "pages/ideas--science-fiction.html",
   "title": "Science fiction, or the wedding",
   "part": "0 Ideas",
   "order": -2,
   "summary": "Entered through Marechera’s starlight. A ghost with a television in her palm, a water spirit in a laboratory, Lagos and Achimota, and then Clarke’s monks, Asimov, Le Guin’s foretellers, Dick and the I Ching, Lem, Egan and Butler.",
-  "words": 4110
+  "words": 3878
  },
  {
   "slug": "ideas/lottery",
@@ -78,7 +15,7 @@
   "part": "0 Ideas",
   "order": -1,
   "summary": "In a story by Borges a city hands everything over to a lottery, run by a Company that nobody sees. It is the best description we know of a world ruled by honest chance, and of a doubt that this study shares, since its lots too are drawn far away by a firm.",
-  "words": 1553
+  "words": 1534
  },
  {
   "slug": "ideas/impossible-professor",
@@ -87,25 +24,25 @@
   "part": "0 Ideas",
   "order": 0,
   "summary": "Stanisław Lem reviews a book that does not exist, in which a professor proves by the theory of probability that he does not exist either. Where the proof goes wrong is the whole art of testing an oracle.",
-  "words": 1489
+  "words": 1445
  },
  {
   "slug": "ideas/chavunduka",
   "file": "pages/ideas--chavunduka.html",
-  "title": "Gordon Chavunduka and the question that would not go away",
+  "title": "Can a law forbid witchcraft?",
   "part": "0 Ideas",
   "order": 1,
-  "summary": "A sociologist from Penhalonga, later head of the University of Zimbabwe and president of its healers, asked his colleagues whether some witchcraft might be real, and asked the law to stop pretending. What he said, what he did, and what the law now says about throwing hakata.",
-  "words": 1876
+  "summary": "An Act of 1899 took it for granted that there are no witches, and the courts of the villages that there are. What was argued about it in 1980 and 1986, what the code of 2006 says, and on which side of its line a throw of hakata falls.",
+  "words": 1650
  },
  {
   "slug": "ideas/some",
   "file": "pages/ideas--some.html",
-  "title": "Malidoma Somé and the thing that knowledge can't eat",
+  "title": "The thing that knowledge can't eat",
   "part": "0 Ideas",
   "order": 2,
-  "summary": "A Dagara writer with a doctorate from Brandeis told the West that his people have no word for the supernatural. What he meant, what he says of technology and divination, what can be checked and what cannot.",
-  "words": 1416
+  "summary": "The Dagara have no word for the supernatural, writes Malidoma Somé, only one for what knowledge cannot eat. What the word says, how it looks at technology and divination, what can be checked and what cannot.",
+  "words": 1189
  },
  {
   "slug": "ideas/technology-and-magic",
@@ -159,7 +96,7 @@
   "part": "0 Ideas",
   "order": 10,
   "summary": "The diviner guards his medicines and the quantum computer must not be looked at. Four kinds of hiding that are easily confused, what Simmel knew about secrets, why nature herself will not let certain states be copied, and why the oracle on this site keeps nothing back but one thing.",
-  "words": 1679
+  "words": 1674
  },
  {
   "slug": "method",
@@ -618,7 +555,7 @@
   "part": "4 The written accounts",
   "order": 11,
   "summary": "For eighty years it was a crime to do some of what these pages describe. What was forbidden, what was left alone, and what the change of 2006 did.",
-  "words": 494
+  "words": 489
  },
  {
   "slug": "histories",
@@ -860,8 +797,8 @@
   "title": "Library",
   "part": "7 Library",
   "order": 0,
-  "summary": "Every work on which these pages rest, 347 of them, each with a page of its own: what it is, what it gives, how far it was read, and every sentence that depends on it.",
-  "words": 2857
+  "summary": "Every work on which these pages rest, 301 of them, each with a page of its own: what it is, what it gives, how far it was read, and every sentence that depends on it.",
+  "words": 2510
  },
  {
   "slug": "library/bent",
@@ -996,7 +933,7 @@
   "part": "7 Library",
   "order": 15,
   "summary": "An article by a native commissioner of the Victoria district in the South African Journal of Science.",
-  "words": 1113
+  "words": 1094
  },
  {
   "slug": "library/hunt",
@@ -1206,20 +1143,11 @@
   "words": 206
  },
  {
-  "slug": "library/greatzim",
-  "file": "pages/library--greatzim.html",
-  "title": "Great Zimbabwe",
-  "part": "7 Library",
-  "order": 39,
-  "summary": "An encyclopaedia article.",
-  "words": 63
- },
- {
   "slug": "library/laydevant",
   "file": "pages/library--laydevant.html",
   "title": "Laydevant, Praises of the divining bones, 1933",
   "part": "7 Library",
-  "order": 40,
+  "order": 39,
   "summary": "An article by a missionary in Lesotho, in Bantu Studies, that prints the poems of the falls with translations.",
   "words": 126
  },
@@ -1228,7 +1156,7 @@
   "file": "pages/library--masoga.html",
   "title": "Masoga, Nel and Moleleki, 2004",
   "part": "7 Library",
-  "order": 41,
+  "order": 40,
   "summary": "An article on the diviner as an oral performer among the Pedi, from interviews.",
   "words": 122
  },
@@ -1237,7 +1165,7 @@
   "file": "pages/library--mojalefa.html",
   "title": "Mojalefa, Poems of Johannes Mokgwadi, 2009",
   "part": "7 Library",
-  "order": 42,
+  "order": 41,
   "summary": "A literary study of the divinatory poems of a Pedi musician, with pictures and names of the pieces.",
   "words": 135
  },
@@ -1246,7 +1174,7 @@
   "file": "pages/library--sanderson.html",
   "title": "Sanderson, 1860",
   "part": "7 Library",
-  "order": 43,
+  "order": 42,
   "summary": "A travel report from the Transvaal in the Journal of the Royal Geographical Society.",
   "words": 178
  },
@@ -1255,7 +1183,7 @@
   "file": "pages/library--kibyra.html",
   "title": "A new oracle from Kibyra, 2026",
   "part": "7 Library",
-  "order": 44,
+  "order": 43,
   "summary": "The first report of an ankle bone oracle dug up in 2024 on a terrace of the agora of Kibyra.",
   "words": 144
  },
@@ -1264,7 +1192,7 @@
   "file": "pages/library--yutarxiv.html",
   "title": "Yut-Nori on a line, 2013",
   "part": "7 Library",
-  "order": 45,
+  "order": 44,
   "summary": "A paper by physicists who simulate the Korean game of four sticks on a simplified board.",
   "words": 155
  },
@@ -1273,7 +1201,7 @@
   "file": "pages/library--ascher.html",
   "title": "Ascher, Malagasy sikidy, 1997",
   "part": "7 Library",
-  "order": 46,
+  "order": 45,
   "summary": "The article that brought the algebra of sikidy to the notice of mathematicians.",
   "words": 330
  },
@@ -1282,7 +1210,7 @@
   "file": "pages/library--bascom69.html",
   "title": "Bascom, Ifa divination, 1969",
   "part": "7 Library",
-  "order": 47,
+  "order": 46,
   "summary": "The classic study of Ifá by an American anthropologist.",
   "words": 90
  },
@@ -1291,7 +1219,7 @@
   "file": "pages/library--bascom80.html",
   "title": "Bascom, Sixteen cowries, 1980",
   "part": "7 Library",
-  "order": 48,
+  "order": 47,
   "summary": "The companion volume on divination with sixteen shells, from the verses of one diviner.",
   "words": 95
  },
@@ -1300,7 +1228,7 @@
   "file": "pages/library--binarylot.html",
   "title": "Binary lot",
   "part": "7 Library",
-  "order": 49,
+  "order": 48,
   "summary": "An encyclopaedia article that brings together coins, shells, sticks, seeds and tablets as one class of object.",
   "words": 93
  },
@@ -1309,7 +1237,7 @@
   "file": "pages/library--taiwanmd.html",
   "title": "Moon blocks in Taiwan",
   "part": "7 Library",
-  "order": 50,
+  "order": 49,
   "summary": "An article for general readers from a Taiwanese project.",
   "words": 158
  },
@@ -1318,7 +1246,7 @@
   "file": "pages/library--chemillier07.html",
   "title": "Chemillier, Mathematics of oral tradition, 2007",
   "part": "7 Library",
-  "order": 51,
+  "order": 50,
   "summary": "An article by an ethnomathematician who has worked with diviners in the south-west of Madagascar.",
   "words": 323
  },
@@ -1327,7 +1255,7 @@
   "file": "pages/library--chemillier12.html",
   "title": "Chemillier, Proof in Malagasy divination, 2012",
   "part": "7 Library",
-  "order": 52,
+  "order": 51,
   "summary": "An essay on what a diviner does when asked why something must be so.",
   "words": 130
  },
@@ -1336,7 +1264,7 @@
   "file": "pages/library--cleveland.html",
   "title": "Cleveland Museum of Art, divination tray",
   "part": "7 Library",
-  "order": 53,
+  "order": 52,
   "summary": "A carved tray of the Yoruba, 1993.235, with a free photograph.",
   "words": 82
  },
@@ -1345,7 +1273,7 @@
   "file": "pages/library--costanza.html",
   "title": "Costanza, Venus and astragals, 2023",
   "part": "7 Library",
-  "order": 54,
+  "order": 53,
   "summary": "A philological study of the oracles that belong to Aphrodite among the ankle bone inscriptions.",
   "words": 131
  },
@@ -1354,7 +1282,7 @@
   "file": "pages/library--cottrell.html",
   "title": "Cottrell, The Ling Qi Jing",
   "part": "7 Library",
-  "order": 55,
+  "order": 54,
   "summary": "A page by an amateur of Chinese oracles, with a table of the odds of all 125 answers.",
   "words": 162
  },
@@ -1363,7 +1291,7 @@
   "file": "pages/library--cowriewiki.html",
   "title": "Cowrie-shell divination",
   "part": "7 Library",
-  "order": 56,
+  "order": 55,
   "summary": "An encyclopaedia article.",
   "words": 130
  },
@@ -1372,7 +1300,7 @@
   "file": "pages/library--dotson.html",
   "title": "Dotson, Three dice, four faces, 2019",
   "part": "7 Library",
-  "order": 57,
+  "order": 56,
   "summary": "A study of the oldest Tibetan dice books by their numbers and not by their poetry.",
   "words": 359
  },
@@ -1381,7 +1309,7 @@
   "file": "pages/library--falokun.html",
   "title": "Falokun Fatunmbi, Mérìndínlógún",
   "part": "7 Library",
-  "order": 58,
+  "order": 57,
   "summary": "A manual for casters of the sixteen cowries by a priest and author.",
   "words": 217
  },
@@ -1390,7 +1318,7 @@
   "file": "pages/library--geowiki.html",
   "title": "Geomancy",
   "part": "7 Library",
-  "order": 59,
+  "order": 58,
   "summary": "An encyclopaedia article on the art and its names.",
   "words": 154
  },
@@ -1399,7 +1327,7 @@
   "file": "pages/library--figwiki.html",
   "title": "Geomantic figures",
   "part": "7 Library",
-  "order": 60,
+  "order": 59,
   "summary": "An encyclopaedia article on the sixteen Latin figures.",
   "words": 180
  },
@@ -1408,7 +1336,7 @@
   "file": "pages/library--guinn.html",
   "title": "Guinn, The statistics of the I Ching",
   "part": "7 Library",
-  "order": 61,
+  "order": 60,
   "summary": "A paper for a meeting of friends of recreational mathematics.",
   "words": 102
  },
@@ -1417,7 +1345,7 @@
   "file": "pages/library--ifawiki.html",
   "title": "Ifá",
   "part": "7 Library",
-  "order": 62,
+  "order": 61,
   "summary": "An encyclopaedia article.",
   "words": 126
  },
@@ -1426,7 +1354,7 @@
   "file": "pages/library--yutjeom.html",
   "title": "Im Dong-gwon, Yut divination, 1995",
   "part": "7 Library",
-  "order": 63,
+  "order": 62,
   "summary": "An entry in the Korean encyclopaedia of culture by a folklorist.",
   "words": 144
  },
@@ -1435,7 +1363,7 @@
   "file": "pages/library--irkwiki.html",
   "title": "Irk Bitig",
   "part": "7 Library",
-  "order": 64,
+  "order": 63,
   "summary": "An encyclopaedia article on the Old Turkic book of omens.",
   "words": 164
  },
@@ -1444,7 +1372,7 @@
   "file": "pages/library--jiaowiki.html",
   "title": "Jiaobei",
   "part": "7 Library",
-  "order": 65,
+  "order": 64,
   "summary": "An encyclopaedia article on the moon blocks.",
   "words": 118
  },
@@ -1453,7 +1381,7 @@
   "file": "pages/library--legge4.html",
   "title": "Legge, The Yî King, 1882: the fourth hexagram",
   "part": "7 Library",
-  "order": 66,
+  "order": 65,
   "summary": "The classical English translation of the I Ching by a missionary and scholar.",
   "words": 136
  },
@@ -1462,7 +1390,7 @@
   "file": "pages/library--lingwiki.html",
   "title": "Lingqijing",
   "part": "7 Library",
-  "order": 67,
+  "order": 66,
   "summary": "An encyclopaedia article on the oracle of twelve discs.",
   "words": 133
  },
@@ -1471,7 +1399,7 @@
   "file": "pages/library--manfredi.html",
   "title": "Manfredi, Icons and oracles across the confluence, 2021",
   "part": "7 Library",
-  "order": 68,
+  "order": 67,
   "summary": "A draft by a linguist on the divination systems between the Niger and the Benue.",
   "words": 190
  },
@@ -1480,7 +1408,7 @@
   "file": "pages/library--met.html",
   "title": "Metropolitan Museum, oracle bone",
   "part": "7 Library",
-  "order": 69,
+  "order": 68,
   "summary": "An inscribed bone of the Shang dynasty, 67.43.14.",
   "words": 90
  },
@@ -1489,7 +1417,7 @@
   "file": "pages/library--mowiki.html",
   "title": "Mo",
   "part": "7 Library",
-  "order": 70,
+  "order": 69,
   "summary": "An encyclopaedia article on Tibetan divination with dice.",
   "words": 92
  },
@@ -1498,7 +1426,7 @@
   "file": "pages/library--moyer.html",
   "title": "Museum of Witchcraft and Magic, object 3874",
   "part": "7 Library",
-  "order": 71,
+  "order": 70,
   "summary": "The record of an Ifá object in Boscastle, with a description of the procedure.",
   "words": 98
  },
@@ -1507,7 +1435,7 @@
   "file": "pages/library--obi.html",
   "title": "The oracle of the obí",
   "part": "7 Library",
-  "order": 72,
+  "order": 71,
   "summary": "A guide by practitioners of the Afro-Cuban religion.",
   "words": 123
  },
@@ -1516,7 +1444,7 @@
   "file": "pages/library--olupona.html",
   "title": "Olupona, Ifa divination, 2005",
   "part": "7 Library",
-  "order": 73,
+  "order": 72,
   "summary": "An article in the Encyclopedia of Religion by a leading historian of Yoruba religion.",
   "words": 96
  },
@@ -1525,7 +1453,7 @@
   "file": "pages/library--threetools.html",
   "title": "Opele, ikin and cowries",
   "part": "7 Library",
-  "order": 74,
+  "order": 73,
   "summary": "An article that compares the three instruments and cites Bascom and Abimbola by page.",
   "words": 207
  },
@@ -1534,7 +1462,7 @@
   "file": "pages/library--oshoosi.html",
   "title": "Orisha-Ifa vs. mathematics",
   "part": "7 Library",
-  "order": 75,
+  "order": 74,
   "summary": "A text by practitioners in answer to readers who bring statistics to Ifá.",
   "words": 127
  },
@@ -1543,7 +1471,7 @@
   "file": "pages/library--pearse.html",
   "title": "Pearse, Dice oracles in Roman times, 2021",
   "part": "7 Library",
-  "order": 76,
+  "order": 75,
   "summary": "A note by an editor of ancient texts, after Fritz Graf.",
   "words": 122
  },
@@ -1552,7 +1480,7 @@
   "file": "pages/library--anaboura.html",
   "title": "The oracle from Anaboura",
   "part": "7 Library",
-  "order": 77,
+  "order": 76,
   "summary": "A study of one monument whose blocks were found, lost and published over a century.",
   "words": 100
  },
@@ -1561,7 +1489,7 @@
   "file": "pages/library--robinson.html",
   "title": "Robinson, Divination in ancient China, 1975",
   "part": "7 Library",
-  "order": 78,
+  "order": 77,
   "summary": "A note in the journal of the Royal Statistical Society.",
   "words": 98
  },
@@ -1570,7 +1498,7 @@
   "file": "pages/library--skinner.html",
   "title": "Skinner, Terrestrial astrology, 1980",
   "part": "7 Library",
-  "order": 79,
+  "order": 78,
   "summary": "A history of geomancy from Arabia to the modern occult revival.",
   "words": 284
  },
@@ -1579,7 +1507,7 @@
   "file": "pages/library--tekin.html",
   "title": "Tekin, Irk Bitig, 1993",
   "part": "7 Library",
-  "order": 80,
+  "order": 79,
   "summary": "The edition and translation of the oldest book in Old Turkic script.",
   "words": 139
  },
@@ -1588,7 +1516,7 @@
   "file": "pages/library--markov.html",
   "title": "The Markov chain of readings",
   "part": "7 Library",
-  "order": 81,
+  "order": 80,
   "summary": "A page that follows the I Ching from answer to answer without end.",
   "words": 134
  },
@@ -1597,7 +1525,7 @@
   "file": "pages/library--tibaldini.html",
   "title": "Tibaldini, Astragalomanteion and Sortes",
   "part": "7 Library",
-  "order": 82,
+  "order": 81,
   "summary": "An article that follows books of lots from Greek Asia Minor to medieval monasteries.",
   "words": 229
  },
@@ -1606,7 +1534,7 @@
   "file": "pages/library--unesco.html",
   "title": "UNESCO, Ifa divination system",
   "part": "7 Library",
-  "order": 83,
+  "order": 82,
   "summary": "The entry in the list of the intangible heritage of humanity.",
   "words": 107
  },
@@ -1615,7 +1543,7 @@
   "file": "pages/library--commons.html",
   "title": "Photograph of sikidy, 1895",
   "part": "7 Library",
-  "order": 84,
+  "order": 83,
   "summary": "A picture of a diviner at work, photographer unknown.",
   "words": 78
  },
@@ -1624,7 +1552,7 @@
   "file": "pages/library--wikigeo.html",
   "title": "Arabic geomancy",
   "part": "7 Library",
-  "order": 85,
+  "order": 84,
   "summary": "An encyclopaedia article.",
   "words": 95
  },
@@ -1633,7 +1561,7 @@
   "file": "pages/library--wikisikidy.html",
   "title": "Sikidy",
   "part": "7 Library",
-  "order": 86,
+  "order": 85,
   "summary": "An encyclopaedia article with a large bibliography.",
   "words": 138
  },
@@ -1642,7 +1570,7 @@
   "file": "pages/library--yutwiki.html",
   "title": "Yunnori",
   "part": "7 Library",
-  "order": 87,
+  "order": 86,
   "summary": "An encyclopaedia article on the Korean game.",
   "words": 71
  },
@@ -1651,7 +1579,7 @@
   "file": "pages/library--boyer.html",
   "title": "Boyer, Why divination?, 2020",
   "part": "7 Library",
-  "order": 88,
+  "order": 87,
   "summary": "An essay from the study of cognition.",
   "words": 104
  },
@@ -1660,7 +1588,7 @@
   "file": "pages/library--boesch.html",
   "title": "Bösch, Steinkamp and Boller, 2006",
   "part": "7 Library",
-  "order": 89,
+  "order": 88,
   "summary": "A review of 380 experiments on influencing random generators.",
   "words": 158
  },
@@ -1669,7 +1597,7 @@
   "file": "pages/library--carlson.html",
   "title": "Carlson, A double-blind test of astrology, 1985",
   "part": "7 Library",
-  "order": 90,
+  "order": 89,
   "summary": "A famous test in Nature.",
   "words": 109
  },
@@ -1678,7 +1606,7 @@
   "file": "pages/library--lcrh.html",
   "title": "divination-bench, 2026",
   "part": "7 Library",
-  "order": 91,
+  "order": 90,
   "summary": "A program and its results: language models forecast with and without tarot and the I Ching.",
   "words": 196
  },
@@ -1687,7 +1615,7 @@
   "file": "pages/library--dowsing.html",
   "title": "Enright and Betz, Exchange on dowsing, 1999",
   "part": "7 Library",
-  "order": 92,
+  "order": 91,
   "summary": "A critic and an experimenter argue about the same 843 trials near Munich.",
   "words": 132
  },
@@ -1696,7 +1624,7 @@
   "file": "pages/library--ertel.html",
   "title": "Ertel, Appraisal of Carlson, 2009",
   "part": "7 Library",
-  "order": 93,
+  "order": 92,
   "summary": "A recount of Carlson’s figures by a psychologist sympathetic to astrology.",
   "words": 191
  },
@@ -1705,7 +1633,7 @@
   "file": "pages/library--ep.html",
   "title": "Evans-Pritchard, Witchcraft, oracles and magic among the Azande, 1937",
   "part": "7 Library",
-  "order": 94,
+  "order": 93,
   "summary": "The most influential book ever written about an African oracle.",
   "words": 168
  },
@@ -1714,7 +1642,7 @@
   "file": "pages/library--hong.html",
   "title": "Hong, Moore's hypothesis revisited, 2025",
   "part": "7 Library",
-  "order": 95,
+  "order": 94,
   "summary": "A review of sixty years of dispute over the Naskapi shoulder blades.",
   "words": 131
  },
@@ -1723,7 +1651,7 @@
   "file": "pages/library--hh21.html",
   "title": "Hong and Henrich, Epistemic practices, 2021",
   "part": "7 Library",
-  "order": 96,
+  "order": 95,
   "summary": "A theory of why practices that do not work survive, with a survey.",
   "words": 154
  },
@@ -1732,7 +1660,7 @@
   "file": "pages/library--hh.html",
   "title": "Hong and Henrich, Nuosu divination, 2024",
   "part": "7 Library",
-  "order": 97,
+  "order": 96,
   "summary": "Field work among the Nuosu of south-west China, with counts of what diviners said and what clients accepted.",
   "words": 251
  },
@@ -1741,7 +1669,7 @@
   "file": "pages/library--leeson.html",
   "title": "Leeson, Oracles, 2014",
   "part": "7 Library",
-  "order": 98,
+  "order": 97,
   "summary": "An economist’s theory of why reasonable people let a random device settle a quarrel.",
   "words": 179
  },
@@ -1750,7 +1678,7 @@
   "file": "pages/library--maier.html",
   "title": "Maier, Dechamps and Pflitsch, Observer effects, 2018",
   "part": "7 Library",
-  "order": 99,
+  "order": 98,
   "summary": "A large experiment on whether people can influence a quantum source, with 12,571 participants.",
   "words": 189
  },
@@ -1759,7 +1687,7 @@
   "file": "pages/library--moore.html",
   "title": "Moore, Divination: a new perspective, 1957",
   "part": "7 Library",
-  "order": 100,
+  "order": 99,
   "summary": "Six pages that changed the subject: divination might work because it is random.",
   "words": 104
  },
@@ -1768,7 +1696,7 @@
   "file": "pages/library--roe.html",
   "title": "Roe, Martin and Drennan, 2014",
   "part": "7 Library",
-  "order": 101,
+  "order": 100,
   "summary": "An experiment with 33 participants, related in method.",
   "words": 113
  },
@@ -1777,7 +1705,7 @@
   "file": "pages/library--shallit92.html",
   "title": "Shallit, Randomized algorithms in other cultures, 1992",
   "part": "7 Library",
-  "order": 102,
+  "order": 101,
   "summary": "A column by a computer scientist who found a random algorithm in Evans-Pritchard.",
   "words": 196
  },
@@ -1786,7 +1714,7 @@
   "file": "pages/library--shallit93.html",
   "title": "Shallit, letter of 1993",
   "part": "7 Library",
-  "order": 103,
+  "order": 102,
   "summary": "The correction.",
   "words": 96
  },
@@ -1795,7 +1723,7 @@
   "file": "pages/library--storm02.html",
   "title": "Storm, I Ching series three, 2002",
   "part": "7 Library",
-  "order": 104,
+  "order": 103,
   "summary": "The third series and the sum of all three.",
   "words": 228
  },
@@ -1804,7 +1732,7 @@
   "file": "pages/library--storm25.html",
   "title": "Storm, Meaningfulness in the I Ching, 2025",
   "part": "7 Library",
-  "order": 105,
+  "order": 104,
   "summary": "A study with 100 participants and a random number generator.",
   "words": 199
  },
@@ -1813,7 +1741,7 @@
   "file": "pages/library--st01.html",
   "title": "Storm and Thalbourne, I Ching I, 2001",
   "part": "7 Library",
-  "order": 106,
+  "order": 105,
   "summary": "The first two of three series in which people threw coins and a hit was defined beforehand.",
   "words": 182
  },
@@ -1822,7 +1750,7 @@
   "file": "pages/library--vs.html",
   "title": "Vollweiler and Sanchez, 1983",
   "part": "7 Library",
-  "order": 107,
+  "order": 106,
   "summary": "A critical return to the ethnography on which Moore relied.",
   "words": 153
  },
@@ -1831,7 +1759,7 @@
   "file": "pages/library--zeitlyn.html",
   "title": "Zeitlyn, Divination and ontologies, 2021",
   "part": "7 Library",
-  "order": 108,
+  "order": 107,
   "summary": "A reflection by an anthropologist who has collected more than 600 consultations in Cameroon.",
   "words": 140
  },
@@ -1840,7 +1768,7 @@
   "file": "pages/library--chav80.html",
   "title": "Chavunduka, Witchcraft and the law, 1980",
   "part": "7 Library",
-  "order": 109,
+  "order": 108,
   "summary": "The inaugural lecture of a sociologist at the new university of Harare.",
   "words": 168
  },
@@ -1849,7 +1777,7 @@
   "file": "pages/library--zinatha.html",
   "title": "Chavunduka, ZINATHA, 1986",
   "part": "7 Library",
-  "order": 110,
+  "order": 109,
   "summary": "A chapter on the national association of healers by its president.",
   "words": 115
  },
@@ -1858,7 +1786,7 @@
   "file": "pages/library--chigwedere.html",
   "title": "NewsDay on the Chigwedere case, 2016",
   "part": "7 Library",
-  "order": 111,
+  "order": 110,
   "summary": "A report on a famous accusation in the family of a former minister.",
   "words": 86
  },
@@ -1867,7 +1795,7 @@
   "file": "pages/library--chireshe.html",
   "title": "Chireshe, Chireshe and Shumba, 2012",
   "part": "7 Library",
-  "order": 112,
+  "order": 111,
   "summary": "Accounts by people in Zimbabwe who were involved in accusations.",
   "words": 88
  },
@@ -1876,7 +1804,7 @@
   "file": "pages/library--zimcode.html",
   "title": "Criminal Law Code of Zimbabwe",
   "part": "7 Library",
-  "order": 113,
+  "order": 112,
   "summary": "The statute that replaced the Act of 1899 on 1 July 2006.",
   "words": 188
  },
@@ -1885,7 +1813,7 @@
   "file": "pages/library--diwan.html",
   "title": "Diwan, State law and popular belief, 2004",
   "part": "7 Library",
-  "order": 114,
+  "order": 113,
   "summary": "A comparison of witchcraft laws in Africa.",
   "words": 95
  },
@@ -1894,7 +1822,7 @@
   "file": "pages/library--santo.html",
   "title": "Espírito Santo, Divination, 2019",
   "part": "7 Library",
-  "order": 115,
+  "order": 114,
   "summary": "An entry in the Open Encyclopedia of Anthropology.",
   "words": 77
  },
@@ -1903,7 +1831,7 @@
   "file": "pages/library--silveirabio.html",
   "title": "Gonçalo da Silveira",
   "part": "7 Library",
-  "order": 116,
+  "order": 115,
   "summary": "An encyclopaedia article with references to Mudenge, Rea and Roufe.",
   "words": 188
  },
@@ -1912,7 +1840,7 @@
   "file": "pages/library--some10.html",
   "title": "Goodman, interview with Somé, 2010",
   "part": "7 Library",
-  "order": 117,
+  "order": 116,
   "summary": "A long conversation in The Sun.",
   "words": 154
  },
@@ -1921,7 +1849,7 @@
   "file": "pages/library--pindula.html",
   "title": "Pindula, Gordon Chavunduka",
   "part": "7 Library",
-  "order": 118,
+  "order": 117,
   "summary": "The article of a Zimbabwean encyclopaedia.",
   "words": 128
  },
@@ -1930,7 +1858,7 @@
   "file": "pages/library--santosbio.html",
   "title": "João dos Santos, a life",
   "part": "7 Library",
-  "order": 119,
+  "order": 118,
   "summary": "A short article in the Catholic Encyclopedia.",
   "words": 86
  },
@@ -1939,7 +1867,7 @@
   "file": "pages/library--kelso.html",
   "title": "Kelso, Witches and healers, 1993",
   "part": "7 Library",
-  "order": 120,
+  "order": 119,
   "summary": "A letter from an American fellow who travelled among healers.",
   "words": 103
  },
@@ -1948,7 +1876,7 @@
   "file": "pages/library--chav86.html",
   "title": "Mafico and Chavunduka, a debate, 1986",
   "part": "7 Library",
-  "order": 121,
+  "order": 120,
   "summary": "A theologian and a sociologist on whether witches exist.",
   "words": 102
  },
@@ -1957,7 +1885,7 @@
   "file": "pages/library--wikisome.html",
   "title": "Malidoma Patrice Somé",
   "part": "7 Library",
-  "order": 122,
+  "order": 121,
   "summary": "An encyclopaedia article.",
   "words": 69
  },
@@ -1966,7 +1894,7 @@
   "file": "pages/library--heraclitean.html",
   "title": "A reader of Somé, 2010",
   "part": "7 Library",
-  "order": 123,
+  "order": 122,
   "summary": "A review on a private site.",
   "words": 117
  },
@@ -1975,7 +1903,7 @@
   "file": "pages/library--mutapawar.html",
   "title": "The Portuguese wars with Mutapa",
   "part": "7 Library",
-  "order": 124,
+  "order": 123,
   "summary": "An encyclopaedia article on the expeditions that followed Silveira’s death.",
   "words": 99
  },
@@ -1984,7 +1912,7 @@
   "file": "pages/library--prestholdt.html",
   "title": "Prestholdt, Consumption in the Swahili world, 1998",
   "part": "7 Library",
-  "order": 125,
+  "order": 124,
   "summary": "A study of trade, cloth and status on the coast between 1450 and 1600, from Portuguese sources.",
   "words": 139
  },
@@ -1993,7 +1921,7 @@
   "file": "pages/library--shoko20.html",
   "title": "Shoko, Religion and healing, 2020",
   "part": "7 Library",
-  "order": 126,
+  "order": 125,
   "summary": "An article on healers and prophets in Zimbabwe.",
   "words": 103
  },
@@ -2002,7 +1930,7 @@
   "file": "pages/library--sibanda18.html",
   "title": "Sibanda, The legality of witchcraft allegations, 2018",
   "part": "7 Library",
-  "order": 127,
+  "order": 126,
   "summary": "A history of the law from 1899 to the present.",
   "words": 145
  },
@@ -2011,7 +1939,7 @@
   "file": "pages/library--some94.html",
   "title": "Somé, Of water and the spirit, 1994",
   "part": "7 Library",
-  "order": 128,
+  "order": 127,
   "summary": "The autobiography of a Dagara man who was taken to a seminary as a child, ran home and was initiated.",
   "words": 194
  },
@@ -2020,7 +1948,7 @@
   "file": "pages/library--someenc.html",
   "title": "Somé in Encyclopedia.com",
   "part": "7 Library",
-  "order": 129,
+  "order": 128,
   "summary": "A biographical entry.",
   "words": 110
  },
@@ -2029,7 +1957,7 @@
   "file": "pages/library--tengan.html",
   "title": "Tengan, Of life and health, 2018",
   "part": "7 Library",
-  "order": 130,
+  "order": 129,
   "summary": "A study of Dagara healing by a Dagara anthropologist.",
   "words": 141
  },
@@ -2038,7 +1966,7 @@
   "file": "pages/library--tmpa.html",
   "title": "Traditional Medical Practitioners Act, 1981",
   "part": "7 Library",
-  "order": 131,
+  "order": 130,
   "summary": "The law that gave healers a council and a register.",
   "words": 133
  },
@@ -2047,7 +1975,7 @@
   "file": "pages/library--tutani.html",
   "title": "Tutani, Chavunduka was a complete humanist, 2013",
   "part": "7 Library",
-  "order": 132,
+  "order": 131,
   "summary": "An obituary by a former student.",
   "words": 103
  },
@@ -2056,7 +1984,7 @@
   "file": "pages/library--herald06.html",
   "title": "The Herald, 10 May 2006",
   "part": "7 Library",
-  "order": 133,
+  "order": 132,
   "summary": "A newspaper report on the change of the law.",
   "words": 109
  },
@@ -2065,25 +1993,16 @@
   "file": "pages/library--zinwarn.html",
   "title": "NewsDay on the healers' council",
   "part": "7 Library",
-  "order": 134,
+  "order": 133,
   "summary": "A report on the registration of healers.",
   "words": 70
- },
- {
-  "slug": "library/xxiv",
-  "file": "pages/library--xxiv.html",
-  "title": "The book of the 24 philosophers",
-  "part": "7 Library",
-  "order": 135,
-  "summary": "An encyclopaedia article on a Latin book of definitions of God.",
-  "words": 104
  },
  {
   "slug": "library/mavhunga14",
   "file": "pages/library--mavhunga14.html",
   "title": "On Mavhunga's Transient workspaces, 2014",
   "part": "7 Library",
-  "order": 136,
+  "order": 134,
   "summary": "A report on a historian of technology at MIT who grew up in Zimbabwe.",
   "words": 118
  },
@@ -2092,7 +2011,7 @@
   "file": "pages/library--horton67.html",
   "title": "Horton, African traditional thought and Western science, 1967",
   "part": "7 Library",
-  "order": 137,
+  "order": 135,
   "summary": "Two articles that compared African religious thought with scientific theory, and found much in common.",
   "words": 126
  },
@@ -2101,25 +2020,16 @@
   "file": "pages/library--hountondji.html",
   "title": "Hountondji, African philosophy: myth and reality",
   "part": "7 Library",
-  "order": 138,
+  "order": 136,
   "summary": "The attack on ethnophilosophy by a philosopher from Benin.",
   "words": 109
- },
- {
-  "slug": "library/keefer",
-  "file": "pages/library--keefer.html",
-  "title": "Keefer, on the infinite sphere",
-  "part": "7 Library",
-  "order": 139,
-  "summary": "An essay on one metaphor from Hermes to Pascal.",
-  "words": 161
  },
  {
   "slug": "library/iephunhu",
   "file": "pages/library--iephunhu.html",
   "title": "Mangena, Hunhu and ubuntu",
   "part": "7 Library",
-  "order": 140,
+  "order": 137,
   "summary": "An encyclopaedia entry by a Zimbabwean philosopher.",
   "words": 101
  },
@@ -2128,7 +2038,7 @@
   "file": "pages/library--mavhunga17.html",
   "title": "Mavhunga, What do science, technology and innovation mean from Africa?, 2017",
   "part": "7 Library",
-  "order": 141,
+  "order": 138,
   "summary": "A collection of essays.",
   "words": 115
  },
@@ -2137,7 +2047,7 @@
   "file": "pages/library--mbiti.html",
   "title": "Mbiti, African religions and philosophy, 1969",
   "part": "7 Library",
-  "order": 142,
+  "order": 139,
   "summary": "One of the most read books on African religion.",
   "words": 130
  },
@@ -2146,7 +2056,7 @@
   "file": "pages/library--mounce.html",
   "title": "Mounce, Understanding a primitive society, 1973",
   "part": "7 Library",
-  "order": 143,
+  "order": 140,
   "summary": "A reply to Winch.",
   "words": 122
  },
@@ -2155,7 +2065,7 @@
   "file": "pages/library--mudimbe.html",
   "title": "Mudimbe, The invention of Africa, 1988",
   "part": "7 Library",
-  "order": 144,
+  "order": 141,
   "summary": "A history of the knowledge that made Africa into an object.",
   "words": 117
  },
@@ -2164,7 +2074,7 @@
   "file": "pages/library--mungwini.html",
   "title": "Mungwini, Indigenous Shona philosophy, 2019",
   "part": "7 Library",
-  "order": 145,
+  "order": 142,
   "summary": "A reconstruction of Shona thought by a philosopher from Zimbabwe.",
   "words": 127
  },
@@ -2173,7 +2083,7 @@
   "file": "pages/library--mungwini19.html",
   "title": "Mungwini and others, Epistemic decolonization, 2019",
   "part": "7 Library",
-  "order": 146,
+  "order": 143,
   "summary": "A discussion among philosophers.",
   "words": 107
  },
@@ -2182,7 +2092,7 @@
   "file": "pages/library--resane.html",
   "title": "Resane, John Mbiti fifty years on, 2025",
   "part": "7 Library",
-  "order": 147,
+  "order": 144,
   "summary": "A theological appraisal.",
   "words": 94
  },
@@ -2191,7 +2101,7 @@
   "file": "pages/library--winch.html",
   "title": "Winch, Understanding a primitive society, 1964",
   "part": "7 Library",
-  "order": 148,
+  "order": 145,
   "summary": "The essay that denied that the Zande oracle can be measured by our standards.",
   "words": 112
  },
@@ -2200,7 +2110,7 @@
   "file": "pages/library--wiredu.html",
   "title": "Wiredu, How not to compare, 1997",
   "part": "7 Library",
-  "order": 149,
+  "order": 146,
   "summary": "A Ghanaian philosopher’s essay, first published in the 1970s.",
   "words": 125
  },
@@ -2209,7 +2119,7 @@
   "file": "pages/library--sicp.html",
   "title": "Abelson and Sussman, Structure and interpretation of computer programs",
   "part": "7 Library",
-  "order": 150,
+  "order": 147,
   "summary": "The textbook that opens with a spell.",
   "words": 103
  },
@@ -2218,7 +2128,7 @@
   "file": "pages/library--clarke.html",
   "title": "Clarke's three laws",
   "part": "7 Library",
-  "order": 151,
+  "order": 148,
   "summary": "The history of a sentence that everyone quotes.",
   "words": 140
  },
@@ -2227,7 +2137,7 @@
   "file": "pages/library--daemon.html",
   "title": "Daemon",
   "part": "7 Library",
-  "order": 152,
+  "order": 149,
   "summary": "An encyclopaedia article.",
   "words": 81
  },
@@ -2236,7 +2146,7 @@
   "file": "pages/library--eglash.html",
   "title": "Eglash, Africa in the origins of the binary code",
   "part": "7 Library",
-  "order": 153,
+  "order": 150,
   "summary": "A short text by the author of African fractals.",
   "words": 155
  },
@@ -2245,7 +2155,7 @@
   "file": "pages/library--fleeman.html",
   "title": "Fleeman Garcia, Did African divination lead to computer science?, 2025",
   "part": "7 Library",
-  "order": 154,
+  "order": 151,
   "summary": "A critical essay that checks each link of Eglash’s argument.",
   "words": 146
  },
@@ -2254,7 +2164,7 @@
   "file": "pages/library--gell88.html",
   "title": "Gell, Technology and magic, 1988",
   "part": "7 Library",
-  "order": 155,
+  "order": 152,
   "summary": "A short earlier essay.",
   "words": 74
  },
@@ -2263,7 +2173,7 @@
   "file": "pages/library--gell92.html",
   "title": "Gell, The technology of enchantment, 1992",
   "part": "7 Library",
-  "order": 156,
+  "order": 153,
   "summary": "An essay on why carved canoe boards dazzle.",
   "words": 113
  },
@@ -2272,7 +2182,7 @@
   "file": "pages/library--kerckhoffs.html",
   "title": "Kerckhoffs's principle",
   "part": "7 Library",
-  "order": 157,
+  "order": 154,
   "summary": "An encyclopaedia article.",
   "words": 79
  },
@@ -2281,7 +2191,7 @@
   "file": "pages/library--lovelace.html",
   "title": "Lovelace, Notes on the analytical engine, 1843",
   "part": "7 Library",
-  "order": 158,
+  "order": 155,
   "summary": "The notes that are longer than the article they explain.",
   "words": 135
  },
@@ -2290,7 +2200,7 @@
   "file": "pages/library--nocloning.html",
   "title": "No-cloning theorem",
   "part": "7 Library",
-  "order": 159,
+  "order": 156,
   "summary": "An encyclopaedia article.",
   "words": 76
  },
@@ -2299,7 +2209,7 @@
   "file": "pages/library--simmel.html",
   "title": "Simmel, The sociology of secrecy, 1906",
   "part": "7 Library",
-  "order": 160,
+  "order": 157,
   "summary": "An essay by the German sociologist, in its first English version.",
   "words": 123
  },
@@ -2308,7 +2218,7 @@
   "file": "pages/library--strlew.html",
   "title": "Strickland and Lewis, Leibniz on binary, 2022",
   "part": "7 Library",
-  "order": 161,
+  "order": 158,
   "summary": "Leibniz’s writings on the binary system in translation.",
   "words": 137
  },
@@ -2317,7 +2227,7 @@
   "file": "pages/library--strickland.html",
   "title": "Strickland, Leibniz on number systems",
   "part": "7 Library",
-  "order": 162,
+  "order": 159,
   "summary": "A chapter by a historian of philosophy who edits Leibniz’s papers on binary.",
   "words": 136
  },
@@ -2326,7 +2236,7 @@
   "file": "pages/library--turing39.html",
   "title": "Turing, Ordinal logics, 1939",
   "part": "7 Library",
-  "order": 163,
+  "order": 160,
   "summary": "The doctoral thesis.",
   "words": 110
  },
@@ -2335,7 +2245,7 @@
   "file": "pages/library--turing50.html",
   "title": "Turing, Computing machinery and intelligence, 1950",
   "part": "7 Library",
-  "order": 164,
+  "order": 161,
   "summary": "The paper of the imitation game.",
   "words": 88
  },
@@ -2344,7 +2254,7 @@
   "file": "pages/library--zkproof.html",
   "title": "Zero-knowledge proof",
   "part": "7 Library",
-  "order": 165,
+  "order": 162,
   "summary": "An encyclopaedia article.",
   "words": 74
  },
@@ -2353,7 +2263,7 @@
   "file": "pages/library--vacuum.html",
   "title": "Lem, A perfect vacuum, 1971",
   "part": "7 Library",
-  "order": 166,
+  "order": 163,
   "summary": "An encyclopaedia article on the book of reviews of books that do not exist.",
   "words": 102
  },
@@ -2362,70 +2272,34 @@
   "file": "pages/library--dick76.html",
   "title": "Interview with Philip K. Dick, 1976",
   "part": "7 Library",
-  "order": 167,
+  "order": 164,
   "summary": "A later conversation.",
   "words": 100
- },
- {
-  "slug": "library/armstrong",
-  "file": "pages/library--armstrong.html",
-  "title": "Armstrong, thesis on Marechera, 2010",
-  "part": "7 Library",
-  "order": 168,
-  "summary": "A dissertation that reads Marechera as a kind of shaman.",
-  "words": 197
- },
- {
-  "slug": "library/arrephoros",
-  "file": "pages/library--arrephoros.html",
-  "title": "The arrephoroi",
-  "part": "7 Library",
-  "order": 169,
-  "summary": "Two encyclopaedia articles on the girls who served Athena on the Acropolis.",
-  "words": 106
  },
  {
   "slug": "library/binti",
   "file": "pages/library--binti.html",
   "title": "Okorafor, Binti, 2015",
   "part": "7 Library",
-  "order": 170,
+  "order": 165,
   "summary": "A study guide with quotations.",
   "words": 81
- },
- {
-  "slug": "library/bould",
-  "file": "pages/library--bould.html",
-  "title": "Bould, African science fiction 101, 2015",
-  "part": "7 Library",
-  "order": 171,
-  "summary": "Notes by a critic of science fiction.",
-  "words": 82
- },
- {
-  "slug": "library/brennan",
-  "file": "pages/library--brennan.html",
-  "title": "Brennan, on Marechera",
-  "part": "7 Library",
-  "order": 172,
-  "summary": "An entry in a dictionary of biography.",
-  "words": 181
  },
  {
   "slug": "library/winstedt",
   "file": "pages/library--winstedt.html",
   "title": "Cicero to Atticus, 1 January 61 BC",
   "part": "7 Library",
-  "order": 173,
+  "order": 166,
   "summary": "The letter in which Cicero quotes the beginning of the verse, with the translator’s note.",
-  "words": 105
+  "words": 89
  },
  {
   "slug": "library/ninebillion",
   "file": "pages/library--ninebillion.html",
   "title": "Clarke, The nine billion names of God, 1953",
   "part": "7 Library",
-  "order": 174,
+  "order": 167,
   "summary": "A story of some ten pages. A computer finishes the work of a monastery, and the stars go out.",
   "words": 140
  },
@@ -2434,7 +2308,7 @@
   "file": "pages/library--dick74.html",
   "title": "Cover, interview with Philip K. Dick, 1974",
   "part": "7 Library",
-  "order": 175,
+  "order": 168,
   "summary": "A conversation in Vertex.",
   "words": 84
  },
@@ -2443,52 +2317,25 @@
   "file": "pages/library--wikimare.html",
   "title": "Dambudzo Marechera",
   "part": "7 Library",
-  "order": 176,
+  "order": 169,
   "summary": "An encyclopaedia article.",
   "words": 56
- },
- {
-  "slug": "library/mg15",
-  "file": "pages/library--mg15.html",
-  "title": "Africa's literary doppelgänger, 2015",
-  "part": "7 Library",
-  "order": 177,
-  "summary": "A newspaper article on the writer’s afterlife.",
-  "words": 107
- },
- {
-  "slug": "library/mg21",
-  "file": "pages/library--mg21.html",
-  "title": "The biggest tree in the savannah, 2021",
-  "part": "7 Library",
-  "order": 178,
-  "summary": "A long newspaper article on Marechera and on the editor of his papers.",
-  "words": 225
  },
  {
   "slug": "library/danley",
   "file": "pages/library--danley.html",
   "title": "Danley, on mathematics in Binti, 2026",
   "part": "7 Library",
-  "order": 179,
+  "order": 170,
   "summary": "An article that sets the books beside Ifá and sikidy.",
   "words": 117
- },
- {
-  "slug": "library/decker",
-  "file": "pages/library--decker.html",
-  "title": "Decker, on The house of hunger, 2020",
-  "part": "7 Library",
-  "order": 180,
-  "summary": "An article that reads the novella beside the lecture of 1986.",
-  "words": 116
  },
  {
   "slug": "library/dick65",
   "file": "pages/library--dick65.html",
   "title": "Dick, Schizophrenia and the Book of Changes, 1965",
   "part": "7 Library",
-  "order": 181,
+  "order": 171,
   "summary": "An essay.",
   "words": 88
  },
@@ -2497,7 +2344,7 @@
   "file": "pages/library--earthseed.html",
   "title": "Earthseed",
   "part": "7 Library",
-  "order": 182,
+  "order": 172,
   "summary": "An encyclopaedia article on the religion in two novels by Octavia Butler.",
   "words": 69
  },
@@ -2506,61 +2353,25 @@
   "file": "pages/library--musodza.html",
   "title": "On Musodza's first novel, 2011",
   "part": "7 Library",
-  "order": 183,
+  "order": 173,
   "summary": "A news report.",
   "words": 98
- },
- {
-  "slug": "library/gagiano",
-  "file": "pages/library--gagiano.html",
-  "title": "Gagiano, Marecheran postmodernism, 2002",
-  "part": "7 Library",
-  "order": 184,
-  "summary": "An essay by a South African critic.",
-  "words": 130
- },
- {
-  "slug": "library/renehan",
-  "file": "pages/library--renehan.html",
-  "title": "Gilleland, Let the die be cast, 2017",
-  "part": "7 Library",
-  "order": 185,
-  "summary": "The ancient passages on Caesar at the Rubicon, printed side by side.",
-  "words": 168
  },
  {
   "slug": "library/golem",
   "file": "pages/library--golem.html",
   "title": "Golem XIV",
   "part": "7 Library",
-  "order": 186,
+  "order": 174,
   "summary": "An encyclopaedia article on Lem’s book.",
   "words": 94
- },
- {
-  "slug": "library/battus",
-  "file": "pages/library--battus.html",
-  "title": "Herodotus, on Battus",
-  "part": "7 Library",
-  "order": 187,
-  "summary": "One chapter of the fourth book.",
-  "words": 66
- },
- {
-  "slug": "library/josephnjuzu",
-  "file": "pages/library--josephnjuzu.html",
-  "title": "Joseph, Water spirits in Southern African literature, 2022",
-  "part": "7 Library",
-  "order": 188,
-  "summary": "A thesis.",
-  "words": 102
  },
  {
   "slug": "library/kellynine",
   "file": "pages/library--kellynine.html",
   "title": "Kelly, Arthur C. Clarke: two religious explorations, 2014",
   "part": "7 Library",
-  "order": 189,
+  "order": 175,
   "summary": "An essay on faith in his stories.",
   "words": 74
  },
@@ -2569,7 +2380,7 @@
   "file": "pages/library--lagoon.html",
   "title": "Okorafor, Lagoon, 2014",
   "part": "7 Library",
-  "order": 190,
+  "order": 176,
   "summary": "An encyclopaedia article on the novel.",
   "words": 109
  },
@@ -2578,7 +2389,7 @@
   "file": "pages/library--lai.html",
   "title": "Lai, on Dick and the I Ching, 2024",
   "part": "7 Library",
-  "order": 191,
+  "order": 177,
   "summary": "An article on the hexagrams in The man in the high castle.",
   "words": 151
  },
@@ -2587,7 +2398,7 @@
   "file": "pages/library--laing.html",
   "title": "Laing, Major Gentl and the Achimota wars, 1992",
   "part": "7 Library",
-  "order": 192,
+  "order": 178,
   "summary": "A novel from Ghana, set in 2020.",
   "words": 104
  },
@@ -2596,7 +2407,7 @@
   "file": "pages/library--leguin.html",
   "title": "Le Guin, The left hand of darkness, 1969",
   "part": "7 Library",
-  "order": 193,
+  "order": 179,
   "summary": "A novel with a chapter on foretelling.",
   "words": 166
  },
@@ -2605,7 +2416,7 @@
   "file": "pages/library--lemodds.html",
   "title": "Lem, Odds, 1978",
   "part": "7 Library",
-  "order": 194,
+  "order": 180,
   "summary": "The review of Professor Kouska’s two volumes, in English.",
   "words": 228
  },
@@ -2614,160 +2425,34 @@
   "file": "pages/library--lem84.html",
   "title": "Lem, Chance and order, 1984",
   "part": "7 Library",
-  "order": 195,
+  "order": 181,
   "summary": "An autobiographical essay in The New Yorker.",
   "words": 145
- },
- {
-  "slug": "library/slowglass",
-  "file": "pages/library--slowglass.html",
-  "title": "Shaw, Light of other days, 1966",
-  "part": "7 Library",
-  "order": 196,
-  "summary": "An article on a story about glass that light takes years to cross.",
-  "words": 95
  },
  {
   "slug": "library/lindfors",
   "file": "pages/library--lindfors.html",
   "title": "Lindfors, on Tutuola's television hand",
   "part": "7 Library",
-  "order": 197,
+  "order": 182,
   "summary": "An article on where the ghostess got her hand.",
   "words": 159
- },
- {
-  "slug": "library/marehun",
-  "file": "pages/library--marehun.html",
-  "title": "Marechera, The house of hunger, 1978",
-  "part": "7 Library",
-  "order": 198,
-  "summary": "The first book, which won the Guardian Fiction Prize.",
-  "words": 233
  },
  {
   "slug": "library/maresun",
   "file": "pages/library--maresun.html",
   "title": "Marechera, Black sunlight, 1980",
   "part": "7 Library",
-  "order": 199,
+  "order": 183,
   "summary": "The second book of Dambudzo Marechera, banned for a time in Zimbabwe.",
-  "words": 313
- },
- {
-  "slug": "library/marelec",
-  "file": "pages/library--marelec.html",
-  "title": "Marechera, The African writer's experience of European literature, 1987",
-  "part": "7 Library",
-  "order": 200,
-  "summary": "A lecture given in Harare in 1986.",
-  "words": 169
- },
- {
-  "slug": "library/mareins",
-  "file": "pages/library--mareins.html",
-  "title": "Marechera, The black insider, 1990",
-  "part": "7 Library",
-  "order": 201,
-  "summary": "A prose work edited after his death.",
-  "words": 289
- },
- {
-  "slug": "library/marepovo",
-  "file": "pages/library--marepovo.html",
-  "title": "Marechera, Oracle of the povo",
-  "part": "7 Library",
-  "order": 202,
-  "summary": "A poem from the collection published after his death.",
-  "words": 191
- },
- {
-  "slug": "library/marepenguin",
-  "file": "pages/library--marepenguin.html",
-  "title": "Marechera, The house of hunger, Penguin sample",
-  "part": "7 Library",
-  "order": 203,
-  "summary": "The publisher’s free sample of the edition of 2022: the introduction and the first pages of the interview in which the author questions himself.",
-  "words": 303
- },
- {
-  "slug": "library/maredracula",
-  "file": "pages/library--maredracula.html",
-  "title": "Marechera, Comrade Dracula joins the revolution",
-  "part": "7 Library",
-  "order": 204,
-  "summary": "A poem in the form of a wedding speech.",
-  "words": 103
- },
- {
-  "slug": "library/marebettina",
-  "file": "pages/library--marebettina.html",
-  "title": "Marechera, For Bettina, a Tuesday prologue",
-  "part": "7 Library",
-  "order": 205,
-  "summary": "A love poem with stars.",
-  "words": 91
- },
- {
-  "slug": "library/mareshock",
-  "file": "pages/library--mareshock.html",
-  "title": "Marechera, Shock: for Bettina",
-  "part": "7 Library",
-  "order": 206,
-  "summary": "A love poem in the language of instruments.",
-  "words": 100
- },
- {
-  "slug": "library/menander",
-  "file": "pages/library--menander.html",
-  "title": "Menander in a letter of Cicero",
-  "part": "7 Library",
-  "order": 207,
-  "summary": "One line of Greek comedy, quoted by half.",
-  "words": 113
- },
- {
-  "slug": "library/wikimenander",
-  "file": "pages/library--wikimenander.html",
-  "title": "Menander",
-  "part": "7 Library",
-  "order": 208,
-  "summary": "An encyclopaedia article.",
-  "words": 142
- },
- {
-  "slug": "library/florio",
-  "file": "pages/library--florio.html",
-  "title": "Montaigne, translated by Florio, 1603",
-  "part": "7 Library",
-  "order": 209,
-  "summary": "The essay on fortune and reason in the English that Shakespeare could have read.",
-  "words": 121
- },
- {
-  "slug": "library/cotton",
-  "file": "pages/library--cotton.html",
-  "title": "Montaigne, translated by Cotton, 1685",
-  "part": "7 Library",
-  "order": 210,
-  "summary": "The two essays from which the end of Black sunlight is made, in an old translation, with Montaigne’s Greek and Latin.",
-  "words": 165
- },
- {
-  "slug": "library/frame",
-  "file": "pages/library--frame.html",
-  "title": "Montaigne, translated by Frame, 1958",
-  "part": "7 Library",
-  "order": 211,
-  "summary": "The complete essays in the English of Donald Frame.",
-  "words": 165
+  "words": 156
  },
  {
   "slug": "library/moonsamy",
   "file": "pages/library--moonsamy.html",
   "title": "Moonsamy, on The palm-wine drinkard, 2020",
   "part": "7 Library",
-  "order": 212,
+  "order": 184,
   "summary": "An essay that claims the novel for science fiction.",
   "words": 111
  },
@@ -2776,79 +2461,25 @@
   "file": "pages/library--musodza16.html",
   "title": "On Musodza's novel republished, 2016",
   "part": "7 Library",
-  "order": 213,
+  "order": 185,
   "summary": "A news report.",
   "words": 87
- },
- {
-  "slug": "library/mushaka",
-  "file": "pages/library--mushaka.html",
-  "title": "Mushakavanhu, on Marechera's death, 2019",
-  "part": "7 Library",
-  "order": 214,
-  "summary": "A small book on the death and the grave.",
-  "words": 124
- },
- {
-  "slug": "library/mushava",
-  "file": "pages/library--mushava.html",
-  "title": "Mushava, Zimbabwe's language wars, 2021",
-  "part": "7 Library",
-  "order": 215,
-  "summary": "An essay on English and Shona among Zimbabwean writers.",
-  "words": 152
  },
  {
   "slug": "library/ngaboh",
   "file": "pages/library--ngaboh.html",
   "title": "Ngaboh-Smart, on Kojo Laing",
   "part": "7 Library",
-  "order": 216,
+  "order": 186,
   "summary": "An article on science in the novel.",
   "words": 79
- },
- {
-  "slug": "library/nicholls",
-  "file": "pages/library--nicholls.html",
-  "title": "Nicholls, on doubles in Marechera, 2013",
-  "part": "7 Library",
-  "order": 217,
-  "summary": "An article that takes doubling for the key to the man and the work.",
-  "words": 244
- },
- {
-  "slug": "library/pattison",
-  "file": "pages/library--pattison.html",
-  "title": "Pattison, From Rhodesia to Zimbabwe via Oxford and London, 1998",
-  "part": "7 Library",
-  "order": 218,
-  "summary": "A doctoral study of his career.",
-  "words": 154
- },
- {
-  "slug": "library/plutarch",
-  "file": "pages/library--plutarch.html",
-  "title": "Plutarch, On tranquillity of mind",
-  "part": "7 Library",
-  "order": 219,
-  "summary": "Two paragraphs on making the best of what falls to one.",
-  "words": 103
- },
- {
-  "slug": "library/pordzik",
-  "file": "pages/library--pordzik.html",
-  "title": "Pordzik, Not in the African image, 2012",
-  "part": "7 Library",
-  "order": 220,
-  "summary": "An essay on utopia and destruction in his work.",
-  "words": 135
  },
  {
   "slug": "library/egan",
   "file": "pages/library--egan.html",
   "title": "Quarantine, by Egan, 1992",
   "part": "7 Library",
-  "order": 221,
+  "order": 187,
   "summary": "An encyclopaedia article on a novel.",
   "words": 102
  },
@@ -2857,61 +2488,25 @@
   "file": "pages/library--rani.html",
   "title": "Rani and Elangovan, on Borges, 2026",
   "part": "7 Library",
-  "order": 222,
+  "order": 188,
   "summary": "A short article.",
   "words": 119
- },
- {
-  "slug": "library/readingm",
-  "file": "pages/library--readingm.html",
-  "title": "Reading Marechera",
-  "part": "7 Library",
-  "order": 223,
-  "summary": "A volume of essays.",
-  "words": 92
- },
- {
-  "slug": "library/robertson",
-  "file": "pages/library--robertson.html",
-  "title": "Robertson, Montaigne and Shakspere, 1909",
-  "part": "7 Library",
-  "order": 224,
-  "summary": "A study of what Shakespeare owed to Montaigne.",
-  "words": 115
  },
  {
   "slug": "library/sarlo",
   "file": "pages/library--sarlo.html",
   "title": "Sarlo, on Borges",
   "part": "7 Library",
-  "order": 225,
+  "order": 189,
   "summary": "A chapter from a book on Borges.",
   "words": 196
- },
- {
-  "slug": "library/lindahall",
-  "file": "pages/library--lindahall.html",
-  "title": "Borges as scientist of the day",
-  "part": "7 Library",
-  "order": 226,
-  "summary": "A page of a scientific library.",
-  "words": 77
- },
- {
-  "slug": "library/hamlet",
-  "file": "pages/library--hamlet.html",
-  "title": "Hamlet, act 5, scene 2",
-  "part": "7 Library",
-  "order": 227,
-  "summary": "The scene in which the prince stops planning.",
-  "words": 77
  },
  {
   "slug": "library/talabi",
   "file": "pages/library--talabi.html",
   "title": "Talabi, Africanfuturism, 2020",
   "part": "7 Library",
-  "order": 228,
+  "order": 190,
   "summary": "A free anthology with a definition by Nnedi Okorafor.",
   "words": 96
  },
@@ -2920,7 +2515,7 @@
   "file": "pages/library--lastquestion.html",
   "title": "The last question, by Asimov, 1956",
   "part": "7 Library",
-  "order": 229,
+  "order": 191,
   "summary": "An encyclopaedia article on the story of a computer that is asked the same question through all of time.",
   "words": 95
  },
@@ -2929,7 +2524,7 @@
   "file": "pages/library--litcharts.html",
   "title": "A guide to The left hand of darkness",
   "part": "7 Library",
-  "order": 230,
+  "order": 192,
   "summary": "Quotations and a summary of chapter 5.",
   "words": 95
  },
@@ -2938,7 +2533,7 @@
   "file": "pages/library--babylon.html",
   "title": "Borges, The lottery in Babylon, 1941",
   "part": "7 Library",
-  "order": 231,
+  "order": 193,
   "summary": "An encyclopaedia article on the story.",
   "words": 184
  },
@@ -2947,7 +2542,7 @@
   "file": "pages/library--wikihigh.html",
   "title": "The man in the high castle",
   "part": "7 Library",
-  "order": 232,
+  "order": 194,
   "summary": "An encyclopaedia article.",
   "words": 88
  },
@@ -2956,52 +2551,25 @@
   "file": "pages/library--wikinine.html",
   "title": "The nine billion names of God",
   "part": "7 Library",
-  "order": 233,
+  "order": 195,
   "summary": "An encyclopaedia article.",
-  "words": 147
+  "words": 139
  },
  {
   "slug": "library/drinkard",
   "file": "pages/library--drinkard.html",
   "title": "Tutuola, The palm-wine drinkard, 1952",
   "part": "7 Library",
-  "order": 234,
+  "order": 196,
   "summary": "A reference article on the novel.",
   "words": 105
- },
- {
-  "slug": "library/vambe",
-  "file": "pages/library--vambe.html",
-  "title": "Vambe, Black sunlight, 2000",
-  "part": "7 Library",
-  "order": 235,
-  "summary": "An essay on carnival and nationalism.",
-  "words": 127
- },
- {
-  "slug": "library/veitbul",
-  "file": "pages/library--veitbul.html",
-  "title": "Veit-Wild, Words as bullets, 1987",
-  "part": "7 Library",
-  "order": 236,
-  "summary": "An essay by his later biographer, in the year of his death.",
-  "words": 182
- },
- {
-  "slug": "library/vwsource",
-  "file": "pages/library--vwsource.html",
-  "title": "Veit-Wild, Marechera: a source book",
-  "part": "7 Library",
-  "order": 237,
-  "summary": "The great collection of documents on his life.",
-  "words": 111
  },
  {
   "slug": "library/wildseed",
   "file": "pages/library--wildseed.html",
   "title": "Butler, Wild seed, 1980",
   "part": "7 Library",
-  "order": 238,
+  "order": 197,
   "summary": "An encyclopaedia article on the novel.",
   "words": 92
  },
@@ -3010,7 +2578,7 @@
   "file": "pages/library--ozbilen.html",
   "title": "Özbilen, on Tutuola, 2024",
   "part": "7 Library",
-  "order": 239,
+  "order": 198,
   "summary": "An essay on My life in the bush of ghosts.",
   "words": 118
  },
@@ -3019,7 +2587,7 @@
   "file": "pages/library--randmillion.html",
   "title": "A million random digits",
   "part": "7 Library",
-  "order": 240,
+  "order": 199,
   "summary": "An encyclopaedia article on the book of 1955.",
   "words": 84
  },
@@ -3028,7 +2596,7 @@
   "file": "pages/library--hasanwiki.html",
   "title": "Al-Hasan ibn Sulaiman",
   "part": "7 Library",
-  "order": 241,
+  "order": 200,
   "summary": "An encyclopaedia article.",
   "words": 79
  },
@@ -3037,7 +2605,7 @@
   "file": "pages/library--bartos.html",
   "title": "Bartoš and others, Fair coins, 2023",
   "part": "7 Library",
-  "order": 242,
+  "order": 201,
   "summary": "Forty-eight people and 350,757 tosses.",
   "words": 251
  },
@@ -3046,7 +2614,7 @@
   "file": "pages/library--bmkilwa.html",
   "title": "British Museum, coin of Kilwa",
   "part": "7 Library",
-  "order": 243,
+  "order": 202,
   "summary": "A copper with rhyming inscriptions, 1938,0210.1.",
   "words": 137
  },
@@ -3055,7 +2623,7 @@
   "file": "pages/library--caludeback.html",
   "title": "Calude, Quantum randomness, 2017",
   "part": "7 Library",
-  "order": 244,
+  "order": 203,
   "summary": "A chapter on whether quantum generators deserve the word true.",
   "words": 129
  },
@@ -3064,7 +2632,7 @@
   "file": "pages/library--caludeind.html",
   "title": "Calude, Indeterminism and randomness",
   "part": "7 Library",
-  "order": 245,
+  "order": 204,
   "summary": "An essay on what can be proved about random sequences.",
   "words": 117
  },
@@ -3073,7 +2641,7 @@
   "file": "pages/library--cardano.html",
   "title": "Cardano, Book on games of chance",
   "part": "7 Library",
-  "order": 246,
+  "order": 205,
   "summary": "Written by a physician and gambler in the sixteenth century, and printed in 1663.",
   "words": 127
  },
@@ -3082,7 +2650,7 @@
   "file": "pages/library--coinwiki.html",
   "title": "Coin flipping",
   "part": "7 Library",
-  "order": 247,
+  "order": 206,
   "summary": "An encyclopaedia article.",
   "words": 70
  },
@@ -3091,7 +2659,7 @@
   "file": "pages/library--david55.html",
   "title": "David, Dicing and gaming, 1955",
   "part": "7 Library",
-  "order": 248,
+  "order": 207,
   "summary": "A statistician’s history of ancient chance.",
   "words": 222
  },
@@ -3100,7 +2668,7 @@
   "file": "pages/library--diaconis.html",
   "title": "Diaconis, Holmes and Montgomery, Dynamical bias, 2007",
   "part": "7 Library",
-  "order": 249,
+  "order": 208,
   "summary": "Mathematicians and a film camera.",
   "words": 172
  },
@@ -3109,7 +2677,7 @@
   "file": "pages/library--eagle.html",
   "title": "Eagle, Chance versus randomness, 2018",
   "part": "7 Library",
-  "order": 250,
+  "order": 209,
   "summary": "An article in the Stanford Encyclopedia.",
   "words": 94
  },
@@ -3118,7 +2686,7 @@
   "file": "pages/library--xenakis.html",
   "title": "Gibson, Stochastic distributions in Xenakis, 2022",
   "part": "7 Library",
-  "order": 251,
+  "order": 210,
   "summary": "A technical study.",
   "words": 136
  },
@@ -3127,7 +2695,7 @@
   "file": "pages/library--guy.html",
   "title": "Guy, The beginnings of globalisation",
   "part": "7 Library",
-  "order": 252,
+  "order": 211,
   "summary": "A chapter for schools by a South African historian.",
   "words": 92
  },
@@ -3136,7 +2704,7 @@
   "file": "pages/library--qrng.html",
   "title": "Herrero-Collantes and Garcia-Escartin, Quantum random number generators, 2017",
   "part": "7 Library",
-  "order": 253,
+  "order": 212,
   "summary": "The standard review.",
   "words": 179
  },
@@ -3145,7 +2713,7 @@
   "file": "pages/library--huffman72.html",
   "title": "Huffman, An Arab coin from Zimbabwe, 1972",
   "part": "7 Library",
-  "order": 254,
+  "order": 213,
   "summary": "The first publication of the coin found at Great Zimbabwe.",
   "words": 98
  },
@@ -3154,7 +2722,7 @@
   "file": "pages/library--kerrich.html",
   "title": "John Kerrich",
   "part": "7 Library",
-  "order": 255,
+  "order": 214,
   "summary": "An encyclopaedia article on the prisoner who tossed a coin 10,000 times.",
   "words": 85
  },
@@ -3163,7 +2731,7 @@
   "file": "pages/library--keller.html",
   "title": "Keller, The probability of heads, 1986",
   "part": "7 Library",
-  "order": 256,
+  "order": 215,
   "summary": "The paper that made the coin toss a problem of mechanics.",
   "words": 127
  },
@@ -3172,7 +2740,7 @@
   "file": "pages/library--kilwawiki.html",
   "title": "Kilwa Sultanate",
   "part": "7 Library",
-  "order": 257,
+  "order": 216,
   "summary": "An encyclopaedia article.",
   "words": 75
  },
@@ -3181,7 +2749,7 @@
   "file": "pages/library--kleroterion.html",
   "title": "Kleroterion",
   "part": "7 Library",
-  "order": 258,
+  "order": 217,
   "summary": "An encyclopaedia article.",
   "words": 67
  },
@@ -3190,7 +2758,7 @@
   "file": "pages/library--lecuyer.html",
   "title": "L'Ecuyer, Random number generation, 2017",
   "part": "7 Library",
-  "order": 259,
+  "order": 218,
   "summary": "A history by one of the makers of modern generators.",
   "words": 184
  },
@@ -3199,7 +2767,7 @@
   "file": "pages/library--macrobius.html",
   "title": "Macrobius, Saturnalia 1.7.22",
   "part": "7 Library",
-  "order": 260,
+  "order": 219,
   "summary": "A table talk of about AD 430.",
   "words": 119
  },
@@ -3208,7 +2776,7 @@
   "file": "pages/library--mahayong.html",
   "title": "Mahadevan and Yong, Probability, physics and the coin toss, 2011",
   "part": "7 Library",
-  "order": 261,
+  "order": 220,
   "summary": "Two pages for physicists.",
   "words": 138
  },
@@ -3217,7 +2785,7 @@
   "file": "pages/library--kilwacoins.html",
   "title": "The Kilwa coins in their historical context",
   "part": "7 Library",
-  "order": 262,
+  "order": 221,
   "summary": "A long illustrated article by a collector, with a bibliography.",
   "words": 96
  },
@@ -3226,7 +2794,7 @@
   "file": "pages/library--murrayteare.html",
   "title": "Murray and Teare, A coin landing on edge, 1993",
   "part": "7 Library",
-  "order": 263,
+  "order": 222,
   "summary": "A physical experiment with a model.",
   "words": 110
  },
@@ -3235,7 +2803,7 @@
   "file": "pages/library--arp.html",
   "title": "Arp, Collage arranged according to the laws of chance",
   "part": "7 Library",
-  "order": 264,
+  "order": 223,
   "summary": "The museum’s page on a work of 1916 and 1917.",
   "words": 117
  },
@@ -3244,7 +2812,7 @@
   "file": "pages/library--janusas.html",
   "title": "The bronze of Janus",
   "part": "7 Library",
-  "order": 265,
+  "order": 224,
   "summary": "The museum record of a Roman as, NU 2313, in Melbourne.",
   "words": 126
  },
@@ -3253,7 +2821,7 @@
   "file": "pages/library--cagewiki.html",
   "title": "Music of Changes",
   "part": "7 Library",
-  "order": 266,
+  "order": 225,
   "summary": "An encyclopaedia article on John Cage’s piece of 1951.",
   "words": 81
  },
@@ -3262,7 +2830,7 @@
   "file": "pages/library--norton.html",
   "title": "Norton, Ancient randomizers",
   "part": "7 Library",
-  "order": 267,
+  "order": 226,
   "summary": "An essay by a philosopher of science.",
   "words": 107
  },
@@ -3271,7 +2839,7 @@
   "file": "pages/library--numkilwa.html",
   "title": "Numista, coin of Kilwa",
   "part": "7 Library",
-  "order": 268,
+  "order": 227,
   "summary": "A collectors’ catalogue entry with the inscriptions and their translation.",
   "words": 166
  },
@@ -3280,7 +2848,7 @@
   "file": "pages/library--sortes.html",
   "title": "My lots are in thy hands, a review",
   "part": "7 Library",
-  "order": 269,
+  "order": 228,
   "summary": "A review of a volume on the drawing of lots in late antiquity.",
   "words": 147
  },
@@ -3289,7 +2857,7 @@
   "file": "pages/library--riemer.html",
   "title": "Riemer, Stoyan and Obreschkow, Cuboidal dice, 2014",
   "part": "7 Library",
-  "order": 270,
+  "order": 229,
   "summary": "Experiments with blocks of unequal sides.",
   "words": 165
  },
@@ -3298,7 +2866,7 @@
   "file": "pages/library--tzara.html",
   "title": "Tzara, To make a Dadaist poem, 1920",
   "part": "7 Library",
-  "order": 271,
+  "order": 230,
   "summary": "A recipe with a newspaper and a pair of scissors.",
   "words": 86
  },
@@ -3307,7 +2875,7 @@
   "file": "pages/library--ernie.html",
   "title": "Who or what was ERNIE?",
   "part": "7 Library",
-  "order": 272,
+  "order": 231,
   "summary": "A page by an enthusiast who has rebuilt the machine in software.",
   "words": 110
  },
@@ -3316,7 +2884,7 @@
   "file": "pages/library--vonneumann.html",
   "title": "Von Neumann, Various techniques, 1951",
   "part": "7 Library",
-  "order": 273,
+  "order": 232,
   "summary": "Three pages that every programmer half remembers.",
   "words": 164
  },
@@ -3325,7 +2893,7 @@
   "file": "pages/library--yong.html",
   "title": "Yong and Mahadevan, The toss of a thick coin, 2011",
   "part": "7 Library",
-  "order": 274,
+  "order": 233,
   "summary": "The full paper.",
   "words": 99
  },
@@ -3334,7 +2902,7 @@
   "file": "pages/library--aaserud.html",
   "title": "Aaserud, Niels Bohr and Confucius",
   "part": "7 Library",
-  "order": 275,
+  "order": 234,
   "summary": "An essay from the Bohr archive.",
   "words": 94
  },
@@ -3343,7 +2911,7 @@
   "file": "pages/library--ballentine.html",
   "title": "Ballentine, A meeting with Wigner, 2019",
   "part": "7 Library",
-  "order": 276,
+  "order": 235,
   "summary": "A physicist’s memory of a conversation.",
   "words": 71
  },
@@ -3352,7 +2920,7 @@
   "file": "pages/library--born.html",
   "title": "Born, Collision processes, 1926",
   "part": "7 Library",
-  "order": 277,
+  "order": 236,
   "summary": "Five pages, sent in on 25 June 1926.",
   "words": 132
  },
@@ -3361,7 +2929,7 @@
   "file": "pages/library--certified.html",
   "title": "Certified randomness on an ion processor, 2025",
   "part": "7 Library",
-  "order": 278,
+  "order": 237,
   "summary": "An experiment with a machine of 56 qubits, reached through the network.",
   "words": 161
  },
@@ -3370,16 +2938,7 @@
   "file": "pages/library--wignerwiki.html",
   "title": "Consciousness causes collapse",
   "part": "7 Library",
-  "order": 279,
-  "summary": "An encyclopaedia article.",
-  "words": 83
- },
- {
-  "slug": "library/cmb",
-  "file": "pages/library--cmb.html",
-  "title": "The cosmic microwave background",
-  "part": "7 Library",
-  "order": 280,
+  "order": 238,
   "summary": "An encyclopaedia article.",
   "words": 83
  },
@@ -3388,7 +2947,7 @@
   "file": "pages/library--counterfactual.html",
   "title": "Counterfactual definiteness",
   "part": "7 Library",
-  "order": 281,
+  "order": 239,
   "summary": "An encyclopaedia article with the reference to Peres.",
   "words": 101
  },
@@ -3397,7 +2956,7 @@
   "file": "pages/library--qbism.html",
   "title": "Fuchs and Stacey, QBism, 2016",
   "part": "7 Library",
-  "order": 282,
+  "order": 240,
   "summary": "A programme in which a quantum state is somebody’s expectation.",
   "words": 107
  },
@@ -3406,7 +2965,7 @@
   "file": "pages/library--havel.html",
   "title": "Havel, Schrödinger's concept of consciousness, 1994",
   "part": "7 Library",
-  "order": 283,
+  "order": 241,
   "summary": "An essay by a Czech computer scientist.",
   "words": 131
  },
@@ -3415,7 +2974,7 @@
   "file": "pages/library--hensen.html",
   "title": "Hensen and others, Loophole-free Bell test, 2015",
   "part": "7 Library",
-  "order": 284,
+  "order": 242,
   "summary": "The experiment at Delft with electrons 1.3 kilometres apart.",
   "words": 171
  },
@@ -3424,7 +2983,7 @@
   "file": "pages/library--homwiki.html",
   "title": "The Hong-Ou-Mandel effect",
   "part": "7 Library",
-  "order": 285,
+  "order": 243,
   "summary": "An encyclopaedia article on two photons that meet at a half silvered mirror.",
   "words": 91
  },
@@ -3433,7 +2992,7 @@
   "file": "pages/library--krips.html",
   "title": "Krips, Measurement in quantum theory, 2007",
   "part": "7 Library",
-  "order": 286,
+  "order": 244,
   "summary": "An article in the Stanford Encyclopedia.",
   "words": 97
  },
@@ -3442,25 +3001,16 @@
   "file": "pages/library--lawrence.html",
   "title": "Lawrence, Pointers, 2022",
   "part": "7 Library",
-  "order": 287,
+  "order": 245,
   "summary": "A paper with a good short history of the measurement problem.",
   "words": 126
- },
- {
-  "slug": "library/brightest",
-  "file": "pages/library--brightest.html",
-  "title": "Distances of the bright stars",
-  "part": "7 Library",
-  "order": 288,
-  "summary": "An encyclopaedia’s list.",
-  "words": 156
  },
  {
   "slug": "library/main",
   "file": "pages/library--main.html",
   "title": "Main, Research on synchronicity",
   "part": "7 Library",
-  "order": 289,
+  "order": 246,
   "summary": "A survey by a scholar of Jung.",
   "words": 74
  },
@@ -3469,7 +3019,7 @@
   "file": "pages/library--minev.html",
   "title": "Minev and others, A quantum jump mid-flight, 2019",
   "part": "7 Library",
-  "order": 290,
+  "order": 247,
   "summary": "An experiment at Yale.",
   "words": 92
  },
@@ -3478,7 +3028,7 @@
   "file": "pages/library--paulieffect.html",
   "title": "Pauli effect",
   "part": "7 Library",
-  "order": 291,
+  "order": 248,
   "summary": "An encyclopaedia article on the instruments that broke when he came in.",
   "words": 87
  },
@@ -3487,25 +3037,16 @@
   "file": "pages/library--decoherence.html",
   "title": "Quantum decoherence",
   "part": "7 Library",
-  "order": 292,
+  "order": 249,
   "summary": "An encyclopaedia article.",
   "words": 84
- },
- {
-  "slug": "library/esa1919",
-  "file": "pages/library--esa1919.html",
-  "title": "The eclipse of 1919",
-  "part": "7 Library",
-  "order": 293,
-  "summary": "A short history by the European Space Agency.",
-  "words": 87
  },
  {
   "slug": "library/schucking",
   "file": "pages/library--schucking.html",
   "title": "Schucking, on the Pauli and Jung letters, 2002",
   "part": "7 Library",
-  "order": 294,
+  "order": 250,
   "summary": "A physicist reviews the correspondence.",
   "words": 105
  },
@@ -3514,7 +3055,7 @@
   "file": "pages/library--straumann.html",
   "title": "Straumann, Einstein in 1916",
   "part": "7 Library",
-  "order": 295,
+  "order": 251,
   "summary": "An account of the paper on radiation.",
   "words": 116
  },
@@ -3523,7 +3064,7 @@
   "file": "pages/library--synch.html",
   "title": "Synchronicity",
   "part": "7 Library",
-  "order": 296,
+  "order": 252,
   "summary": "An encyclopaedia article.",
   "words": 105
  },
@@ -3532,7 +3073,7 @@
   "file": "pages/library--wheeler83.html",
   "title": "Wheeler, Law without law, 1983",
   "part": "7 Library",
-  "order": 297,
+  "order": 253,
   "summary": "A long essay in the collection on measurement that he edited with Zurek.",
   "words": 133
  },
@@ -3541,7 +3082,7 @@
   "file": "pages/library--wheeler.html",
   "title": "Wheeler, Information, physics, quantum, 1989",
   "part": "7 Library",
-  "order": 298,
+  "order": 254,
   "summary": "The paper of the phrase it from bit.",
   "words": 124
  },
@@ -3550,7 +3091,7 @@
   "file": "pages/library--zurek.html",
   "title": "Zurek, From quantum to classical, 2002",
   "part": "7 Library",
-  "order": 299,
+  "order": 255,
   "summary": "The best known essay on decoherence, revised after ten years.",
   "words": 175
  },
@@ -3559,43 +3100,25 @@
   "file": "pages/library--aipnobel.html",
   "title": "The 2025 Nobel Prize, American Institute of Physics",
   "part": "7 Library",
-  "order": 300,
+  "order": 256,
   "summary": "A page of resources.",
   "words": 122
- },
- {
-  "slug": "library/barends",
-  "file": "pages/library--barends.html",
-  "title": "Barends and others, Stray infrared light, 2011",
-  "part": "7 Library",
-  "order": 301,
-  "summary": "A laboratory report on the light that leaks into a refrigerator.",
-  "words": 107
  },
  {
   "slug": "library/josephsonwiki",
   "file": "pages/library--josephsonwiki.html",
   "title": "Brian Josephson",
   "part": "7 Library",
-  "order": 302,
+  "order": 257,
   "summary": "An encyclopaedia article.",
   "words": 77
- },
- {
-  "slug": "library/cosmic",
-  "file": "pages/library--cosmic.html",
-  "title": "Cosmic rays and qubits, 2020",
-  "part": "7 Library",
-  "order": 303,
-  "summary": "A report by the institute where the work was done.",
-  "words": 103
  },
  {
   "slug": "library/dilwiki",
   "file": "pages/library--dilwiki.html",
   "title": "Dilution refrigerator",
   "part": "7 Library",
-  "order": 304,
+  "order": 258,
   "summary": "An encyclopaedia article.",
   "words": 154
  },
@@ -3604,7 +3127,7 @@
   "file": "pages/library--ford.html",
   "title": "Ford, Fifty years of the dilution refrigerator, 2015",
   "part": "7 Library",
-  "order": 305,
+  "order": 259,
   "summary": "The memories of one who worked on the attempt that failed.",
   "words": 119
  },
@@ -3613,7 +3136,7 @@
   "file": "pages/library--calib.html",
   "title": "Calibrations of IBM machines, hour by hour",
   "part": "7 Library",
-  "order": 306,
+  "order": 260,
   "summary": "A public collection of the manufacturer’s figures.",
   "words": 195
  },
@@ -3622,7 +3145,7 @@
   "file": "pages/library--krantz.html",
   "title": "Krantz and others, A quantum engineer's guide, 2019",
   "part": "7 Library",
-  "order": 307,
+  "order": 261,
   "summary": "A textbook article for those who build the machines.",
   "words": 228
  },
@@ -3631,7 +3154,7 @@
   "file": "pages/library--mcdonald.html",
   "title": "McDonald, The Nobel laureate versus the graduate student, 2001",
   "part": "7 Library",
-  "order": 308,
+  "order": 262,
   "summary": "The story of Bardeen and Josephson.",
   "words": 91
  },
@@ -3640,7 +3163,7 @@
   "file": "pages/library--mj.html",
   "title": "MuJoCo",
   "part": "7 Library",
-  "order": 309,
+  "order": 263,
   "summary": "A program that computes how rigid bodies move and collide, free since 2022.",
   "words": 133
  },
@@ -3649,7 +3172,7 @@
   "file": "pages/library--heron.html",
   "title": "PostQuantum, IBM's Heron r3, 2025",
   "part": "7 Library",
-  "order": 310,
+  "order": 264,
   "summary": "A report on three generations of one processor.",
   "words": 157
  },
@@ -3658,7 +3181,7 @@
   "file": "pages/library--shikano.html",
   "title": "Shikano, Tamura and Raymond, Temporal correlation, 2020",
   "part": "7 Library",
-  "order": 311,
+  "order": 265,
   "summary": "The second paper.",
   "words": 112
  },
@@ -3667,7 +3190,7 @@
   "file": "pages/library--nobelcircuits.html",
   "title": "Superconducting circuits, Physics Today, 2025",
   "part": "7 Library",
-  "order": 312,
+  "order": 266,
   "summary": "A history for physicists, on the occasion of the Nobel Prize.",
   "words": 136
  },
@@ -3676,7 +3199,7 @@
   "file": "pages/library--tamura.html",
   "title": "Tamura and Shikano, Random numbers from a cloud quantum computer, 2019",
   "part": "7 Library",
-  "order": 313,
+  "order": 267,
   "summary": "A test of a machine with 20 qubits by the very circuit that we use.",
   "words": 151
  },
@@ -3685,7 +3208,7 @@
   "file": "pages/library--insidefridge.html",
   "title": "What a quantum computer looks like inside, 2026",
   "part": "7 Library",
-  "order": 314,
+  "order": 268,
   "summary": "A report for general readers with references.",
   "words": 104
  },
@@ -3694,7 +3217,7 @@
   "file": "pages/library--leanbug2.html",
   "title": "A false proof that two checkers passed, 2026",
   "part": "7 Library",
-  "order": 315,
+  "order": 269,
   "summary": "A second report.",
   "words": 86
  },
@@ -3703,7 +3226,7 @@
   "file": "pages/library--avigad.html",
   "title": "Avigad, Mathematics and the formal turn, 2023",
   "part": "7 Library",
-  "order": 316,
+  "order": 270,
   "summary": "An essay by a logician.",
   "words": 126
  },
@@ -3712,7 +3235,7 @@
   "file": "pages/library--lean4.html",
   "title": "De Moura and Ullrich, Lean 4, 2021",
   "part": "7 Library",
-  "order": 317,
+  "order": 271,
   "summary": "The paper that presents the system.",
   "words": 142
  },
@@ -3721,7 +3244,7 @@
   "file": "pages/library--fukui.html",
   "title": "Fukui, The referee was right, and so was Lean, 2026",
   "part": "7 Library",
-  "order": 318,
+  "order": 272,
   "summary": "An essay on peer review and machine proof, written within days of the events.",
   "words": 159
  },
@@ -3730,7 +3253,7 @@
   "file": "pages/library--itphistory.html",
   "title": "Harrison, Urban and Wiedijk, Interactive theorem proving, 2014",
   "part": "7 Library",
-  "order": 319,
+  "order": 273,
   "summary": "The standard history, by three who took part.",
   "words": 101
  },
@@ -3739,7 +3262,7 @@
   "file": "pages/library--leanwiki.html",
   "title": "Lean",
   "part": "7 Library",
-  "order": 320,
+  "order": 274,
   "summary": "An encyclopaedia article, kept up to date.",
   "words": 88
  },
@@ -3748,7 +3271,7 @@
   "file": "pages/library--leanrh.html",
   "title": "Verification of the Riemann hypothesis, 2026",
   "part": "7 Library",
-  "order": 321,
+  "order": 275,
   "summary": "The statement of the two organisations that look after Lean.",
   "words": 115
  },
@@ -3757,7 +3280,7 @@
   "file": "pages/library--leanbug.html",
   "title": "The kernel fault of July 2026",
   "part": "7 Library",
-  "order": 322,
+  "order": 276,
   "summary": "The report on the fault, after its chief developer.",
   "words": 100
  },
@@ -3766,7 +3289,7 @@
   "file": "pages/library--rhwiki.html",
   "title": "Riemann hypothesis",
   "part": "7 Library",
-  "order": 323,
+  "order": 277,
   "summary": "An encyclopaedia article.",
   "words": 69
  },
@@ -3775,7 +3298,7 @@
   "file": "pages/library--aiforecast.html",
   "title": "AI forecasting in 2026",
   "part": "7 Library",
-  "order": 324,
+  "order": 278,
   "summary": "A survey of eleven analyses.",
   "words": 108
  },
@@ -3784,7 +3307,7 @@
   "file": "pages/library--super.html",
   "title": "Superforecasters, 2015",
   "part": "7 Library",
-  "order": 325,
+  "order": 279,
   "summary": "A report on the tournament.",
   "words": 124
  },
@@ -3793,7 +3316,7 @@
   "file": "pages/library--brier.html",
   "title": "Brier, Verification of forecasts, 1950",
   "part": "7 Library",
-  "order": 326,
+  "order": 280,
   "summary": "Three pages from the weather bureau.",
   "words": 132
  },
@@ -3802,7 +3325,7 @@
   "file": "pages/library--epstein.html",
   "title": "Epstein, Ranked categories, 1969",
   "part": "7 Library",
-  "order": 327,
+  "order": 281,
   "summary": "The score that we use, in its first form.",
   "words": 131
  },
@@ -3811,7 +3334,7 @@
   "file": "pages/library--fisher.html",
   "title": "Fisher, The design of experiments",
   "part": "7 Library",
-  "order": 328,
+  "order": 282,
   "summary": "The book of the lady and the tea.",
   "words": 140
  },
@@ -3820,7 +3343,7 @@
   "file": "pages/library--gneiting.html",
   "title": "Gneiting and Raftery, Strictly proper scoring rules, 2005",
   "part": "7 Library",
-  "order": 329,
+  "order": 283,
   "summary": "The theory of honest scores.",
   "words": 162
  },
@@ -3829,7 +3352,7 @@
   "file": "pages/library--herodotus.html",
   "title": "Herodotus, on Croesus",
   "part": "7 Library",
-  "order": 330,
+  "order": 284,
   "summary": "Chapters 46 to 55 and 90 to 91 of the first book.",
   "words": 101
  },
@@ -3838,7 +3361,7 @@
   "file": "pages/library--lindon.html",
   "title": "Lindon and Malek, Anytime-valid inference, 2022",
   "part": "7 Library",
-  "order": 331,
+  "order": 285,
   "summary": "A paper on tests that may be watched while they run.",
   "words": 100
  },
@@ -3847,7 +3370,7 @@
   "file": "pages/library--fitzroy.html",
   "title": "FitzRoy at the Met Office",
   "part": "7 Library",
-  "order": 332,
+  "order": 286,
   "summary": "A page from the archive of the office he founded.",
   "words": 108
  },
@@ -3856,7 +3379,7 @@
   "file": "pages/library--missingtrick.html",
   "title": "Missing a trick",
   "part": "7 Library",
-  "order": 333,
+  "order": 287,
   "summary": "An article for psychologists.",
   "words": 115
  },
@@ -3865,7 +3388,7 @@
   "file": "pages/library--finley.html",
   "title": "Murphy, The Finley affair, 1996",
   "part": "7 Library",
-  "order": 334,
+  "order": 288,
   "summary": "The history of one table of four numbers.",
   "words": 153
  },
@@ -3874,7 +3397,7 @@
   "file": "pages/library--nosek.html",
   "title": "Nosek and others, The preregistration revolution, 2018",
   "part": "7 Library",
-  "order": 335,
+  "order": 289,
   "summary": "The case for saying it beforehand, by those who built the registers.",
   "words": 110
  },
@@ -3883,7 +3406,7 @@
   "file": "pages/library--fitzword.html",
   "title": "The word forecast",
   "part": "7 Library",
-  "order": 336,
+  "order": 290,
   "summary": "A note by a lexicographer.",
   "words": 103
  },
@@ -3892,7 +3415,7 @@
   "file": "pages/library--underpressure.html",
   "title": "Under pressure, 2026",
   "part": "7 Library",
-  "order": 337,
+  "order": 291,
   "summary": "A historical note by the Royal Society on its own part in the affair.",
   "words": 101
  },
@@ -3901,7 +3424,7 @@
   "file": "pages/library--tournaments.html",
   "title": "Tetlock, Mellers and others, Forecasting tournaments, 2014",
   "part": "7 Library",
-  "order": 338,
+  "order": 292,
   "summary": "The organisers’ own summary.",
   "words": 143
  },
@@ -3910,7 +3433,7 @@
   "file": "pages/library--wiseman19.html",
   "title": "Wiseman, Watt and Kornbrot, Registered reports, 2019",
   "part": "7 Library",
-  "order": 339,
+  "order": 293,
   "summary": "A look back at a journal of parapsychology.",
   "words": 104
  },
@@ -3919,7 +3442,7 @@
   "file": "pages/library--blum.html",
   "title": "Blum, Coin flipping by telephone, 1981",
   "part": "7 Library",
-  "order": 340,
+  "order": 294,
   "summary": "A short paper that founded a branch of cryptography.",
   "words": 89
  },
@@ -3928,7 +3451,7 @@
   "file": "pages/library--drand.html",
   "title": "drand",
   "part": "7 Library",
-  "order": 341,
+  "order": 295,
   "summary": "The documentation of a beacon run by many parties.",
   "words": 106
  },
@@ -3937,7 +3460,7 @@
   "file": "pages/library--ciphers.html",
   "title": "From ciphers to confidentiality",
   "part": "7 Library",
-  "order": 342,
+  "order": 296,
   "summary": "An article on how scientists hid and claimed discoveries.",
   "words": 107
  },
@@ -3946,7 +3469,7 @@
   "file": "pages/library--kelsey.html",
   "title": "Kelsey and others, A reference for randomness beacons, 2019",
   "part": "7 Library",
-  "order": 343,
+  "order": 297,
   "summary": "The specification.",
   "words": 147
  },
@@ -3955,7 +3478,7 @@
   "file": "pages/library--nistbeacon.html",
   "title": "NIST randomness beacon",
   "part": "7 Library",
-  "order": 344,
+  "order": 298,
   "summary": "The page of the American standards institute.",
   "words": 106
  },
@@ -3964,7 +3487,7 @@
   "file": "pages/library--stanford.html",
   "title": "Stanford's catalogue of the annual",
   "part": "7 Library",
-  "order": 345,
+  "order": 299,
   "summary": "The library record of the Southern Rhodesia Native Affairs Department Annual.",
   "words": 108
  },
@@ -3973,7 +3496,7 @@
   "file": "pages/library--nada.html",
   "title": "The annual online",
   "part": "7 Library",
-  "order": 346,
+  "order": 300,
   "summary": "The Online Books Page’s record of the volumes that can be read freely.",
   "words": 116
  },
@@ -3982,7 +3505,7 @@
   "file": "pages/library--ots.html",
   "title": "Todd, OpenTimestamps, 2016",
   "part": "7 Library",
-  "order": 347,
+  "order": 301,
   "summary": "The author explains his system.",
   "words": 82
  },
@@ -4056,7 +3579,7 @@
   "part": "8 Numbers and words",
   "order": 11,
   "summary": "Names of the instrument, the four tablets, the people and the powers, with who printed each form.",
-  "words": 467
+  "words": 465
  },
  {
   "slug": "glossary/oracles",

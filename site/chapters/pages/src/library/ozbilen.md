@@ -1,7 +1,7 @@
 slug: library/ozbilen
 title: Özbilen, on Tutuola, 2024
 part: 7 Library
-order: 239
+order: 198
 summary: An essay on My life in the bush of ghosts.
 ---
 

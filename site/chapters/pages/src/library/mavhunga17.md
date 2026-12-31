@@ -1,7 +1,7 @@
 slug: library/mavhunga17
 title: Mavhunga, What do science, technology and innovation mean from Africa?, 2017
 part: 7 Library
-order: 141
+order: 138
 summary: A collection of essays.
 ---
 

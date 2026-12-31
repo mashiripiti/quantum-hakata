@@ -1,7 +1,7 @@
 slug: library/mahayong
 title: Mahadevan and Yong, Probability, physics and the coin toss, 2011
 part: 7 Library
-order: 261
+order: 220
 summary: Two pages for physicists.
 ---
 

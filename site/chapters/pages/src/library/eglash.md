@@ -1,7 +1,7 @@
 slug: library/eglash
 title: Eglash, Africa in the origins of the binary code
 part: 7 Library
-order: 153
+order: 150
 summary: A short text by the author of African fractals.
 ---
 

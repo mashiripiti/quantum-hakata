@@ -1,7 +1,7 @@
 slug: library/tzara
 title: Tzara, To make a Dadaist poem, 1920
 part: 7 Library
-order: 271
+order: 230
 summary: A recipe with a newspaper and a pair of scissors.
 ---
 

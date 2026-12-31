@@ -1,7 +1,7 @@
 slug: library/storm25
 title: Storm, Meaningfulness in the I Ching, 2025
 part: 7 Library
-order: 105
+order: 104
 summary: A study with 100 participants and a random number generator.
 ---
 

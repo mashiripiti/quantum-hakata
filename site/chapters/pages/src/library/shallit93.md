@@ -1,7 +1,7 @@
 slug: library/shallit93
 title: Shallit, letter of 1993
 part: 7 Library
-order: 103
+order: 102
 summary: The correction.
 ---
 

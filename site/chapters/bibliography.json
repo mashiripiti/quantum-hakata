@@ -76,20 +76,6 @@
   "via": null,
   "note": null
  },
- "armstrong": {
-  "status": "part",
-  "text": "Armstrong, J. F. R. A. (2010). <i>Dambudzo Marechera as shamanistic doppelganger</i>. PhD thesis, University of Western Australia.",
-  "url": "https://www.academia.edu/4553473/DAMBUDZO_MARECHERA_AS_SHAMANISTIC_DOPPELGANGER_HIS_SHAMANISTIC_SENSIBILITY_IN_HIS_LIFE_AND_WORKS_Marechera_SCRAPIRON_BLUES_TRANSGRESSIVELY_CROSSING_POLITICAL_BOUNDARIES",
-  "via": null,
-  "note": "Quotes F. Veit-Wild (ed.), <i>Dambudzo Marechera: a source book on his life and work</i>, pp. 53, 54 and 221."
- },
- "arrephoros": {
-  "status": "read",
-  "text": "Arrhephoria, and Arrephoros. Wikipedia, English. After Pausanias 1.27.3 and Harpocration.",
-  "url": "https://en.wikipedia.org/wiki/Arrhephoria",
-  "via": null,
-  "note": null
- },
  "ascher": {
   "status": "part",
   "text": "Ascher, M. (1997). Malagasy <i>sikidy</i>: a case in ethnomathematics. <i>Historia Mathematica</i> 24, 376-395.",
@@ -117,13 +103,6 @@
   "url": "https://arxiv.org/abs/1903.00392",
   "via": null,
   "note": null
- },
- "barends": {
-  "status": "part",
-  "text": "Barends, R. et al. (2011). Loss and decoherence due to stray infrared light in superconducting quantum circuits. arXiv:1105.4642.",
-  "url": "https://arxiv.org/abs/1105.4642",
-  "via": null,
-  "note": "The abstract was read."
  },
  "bartos": {
   "status": "read",
@@ -181,24 +160,10 @@
   "via": null,
   "note": null
  },
- "xxiv": {
-  "status": "read",
-  "text": "Book of the 24 philosophers. Wikipedia, English.",
-  "url": "https://en.wikipedia.org/wiki/Book_of_the_24_Philosophers",
-  "via": null,
-  "note": null
- },
  "born": {
   "status": "read",
   "text": "Born, M. (1926). Zur Quantenmechanik der Stoßvorgänge. <i>Zeitschrift für Physik</i> 37, 863-867. Read in the English translation of D. H. Delphenich.",
   "url": "https://www.neo-classical-physics.info/uploads/3/0/6/5/3065888/born_-_qm_for_collisions_i.pdf",
-  "via": null,
-  "note": null
- },
- "bould": {
-  "status": "read",
-  "text": "Bould, M. (2015). African science fiction 101, and pages tagged Dambudzo Marechera.",
-  "url": "https://markbould.com/tag/dambudzo-marechera/",
   "via": null,
   "note": null
  },
@@ -215,13 +180,6 @@
   "url": "https://doi.org/10.1086/706879",
   "via": null,
   "note": "Abstract read."
- },
- "brennan": {
-  "status": "read",
-  "text": "Brennan, C. Marechera, Dambudzo 1952-1987. <i>Contemporary Black Biography</i>, Encyclopedia.com.",
-  "url": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/marechera-dambudzo-1952-1987",
-  "via": null,
-  "note": null
  },
  "josephsonwiki": {
   "status": "read",
@@ -405,20 +363,6 @@
   "via": null,
   "note": null
  },
- "cmb": {
-  "status": "part",
-  "text": "Cosmic microwave background. Wikipedia, English.",
-  "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
-  "via": null,
-  "note": null
- },
- "cosmic": {
-  "status": "read",
-  "text": "Cosmic rays may soon stymie quantum computing. MIT, 26 August 2020. On Vepsäläinen, A. P. et al., <i>Nature</i>.",
-  "url": "https://physics.mit.edu/news/cosmic-rays-may-soon-stymie-quantum-computing/",
-  "via": null,
-  "note": null
- },
  "costanza": {
   "status": "read",
   "text": "Costanza, S. (2023). Venus and astragals. <i>I quaderni del ramo d'oro on-line</i> 15, 21-42.",
@@ -482,20 +426,6 @@
   "via": null,
   "note": null
  },
- "mg15": {
-  "status": "read",
-  "text": "Dambudzo Marechera: Africa's literary doppelgänger. <i>Mail &amp; Guardian</i>, 9 April 2015.",
-  "url": "https://mg.co.za/friday/2015-04-09-dambudzo-marechera-africa-s-literary-doppelganger/",
-  "via": null,
-  "note": null
- },
- "mg21": {
-  "status": "read",
-  "text": "Dambudzo Marechera: the biggest tree in the savannah. <i>Mail &amp; Guardian</i>, 7 October 2021.",
-  "url": "https://mg.co.za/friday/2021-10-07-dambudzo-marechera-the-biggest-tree-in-the-savannah/",
-  "via": null,
-  "note": null
- },
  "danley": {
   "status": "part",
   "text": "Danley, L. (2026). African spiritual-mathematical ways of knowing in Binti: an Afrocentric epistemological reading. <i>Imhotep</i> 1 (1).",
@@ -514,13 +444,6 @@
   "status": "read",
   "text": "de Moura, L. and Ullrich, S. (2021). The Lean 4 theorem prover and programming language. <i>Automated Deduction, CADE 28</i>.",
   "url": "https://lean-lang.org/papers/lean4.pdf",
-  "via": null,
-  "note": null
- },
- "decker": {
-  "status": "read",
-  "text": "Decker, M. (2020). Article on Marechera and <i>The house of hunger</i>. <i>ariel</i> 51 (1), 131-163.",
-  "url": "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/43130/53831",
   "via": null,
   "note": null
  },
@@ -734,13 +657,6 @@
   "via": null,
   "note": "Not refereed."
  },
- "gagiano": {
-  "status": "read",
-  "text": "Gagiano, A. (2002). Marecheran postmodernism: mocking the bad joke of \"African modernity\". <i>Journal of Literary Studies</i> 18 (1-2), 61-84.",
-  "url": "https://unisapressjournals.co.za/index.php/jls/article/download/12734/6282/64278",
-  "via": null,
-  "note": "Quotes Marechera from Veit-Wild's source book of 1992."
- },
  "gelfand59": {
   "status": "part",
   "text": "Gelfand, M. (1959). <i>Shona Ritual, with Special Reference to the Chaminuka Cult</i>. Juta, Cape Town; pp. 111-124.",
@@ -797,13 +713,6 @@
   "via": null,
   "note": null
  },
- "renehan": {
-  "status": "read",
-  "text": "Gilleland, M. (2017). Let the die be cast. <i>Laudator Temporis Acti</i>, 5 December. Collects Plutarch, <i>Caesar</i> 32 and <i>Pompey</i> 60, Suetonius, and Menander, fragment 59 Koerte, after R. Renehan (1969).",
-  "url": "https://laudatortemporisacti.blogspot.com/2017/12/let-die-be-cast.html",
-  "via": null,
-  "note": null
- },
  "gneiting": {
   "status": "read",
   "text": "Gneiting, T. and Raftery, A. E. (2005). Strictly proper scoring rules, prediction, and estimation. Technical Report 463R, Department of Statistics, University of Washington; published in 2007 in the <i>Journal of the American Statistical Association</i> 102.",
@@ -846,13 +755,6 @@
   "via": null,
   "note": null
  },
- "greatzim": {
-  "status": "read",
-  "text": "Great Zimbabwe. Wikipedia, English.",
-  "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
-  "via": null,
-  "note": null
- },
  "guinn": {
   "status": "read",
   "text": "Guinn, J. The statistics of the I Ching. <i>Gathering 4 Gardner</i>, exchange book 15.",
@@ -892,13 +794,6 @@
   "status": "read",
   "text": "Herodotus, <i>Histories</i>, book 1, chapters 46-55 and 90-91. Loeb edition, 1920.",
   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1B*.html",
-  "via": null,
-  "note": null
- },
- "battus": {
-  "status": "read",
-  "text": "Herodotus. <i>Histories</i> 4.155. Translated by G. C. Macaulay.",
-  "url": "https://lexundria.com/hdt/4.155/mcly",
   "via": null,
   "note": null
  },
@@ -1014,13 +909,6 @@
   "via": null,
   "note": null
  },
- "josephnjuzu": {
-  "status": "part",
-  "text": "Joseph, C. (2022). <i>Of water and water spirits in Southern African literature</i>. Thesis, University of the Witwatersrand, Johannesburg.",
-  "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/f0b42a5a-d43c-4276-95c6-8b63c7352469/content",
-  "via": null,
-  "note": null
- },
  "santosbio": {
   "status": "read",
   "text": "João dos Santos. <i>Catholic Encyclopedia</i>.",
@@ -1034,13 +922,6 @@
   "url": "https://www.kalanga.org",
   "via": null,
   "note": null
- },
- "keefer": {
-  "status": "read",
-  "text": "Keefer, M. The world turned inside out: revolutions of the infinite sphere from Hermes to Pascal.",
-  "url": "https://michael-keefer.squarespace.com/blog/2015/9/10/the-world-turned-inside-out-revolutions-of-the-infinite-sphere-from-hermes-to-pascal",
-  "via": null,
-  "note": "Quotes Bruno after J. Lindsay's translation, pp. 137 and 139, and Borges after <i>Labyrinths</i>, p. 227."
  },
  "keller": {
   "status": "via",
@@ -1203,13 +1084,6 @@
   "via": null,
   "note": null
  },
- "slowglass": {
-  "status": "read",
-  "text": "Light of other days (B. Shaw, <i>Analog</i>, August 1966). Wikipedia, English.",
-  "url": "https://en.wikipedia.org/wiki/Light_of_Other_Days",
-  "via": null,
-  "note": null
- },
  "lindfors": {
   "status": "read",
   "text": "Lindfors, B. Amos Tutuola's television-handed ghostess. <i>ARIEL</i>, 69-77.",
@@ -1230,13 +1104,6 @@
   "url": "https://en.wikipedia.org/wiki/Lingqijing",
   "via": null,
   "note": null
- },
- "brightest": {
-  "status": "read",
-  "text": "List of brightest stars. Wikipedia, English.",
-  "url": "https://en.wikipedia.org/wiki/List_of_brightest_stars",
-  "via": null,
-  "note": "Distances only. The article on Rigel gives 848 light-years, give or take 65, from the Hipparcos satellite."
  },
  "lovelace": {
   "status": "read",
@@ -1301,68 +1168,12 @@
   "via": null,
   "note": null
  },
- "marehun": {
-  "status": "part",
-  "text": "Marechera, D. (1978). <i>The house of hunger</i>. Heinemann, London. Two later scans.",
-  "url": "https://archive.org/details/houseofhungernov0000mare",
-  "via": null,
-  "note": "Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page. Protista is known here through Veit-Wild and Joseph as well."
- },
  "maresun": {
   "status": "part",
   "text": "Marechera, D. (1980). <i>Black sunlight</i>. Heinemann, London, 117 pages. New edition Penguin, Johannesburg, 2009, 134 pages.",
   "url": "https://archive.org/details/blacksunlight0000mare",
   "via": null,
   "note": "Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page. Page numbers from Pordzik (2009) and Vambe (1980)."
- },
- "marelec": {
-  "status": "read",
-  "text": "Marechera, D. (1987). The African writer's experience of European literature. <i>Zambezia</i> 14 (2), 99-105.",
-  "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol14n2%2Fjuz014002003.pdf",
-  "via": null,
-  "note": "Page numbers from the running heads of a scan; they may be one out."
- },
- "mareins": {
-  "status": "part",
-  "text": "Marechera, D. (1990). <i>The black insider</i>. Edited by F. Veit-Wild. Baobab, Harare. Written in 1978.",
-  "url": "https://archive.org/details/blackinsider00mare",
-  "via": null,
-  "note": "Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page. Other pages from Pordzik and Pattison."
- },
- "marepovo": {
-  "status": "read",
-  "text": "Marechera, D. (1992). Oracle of the povo. In <i>Cemetery of mind</i>. Baobab, Harare. Online at Poetry International, with an editor's note; compared with a second copy at PoemHunter.",
-  "url": "https://poetryinternationalweb.org/pi/site/poem/item/5858/auto/0/ORACLE-OF-THE-POVO",
-  "via": null,
-  "note": null
- },
- "marepenguin": {
-  "status": "part",
-  "text": "Marechera, D. (2022). <i>The house of hunger</i>. Penguin Classics, London. The publisher's free sample: introduction and the first pages of An interview with himself.",
-  "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241544259/9780241544259-sample.pdf",
-  "via": null,
-  "note": "The introduction, pp. vii-viii, and the interview, pp. 1-4, were read."
- },
- "maredracula": {
-  "status": "read",
-  "text": "Marechera, D. Comrade Dracula joins the revolution: a wedding of minds. Online at Poetry International and <i>Brittle Paper</i>, 5 July 2013.",
-  "url": "https://brittlepaper.com/2013/07/comrade-dracula-joins-revolution-wedding-minds-dambudzo-marechera/",
-  "via": null,
-  "note": null
- },
- "marebettina": {
-  "status": "read",
-  "text": "Marechera, D. For Bettina, a Tuesday prologue. PoemHunter.",
-  "url": "https://www.poemhunter.com/poem/for-bettina-a-tuesday-prologue/",
-  "via": null,
-  "note": "Not compared with a printed edition."
- },
- "mareshock": {
-  "status": "read",
-  "text": "Marechera, D. Shock: for Bettina. PoemHunter.",
-  "url": "https://www.poemhunter.com/poem/shock-for-bettina/",
-  "via": null,
-  "note": "Not compared with a printed edition."
  },
  "masoga": {
   "status": "read",
@@ -1396,20 +1207,6 @@
   "status": "read",
   "text": "Medieval Africa: the Kilwa coins of Sultan al-Hasan ibn Sulayman in their historical context. CoinTalk. With references to Walker (1936), Freeman-Grenville and Chittick.",
   "url": "https://www.cointalk.com/threads/medieval-africa-the-kilwa-coins-of-sultan-al-%E1%B8%A4asan-ibn-sulaym%C4%81n-in-their-historical-context.361280/",
-  "via": null,
-  "note": null
- },
- "menander": {
-  "status": "read",
-  "text": "Menander, <i>Monostichoi</i> 726, in Cicero, <i>Letters to Atticus</i> 1.12.1. Database of code-switching in Roman literature, University of Cambridge.",
-  "url": "https://csrl.classics.cam.ac.uk/detail.php?id=790",
-  "via": null,
-  "note": null
- },
- "wikimenander": {
-  "status": "read",
-  "text": "Menander. Wikipedia, English.",
-  "url": "https://en.wikipedia.org/wiki/Menander",
   "via": null,
   "note": null
  },
@@ -1454,27 +1251,6 @@
   "url": "https://scispace.com/pdf/divination-expressed-through-poetry-the-divinatory-poems-of-508tkzprv8.pdf",
   "via": null,
   "note": null
- },
- "florio": {
-  "status": "read",
-  "text": "Montaigne, M. de. <i>Essayes</i>. Translated by J. Florio (1603). Book I, 33. Renascence Editions.",
-  "url": "https://www.luminarium.org/renascence-editions/montaigne/1xxxiii.htm",
-  "via": null,
-  "note": null
- },
- "cotton": {
-  "status": "read",
-  "text": "Montaigne, M. de. <i>Essays</i>. Translated by C. Cotton (1685), revised by W. C. Hazlitt (1877). Book I, 33, and book II, 28, with the Greek and Latin.",
-  "url": "https://hyperessays.net/essays/where-reason-goes-fortune-often-goes-too/",
-  "via": null,
-  "note": null
- },
- "frame": {
-  "status": "part",
-  "text": "Montaigne, M. de. <i>The complete essays of Montaigne</i>. Translated by D. M. Frame. Stanford University Press, Stanford, 1958. Book I, 34, and book II, 28.",
-  "url": "https://archive.org/details/completeessaysof00mont",
-  "via": null,
-  "note": "Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page."
  },
  "moonsamy": {
   "status": "read",
@@ -1574,20 +1350,6 @@
   "via": null,
   "note": null
  },
- "mushaka": {
-  "status": "part",
-  "text": "Mushakavanhu, T. (2019). On the death and grave of Marechera, with T. Muchuri. Ugly Duckling Presse, New York.",
-  "url": "https://uglyducklingpresse.org/wp-content/uploads/2019/12/978-1-946433-60-2-Mushakavanhu.pdf",
-  "via": null,
-  "note": "The title was not shown in the part that was read."
- },
- "mushava": {
-  "status": "read",
-  "text": "Mushava, O. (2021). When Dambudzo Marechera met Aaron Chiundura Moyo: a brief history of Zimbabwe's language wars. <i>Brittle Paper</i>, November.",
-  "url": "https://brittlepaper.com/2021/11/when-dambudzo-marechera-met-aaron-chiundura-moyo-a-brief-history-of-zimbabwes-language-wars-onai-mushava-essay/",
-  "via": null,
-  "note": "Quotes interviews without naming them all."
- },
  "cagewiki": {
   "status": "read",
   "text": "Music of Changes. Wikipedia, English.",
@@ -1599,13 +1361,6 @@
   "status": "read",
   "text": "Ngaboh-Smart, F. (1997/98). Science and the re-representation of African identity in <i>Major Gentl and the Achimota wars</i>. <i>Connotations</i> 7 (1).",
   "url": "https://www.connotations.de/wp-content/uploads/2017/07/ngaboh-smart00701.pdf",
-  "via": null,
-  "note": null
- },
- "nicholls": {
-  "status": "read",
-  "text": "Nicholls, B. (2013). Postcolonial narcissism, cryptopolitics, and hypnocritique: Dambudzo Marechera's <i>The house of hunger</i>. <i>Postcolonial Text</i> 8 (2).",
-  "url": "https://www.postcolonial.org/index.php/pct/article/download/1715/1561",
   "via": null,
   "note": null
  },
@@ -1679,13 +1434,6 @@
   "via": null,
   "note": "By practitioners. Five sixths of the text was read."
  },
- "pattison": {
-  "status": "part",
-  "text": "Pattison, D. (1998). <i>From Rhodesia to Zimbabwe via Oxford and London: a study of the career of Dambudzo Marechera</i>. PhD thesis, University of Hull.",
-  "url": "https://hull-repository.worktribe.com/OutputFile/4210602",
-  "via": null,
-  "note": null
- },
  "paulieffect": {
   "status": "read",
   "text": "Pauli effect. Wikipedia, English. With references to the biographies by C. P. Enz and the published letters.",
@@ -1699,20 +1447,6 @@
   "url": "https://roger-pearse.com/weblog/2021/07/07/throwing-dice-to-generate-oracles-in-roman-times/",
   "via": null,
   "note": "After F. Graf, and Pausanias on Bura."
- },
- "plutarch": {
-  "status": "part",
-  "text": "Plutarch. On tranquillity of mind, 5 and 6 (<i>Moralia</i> 467). Translated by W. C. Helmbold.",
-  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_tranquillitate_animi*.html",
-  "via": null,
-  "note": null
- },
- "pordzik": {
-  "status": "read",
-  "text": "Pordzik, R. (2012). Not in the African image: utopia, dystopia and the politics of destructive excess in the novels of Dambudzo Marechera. <i>Spaces of Utopia</i>, second series, 1, 18-33.",
-  "url": "https://ler.letras.up.pt/uploads/ficheiros/10635.pdf",
-  "via": null,
-  "note": null
  },
  "mutapawar": {
   "status": "read",
@@ -1777,20 +1511,6 @@
   "via": null,
   "note": "Used only for the sentences of Borges that it quotes."
  },
- "readingm": {
-  "status": "part",
-  "text": "<i>Reading Marechera</i>. Essays by several hands.",
-  "url": "https://archive.org/details/readingmarechera0000unse",
-  "via": null,
-  "note": "Five short passages, read as snippets in the public full-text search of the Internet Archive."
- },
- "esa1919": {
-  "status": "read",
-  "text": "Relativity and the 1919 eclipse. European Space Agency.",
-  "url": "https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse",
-  "via": null,
-  "note": null
- },
  "resane": {
   "status": "read",
   "text": "Resane, K. T. (2025). John Mbiti: an African theologian fifty years and beyond. <i>Verbum et Ecclesia</i>.",
@@ -1818,13 +1538,6 @@
   "url": "https://arxiv.org/abs/1302.3925",
   "via": null,
   "note": null
- },
- "robertson": {
-  "status": "part",
-  "text": "Robertson, J. M. (1909). <i>Montaigne and Shakspere</i>. Project Gutenberg.",
-  "url": "https://www.gutenberg.org/files/25535/25535-h/25535-h.htm",
-  "via": null,
-  "note": "The remark of 1885 is recalled there."
  },
  "robinson": {
   "status": "part",
@@ -1865,20 +1578,6 @@
   "status": "read",
   "text": "Schucking, E. (2002). Review of C. A. Meier (ed.), <i>Atom and archetype: the Pauli/Jung letters, 1932-1958</i>. <i>Physics Today</i> 55 (9), 62.",
   "url": "https://physicstoday.aip.org/reviews/atom-and-archetype-the-pauli-jung-letters-1932-1958",
-  "via": null,
-  "note": null
- },
- "lindahall": {
-  "status": "read",
-  "text": "Scientist of the day: Jorge Luis Borges. Linda Hall Library, Kansas City.",
-  "url": "https://lindahall.org/jorge-luis-borges",
-  "via": null,
-  "note": null
- },
- "hamlet": {
-  "status": "part",
-  "text": "Shakespeare, W. <i>Hamlet</i>, act 5, scene 2. Folger Shakespeare Library.",
-  "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/read/5/2",
   "via": null,
   "note": null
  },
@@ -2176,13 +1875,6 @@
   "via": null,
   "note": null
  },
- "vambe": {
-  "status": "read",
-  "text": "Vambe, M. T. (2000). Dambudzo Marechera's <i>Black sunlight</i>: carnivalesque and the subversion of nationalist discourse of resistance in Zimbabwean literature. <i>Journal of Literary Studies</i> 16 (3-4).",
-  "url": "https://unisapressjournals.co.za/index.php/jls/article/download/12389/6102/62261",
-  "via": null,
-  "note": null
- },
  "vb91": {
   "status": "read",
   "text": "van Binsbergen, W. (1991). Becoming a sangoma: religious anthropological field-work in Francistown, Botswana. <i>Journal of Religion in Africa</i> 21 (4), 309-344.",
@@ -2231,20 +1923,6 @@
   "url": "http://m.quest-journal.net/shikanda/topicalities/Sangoma_Science_version_Juli_2021.pdf",
   "via": null,
   "note": "The preface and the introduction were read, to about p. 40."
- },
- "veitbul": {
-  "status": "read",
-  "text": "Veit-Wild, F. (1987). Words as bullets: the writings of Dambudzo Marechera. <i>Zambezia</i> 14 (2), 113-120.",
-  "url": "https://pdfproc.lib.msu.edu/?file=%2FDMC%2FAfrican+Journals%2Fpdfs%2FJournal+of+the+University+of+Zimbabwe%2Fvol14n2%2Fjuz014002004.pdf",
-  "via": null,
-  "note": null
- },
- "vwsource": {
-  "status": "part",
-  "text": "Veit-Wild, F. (ed.) (2004). <i>Dambudzo Marechera: a source book on his life and work</i>. Africa World Press, Trenton. First edition 1992.",
-  "url": "https://archive.org/details/dambudzomarecher0000flor",
-  "via": null,
-  "note": "One sentence, read as a snippet in the public full-text search of the Internet Archive."
  },
  "ernie": {
   "status": "read",

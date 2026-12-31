@@ -1,7 +1,7 @@
 slug: library/golem
 title: Golem XIV
 part: 7 Library
-order: 186
+order: 174
 summary: An encyclopaedia article on Lem's book.
 ---
 

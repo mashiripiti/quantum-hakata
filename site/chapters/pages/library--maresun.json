@@ -3,9 +3,9 @@
  "file": "pages/library--maresun.html",
  "title": "Marechera, Black sunlight, 1980",
  "part": "7 Library",
- "order": 199,
+ "order": 183,
  "summary": "The second book of Dambudzo Marechera, banned for a time in Zimbabwe.",
- "words": 313,
+ "words": 156,
  "headings": [
   {
    "level": 3,
@@ -32,10 +32,7 @@
   "maresun"
  ],
  "links": [
-  "ideas/double",
-  "ideas/impossible-professor",
-  "ideas/language",
-  "ideas/marechera"
+  "ideas/impossible-professor"
  ],
  "figures": [],
  "tables": 0,

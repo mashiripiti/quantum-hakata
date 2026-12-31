@@ -1,7 +1,7 @@
 slug: library/yutwiki
 title: Yunnori
 part: 7 Library
-order: 87
+order: 86
 summary: An encyclopaedia article on the Korean game.
 ---
 

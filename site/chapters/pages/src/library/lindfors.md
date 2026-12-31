@@ -1,7 +1,7 @@
 slug: library/lindfors
 title: Lindfors, on Tutuola's television hand
 part: 7 Library
-order: 197
+order: 182
 summary: An article on where the ghostess got her hand.
 ---
 
