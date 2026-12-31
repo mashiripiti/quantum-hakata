@@ -1,0 +1,53 @@
+{
+ "slug": "falls/mitengwe",
+ "file": "pages/falls--mitengwe.html",
+ "title": "Mitengwe: what is tied together",
+ "part": "2 The sixteen falls",
+ "order": 4,
+ "summary": "The two young ones. Skirts, a knot, apron strings, the sling that carries a child, and the same knot turned to harm.",
+ "words": 519,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "read-when-it-did-not-fall",
+   "text": "Read when it did not fall"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "the-sexes-trade-places",
+   "text": "The sexes trade places"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner"
+ ],
+ "links": [
+  "falls/mbizimbili",
+  "falls/ntagwana",
+  "falls/kwaga",
+  "falls/ntakwala",
+  "falls/lumwe",
+  "ch6",
+  "ch3"
+ ],
+ "figures": [
+  "sixteen/fall-04.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "How the harmful and the kindly sense are told apart in practice is not described."
+ ],
+ "data": []
+}

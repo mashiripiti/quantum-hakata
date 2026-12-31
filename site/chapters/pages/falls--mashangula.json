@@ -1,0 +1,56 @@
+{
+ "slug": "falls/mashangula",
+ "file": "pages/falls--mashangula.html",
+ "title": "Mashangula: the fall in which nothing speaks",
+ "part": "2 The sixteen falls",
+ "order": 1,
+ "summary": "All four tablets lie closed. A pile of sleeping mats, the sweepings of a floor, dust and wind: the only fall whose name says that nothing has been said.",
+ "words": 587,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "absent-and-used",
+   "text": "Absent, and used"
+  },
+  {
+   "level": 3,
+   "id": "for-this-study",
+   "text": "For this study"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner",
+  "vb96"
+ ],
+ "links": [
+  "falls/mbunga",
+  "falls/chilume",
+  "falls/kwami",
+  "falls/lumwe",
+  "falls/ntakwala",
+  "ch6",
+  "falls",
+  "method/throw"
+ ],
+ "figures": [
+  "sixteen/fall-01.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The root of the name is not known to us.",
+  "Whether a diviner throws again after it, by rule, is not reported."
+ ],
+ "data": []
+}

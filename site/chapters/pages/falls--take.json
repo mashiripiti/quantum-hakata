@@ -1,0 +1,54 @@
+{
+ "slug": "falls/take",
+ "file": "pages/falls--take.html",
+ "title": "Take: the shoe",
+ "part": "2 The sixteen falls",
+ "order": 7,
+ "summary": "The old woman and the young man. The client knows already. A fall that hands the question back, and a word that a dictionary helps to explain.",
+ "words": 505,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "a-shoe-and-a-joint",
+   "text": "A shoe and a joint"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "what-it-says-to-an-experimenter",
+   "text": "What it says to an experimenter"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner",
+  "kalangadict"
+ ],
+ "links": [
+  "falls/mpululu",
+  "falls/vuba",
+  "falls/lumwe",
+  "falls/kwami",
+  "falls/kwaga",
+  "ch6"
+ ],
+ "figures": [
+  "sixteen/fall-07.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "No praise is printed for this fall in Werbner.",
+  "That the shoe is older than the joint is our inference from a dictionary."
+ ],
+ "data": []
+}

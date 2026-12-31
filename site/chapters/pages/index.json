@@ -60,7 +60,7 @@
   "part": "0 Ideas",
   "order": 7,
   "summary": "Pauli and his dreams, Bohr and his coat of arms, Schrödinger and the one mind, Wheeler’s twenty questions, Wigner and what he took back. What each said, when, and what physics has kept.",
-  "words": 2122
+  "words": 2198
  },
  {
   "slug": "ideas/computer-magic",
@@ -241,5 +241,158 @@
   "order": 16,
   "summary": "All rejected choices in one table, with the reason and the condition under which the other choice would have been the better one.",
   "words": 683
+ },
+ {
+  "slug": "falls",
+  "file": "pages/falls.html",
+  "title": "The sixteen falls as a system",
+  "part": "2 The sixteen falls",
+  "order": 0,
+  "summary": "Sixteen names for everything that four tablets can do. How the falls are paired with their opposites, how diviners read the ones that did not come, how much of a session is owed to luck, and a door to a page for each.",
+  "words": 1243
+ },
+ {
+  "slug": "falls/mashangula",
+  "file": "pages/falls--mashangula.html",
+  "title": "Mashangula: the fall in which nothing speaks",
+  "part": "2 The sixteen falls",
+  "order": 1,
+  "summary": "All four tablets lie closed. A pile of sleeping mats, the sweepings of a floor, dust and wind: the only fall whose name says that nothing has been said.",
+  "words": 587
+ },
+ {
+  "slug": "falls/ntakwala",
+  "file": "pages/falls--ntakwala.html",
+  "title": "Ntakwala: bright, and out of breath",
+  "part": "2 The sixteen falls",
+  "order": 2,
+  "summary": "The young woman alone. In one town a gaudy interlaced design, in the other a panting like that of a dog digging. The two lists agree on the name and on nothing else.",
+  "words": 555
+ },
+ {
+  "slug": "falls/lumwe",
+  "file": "pages/falls--lumwe.html",
+  "title": "Lumwe: the little tongue",
+  "part": "2 The sixteen falls",
+  "order": 3,
+  "summary": "The young man alone, and with him speech, doubt, decision and free will. Among the Western Kalanga it is the click of the tongue that means: we shall see.",
+  "words": 533
+ },
+ {
+  "slug": "falls/mitengwe",
+  "file": "pages/falls--mitengwe.html",
+  "title": "Mitengwe: what is tied together",
+  "part": "2 The sixteen falls",
+  "order": 4,
+  "summary": "The two young ones. Skirts, a knot, apron strings, the sling that carries a child, and the same knot turned to harm.",
+  "words": 519
+ },
+ {
+  "slug": "falls/kwami",
+  "file": "pages/falls--kwami.html",
+  "title": "Kwami: the house that stands",
+  "part": "2 The sixteen falls",
+  "order": 5,
+  "summary": "Kwami alone. What lasts, in both Kalanga records: house, stone, eye, endurance. For one Shona witness of 1918 it is death.",
+  "words": 569
+ },
+ {
+  "slug": "falls/mbango",
+  "file": "pages/falls--mbango.html",
+  "title": "Mbango: the post and the hearth",
+  "part": "2 The sixteen falls",
+  "order": 6,
+  "summary": "The two women lie open: fence post, home, dust, womb. The fall about whose proper name the diviners themselves were at odds.",
+  "words": 548
+ },
+ {
+  "slug": "falls/take",
+  "file": "pages/falls--take.html",
+  "title": "Take: the shoe",
+  "part": "2 The sixteen falls",
+  "order": 7,
+  "summary": "The old woman and the young man. The client knows already. A fall that hands the question back, and a word that a dictionary helps to explain.",
+  "words": 505
+ },
+ {
+  "slug": "falls/kwaga",
+  "file": "pages/falls--kwaga.html",
+  "title": "Kwaga: what was accepted",
+  "part": "2 The sixteen falls",
+  "order": 8,
+  "summary": "Three speak and the old man is silent. The harm came in through an open hand: a gift, a dish, a stab. Among the Western Kalanga: share with those you were born with.",
+  "words": 515
+ },
+ {
+  "slug": "falls/chilume",
+  "file": "pages/falls--chilume.html",
+  "title": "Chilume: the spear",
+  "part": "2 The sixteen falls",
+  "order": 9,
+  "summary": "The old man alone. Maleness, a spear, an axe, sorcery. Two Shona witnesses, sixty-six years apart, call the same fall the best of luck and an evil omen.",
+  "words": 539
+ },
+ {
+  "slug": "falls/mpululu",
+  "file": "pages/falls--mpululu.html",
+  "title": "Mpululu: the cry of joy and of mourning",
+  "part": "2 The sixteen falls",
+  "order": 10,
+  "summary": "The old man and the young woman. In one list ululation, the cry at weddings and burials. In the other, a name that no other list has: tagging after, unburdening the heart.",
+  "words": 518
+ },
+ {
+  "slug": "falls/zvibili",
+  "file": "pages/falls--zvibili.html",
+  "title": "Zvibili: two men and a road",
+  "part": "2 The sixteen falls",
+  "order": 11,
+  "summary": "The best recorded of the sixteen, found in three sources over seventy-seven years and in two languages: a pair in motion, a father and a son, two feet that come by night.",
+  "words": 543
+ },
+ {
+  "slug": "falls/ntagwana",
+  "file": "pages/falls--ntagwana.html",
+  "title": "Ntagwana: the father's sister",
+  "part": "2 The sixteen falls",
+  "order": 12,
+  "summary": "All but Kwami. Plain speaking, in time and in place, by the one relative who is allowed to. Or, among the Western Kalanga, fatigue, and bed bugs.",
+  "words": 521
+ },
+ {
+  "slug": "falls/mbizimbili",
+  "file": "pages/falls--mbizimbili.html",
+  "title": "Mbizimbili: side by side, as in a grave",
+  "part": "2 The sixteen falls",
+  "order": 13,
+  "summary": "The two elders. In Francistown the person is dead. In the west, two stallions, two rocks, two males who must not see each other. In a Shona proverb, two old men who have the crocodile.",
+  "words": 596
+ },
+ {
+  "slug": "falls/kulela",
+  "file": "pages/falls--kulela.html",
+  "title": "Ku-lela: power",
+  "part": "2 The sixteen falls",
+  "order": 14,
+  "summary": "All but the young man. To overpower, to rule, to own by right. In the west a child bawls, and a thing is left hanging.",
+  "words": 509
+ },
+ {
+  "slug": "falls/vuba",
+  "file": "pages/falls--vuba.html",
+  "title": "Vuba: the bellows",
+  "part": "2 The sixteen falls",
+  "order": 15,
+  "summary": "All but the young woman. Heat, mixture, a heart that burns with wanting, sacrifice, to find. A name that kept its fire when it moved from one fall to another.",
+  "words": 555
+ },
+ {
+  "slug": "falls/mbunga",
+  "file": "pages/falls--mbunga.html",
+  "title": "Mbunga: everybody is here",
+  "part": "2 The sixteen falls",
+  "order": 16,
+  "summary": "All four open. A meeting, a collection, people coming together. The one fall on which the two lists share neither the name nor the sense, and the best argument for a link with the Arabic art of sand.",
+  "words": 573
  }
 ]

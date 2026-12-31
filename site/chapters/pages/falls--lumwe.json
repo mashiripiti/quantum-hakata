@@ -1,0 +1,60 @@
+{
+ "slug": "falls/lumwe",
+ "file": "pages/falls--lumwe.html",
+ "title": "Lumwe: the little tongue",
+ "part": "2 The sixteen falls",
+ "order": 3,
+ "summary": "The young man alone, and with him speech, doubt, decision and free will. Among the Western Kalanga it is the click of the tongue that means: we shall see.",
+ "words": 533,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "in-a-consultation",
+   "text": "In a consultation"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "a-likeness-further-off",
+   "text": "A likeness further off"
+  },
+  {
+   "level": 3,
+   "id": "for-this-study",
+   "text": "For this study"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner",
+  "vb96"
+ ],
+ "links": [
+  "falls/kulela",
+  "falls/zvibili",
+  "falls/take",
+  "falls/mashangula",
+  "falls/mitengwe",
+  "ch6",
+  "falls"
+ ],
+ "figures": [
+  "sixteen/fall-03.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "In a Shona set there is no Lumwe. The place is taken by Chirume, whose own sense, maleness, is quite another.",
+  "Van Binsbergen gives the bodily sense with a question mark."
+ ],
+ "data": []
+}

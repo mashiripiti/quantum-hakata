@@ -1,0 +1,60 @@
+{
+ "slug": "falls/mbunga",
+ "file": "pages/falls--mbunga.html",
+ "title": "Mbunga: everybody is here",
+ "part": "2 The sixteen falls",
+ "order": 16,
+ "summary": "All four open. A meeting, a collection, people coming together. The one fall on which the two lists share neither the name nor the sense, and the best argument for a link with the Arabic art of sand.",
+ "words": 573,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "tower",
+   "text": "Tower"
+  },
+  {
+   "level": 3,
+   "id": "the-gathering-in-the-sand",
+   "text": "The gathering in the sand"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "for-this-study",
+   "text": "For this study"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner",
+  "kalangadict",
+  "vb96"
+ ],
+ "links": [
+  "falls/mashangula",
+  "falls/kwaga",
+  "falls/ntagwana",
+  "falls/kulela",
+  "falls/vuba",
+  "ch6",
+  "ch5"
+ ],
+ "figures": [
+  "sixteen/fall-16.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The praise of the guinea fowl and the genet is a riddle to us as well."
+ ],
+ "data": []
+}

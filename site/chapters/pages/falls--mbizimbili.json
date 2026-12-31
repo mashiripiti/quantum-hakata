@@ -1,0 +1,64 @@
+{
+ "slug": "falls/mbizimbili",
+ "file": "pages/falls--mbizimbili.html",
+ "title": "Mbizimbili: side by side, as in a grave",
+ "part": "2 The sixteen falls",
+ "order": 13,
+ "summary": "The two elders. In Francistown the person is dead. In the west, two stallions, two rocks, two males who must not see each other. In a Shona proverb, two old men who have the crocodile.",
+ "words": 596,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "two-stallions",
+   "text": "Two stallions"
+  },
+  {
+   "level": 3,
+   "id": "a-shona-proverb",
+   "text": "A Shona proverb"
+  },
+  {
+   "level": 3,
+   "id": "in-a-consultation",
+   "text": "In a consultation"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "how-a-fall-like-this-ought-to-be-shown",
+   "text": "How a fall like this ought to be shown"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner",
+  "bird"
+ ],
+ "links": [
+  "falls/mitengwe",
+  "falls/kwami",
+  "falls/chilume",
+  "falls/vuba",
+  "falls/kulela",
+  "ch6",
+  "ch2"
+ ],
+ "figures": [
+  "sixteen/fall-13.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The Shona proverb is known from one modern book and seems to be misprinted there."
+ ],
+ "data": []
+}

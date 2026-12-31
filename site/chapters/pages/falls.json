@@ -1,0 +1,85 @@
+{
+ "slug": "falls",
+ "file": "pages/falls.html",
+ "title": "The sixteen falls as a system",
+ "part": "2 The sixteen falls",
+ "order": 0,
+ "summary": "Sixteen names for everything that four tablets can do. How the falls are paired with their opposites, how diviners read the ones that did not come, how much of a session is owed to luck, and a door to a page for each.",
+ "words": 1243,
+ "headings": [
+  {
+   "level": 3,
+   "id": "sixteen-doors",
+   "text": "Sixteen doors"
+  },
+  {
+   "level": 3,
+   "id": "the-eight-pairs",
+   "text": "The eight pairs"
+  },
+  {
+   "level": 3,
+   "id": "the-falls-that-did-not-come",
+   "text": "The falls that did not come"
+  },
+  {
+   "level": 4,
+   "id": "how-strong-is-such-an-argument",
+   "text": "How strong is such an argument?"
+  },
+  {
+   "level": 3,
+   "id": "order",
+   "text": "Order"
+  },
+  {
+   "level": 3,
+   "id": "what-luck-contributes-to-a-session",
+   "text": "What luck contributes to a session"
+  },
+  {
+   "level": 3,
+   "id": "is-it-a-gamble",
+   "text": "Is it a gamble?"
+  },
+  {
+   "level": 3,
+   "id": "in-the-experiment",
+   "text": "In the experiment"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner"
+ ],
+ "links": [
+  "ch3",
+  "falls/mashangula",
+  "falls/mbunga",
+  "falls/ntakwala",
+  "falls/vuba",
+  "falls/lumwe",
+  "falls/kulela",
+  "falls/mitengwe",
+  "falls/mbizimbili",
+  "falls/kwami",
+  "falls/ntagwana",
+  "falls/mbango",
+  "falls/zvibili",
+  "falls/take",
+  "falls/mpululu",
+  "falls/kwaga",
+  "falls/chilume",
+  "method/reading",
+  "method/alternation"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The Shona list of N. A. Hunt (1950 to 1962) has not been found in a copy that can be opened.",
+  "A doctoral study in Northern Sotho, T. S. Kekana, on the praises of the ditaola (Pretoria, 2005), exists online and could not be opened from here. It is likely to hold a full southern list.",
+  "The judgement which pairs form a contrast is ours alone."
+ ],
+ "data": []
+}

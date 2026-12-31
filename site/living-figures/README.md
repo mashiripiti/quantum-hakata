@@ -8,6 +8,10 @@ Every figure is an object: it answers the pointer without a press, turns, and is
 | **front** | **The spheres with the four hakata on top. Large, in the middle of the front page.** | `src/spheres.js` | `mount(host)` |
 | **heart** | **The tablet table: free physics, take one, throw it, hit the others** | `src/tablet-table.js` | `mount(host)` |
 | 1 | The sixteen ghosts, now heard on every touch | `src/sixteen-ghosts.js` | `mount(host)` |
+| 2 | The spin: 720 degrees | `src/spin.js` | `mount(host)` |
+| 3 | The decision | `src/decision.js` | `mount(host)` |
+| 4 | Three hundred throws, a graph that builds itself | `src/graphs.js`, `src/throws-rehearsal.json` | `mount(host, { data: { source, ranks } })`; the real throws take the place of the rehearsal here |
+| **5** | **The quantum computer and the passage into the dark. A page of its own.** | `machine.html` as the pattern, `src/quantum-computer.js` | `mount(host, { voice, lines })` |
 | 10 | Two coins | `src/two-coins.js`, `assets/coins/` | `mount(host)`, still being polished |
 | 13 | The cube in four dimensions | `src/four-cube.js` | `mount(host)`, two mends to come |
 | | **The sound, for the whole project** | `src/knock.js`, `src/modes.js`, `src/blows.js` | see below |
@@ -29,6 +33,12 @@ g.api.measure();  g.api.measure([1]);  g.api.pulse();  g.api.turn(true);  g.api.
 - Someone who asks for less motion gets the same states without the movement between them.
 - Things sound when they strike. Browsers allow no sound before the visitor has pressed something once, anywhere; `knock.js` waits for that press and wakes by itself, also on the pages that follow.
 - `mount(host, { random })` takes another source of numbers between 0 and 1. By default: `crypto.getRandomValues`.
+
+## The quantum computer
+- It fills the window and is black around it, so give it a page of its own. The note under it in `machine.html` belongs to it.
+- `voice`: up to five sound files, one for each line, for the author's own voice. They play when the line appears.
+- `lines`: other words in place of the five, each `[text, source, address]`. A line from Marechera can stand here once its source is confirmed.
+- With no 3D the words and the end are shown as text. Arrow keys go from part to part, Enter opens the door, Escape leads out of the dark at any time. Nothing flashes.
 
 ## The shared engine
 - `stage.js` is `site/src/lab/gl.js`, unchanged. On the site import `./gl.js` in its place, so that the page keeps one renderer for all figures.

@@ -1,0 +1,57 @@
+{
+ "slug": "falls/kulela",
+ "file": "pages/falls--kulela.html",
+ "title": "Ku-lela: power",
+ "part": "2 The sixteen falls",
+ "order": 14,
+ "summary": "All but the young man. To overpower, to rule, to own by right. In the west a child bawls, and a thing is left hanging.",
+ "words": 509,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "bawling",
+   "text": "Bawling"
+  },
+  {
+   "level": 3,
+   "id": "one-word-or-two",
+   "text": "One word or two?"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "the-count",
+   "text": "The count"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner"
+ ],
+ "links": [
+  "falls/lumwe",
+  "falls/mbango",
+  "falls/mpululu",
+  "falls/mbunga",
+  "falls/mbizimbili",
+  "ch6"
+ ],
+ "figures": [
+  "sixteen/fall-14.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether the verb of ruling and that of bawling are one word is not settled. In several related languages a similar verb means to rear a child."
+ ],
+ "data": []
+}

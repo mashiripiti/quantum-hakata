@@ -1,0 +1,59 @@
+{
+ "slug": "falls/vuba",
+ "file": "pages/falls--vuba.html",
+ "title": "Vuba: the bellows",
+ "part": "2 The sixteen falls",
+ "order": 15,
+ "summary": "All but the young woman. Heat, mixture, a heart that burns with wanting, sacrifice, to find. A name that kept its fire when it moved from one fall to another.",
+ "words": 555,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "the-bellows",
+   "text": "The bellows"
+  },
+  {
+   "level": 3,
+   "id": "ululation",
+   "text": "Ululation"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "where-it-stands-in-the-argument",
+   "text": "Where it stands in the argument"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner"
+ ],
+ "links": [
+  "falls/ntakwala",
+  "falls/take",
+  "falls/zvibili",
+  "falls/mbizimbili",
+  "falls/mbunga",
+  "ch6",
+  "falls/mbango",
+  "ch3"
+ ],
+ "figures": [
+  "sixteen/fall-15.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The displacement of Vuba and Mpululu between the lists is reconstructed, not attested."
+ ],
+ "data": []
+}

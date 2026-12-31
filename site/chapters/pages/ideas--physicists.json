@@ -5,7 +5,7 @@
  "part": "0 Ideas",
  "order": 7,
  "summary": "Pauli and his dreams, Bohr and his coat of arms, Schrödinger and the one mind, Wheeler’s twenty questions, Wigner and what he took back. What each said, when, and what physics has kept.",
- "words": 2122,
+ "words": 2198,
  "headings": [
   {
    "level": 3,
@@ -78,6 +78,7 @@
  ],
  "links": [
   "ch7",
+  "falls",
   "ch4"
  ],
  "figures": [],

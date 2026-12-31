@@ -1,0 +1,54 @@
+{
+ "slug": "falls/mbango",
+ "file": "pages/falls--mbango.html",
+ "title": "Mbango: the post and the hearth",
+ "part": "2 The sixteen falls",
+ "order": 6,
+ "summary": "The two women lie open: fence post, home, dust, womb. The fall about whose proper name the diviners themselves were at odds.",
+ "words": 548,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "two-names",
+   "text": "Two names"
+  },
+  {
+   "level": 3,
+   "id": "in-a-consultation",
+   "text": "In a consultation"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner"
+ ],
+ "links": [
+  "falls/zvibili",
+  "falls/kulela",
+  "falls/ntakwala",
+  "falls/kwaga",
+  "falls/kwami",
+  "ch6",
+  "falls/vuba",
+  "ch3"
+ ],
+ "figures": [
+  "sixteen/fall-06.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether Bango or Vuba stood here first. The chain of displaced names is reconstructed and not attested."
+ ],
+ "data": []
+}

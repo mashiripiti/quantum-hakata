@@ -1,0 +1,60 @@
+{
+ "slug": "falls/chilume",
+ "file": "pages/falls--chilume.html",
+ "title": "Chilume: the spear",
+ "part": "2 The sixteen falls",
+ "order": 9,
+ "summary": "The old man alone. Maleness, a spear, an axe, sorcery. Two Shona witnesses, sixty-six years apart, call the same fall the best of luck and an evil omen.",
+ "words": 539,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "in-a-consultation-it-was-welcome-because-it-stayed-away",
+   "text": "In a consultation it was welcome because it stayed away"
+  },
+  {
+   "level": 3,
+   "id": "two-shona-voices",
+   "text": "Two Shona voices"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "the-number",
+   "text": "The number"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner",
+  "kalangadict",
+  "howman",
+  "ellert"
+ ],
+ "links": [
+  "falls/kwaga",
+  "falls/mashangula",
+  "falls/mbizimbili",
+  "falls/zvibili",
+  "falls/mpululu",
+  "ch6"
+ ],
+ "figures": [
+  "sixteen/fall-09.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "In a Shona set the tablet is Chitokwadzima, whose name has no partner in Francistown. The sense given here belongs to Chilume."
+ ],
+ "data": []
+}

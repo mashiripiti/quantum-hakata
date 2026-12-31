@@ -71,3 +71,30 @@
 - **Disputed:** which al-Hasan ibn Sulaiman struck the coin. Numista and the Fitzwilliam give the sultan of the fifteenth century, others the ruler of the 1320s who built Husuni Kubwa. The page names him without a century.
 - Thickness follows from weight, width and metal: 5.5 mm and 0.8 mm. Tones from the theory of round plates (Leissa 1969): the bronze above 16 kHz, so it is heard as a click; the copper from 7.1 kHz. Computed, not compared with a recording.
 - The glass between the halves is there so that the bronze stays on its side.
+
+## 2. The spin
+- U(360°) = -1 and U(720°) = 1: from U = exp(-i θ n·σ/2). Two beams joined, one of them turned: (1 + cos(θ/2))/2.
+- Seen with neutrons: Rauch and others, Phys. Lett. A 54 (1975) 425; Werner and others, Phys. Rev. Lett. 35 (1975) 1053. Cited from knowledge, **not reopened**.
+- The thongs: every shell at the distance r from the middle is turned as a whole, by R(n(r), θ/2) R(y, θ/2). At 0 and 720 degrees they are straight to 1e-15 cm, and the ring never moves. Measured over 73 positions (`tests/spin.mjs`): the smallest gap between two thongs is 0.22 cm at a thickness of 0.13.
+- The thongs are a picture of the group of turns. A qubit has no thongs.
+
+## 3. The decision
+- Equations as in figure 1 (Jacobs and Steck; Murch and others). τ is the time in which the noise of the averaged signal equals the difference between the two values.
+- Test: 690 runs from states chosen at random. Ones 349 against 345.1 expected. The tablet came to lie on the side that was measured in all 690.
+- Our choice: that the pointer is the detector, and that a sure state leans as far as a standing tablet can lean before it falls, 8.5 degrees.
+
+## 4. Three hundred throws
+- The data are `locked/rehearsal_throw.json`, made by an ordinary computer. χ² = 23.2 on 15 degrees of freedom, probability 0.080 (the same from scipy).
+
+## 5. The quantum computer
+| Claim | Source or check |
+|---|---|
+| Plates, distances, attenuators, temperatures, shields | Krinner and others, [arXiv 1806.07862](https://arxiv.org/abs/1806.07862), read |
+| Stray infrared light breaks electron pairs and shortens the life of the state | Barends and others, [arXiv 1105.4642](https://arxiv.org/abs/1105.4642), read |
+| A measurement that tells something changes the system | Busch, [arXiv 0706.3526](https://arxiv.org/abs/0706.3526), read |
+| The beat, 1.4 a second, tones from 5 to 10 kHz and at 140 Hz | Kalra and others, [arXiv 1603.03146](https://arxiv.org/abs/1603.03146), read |
+
+- By judgement: the breath of the helium, the far compressor, the room, the wood of the stool. No maker's machine is copied.
+- The fall in the dark is one of 32 worked out beforehand by the solver, two for each outcome, all of them flat. Which outcome is drawn by the random numbers of the browser. What lies in the light is what was heard.
+- Shortened: to open a real machine it is first warmed, which takes days.
+- Not measured: the speed on a real graphics card.

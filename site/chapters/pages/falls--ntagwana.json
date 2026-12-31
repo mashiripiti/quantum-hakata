@@ -1,0 +1,48 @@
+{
+ "slug": "falls/ntagwana",
+ "file": "pages/falls--ntagwana.html",
+ "title": "Ntagwana: the father's sister",
+ "part": "2 The sixteen falls",
+ "order": 12,
+ "summary": "All but Kwami. Plain speaking, in time and in place, by the one relative who is allowed to. Or, among the Western Kalanga, fatigue, and bed bugs.",
+ "words": 521,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "fatigue",
+   "text": "Fatigue"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner",
+  "kalangadict"
+ ],
+ "links": [
+  "falls/kwami",
+  "falls/mitengwe",
+  "falls/mbunga",
+  "falls/mpululu",
+  "falls/zvibili",
+  "ch6"
+ ],
+ "figures": [
+  "sixteen/fall-12.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The name is not the Kalanga word for the father's sister, and its derivation is unknown to us."
+ ],
+ "data": []
+}

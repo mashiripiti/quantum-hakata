@@ -1,0 +1,62 @@
+{
+ "slug": "falls/mpululu",
+ "file": "pages/falls--mpululu.html",
+ "title": "Mpululu: the cry of joy and of mourning",
+ "part": "2 The sixteen falls",
+ "order": 10,
+ "summary": "The old man and the young woman. In one list ululation, the cry at weddings and burials. In the other, a name that no other list has: tagging after, unburdening the heart.",
+ "words": 518,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "tagging-after",
+   "text": "Tagging After"
+  },
+  {
+   "level": 3,
+   "id": "the-displaced-name",
+   "text": "The displaced name"
+  },
+  {
+   "level": 3,
+   "id": "among-the-shona",
+   "text": "Among the Shona"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner",
+  "kalangadict",
+  "bird"
+ ],
+ "links": [
+  "falls/take",
+  "falls/ntakwala",
+  "falls/kulela",
+  "falls/ntagwana",
+  "falls/chilume",
+  "ch6",
+  "falls/vuba",
+  "ch3"
+ ],
+ "figures": [
+  "sixteen/fall-10.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether Cibele was lost in Francistown or added in the west.",
+  "The only fall without a sense in the body."
+ ],
+ "data": []
+}

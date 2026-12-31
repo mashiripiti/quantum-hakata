@@ -1,0 +1,52 @@
+{
+ "slug": "falls/kwaga",
+ "file": "pages/falls--kwaga.html",
+ "title": "Kwaga: what was accepted",
+ "part": "2 The sixteen falls",
+ "order": 8,
+ "summary": "Three speak and the old man is silent. The harm came in through an open hand: a gift, a dish, a stab. Among the Western Kalanga: share with those you were born with.",
+ "words": 515,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "hewing",
+   "text": "Hewing"
+  },
+  {
+   "level": 3,
+   "id": "in-a-consultation",
+   "text": "In a consultation"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner"
+ ],
+ "links": [
+  "falls/chilume",
+  "falls/mbunga",
+  "falls/mitengwe",
+  "falls/mbango",
+  "falls/take",
+  "ch6"
+ ],
+ "figures": [
+  "sixteen/fall-08.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether Kwaga and Gwazha are the same name is the least certain identification in the concordance."
+ ],
+ "data": []
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "falls/ntakwala",
+ "file": "pages/falls--ntakwala.html",
+ "title": "Ntakwala: bright, and out of breath",
+ "part": "2 The sixteen falls",
+ "order": 2,
+ "summary": "The young woman alone. In one town a gaudy interlaced design, in the other a panting like that of a dog digging. The two lists agree on the name and on nothing else.",
+ "words": 555,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "in-a-consultation",
+   "text": "In a consultation"
+  },
+  {
+   "level": 3,
+   "id": "the-body",
+   "text": "The body"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "among-the-shona",
+   "text": "Among the Shona"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner"
+ ],
+ "links": [
+  "falls/vuba",
+  "falls/mpululu",
+  "falls/mbango",
+  "falls/mitengwe",
+  "falls/mashangula",
+  "ch6",
+  "ch2"
+ ],
+ "figures": [
+  "sixteen/fall-02.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Which of the two senses is older cannot be said.",
+  "The equation of Ntakwala with the Shona Nhokwara is our own."
+ ],
+ "data": []
+}

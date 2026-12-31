@@ -1,0 +1,60 @@
+{
+ "slug": "falls/kwami",
+ "file": "pages/falls--kwami.html",
+ "title": "Kwami: the house that stands",
+ "part": "2 The sixteen falls",
+ "order": 5,
+ "summary": "Kwami alone. What lasts, in both Kalanga records: house, stone, eye, endurance. For one Shona witness of 1918 it is death.",
+ "words": 569,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-is-said-of-it",
+   "text": "What is said of it"
+  },
+  {
+   "level": 3,
+   "id": "who-she-is-or-he",
+   "text": "Who she is, or he"
+  },
+  {
+   "level": 3,
+   "id": "in-a-consultation",
+   "text": "In a consultation"
+  },
+  {
+   "level": 3,
+   "id": "its-opposite",
+   "text": "Its opposite"
+  },
+  {
+   "level": 3,
+   "id": "the-dissenting-witness",
+   "text": "The dissenting witness"
+  }
+ ],
+ "references": [
+  "vb95",
+  "werbner",
+  "howman"
+ ],
+ "links": [
+  "falls/ntagwana",
+  "falls/mbizimbili",
+  "falls/mashangula",
+  "falls/take",
+  "falls/mbango",
+  "ch6",
+  "ch2"
+ ],
+ "figures": [
+  "sixteen/fall-05.webp"
+ ],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Howman and the later sources cannot be reconciled.",
+  "Why the eye belongs here is not explained by anyone."
+ ],
+ "data": []
+}
