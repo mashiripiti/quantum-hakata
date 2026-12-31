@@ -1,0 +1,88 @@
+{
+ "slug": "ideas/chance",
+ "file": "pages/ideas--chance.html",
+ "title": "Chance as a voice",
+ "part": "0 Ideas",
+ "order": 9,
+ "summary": "From knucklebones in a temple to a jury machine with black and white dice, from Cardano to von Neumann, from torn paper to the Poisson distribution. What people have heard when they let something fall, and why a voice that nobody controls was worth so much.",
+ "words": 2028,
+ "headings": [
+  {
+   "level": 3,
+   "id": "three-things-one-can-want-from-a-throw",
+   "text": "Three things one can want from a throw"
+  },
+  {
+   "level": 3,
+   "id": "the-bones-that-came-first",
+   "text": "The bones that came first"
+  },
+  {
+   "level": 3,
+   "id": "a-machine-for-democracy",
+   "text": "A machine for democracy"
+  },
+  {
+   "level": 3,
+   "id": "the-voice-of-god-with-conditions",
+   "text": "The voice of God, with conditions"
+  },
+  {
+   "level": 3,
+   "id": "cardano-a-doctor-counts",
+   "text": "Cardano: a doctor counts"
+  },
+  {
+   "level": 3,
+   "id": "von-neumann-a-state-of-sin",
+   "text": "Von Neumann: a state of sin"
+  },
+  {
+   "level": 3,
+   "id": "artists-getting-oneself-out-of-the-way",
+   "text": "Artists: getting oneself out of the way"
+  },
+  {
+   "level": 3,
+   "id": "xenakis-the-distribution-and-then-the-ear",
+   "text": "Xenakis: the distribution, and then the ear"
+  },
+  {
+   "level": 3,
+   "id": "what-the-voice-says",
+   "text": "What the voice says"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "norton",
+  "david55",
+  "kleroterion",
+  "sortes",
+  "cardano",
+  "vonneumann",
+  "arp",
+  "tzara",
+  "cagewiki",
+  "xenakis"
+ ],
+ "links": [
+  "ch6",
+  "method/order",
+  "ch8",
+  "method/throw"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Hans Richter's story about Arp is second-hand.",
+  "Aristotle's description of the lot machine was read only through a modern article.",
+  "Chinese, Indian and American lot systems are not treated on this page."
+ ],
+ "data": []
+}

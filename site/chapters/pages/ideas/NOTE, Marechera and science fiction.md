@@ -5,7 +5,7 @@ For the thread "Marechera, the door to the ideas". From 1 January these two page
 ## Written and built
 - `pages/src/ideas/04.md` (slug `ideas/marechera`, 2,240 words) and `pages/src/ideas/05.md` (slug `ideas/science-fiction`). Finished fragments: `pages/ideas--marechera.html`, `pages/ideas--science-fiction.html`, with `.json`.
 - Build: in `chapters/`, `python3 tools/bibliography.py; python3 tools/pages.py`. It reports wrong references, dashes and unwritten links. Format of a source page: see any file in `pages/src/ideas/`; header lines slug, title, part, order, summary, open, then `---`.
-- Bibliography keys in `tools/entries.py` (append only; other threads write there too, so reread before writing): maresun, mareins, marehun, marelec, veitbul, pordzik, vambe, gagiano, pattison, josephnjuzu, menander, wikimare, bould, ninebillion, wikinine, kellynine, lastquestion, leguin, litcharts, dick74, dick76, dick65, wikihigh, lem84, golem, egan, earthseed, talabi, huchunjuzu, huchulib, musodza, musodza16, ozbilen.
+- Bibliography keys in `tools/entries.py` (append only; other threads write there too, so reread before writing): maresun, mareins, marehun, marelec, veitbul, pordzik, vambe, gagiano, pattison, josephnjuzu, menander, wikimare, bould, ninebillion, wikinine, kellynine, lastquestion, leguin, litcharts, dick74, dick76, dick65, wikihigh, lem84, golem, egan, earthseed, talabi, musodza, musodza16, ozbilen.
 - Other ideas pages link to both slugs. Keep the slugs.
 
 ## Marechera: sound, with where it was read

@@ -54,7 +54,7 @@ details{border-top:1px solid var(--line);max-width:80rem}details:last-child{bord
 /* the first picture lies exactly under the live one: the same scene, the same scale (centimetres times --p) */
 #first{position:absolute;inset:0;container-type:size;overflow:hidden;pointer-events:none}#first>*{--p:min(66cqw/29.5,100cqh/20.5);--x:67cqw;--y:50cqh;position:absolute;display:block}#first .hi img{width:100%;height:100%;display:block}
 #first .w.lo{left:calc(var(--x) - 46*var(--p));top:calc(var(--y) - 14*var(--p));width:calc(77*var(--p));height:calc(36*var(--p))}#first .w.hi{left:calc(var(--x) - 30.5*var(--p));top:calc(var(--y) - 14*var(--p));width:calc(45.5*var(--p));height:calc(27*var(--p))}#first .n{display:none}#first .n.lo,#first .n.hi{left:calc(var(--x) - 13.5*var(--p));top:calc(var(--y) - 17*var(--p));width:calc(27*var(--p));height:calc(34*var(--p))}
-#first.sharp .w.lo{clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,20.13% 0,20.13% 75%,79.22% 75%,79.22% 0,20.13% 0)}#first.sharp .n.lo{visibility:hidden}
+#first.sharpw .w.lo{clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,20.13% 0,20.13% 75%,79.22% 75%,79.22% 0,20.13% 0)}#first.sharpn .n.lo{visibility:hidden}
 @container (max-width:1150px){#first>*{--p:min(70cqw/29.5,96cqh/20.5);--x:65cqw;--y:52cqh}}@container (max-width:759.9px){#first>*{--p:min(100cqw/23.5,60cqh/21);--x:50cqw;--y:70cqh}#first .w{display:none}#first .n{display:block}}
 #c-top{position:relative;opacity:0;transition:opacity .35s}#top.shown #c-top{opacity:1}#top.done #first{display:none}
 

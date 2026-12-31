@@ -1,0 +1,70 @@
+{
+ "slug": "method/observation",
+ "file": "pages/method--observation.html",
+ "title": "The answer of the world",
+ "part": "1 Method",
+ "order": 8,
+ "summary": "How the true value of each question is read: once, on its date, by a program that cannot see the falls or by two people who do not look at them. What happens when a source changes, contradicts itself or falls silent.",
+ "words": 1094,
+ "headings": [
+  {
+   "level": 3,
+   "id": "why-this-is-the-weakest-joint",
+   "text": "Why this is the weakest joint"
+  },
+  {
+   "level": 3,
+   "id": "one-reading-at-one-time",
+   "text": "One reading, at one time"
+  },
+  {
+   "level": 3,
+   "id": "by-machine",
+   "text": "By machine"
+  },
+  {
+   "level": 3,
+   "id": "by-two-people",
+   "text": "By two people"
+  },
+  {
+   "level": 3,
+   "id": "void-and-how-many",
+   "text": "Void, and how many"
+  },
+  {
+   "level": 3,
+   "id": "an-observer-who-leans",
+   "text": "An observer who leans"
+  },
+  {
+   "level": 3,
+   "id": "honest-mistakes",
+   "text": "Honest mistakes"
+  },
+  {
+   "level": 3,
+   "id": "when-a-source-changes",
+   "text": "When a source changes"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [],
+ "links": [
+  "method/analysis"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "Two human readers cannot be kept from seeing public falls; they can only be asked not to.",
+  "The archive copies of web pages depend on a service that the study does not control."
+ ],
+ "data": [
+  "more.json"
+ ]
+}

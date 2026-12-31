@@ -1,0 +1,77 @@
+{
+ "slug": "ideas/computer-magic",
+ "file": "pages/ideas--computer-magic.html",
+ "title": "The computer's own magic",
+ "part": "0 Ideas",
+ "order": 8,
+ "summary": "Daemons, spells and oracles are technical terms. How they got into computing, what Leibniz did and did not owe to the I Ching, what Turing believed about telepathy, and why the word oracle, in its strict mathematical sense, names the thing that a machine cannot be.",
+ "words": 1880,
+ "headings": [
+  {
+   "level": 3,
+   "id": "words-that-stayed",
+   "text": "Words that stayed"
+  },
+  {
+   "level": 3,
+   "id": "leibniz-who-already-knew",
+   "text": "Leibniz, who already knew"
+  },
+  {
+   "level": 3,
+   "id": "lovelace-the-engine-that-weaves",
+   "text": "Lovelace: the engine that weaves"
+  },
+  {
+   "level": 3,
+   "id": "turing-s-objection-from-telepathy",
+   "text": "Turing's objection from telepathy"
+  },
+  {
+   "level": 3,
+   "id": "the-oracle-strictly-speaking",
+   "text": "The oracle, strictly speaking"
+  },
+  {
+   "level": 3,
+   "id": "intuition-and-patience",
+   "text": "Intuition, and patience"
+  },
+  {
+   "level": 3,
+   "id": "bound-spirits",
+   "text": "Bound spirits"
+  },
+  {
+   "level": 3,
+   "id": "what-we-take-from-it",
+   "text": "What we take from it"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "strlew",
+  "lovelace",
+  "turing50",
+  "turing39",
+  "daemon",
+  "sicp"
+ ],
+ "links": [
+  "ch4",
+  "ch9",
+  "ideas/technology-and-magic"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Alonzo Church, Emil Post and the later theory of oracles are not treated.",
+  "Turing's sources on telepathy were not traced beyond his own text."
+ ],
+ "data": []
+}

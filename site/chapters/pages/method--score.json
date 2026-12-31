@@ -1,0 +1,67 @@
+{
+ "slug": "method/score",
+ "file": "pages/method--score.html",
+ "title": "The score",
+ "part": "1 Method",
+ "order": 9,
+ "summary": "Two numbers judge the falls: how far off they were on average, and how often they were exactly right. Where the first comes from, why both are needed, and what pure luck scores.",
+ "words": 1007,
+ "headings": [
+  {
+   "level": 3,
+   "id": "distance",
+   "text": "Distance"
+  },
+  {
+   "level": 3,
+   "id": "hits",
+   "text": "Hits"
+  },
+  {
+   "level": 3,
+   "id": "why-both",
+   "text": "Why both"
+  },
+  {
+   "level": 3,
+   "id": "what-luck-scores",
+   "text": "What luck scores"
+  },
+  {
+   "level": 3,
+   "id": "the-constant-forecaster",
+   "text": "The constant forecaster"
+  },
+  {
+   "level": 3,
+   "id": "lines",
+   "text": "Lines"
+  },
+  {
+   "level": 3,
+   "id": "a-worked-example",
+   "text": "A worked example"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [
+  "epstein",
+  "brier"
+ ],
+ "links": [
+  "method/analysis"
+ ],
+ "figures": [],
+ "tables": 2,
+ "values_to_fill": [],
+ "open_questions": [
+  "The score treats a step between ranges 1 and 2 as equal to a step between 8 and 9. In the units of the world they are not equal."
+ ],
+ "data": [
+  "method-numbers.json"
+ ]
+}

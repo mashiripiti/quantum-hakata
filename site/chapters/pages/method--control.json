@@ -1,0 +1,61 @@
+{
+ "slug": "method/control",
+ "file": "pages/method--control.html",
+ "title": "The control arm",
+ "part": "1 Method",
+ "order": 7,
+ "summary": "A second set of falls from an ordinary calculation answers the same questions. What it can show, what it cannot, and why the main test compares the tablets with the laws of chance and not with their rival.",
+ "words": 989,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-is",
+   "text": "What it is"
+  },
+  {
+   "level": 3,
+   "id": "what-it-is-for",
+   "text": "What it is for"
+  },
+  {
+   "level": 3,
+   "id": "how-the-two-are-compared",
+   "text": "How the two are compared"
+  },
+  {
+   "level": 3,
+   "id": "why-it-is-not-the-main-test",
+   "text": "Why it is not the main test"
+  },
+  {
+   "level": 3,
+   "id": "what-the-comparison-would-mean",
+   "text": "What the comparison would mean"
+  },
+  {
+   "level": 3,
+   "id": "is-the-control-really-without-voice",
+   "text": "Is the control really without voice?"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [],
+ "links": [
+  "method/score",
+  "ch10",
+  "ch6"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "A third arm thrown with real tablets by a diviner has been proposed and not begun."
+ ],
+ "data": [
+  "more.json"
+ ]
+}

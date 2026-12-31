@@ -5,6 +5,8 @@ export const at = f => new URL((window.ASSETS || "assets/") + f, document.baseUR
 const cv = document.createElement("canvas"); let made = null;
 try { made = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, powerPreference: "high-performance" }); } catch { document.documentElement.classList.add("no3d"); }
 export const R = made; if (R) { R.toneMapping = T.NeutralToneMapping; R.toneMappingExposure = 1; R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap; R.setClearColor(0, 0); R.setScissorTest(true); }
+/* the picture memory is given back on leaving; a page that lost it shows its stills again */
+export const gone = { v: false }; if (R) { cv.addEventListener("webglcontextlost", () => { if (gone.v) return; gone.v = true; document.documentElement.classList.add("no3d"); dispatchEvent(new Event("no3d")); }); addEventListener("pagehide", e => { if (!e.persisted) { gone.v = true; R.forceContextLoss(); } }); addEventListener("pageshow", e => { if (e.persisted && gone.v) location.reload(); }); }
 const load = new T.TextureLoader(); export const wait = [];
 export function tex(f, col, wrap) { let t; const p = new Promise(ok => { t = load.load(at(f), ok, undefined, () => ok()); }); if (col) t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; if (wrap) t.wrapS = t.wrapT = T.RepeatWrapping; t.ready = p; return t; }
 /* the light of a laboratory: a white room, one large soft lamp above, two strips at the sides, a dark floor */
@@ -17,7 +19,7 @@ export const figs = []; const io = new IntersectionObserver(es => es.forEach(e =
 /* o: { scene, cam, tick(dt, [w, h]) returns true while anything moves, before(renderer, W, H) } */
 export function figure(canvas, o) { const f = { canvas, g: canvas.getContext("2d"), awake: .5, scale: 1, ...o }; f.wake = (s = .4) => { f.awake = Math.max(f.awake, s); }; canvas._fig = f; figs.push(f); if (R) io.observe(canvas); addEventListener("resize", () => f.wake()); return f; }
 let big = [0, 0];
-export function draw(f, dt) {
+export function draw(f, dt) { if (gone.v) return;
   const w = f.canvas.clientWidth, h = f.canvas.clientHeight; if (!w || !h) return; const k = Math.min(devicePixelRatio || 1, 2) * f.scale, W = Math.round(w * k), H = Math.round(h * k);
   if (f.canvas.width !== W || f.canvas.height !== H) { f.canvas.width = W; f.canvas.height = H; f.sized = true; }
   if (W > big[0] || H > big[1]) { big = [Math.max(W, big[0]), Math.max(H, big[1])]; R.setPixelRatio(1); R.setSize(big[0], big[1], false); }
@@ -25,4 +27,4 @@ export function draw(f, dt) {
 }
 /* a slow machine gets fewer pixels by itself, never fewer pictures */
 let last = 0, slow = 0; function pace(f, ms) { slow = slow * .92 + ms * .08; if (slow > 24 && f.scale > .5) { f.scale = Math.max(.5, f.scale - .12); slow = 14; } }
-export function run(ms) { if (ms && ms === last) return; requestAnimationFrame(run); if (window.__hold) return; const gap = ms - last; last = ms; const dt = Math.min(.05, gap / 1000); if (document.hidden) return; for (const f of figs) if (f.seen && f.awake > 0) { f.awake -= dt; draw(f, dt); if (gap < 200) pace(f, gap); } }
+export function run(ms) { if (ms && ms === last) return; requestAnimationFrame(run); if (window.__hold || gone.v) return; const gap = ms - last; last = ms; const dt = Math.min(.05, gap / 1000); if (document.hidden) return; for (const f of figs) if (f.seen && f.awake > 0) { f.awake -= dt; draw(f, dt); if (gap < 200) pace(f, gap); } }

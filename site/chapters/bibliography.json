@@ -216,6 +216,13 @@
   "via": null,
   "note": null
  },
+ "counterfactual": {
+  "status": "read",
+  "text": "Counterfactual definiteness. Wikipedia, English. With the reference to A. Peres (1978), Unperformed experiments have no results. <i>American Journal of Physics</i> 46 (7), 745-747.",
+  "url": "https://en.wikipedia.org/wiki/Counterfactual_definiteness",
+  "via": null,
+  "note": null
+ },
  "dick74": {
   "status": "read",
   "text": "Cover, A. B. (1974). Vertex interviews Philip K. Dick. <i>Vertex</i> 1 (6), February.",
@@ -565,20 +572,6 @@
   "url": "https://archive.org/details/southafricanjour15sout",
   "via": null,
   "note": "Read pp. 383 and 388-391."
- },
- "huchunjuzu": {
-  "status": "read",
-  "text": "Huchu, T. L. (2018). Njuzu. In I. W. Hartmann (ed.), <i>AfroSFv3</i>. Storytime. Printed in <i>The Johannesburg Review of Books</i>, 14 January 2019.",
-  "url": "https://johannesburgreviewofbooks.com/2019/01/14/new-short-fiction-njuzu-by-tl-huchu-excerpted-from-the-pan-african-science-fiction-anthology-afrosfv3/",
-  "via": null,
-  "note": null
- },
- "huchulib": {
-  "status": "read",
-  "text": "Huchu, T. L. (2021). The Zimbabwean magic behind <i>The library of the dead</i>. Pan Macmillan.",
-  "url": "https://www.panmacmillan.com/blogs/young-adult/library-of-the-dead-inspiration-t-l-huchu",
-  "via": null,
-  "note": null
  },
  "hunt": {
   "status": "via",
@@ -1079,7 +1072,7 @@
  },
  "talabi": {
   "status": "part",
-  "text": "Talabi, W. (ed.) (2020). <i>Africanfuturism: an anthology</i>. Brittle Paper. With N. Okorafor's definitions of 2019 and T. L. Huchu's story Egoli.",
+  "text": "Talabi, W. (ed.) (2020). <i>Africanfuturism: an anthology</i>. Brittle Paper. With N. Okorafor's definitions of 2019.",
   "url": "https://web.s3.wisc.edu/brittle-paper/prod/uploads/2020/10/Africanfuturism-An-Anthology-edited-by-Wole-Talabi.pdf",
   "via": null,
   "note": null
@@ -1242,6 +1235,13 @@
   "status": "read",
   "text": "Werbner, R. P. (1973). The superabundance of understanding: Kalanga rhetoric and domestic divination. <i>American Anthropologist</i> 75 (5), 1414-1440.",
   "url": "http://www.era.anthropology.ac.uk/Divination/Werbner/kalanga.html",
+  "via": null,
+  "note": null
+ },
+ "wheeler83": {
+  "status": "read",
+  "text": "Wheeler, J. A. (1983). Law without law. In J. A. Wheeler and W. H. Zurek (eds), <i>Quantum theory and measurement</i>, 182-213. Princeton University Press.",
+  "url": "https://gwern.net/doc/science/physics/1983-wheeler.pdf",
   "via": null,
   "note": null
  },

@@ -5,7 +5,7 @@
  "part": "1 Method",
  "order": 4,
  "summary": "The circuit, the job, the choice of the four qubits, why each question gets one shot and no more, why everything is in one job, and how it is made certain that the first throw is the only one.",
- "words": 1129,
+ "words": 1116,
  "headings": [
   {
    "level": 3,
@@ -43,7 +43,9 @@
    "text": "Alternatives considered"
   }
  ],
- "references": [],
+ "references": [
+  "calib"
+ ],
  "links": [
   "ch7",
   "method/alternation",

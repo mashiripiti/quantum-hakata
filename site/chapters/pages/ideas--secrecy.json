@@ -1,0 +1,73 @@
+{
+ "slug": "ideas/secrecy",
+ "file": "pages/ideas--secrecy.html",
+ "title": "Secrecy, darkness and the unseen",
+ "part": "0 Ideas",
+ "order": 10,
+ "summary": "The diviner guards his medicines and the quantum computer must not be looked at. Four kinds of hiding that are easily confused, what Simmel knew about secrets, why nature herself will not let certain states be copied, and why the oracle on this site keeps nothing back but one thing.",
+ "words": 1664,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-complaint",
+   "text": "The complaint"
+  },
+  {
+   "level": 3,
+   "id": "the-first-kind-the-secret-as-property",
+   "text": "The first kind: the secret as property"
+  },
+  {
+   "level": 3,
+   "id": "the-second-kind-the-secret-as-effect",
+   "text": "The second kind: the secret as effect"
+  },
+  {
+   "level": 3,
+   "id": "the-third-kind-darkness-that-the-thing-itself-requires",
+   "text": "The third kind: darkness that the thing itself requires"
+  },
+  {
+   "level": 3,
+   "id": "the-fourth-kind-what-cannot-be-told",
+   "text": "The fourth kind: what cannot be told"
+  },
+  {
+   "level": 3,
+   "id": "what-cryptographers-learnt",
+   "text": "What cryptographers learnt"
+  },
+  {
+   "level": 3,
+   "id": "what-is-hidden-here-and-what-is-not",
+   "text": "What is hidden here, and what is not"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "simmel",
+  "decoherence",
+  "nocloning",
+  "kerckhoffs",
+  "zkproof"
+ ],
+ "links": [
+  "ideas/chavunduka",
+  "ideas/technology-and-magic",
+  "ch2",
+  "ch3",
+  "ch7"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "No study of what Shona healers actually keep secret, and why, was available beyond passing remarks; the section on them is short for that reason.",
+  "Nooter's Secrecy: African Art that Conceals and Reveals (1993) was not read."
+ ],
+ "data": []
+}

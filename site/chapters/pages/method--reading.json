@@ -1,0 +1,65 @@
+{
+ "slug": "method/reading",
+ "file": "pages/method--reading.html",
+ "title": "The reading",
+ "part": "1 Method",
+ "order": 6,
+ "summary": "From four tablets to one of sixteen ranges in one line of arithmetic, why nobody interprets, what has been proved about the rule and what no proof can reach, and a reading done by hand.",
+ "words": 1098,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-rule",
+   "text": "The rule"
+  },
+  {
+   "level": 3,
+   "id": "by-hand",
+   "text": "By hand"
+  },
+  {
+   "level": 3,
+   "id": "why-nobody-interprets",
+   "text": "Why nobody interprets"
+  },
+  {
+   "level": 3,
+   "id": "is-the-rule-arbitrary",
+   "text": "Is the rule arbitrary?"
+  },
+  {
+   "level": 3,
+   "id": "what-is-proved",
+   "text": "What is proved"
+  },
+  {
+   "level": 3,
+   "id": "three-programs-one-text",
+   "text": "Three programs, one text"
+  },
+  {
+   "level": 3,
+   "id": "the-sentence",
+   "text": "The sentence"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [],
+ "links": [
+  "ch3",
+  "method/threats",
+  "ch9",
+  "method/ranges"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The order of the tablets in the sum is a convention of this study. Another order would give another study; no tradition decides between them."
+ ],
+ "data": []
+}

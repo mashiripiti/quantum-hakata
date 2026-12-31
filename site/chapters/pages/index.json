@@ -33,7 +33,7 @@
   "part": "0 Ideas",
   "order": 4,
   "summary": "The Zimbabwean writer who refused both the ancestors and the empire, and in doing so left the best sentences anyone has written about what this study does. Chance, doubles, metamorphosis, time, and the man-fish in the river.",
-  "words": 2241
+  "words": 2238
  },
  {
   "slug": "ideas/science-fiction",
@@ -41,8 +41,8 @@
   "title": "Science fiction, or the wedding",
   "part": "0 Ideas",
   "order": 5,
-  "summary": "Monks who rent a computer to finish the names of God, foretellers who show how useless a right answer is, a novelist who let an oracle write his plot, and three Zimbabwean writers who carried one water spirit from a river to a laboratory and then to Ceres.",
-  "words": 3345
+  "summary": "Monks who rent a computer to finish the names of God, foretellers who show how useless a right answer is, a novelist who let an oracle write his plot, and two Zimbabwean writers who carried one water spirit from a river to a laboratory.",
+  "words": 3069
  },
  {
   "slug": "ideas/african-thought",
@@ -60,7 +60,34 @@
   "part": "0 Ideas",
   "order": 7,
   "summary": "Pauli and his dreams, Bohr and his coat of arms, Schrödinger and the one mind, Wheeler’s twenty questions, Wigner and what he took back. What each said, when, and what physics has kept.",
-  "words": 2081
+  "words": 2122
+ },
+ {
+  "slug": "ideas/computer-magic",
+  "file": "pages/ideas--computer-magic.html",
+  "title": "The computer's own magic",
+  "part": "0 Ideas",
+  "order": 8,
+  "summary": "Daemons, spells and oracles are technical terms. How they got into computing, what Leibniz did and did not owe to the I Ching, what Turing believed about telepathy, and why the word oracle, in its strict mathematical sense, names the thing that a machine cannot be.",
+  "words": 1880
+ },
+ {
+  "slug": "ideas/chance",
+  "file": "pages/ideas--chance.html",
+  "title": "Chance as a voice",
+  "part": "0 Ideas",
+  "order": 9,
+  "summary": "From knucklebones in a temple to a jury machine with black and white dice, from Cardano to von Neumann, from torn paper to the Poisson distribution. What people have heard when they let something fall, and why a voice that nobody controls was worth so much.",
+  "words": 2028
+ },
+ {
+  "slug": "ideas/secrecy",
+  "file": "pages/ideas--secrecy.html",
+  "title": "Secrecy, darkness and the unseen",
+  "part": "0 Ideas",
+  "order": 10,
+  "summary": "The diviner guards his medicines and the quantum computer must not be looked at. Four kinds of hiding that are easily confused, what Simmel knew about secrets, why nature herself will not let certain states be copied, and why the oracle on this site keeps nothing back but one thing.",
+  "words": 1664
  },
  {
   "slug": "method",
@@ -69,7 +96,7 @@
   "part": "1 Method",
   "order": 0,
   "summary": "The whole procedure in one page: thirteen steps from an idea to a judgement, what each step prevents, and where its reasons are given in full.",
-  "words": 824
+  "words": 835
  },
  {
   "slug": "method/questions",
@@ -105,7 +132,7 @@
   "part": "1 Method",
   "order": 4,
   "summary": "The circuit, the job, the choice of the four qubits, why each question gets one shot and no more, why everything is in one job, and how it is made certain that the first throw is the only one.",
-  "words": 1129
+  "words": 1116
  },
  {
   "slug": "method/alternation",
@@ -114,6 +141,51 @@
   "part": "1 Method",
   "order": 5,
   "summary": "Real qubits lean. The mathematics of the lean, what it would do to a test, and how turning all tablets at every second place removes nearly all of it.",
-  "words": 962
+  "words": 1008
+ },
+ {
+  "slug": "method/reading",
+  "file": "pages/method--reading.html",
+  "title": "The reading",
+  "part": "1 Method",
+  "order": 6,
+  "summary": "From four tablets to one of sixteen ranges in one line of arithmetic, why nobody interprets, what has been proved about the rule and what no proof can reach, and a reading done by hand.",
+  "words": 1098
+ },
+ {
+  "slug": "method/control",
+  "file": "pages/method--control.html",
+  "title": "The control arm",
+  "part": "1 Method",
+  "order": 7,
+  "summary": "A second set of falls from an ordinary calculation answers the same questions. What it can show, what it cannot, and why the main test compares the tablets with the laws of chance and not with their rival.",
+  "words": 989
+ },
+ {
+  "slug": "method/observation",
+  "file": "pages/method--observation.html",
+  "title": "The answer of the world",
+  "part": "1 Method",
+  "order": 8,
+  "summary": "How the true value of each question is read: once, on its date, by a program that cannot see the falls or by two people who do not look at them. What happens when a source changes, contradicts itself or falls silent.",
+  "words": 1094
+ },
+ {
+  "slug": "method/score",
+  "file": "pages/method--score.html",
+  "title": "The score",
+  "part": "1 Method",
+  "order": 9,
+  "summary": "Two numbers judge the falls: how far off they were on average, and how often they were exactly right. Where the first comes from, why both are needed, and what pure luck scores.",
+  "words": 1007
+ },
+ {
+  "slug": "method/analysis",
+  "file": "pages/method--analysis.html",
+  "title": "The analysis",
+  "part": "1 Method",
+  "order": 10,
+  "summary": "One question, two tests, one time. How the probability of the result under pure luck is computed, why the level is one in a hundred and is cut in two, and which second looks are allowed.",
+  "words": 1177
  }
 ]

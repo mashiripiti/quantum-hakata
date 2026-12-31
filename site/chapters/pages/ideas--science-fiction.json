@@ -4,8 +4,8 @@
  "title": "Science fiction, or the wedding",
  "part": "0 Ideas",
  "order": 5,
- "summary": "Monks who rent a computer to finish the names of God, foretellers who show how useless a right answer is, a novelist who let an oracle write his plot, and three Zimbabwean writers who carried one water spirit from a river to a laboratory and then to Ceres.",
- "words": 3345,
+ "summary": "Monks who rent a computer to finish the names of God, foretellers who show how useless a right answer is, a novelist who let an oracle write his plot, and two Zimbabwean writers who carried one water spirit from a river to a laboratory.",
+ "words": 3069,
  "headings": [
   {
    "level": 3,
@@ -64,8 +64,8 @@
   },
   {
    "level": 3,
-   "id": "one-spirit-three-writers",
-   "text": "One spirit, three writers"
+   "id": "one-spirit-two-writers",
+   "text": "One spirit, two writers"
   },
   {
    "level": 3,
@@ -95,9 +95,7 @@
   "ozbilen",
   "talabi",
   "musodza",
-  "musodza16",
-  "huchunjuzu",
-  "huchulib"
+  "musodza16"
  ],
  "links": [
   "ideas/physicists",

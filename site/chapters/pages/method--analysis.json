@@ -1,0 +1,72 @@
+{
+ "slug": "method/analysis",
+ "file": "pages/method--analysis.html",
+ "title": "The analysis",
+ "part": "1 Method",
+ "order": 10,
+ "summary": "One question, two tests, one time. How the probability of the result under pure luck is computed, why the level is one in a hundred and is cut in two, and which second looks are allowed.",
+ "words": 1177,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-question-put-to-the-numbers",
+   "text": "The question put to the numbers"
+  },
+  {
+   "level": 3,
+   "id": "randomisation-not-assumption",
+   "text": "Randomisation, not assumption"
+  },
+  {
+   "level": 3,
+   "id": "the-level-and-why-it-is-cut-in-two",
+   "text": "The level, and why it is cut in two"
+  },
+  {
+   "level": 3,
+   "id": "once",
+   "text": "Once"
+  },
+  {
+   "level": 3,
+   "id": "second-looks",
+   "text": "Second looks"
+  },
+  {
+   "level": 3,
+   "id": "what-the-last-one-means",
+   "text": "What the last one means"
+  },
+  {
+   "level": 3,
+   "id": "the-estimate",
+   "text": "The estimate"
+  },
+  {
+   "level": 3,
+   "id": "is-one-in-a-hundred-enough",
+   "text": "Is one in a hundred enough?"
+  },
+  {
+   "level": 3,
+   "id": "alternatives-considered",
+   "text": "Alternatives considered"
+  }
+ ],
+ "references": [],
+ "links": [
+  "method/sequential",
+  "ch10",
+  "method/power",
+  "method/repeat"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Whether one in a hundred is strict enough for a claim of this kind is a matter of judgement; the last section gives the case for more."
+ ],
+ "data": [
+  "method-numbers.json"
+ ]
+}

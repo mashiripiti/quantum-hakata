@@ -5,7 +5,7 @@
  "part": "0 Ideas",
  "order": 7,
  "summary": "Pauli and his dreams, Bohr and his coat of arms, Schrödinger and the one mind, Wheeler’s twenty questions, Wigner and what he took back. What each said, when, and what physics has kept.",
- "words": 2081,
+ "words": 2122,
  "headings": [
   {
    "level": 3,
@@ -69,10 +69,12 @@
   "paulieffect",
   "aaserud",
   "havel",
+  "wheeler83",
   "wheeler",
   "wignerwiki",
   "decoherence",
-  "qbism"
+  "qbism",
+  "counterfactual"
  ],
  "links": [
   "ch7",
@@ -83,8 +85,7 @@
  "values_to_fill": [],
  "open_questions": [
   "The letters of Pauli and Jung were read only in a review and in reference works.",
-  "Bohr's reasons for choosing the yin and yang are unsettled among historians.",
-  "Peres's sentence of 1978 is quoted from memory of the literature and its page was not checked."
+  "Bohr's reasons for choosing the yin and yang are unsettled among historians."
  ],
  "data": []
 }
