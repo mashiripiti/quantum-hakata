@@ -3,9 +3,9 @@
  "file": "pages/library--wikinine.html",
  "title": "The nine billion names of God",
  "part": "7 Library",
- "order": 195,
+ "order": 237,
  "summary": "An encyclopaedia article.",
- "words": 139,
+ "words": 107,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "wikinine"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/god",
+  "fiction/stars"
  ],
  "figures": [],
  "tables": 0,

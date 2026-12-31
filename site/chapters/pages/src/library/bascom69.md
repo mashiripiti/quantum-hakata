@@ -1,7 +1,7 @@
 slug: library/bascom69
 title: Bascom, Ifa divination, 1969
 part: 7 Library
-order: 46
+order: 47
 summary: The classic study of Ifá by an American anthropologist.
 ---
 

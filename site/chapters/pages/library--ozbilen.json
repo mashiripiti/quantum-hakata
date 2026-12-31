@@ -3,9 +3,9 @@
  "file": "pages/library--ozbilen.html",
  "title": "Özbilen, on Tutuola, 2024",
  "part": "7 Library",
- "order": 198,
+ "order": 243,
  "summary": "An essay on My life in the bush of ghosts.",
- "words": 118,
+ "words": 134,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "ozbilen"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/africa"
  ],
  "figures": [],
  "tables": 0,

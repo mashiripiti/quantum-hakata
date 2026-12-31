@@ -1,7 +1,7 @@
 slug: library/santo
 title: Espírito Santo, Divination, 2019
 part: 7 Library
-order: 114
+order: 115
 summary: An entry in the Open Encyclopedia of Anthropology.
 ---
 

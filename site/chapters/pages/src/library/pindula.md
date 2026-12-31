@@ -1,7 +1,7 @@
 slug: library/pindula
 title: Pindula, Gordon Chavunduka
 part: 7 Library
-order: 117
+order: 118
 summary: The article of a Zimbabwean encyclopaedia.
 ---
 
@@ -21,7 +21,4 @@ Opened and read, in whole or in the pages cited.
 
 ## What rests on it here
 
-| Page | Passage | Place in the work |
-|---|---|---|
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | The son took a diploma in agriculture, worked for the ministry, wrote about African farming, and only then turned to sociology: a first degree at the University of California, Los Angeles, a master’s at Manchester and a doctorate at London between 1968 and 1972. |  |
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | He called himself “a reluctant politician”. |  |
+It was read as background. No sentence of the site depends on it.

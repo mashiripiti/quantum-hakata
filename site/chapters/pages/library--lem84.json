@@ -3,9 +3,9 @@
  "file": "pages/library--lem84.html",
  "title": "Lem, Chance and order, 1984",
  "part": "7 Library",
- "order": 181,
+ "order": 201,
  "summary": "An autobiographical essay in The New Yorker.",
- "words": 145,
+ "words": 113,
  "headings": [
   {
    "level": 3,
@@ -27,8 +27,7 @@
   "lem84"
  ],
  "links": [
-  "ideas/impossible-professor",
-  "ideas/science-fiction"
+  "fiction/improbable"
  ],
  "figures": [],
  "tables": 0,

@@ -1,0 +1,37 @@
+{
+ "slug": "library/teleport",
+ "file": "pages/library--teleport.html",
+ "title": "Quantum teleportation",
+ "part": "7 Library",
+ "order": 299,
+ "summary": "An encyclopaedia article.",
+ "words": 82,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "teleport"
+ ],
+ "links": [
+  "fiction/made"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

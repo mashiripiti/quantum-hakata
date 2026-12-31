@@ -1,7 +1,7 @@
 slug: library/born
 title: Born, Collision processes, 1926
 part: 7 Library
-order: 236
+order: 281
 summary: Five pages, sent in on 25 June 1926.
 ---
 

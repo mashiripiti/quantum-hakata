@@ -1,7 +1,7 @@
 slug: library/sibanda18
 title: Sibanda, The legality of witchcraft allegations, 2018
 part: 7 Library
-order: 126
+order: 128
 summary: A history of the law from 1899 to the present.
 ---
 
@@ -23,5 +23,5 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | The Witchcraft Suppression Act was passed on 18 August 1899, after the risings of 1896 and 1897. | p. 305 |
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | Scholars name him among its leading advocates. | p. 306 |
+| [[ideas/chavunduka\|Can a law forbid witchcraft?]] | The Witchcraft Suppression Act was passed on 18 August 1899, after the risings of 1896 and 1897. | p. 305 |
+| [[ideas/chavunduka\|Can a law forbid witchcraft?]] | Scholars name him among its leading advocates. | p. 306 |

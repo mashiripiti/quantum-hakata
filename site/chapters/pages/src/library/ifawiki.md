@@ -1,7 +1,7 @@
 slug: library/ifawiki
 title: Ifá
 part: 7 Library
-order: 61
+order: 62
 summary: An encyclopaedia article.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/itphistory
 title: Harrison, Urban and Wiedijk, Interactive theorem proving, 2014
 part: 7 Library
-order: 273
+order: 328
 summary: The standard history, by three who took part.
 ---
 

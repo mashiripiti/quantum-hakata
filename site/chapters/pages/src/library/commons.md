@@ -1,7 +1,7 @@
 slug: library/commons
 title: Photograph of sikidy, 1895
 part: 7 Library
-order: 83
+order: 84
 summary: A picture of a diviner at work, photographer unknown.
 ---
 

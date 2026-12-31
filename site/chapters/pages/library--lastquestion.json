@@ -3,9 +3,9 @@
  "file": "pages/library--lastquestion.html",
  "title": "The last question, by Asimov, 1956",
  "part": "7 Library",
- "order": 191,
+ "order": 230,
  "summary": "An encyclopaedia article on the story of a computer that is asked the same question through all of time.",
- "words": 95,
+ "words": 94,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "lastquestion"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/god"
  ],
  "figures": [],
  "tables": 0,

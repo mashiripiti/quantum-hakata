@@ -3,9 +3,9 @@
  "file": "pages/library--litcharts.html",
  "title": "A guide to The left hand of darkness",
  "part": "7 Library",
- "order": 192,
+ "order": 231,
  "summary": "Quotations and a summary of chapter 5.",
- "words": 95,
+ "words": 115,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,7 @@
   "litcharts"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/oracles"
  ],
  "figures": [],
  "tables": 0,

@@ -3,9 +3,9 @@
  "file": "pages/library--dick76.html",
  "title": "Interview with Philip K. Dick, 1976",
  "part": "7 Library",
- "order": 164,
+ "order": 173,
  "summary": "A later conversation.",
- "words": 100,
+ "words": 126,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,8 @@
   "dick76"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/minds",
+  "fiction/oracles"
  ],
  "figures": [],
  "tables": 0,

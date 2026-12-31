@@ -1,0 +1,83 @@
+{
+ "slug": "fiction/god",
+ "file": "pages/fiction--god.html",
+ "title": "The computer and God",
+ "part": "9 Science fiction",
+ "order": 1,
+ "summary": "Four ways in which a machine can come to stand where God stood: as a scribe, a creator, a usurper and an idol. With the arithmetic of nine billion names, an alphabet that holds everything, and a real computer that was called Golem.",
+ "words": 2016,
+ "headings": [
+  {
+   "level": 3,
+   "id": "a-list-that-ends-the-world",
+   "text": "A list that ends the world"
+  },
+  {
+   "level": 3,
+   "id": "its-arithmetic",
+   "text": "Its arithmetic"
+  },
+  {
+   "level": 3,
+   "id": "a-perfect-experiment",
+   "text": "A perfect experiment"
+  },
+  {
+   "level": 3,
+   "id": "an-alphabet-that-holds-everything",
+   "text": "An alphabet that holds everything"
+  },
+  {
+   "level": 3,
+   "id": "the-question-that-outlasts-the-questioner",
+   "text": "The question that outlasts the questioner"
+  },
+  {
+   "level": 3,
+   "id": "an-answer-that-makes-itself-true",
+   "text": "An answer that makes itself true"
+  },
+  {
+   "level": 3,
+   "id": "worship-by-use",
+   "text": "Worship by use"
+  },
+  {
+   "level": 3,
+   "id": "which-of-the-four-is-ours",
+   "text": "Which of the four is ours?"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "ninebillion",
+  "wikinine",
+  "yetzirah",
+  "scholem",
+  "seventytwo",
+  "lastquestion",
+  "angels",
+  "brownanswer",
+  "machinestops"
+ ],
+ "links": [
+  "fiction/library",
+  "fiction/stars",
+  "systems/binary",
+  "method/throw"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [
+  "n_questions"
+ ],
+ "open_questions": [
+  "The stories are discussed from reference articles and published excerpts.",
+  "Whether the Kabbalah stands behind the story of the names was not found; the likeness is ours."
+ ],
+ "data": []
+}

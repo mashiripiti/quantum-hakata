@@ -1,7 +1,7 @@
 slug: library/dick74
 title: Cover, interview with Philip K. Dick, 1974
 part: 7 Library
-order: 168
+order: 181
 summary: A conversation in Vertex.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | Had it said otherwise, Dick would have kept her away. |  |
+| [[fiction/oracles\|An oracle that is always right]] | Had it said otherwise she would have been kept away. |  |

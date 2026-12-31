@@ -1,7 +1,7 @@
 slug: library/some10
 title: Goodman, interview with Somé, 2010
 part: 7 Library
-order: 116
+order: 117
 summary: A long conversation in The Sun.
 ---
 
@@ -23,5 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/some\|Malidoma Somé and the thing that knowledge can’t eat]] | The elders then told him to go back to the whites and “let yourself be swallowed”, since the village could not survive if he stayed. |  |
-| [[ideas/some\|Malidoma Somé and the thing that knowledge can’t eat]] | “Thousands of years ago people were in touch with a different kind of technology”, he says, and speaks of ways of getting from one place to another “without environmental side effects”. |  |
+| [[ideas/some\|The thing that knowledge can’t eat]] | “Thousands of years ago people were in touch with a different kind of technology”, he says, and speaks of ways of getting from one place to another “without environmental side effects”. |  |

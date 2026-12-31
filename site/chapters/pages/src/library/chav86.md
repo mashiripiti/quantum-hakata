@@ -1,7 +1,7 @@
 slug: library/chav86
 title: Mafico and Chavunduka, a debate, 1986
 part: 7 Library
-order: 120
+order: 121
 summary: A theologian and a sociologist on whether witches exist.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | Six years later the journal printed a debate. |  |
+| [[ideas/chavunduka\|Can a law forbid witchcraft?]] | Six years later the journal printed a debate. |  |

@@ -1,7 +1,7 @@
 slug: library/ozbilen
 title: Özbilen, on Tutuola, 2024
 part: 7 Library
-order: 198
+order: 243
 summary: An essay on My life in the bush of ghosts.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | She shows him the palm of her hand, “exactly as a television”, and he sees his town, his mother, his brother and his playmates, of the novel. |  |
+| [[fiction/africa\|Where the wall was never built]] | In Amos Tutuola’s My Life in the Bush of Ghosts, of 1954, a ghost shows a lost boy the palm of her hand, “exactly as a television”, and he sees his town, his mother and his playmates in it, of the novel. |  |

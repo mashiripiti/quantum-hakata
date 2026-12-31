@@ -3,9 +3,9 @@
  "file": "pages/library--golem.html",
  "title": "Golem XIV",
  "part": "7 Library",
- "order": 174,
+ "order": 192,
  "summary": "An encyclopaedia article on Lem’s book.",
- "words": 94,
+ "words": 100,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "golem"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/minds"
  ],
  "figures": [],
  "tables": 0,

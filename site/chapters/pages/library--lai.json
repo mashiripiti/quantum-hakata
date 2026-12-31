@@ -3,9 +3,9 @@
  "file": "pages/library--lai.html",
  "title": "Lai, on Dick and the I Ching, 2024",
  "part": "7 Library",
- "order": 177,
+ "order": 196,
  "summary": "An article on the hexagrams in The man in the high castle.",
- "words": 151,
+ "words": 148,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,7 @@
   "lai"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/oracles"
  ],
  "figures": [],
  "tables": 0,

@@ -3,9 +3,9 @@
  "file": "pages/library--lemodds.html",
  "title": "Lem, Odds, 1978",
  "part": "7 Library",
- "order": 180,
+ "order": 200,
  "summary": "The review of Professor Kouska’s two volumes, in English.",
- "words": 228,
+ "words": 200,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,7 @@
   "lemodds"
  ],
  "links": [
-  "ideas/impossible-professor"
+  "fiction/improbable"
  ],
  "figures": [],
  "tables": 0,

@@ -1,7 +1,7 @@
 slug: library/markov
 title: The Markov chain of readings
 part: 7 Library
-order: 80
+order: 81
 summary: A page that follows the I Ching from answer to answer without end.
 ---
 

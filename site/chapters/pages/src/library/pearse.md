@@ -1,7 +1,7 @@
 slug: library/pearse
 title: Pearse, Dice oracles in Roman times, 2021
 part: 7 Library
-order: 75
+order: 76
 summary: A note by an editor of ancient texts, after Fritz Graf.
 ---
 

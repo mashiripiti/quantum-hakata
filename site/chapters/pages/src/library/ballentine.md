@@ -1,7 +1,7 @@
 slug: library/ballentine
 title: Ballentine, A meeting with Wigner, 2019
 part: 7 Library
-order: 235
+order: 280
 summary: A physicist's memory of a conversation.
 ---
 

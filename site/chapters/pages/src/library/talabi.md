@@ -1,7 +1,7 @@
 slug: library/talabi
 title: Talabi, Africanfuturism, 2020
 part: 7 Library
-order: 190
+order: 227
 summary: A free anthology with a definition by Nnedi Okorafor.
 ---
 
@@ -27,4 +27,4 @@ The introduction and the definition.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | Africanjujuism is “a subcategory of fantasy that respectfully acknowledges the seamless blend” of real African spiritualities and cosmologies with the imaginative. |  |
+| [[fiction/africa\|Where the wall was never built]] | Africanjujuism “respectfully acknowledges the seamless blend” of real spiritualities with the imagined. |  |

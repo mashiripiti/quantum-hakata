@@ -1,7 +1,7 @@
 slug: library/tutani
 title: Tutani, Chavunduka was a complete humanist, 2013
 part: 7 Library
-order: 131
+order: 133
 summary: An obituary by a former student.
 ---
 
@@ -21,6 +21,4 @@ Opened and read, in whole or in the pages cited.
 
 ## What rests on it here
 
-| Page | Passage | Place in the work |
-|---|---|---|
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | A former student wrote of him that he had won respect for African medicine and set going the law that recognised it. |  |
+It was read as background. No sentence of the site depends on it.

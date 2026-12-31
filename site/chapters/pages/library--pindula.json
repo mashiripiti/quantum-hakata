@@ -3,9 +3,9 @@
  "file": "pages/library--pindula.html",
  "title": "Pindula, Gordon Chavunduka",
  "part": "7 Library",
- "order": 117,
+ "order": 118,
  "summary": "The article of a Zimbabwean encyclopaedia.",
- "words": 128,
+ "words": 65,
  "headings": [
   {
    "level": 3,
@@ -26,9 +26,7 @@
  "references": [
   "pindula"
  ],
- "links": [
-  "ideas/chavunduka"
- ],
+ "links": [],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],

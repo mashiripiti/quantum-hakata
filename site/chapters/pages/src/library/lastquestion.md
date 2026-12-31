@@ -1,7 +1,7 @@
 slug: library/lastquestion
 title: The last question, by Asimov, 1956
 part: 7 Library
-order: 191
+order: 230
 summary: An encyclopaedia article on the story of a computer that is asked the same question through all of time.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | So it carries it out, and says: “Let there be light”. |  |
+| [[fiction/god\|The computer and God]] | So it carries it out, and says: “LET THERE BE LIGHT!”. |  |

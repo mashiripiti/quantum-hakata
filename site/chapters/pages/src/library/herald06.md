@@ -1,7 +1,7 @@
 slug: library/herald06
 title: The Herald, 10 May 2006
 part: 7 Library
-order: 132
+order: 134
 summary: A newspaper report on the change of the law.
 ---
 
@@ -27,4 +27,4 @@ A state newspaper.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | He welcomed the change as “a giant step in recognising the cultural belief of the majority of the people”. |  |
+| [[ideas/chavunduka\|Can a law forbid witchcraft?]] | He welcomed the change as “a giant step in recognising the cultural belief of the majority of the people”. |  |

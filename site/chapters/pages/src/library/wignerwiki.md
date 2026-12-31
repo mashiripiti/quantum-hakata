@@ -1,7 +1,7 @@
 slug: library/wignerwiki
 title: Consciousness causes collapse
 part: 7 Library
-order: 238
+order: 283
 summary: An encyclopaedia article.
 ---
 

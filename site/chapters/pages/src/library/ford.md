@@ -1,7 +1,7 @@
 slug: library/ford
 title: Ford, Fifty years of the dilution refrigerator, 2015
 part: 7 Library
-order: 259
+order: 313
 summary: The memories of one who worked on the attempt that failed.
 ---
 

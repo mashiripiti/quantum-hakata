@@ -1,0 +1,69 @@
+{
+ "slug": "fiction/stars",
+ "file": "pages/fiction--stars.html",
+ "title": "Light that is older than its star",
+ "part": "9 Science fiction",
+ "order": 12,
+ "summary": "A star that dies tonight goes on shining for centuries. So if a whole sky is to go dark over one road in one night, every star must have been put out in its own year, long before anybody asked. The years are worked out here, with what follows for prophecy.",
+ "words": 1333,
+ "headings": [
+  {
+   "level": 3,
+   "id": "a-heap-of-pasts",
+   "text": "A heap of pasts"
+  },
+  {
+   "level": 3,
+   "id": "one-night-in-1953",
+   "text": "One night in 1953"
+  },
+  {
+   "level": 3,
+   "id": "laid-side-by-side",
+   "text": "Laid side by side"
+  },
+  {
+   "level": 3,
+   "id": "slow-glass",
+   "text": "Slow glass"
+  },
+  {
+   "level": 3,
+   "id": "the-oldest-light",
+   "text": "The oldest light"
+  },
+  {
+   "level": 3,
+   "id": "what-it-means-for-a-date",
+   "text": "What it means for a date"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "mareins",
+  "brightest",
+  "greatzim",
+  "esa1919",
+  "wikinine",
+  "slowglass",
+  "cmb"
+ ],
+ "links": [
+  "fiction/god",
+  "ideas/physicists",
+  "histories/refrigerator"
+ ],
+ "figures": [
+  "ideas/stars-out.svg"
+ ],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The passage on the shutter was read in the full-text search of the Internet Archive, which shows neither the page nor the speaker."
+ ],
+ "data": []
+}

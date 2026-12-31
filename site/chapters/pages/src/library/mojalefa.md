@@ -1,7 +1,7 @@
 slug: library/mojalefa
 title: Mojalefa, Poems of Johannes Mokgwadi, 2009
 part: 7 Library
-order: 41
+order: 42
 summary: A literary study of the divinatory poems of a Pedi musician, with pictures and names of the pieces.
 ---
 

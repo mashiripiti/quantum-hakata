@@ -1,7 +1,7 @@
 slug: library/wheeler
 title: Wheeler, Information, physics, quantum, 1989
 part: 7 Library
-order: 254
+order: 306
 summary: The paper of the phrase it from bit.
 ---
 

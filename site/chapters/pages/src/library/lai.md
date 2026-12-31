@@ -1,7 +1,7 @@
 slug: library/lai
 title: Lai, on Dick and the I Ching, 2024
 part: 7 Library
-order: 177
+order: 196
 summary: An article on the hexagrams in The man in the high castle.
 ---
 
@@ -27,5 +27,4 @@ The count is Paul Mountfort's.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | Paul Mountfort has counted twelve consultations in the novel. |  |
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | One has a moving line and the other none, and much has been written about the parallel. |  |
+| [[fiction/oracles\|An oracle that is always right]] | Two of them, by two men who do not know each other, give the same figure, number 47, Oppression, and much has been written about the parallel. |  |

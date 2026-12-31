@@ -1,7 +1,7 @@
 slug: library/lemodds
 title: Lem, Odds, 1978
 part: 7 Library
-order: 180
+order: 200
 summary: The review of Professor Kouska's two volumes, in English.
 ---
 
@@ -27,10 +27,9 @@ It gives 1:796 for what is 1 in 512.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/impossible-professor\|The impossible professor]] | In English it came out in The New Yorker on 11 December 1978 under the title “Odds”. |  |
-| [[ideas/impossible-professor\|The impossible professor]] | Each man, says the professor, “is, thus, the first prize in a lottery, as it were”. |  |
-| [[ideas/impossible-professor\|The impossible professor]] | Source of a table or a figure |  |
-| [[ideas/impossible-professor\|The impossible professor]] | Without the fixing of a zero point, the review says, such talk has no meaning. |  |
-| [[ideas/impossible-professor\|The impossible professor]] | If one throws ten coins at once, he says, the chance of ten heads or ten tails “works out to barely 1:796”. |  |
-| [[ideas/impossible-professor\|The impossible professor]] | “The chances that lose in the lottery of being are invisible!”. |  |
-| [[ideas/impossible-professor\|The impossible professor]] | Hence his advice to the profession: predict whatever you like, “so long as you do not rest your predictions” on the reckoning of the greatest chances. |  |
+| [[fiction/improbable\|The improbable]] | In English it was printed in 1978 under the title “Odds”. |  |
+| [[fiction/improbable\|The improbable]] | Source of a table or a figure |  |
+| [[fiction/improbable\|The improbable]] | Without the fixing of a zero point, the review says, such talk has no meaning. |  |
+| [[fiction/improbable\|The improbable]] | If one throws ten coins at once, he says, the chance of ten heads or ten tails “works out to barely 1:796”. |  |
+| [[fiction/improbable\|The improbable]] | “The chances that lose in the lottery of being are invisible!” says the professor. |  |
+| [[fiction/improbable\|The improbable]] | Hence his advice to the profession: predict whatever you like, “so long as you do not rest your predictions” on the reckoning of the greatest chances. |  |

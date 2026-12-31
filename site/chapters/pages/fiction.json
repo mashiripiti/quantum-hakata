@@ -1,0 +1,54 @@
+{
+ "slug": "fiction",
+ "file": "pages/fiction.html",
+ "title": "Science fiction",
+ "part": "9 Science fiction",
+ "order": 0,
+ "summary": "The one kind of literature in which an oracle and a computer can meet without either being on trial. What the stories have thought about chance, prophecy, spirits and machines, and what this study owes them.",
+ "words": 759,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-wedding",
+   "text": "The wedding"
+  },
+  {
+   "level": 3,
+   "id": "what-a-story-can-test",
+   "text": "What a story can test"
+  },
+  {
+   "level": 3,
+   "id": "the-rooms",
+   "text": "The rooms"
+  },
+  {
+   "level": 3,
+   "id": "the-rule-of-this-part",
+   "text": "The rule of this part"
+  }
+ ],
+ "references": [],
+ "links": [
+  "fiction/god",
+  "fiction/spirits",
+  "fiction/oracles",
+  "fiction/foresight",
+  "fiction/seeing",
+  "fiction/quantum",
+  "fiction/lottery",
+  "fiction/improbable",
+  "fiction/library",
+  "fiction/minds",
+  "fiction/africa",
+  "fiction/stars",
+  "fiction/made"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Most of the novels and stories in this part are discussed from published studies, excerpts and reference articles and not from a new reading of the whole; the bibliography says which."
+ ],
+ "data": []
+}

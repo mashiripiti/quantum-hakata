@@ -1,7 +1,7 @@
 slug: library/leguin
 title: Le Guin, The left hand of darkness, 1969
 part: 7 Library
-order: 179
+order: 199
 summary: A novel with a chapter on foretelling.
 ---
 
@@ -27,6 +27,5 @@ Known through quotations and a chapter summary.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | “The more qualified and limited the question, the more exact the answer”. |  |
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | “The only thing that makes life possible is permanent, intolerable uncertainty: not knowing what comes next”. |  |
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | “The future, in fiction, is a metaphor”. |  |
+| [[fiction/oracles\|An oracle that is always right]] | “The more qualified and limited the question, the more exact the answer”. |  |
+| [[fiction/oracles\|An oracle that is always right]] | “The only thing that makes life possible is permanent, intolerable uncertainty: not knowing what comes next”. |  |

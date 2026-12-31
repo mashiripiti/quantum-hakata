@@ -1,7 +1,7 @@
 slug: library/herodotus
 title: Herodotus, on Croesus
 part: 7 Library
-order: 284
+order: 339
 summary: Chapters 46 to 55 and 90 to 91 of the first book.
 ---
 

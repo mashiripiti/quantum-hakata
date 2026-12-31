@@ -3,9 +3,9 @@
  "file": "pages/library--wikisome.html",
  "title": "Malidoma Patrice Somé",
  "part": "7 Library",
- "order": 121,
+ "order": 122,
  "summary": "An encyclopaedia article.",
- "words": 69,
+ "words": 61,
  "headings": [
   {
    "level": 3,
@@ -26,9 +26,7 @@
  "references": [
   "wikisome"
  ],
- "links": [
-  "ideas/some"
- ],
+ "links": [],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],

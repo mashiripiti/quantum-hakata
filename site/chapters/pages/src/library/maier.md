@@ -1,7 +1,7 @@
 slug: library/maier
 title: Maier, Dechamps and Pflitsch, Observer effects, 2018
 part: 7 Library
-order: 98
+order: 99
 summary: A large experiment on whether people can influence a quantum source, with 12,571 participants.
 ---
 

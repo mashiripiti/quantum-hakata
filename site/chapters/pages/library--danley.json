@@ -3,7 +3,7 @@
  "file": "pages/library--danley.html",
  "title": "Danley, on mathematics in Binti, 2026",
  "part": "7 Library",
- "order": 170,
+ "order": 182,
  "summary": "An article that sets the books beside Ifá and sikidy.",
  "words": 117,
  "headings": [
@@ -32,7 +32,7 @@
   "danley"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/africa"
  ],
  "figures": [],
  "tables": 0,

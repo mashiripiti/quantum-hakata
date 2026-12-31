@@ -1,7 +1,7 @@
 slug: library/ernie
 title: Who or what was ERNIE?
 part: 7 Library
-order: 231
+order: 276
 summary: A page by an enthusiast who has rebuilt the machine in software.
 ---
 

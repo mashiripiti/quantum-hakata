@@ -3,9 +3,9 @@
  "file": "pages/library--rani.html",
  "title": "Rani and Elangovan, on Borges, 2026",
  "part": "7 Library",
- "order": 188,
+ "order": 219,
  "summary": "A short article.",
- "words": 119,
+ "words": 122,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,7 @@
   "rani"
  ],
  "links": [
-  "ideas/lottery"
+  "fiction/lottery"
  ],
  "figures": [],
  "tables": 0,

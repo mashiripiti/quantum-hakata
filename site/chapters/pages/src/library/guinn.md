@@ -1,7 +1,7 @@
 slug: library/guinn
 title: Guinn, The statistics of the I Ching
 part: 7 Library
-order: 60
+order: 61
 summary: A paper for a meeting of friends of recreational mathematics.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/hensen
 title: Hensen and others, Loophole-free Bell test, 2015
 part: 7 Library
-order: 242
+order: 288
 summary: The experiment at Delft with electrons 1.3 kilometres apart.
 ---
 

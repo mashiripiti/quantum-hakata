@@ -1,7 +1,7 @@
 slug: library/wikisome
 title: Malidoma Patrice Somé
 part: 7 Library
-order: 121
+order: 122
 summary: An encyclopaedia article.
 ---
 
@@ -21,6 +21,4 @@ Opened and read, in whole or in the pages cited.
 
 ## What rests on it here
 
-| Page | Passage | Place in the work |
-|---|---|---|
-| [[ideas/some\|Malidoma Somé and the thing that knowledge can’t eat]] | He died on 9 December 2021. |  |
+It was read as background. No sentence of the site depends on it.

@@ -1,7 +1,7 @@
 slug: library/insidefridge
 title: What a quantum computer looks like inside, 2026
 part: 7 Library
-order: 268
+order: 323
 summary: A report for general readers with references.
 ---
 

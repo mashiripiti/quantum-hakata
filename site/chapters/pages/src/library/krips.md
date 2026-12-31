@@ -1,7 +1,7 @@
 slug: library/krips
 title: Krips, Measurement in quantum theory, 2007
 part: 7 Library
-order: 244
+order: 290
 summary: An article in the Stanford Encyclopedia.
 ---
 

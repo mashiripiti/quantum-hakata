@@ -1,0 +1,67 @@
+{
+ "slug": "fiction/quantum",
+ "file": "pages/fiction--quantum.html",
+ "title": "Quantum worlds",
+ "part": "9 Science fiction",
+ "order": 6,
+ "summary": "Four things that stories have asked of quantum physics: other worlds that one can telephone, messages faster than light, a light ray that knows where it is going, and a suicide of luck. What the theory allows, what it forbids, and what each request was really for.",
+ "words": 1599,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-a-novelist-buys",
+   "text": "What a novelist buys"
+  },
+  {
+   "level": 3,
+   "id": "a-telephone-to-the-world-next-door",
+   "text": "A telephone to the world next door"
+  },
+  {
+   "level": 3,
+   "id": "a-message-without-delay",
+   "text": "A message without delay"
+  },
+  {
+   "level": 3,
+   "id": "a-ray-that-knows-where-it-is-going",
+   "text": "A ray that knows where it is going"
+  },
+  {
+   "level": 3,
+   "id": "the-worlds-in-which-one-wins",
+   "text": "The worlds in which one wins"
+  },
+  {
+   "level": 3,
+   "id": "customs-declaration",
+   "text": "Customs declaration"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "anxiety",
+  "threebody",
+  "sciencenews",
+  "nocomm",
+  "storylife"
+ ],
+ "links": [
+  "method/analysis",
+  "ch7",
+  "method/throw",
+  "fiction/seeing"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The stories are discussed from reference articles and interviews.",
+  "Whether the many worlds exist is an open question and is left open here."
+ ],
+ "data": []
+}

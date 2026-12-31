@@ -1,0 +1,42 @@
+{
+ "slug": "library/yetzirah",
+ "file": "pages/library--yetzirah.html",
+ "title": "Sefer Yetzirah, 2:4",
+ "part": "7 Library",
+ "order": 126,
+ "summary": "A passage of the Hebrew Book of Creation.",
+ "words": 99,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "yetzirah"
+ ],
+ "links": [
+  "fiction/god"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

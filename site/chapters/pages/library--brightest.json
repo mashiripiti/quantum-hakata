@@ -1,0 +1,42 @@
+{
+ "slug": "library/brightest",
+ "file": "pages/library--brightest.html",
+ "title": "Distances of the bright stars",
+ "part": "7 Library",
+ "order": 293,
+ "summary": "An encyclopaedia’s list.",
+ "words": 168,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "with-what-care",
+   "text": "With what care"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "brightest"
+ ],
+ "links": [
+  "fiction/stars"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

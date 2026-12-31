@@ -1,7 +1,7 @@
 slug: library/nosek
 title: Nosek and others, The preregistration revolution, 2018
 part: 7 Library
-order: 289
+order: 344
 summary: The case for saying it beforehand, by those who built the registers.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/fisher
 title: Fisher, The design of experiments
 part: 7 Library
-order: 282
+order: 337
 summary: The book of the lady and the tea.
 ---
 

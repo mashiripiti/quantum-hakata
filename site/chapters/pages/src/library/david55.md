@@ -1,7 +1,7 @@
 slug: library/david55
 title: David, Dicing and gaming, 1955
 part: 7 Library
-order: 207
+order: 252
 summary: A statistician's history of ancient chance.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/egan
 title: Quarantine, by Egan, 1992
 part: 7 Library
-order: 187
+order: 216
 summary: An encyclopaedia article on a novel.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | A device in the brain lets its owner stay uncollapsed, spread over every outcome, and choose afterwards which one shall have happened. |  |
+| [[fiction/seeing\|Nothing is seen without being struck]] | There is a device in the brain which does that. |  |

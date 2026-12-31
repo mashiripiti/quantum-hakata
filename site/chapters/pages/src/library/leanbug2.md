@@ -1,7 +1,7 @@
 slug: library/leanbug2
 title: A false proof that two checkers passed, 2026
 part: 7 Library
-order: 269
+order: 324
 summary: A second report.
 ---
 

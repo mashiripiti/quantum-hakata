@@ -1,7 +1,7 @@
 slug: library/chireshe
 title: Chireshe, Chireshe and Shumba, 2012
 part: 7 Library
-order: 111
+order: 112
 summary: Accounts by people in Zimbabwe who were involved in accusations.
 ---
 

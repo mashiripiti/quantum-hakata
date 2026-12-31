@@ -1,7 +1,7 @@
 slug: library/danley
 title: Danley, on mathematics in Binti, 2026
 part: 7 Library
-order: 170
+order: 182
 summary: An article that sets the books beside Ifá and sikidy.
 ---
 
@@ -27,4 +27,4 @@ The abstract.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | Lori Danley has read the books beside Ifá and sikidy, as mathematics in which one finds one’s bearings, and calls the likeness to present physics an analogy and no proof. |  |
+| [[fiction/africa\|Where the wall was never built]] | The books have been read beside Ifá and sikidy, as mathematics in which one finds one’s bearings, and the likeness to present physics called an analogy and no proof. |  |

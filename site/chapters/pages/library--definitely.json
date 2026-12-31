@@ -1,0 +1,37 @@
+{
+ "slug": "library/definitely",
+ "file": "pages/library--definitely.html",
+ "title": "Strugatsky, Definitely maybe, 1977",
+ "part": "7 Library",
+ "order": 183,
+ "summary": "An encyclopaedia article.",
+ "words": 68,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "definitely"
+ ],
+ "links": [
+  "fiction/minds"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

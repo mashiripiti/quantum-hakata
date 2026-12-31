@@ -1,7 +1,7 @@
 slug: library/unesco
 title: UNESCO, Ifa divination system
 part: 7 Library
-order: 82
+order: 83
 summary: The entry in the list of the intangible heritage of humanity.
 ---
 

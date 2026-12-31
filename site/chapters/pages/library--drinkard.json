@@ -3,9 +3,9 @@
  "file": "pages/library--drinkard.html",
  "title": "Tutuola, The palm-wine drinkard, 1952",
  "part": "7 Library",
- "order": 196,
+ "order": 238,
  "summary": "A reference article on the novel.",
- "words": 105,
+ "words": 106,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,7 @@
   "drinkard"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/africa"
  ],
  "figures": [],
  "tables": 0,

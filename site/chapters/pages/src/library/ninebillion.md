@@ -1,7 +1,7 @@
 slug: library/ninebillion
 title: Clarke, The nine billion names of God, 1953
 part: 7 Library
-order: 167
+order: 179
 summary: A story of some ten pages. A computer finishes the work of a monastery, and the stars go out.
 ---
 
@@ -27,4 +27,4 @@ Known through summaries and quotations. The arithmetic on our page is our own.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | Clarke published “The Nine Billion Names of God”. |  |
+| [[fiction/god\|The computer and God]] | The monks hire a computer that can do it in a hundred days. |  |

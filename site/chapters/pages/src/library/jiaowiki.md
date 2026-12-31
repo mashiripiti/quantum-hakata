@@ -1,7 +1,7 @@
 slug: library/jiaowiki
 title: Jiaobei
 part: 7 Library
-order: 64
+order: 65
 summary: An encyclopaedia article on the moon blocks.
 ---
 

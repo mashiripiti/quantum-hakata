@@ -1,7 +1,7 @@
 slug: library/sarlo
 title: Sarlo, on Borges
 part: 7 Library
-order: 189
+order: 221
 summary: A chapter from a book on Borges.
 ---
 
@@ -23,9 +23,9 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/lottery\|The Company]] | The poor rise and win the right to take part for nothing. |  |
-| [[ideas/lottery\|The Company]] | Nobody knows who belongs to it. |  |
-| [[ideas/lottery\|The Company]] | There are places where one can leave a message, among them a sacred latrine named Qaphqa,. |  |
-| [[ideas/lottery\|The Company]] | If a lot decrees a man’s death, a second lot may choose who is to kill him, a third in what circumstances, and so on. |  |
-| [[ideas/lottery\|The Company]] | There are Babylonians who hold “that the Company has never existed and will never exist”. |  |
-| [[ideas/lottery\|The Company]] | Beatriz Sarlo quotes the sentence in which the lottery is called “an intensification of chance, a periodical infusion of chaos in the cosmos”, and observes that once everything is left to chance, chance is no longer chance but necessity. |  |
+| [[fiction/lottery\|A world ruled by chance]] | The poor rise and win the right to take part for nothing. |  |
+| [[fiction/lottery\|A world ruled by chance]] | Nobody knows who belongs to it. |  |
+| [[fiction/lottery\|A world ruled by chance]] | There are places where one can leave a message, among them a sacred latrine named Qaphqa,. |  |
+| [[fiction/lottery\|A world ruled by chance]] | If a lot decrees a man’s death, a second lot may choose who is to kill him, a third in what circumstances, and so on. |  |
+| [[fiction/lottery\|A world ruled by chance]] | There are Babylonians who hold “that the Company has never existed and will never exist”. |  |
+| [[fiction/lottery\|A world ruled by chance]] | But once everything is left to chance, chance is no longer chance but necessity. |  |

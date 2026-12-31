@@ -3,9 +3,9 @@
  "file": "pages/library--earthseed.html",
  "title": "Earthseed",
  "part": "7 Library",
- "order": 172,
+ "order": 188,
  "summary": "An encyclopaedia article on the religion in two novels by Octavia Butler.",
- "words": 69,
+ "words": 70,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "earthseed"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/africa"
  ],
  "figures": [],
  "tables": 0,

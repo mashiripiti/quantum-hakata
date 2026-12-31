@@ -1,7 +1,7 @@
 slug: library/lem84
 title: Lem, Chance and order, 1984
 part: 7 Library
-order: 181
+order: 201
 summary: An autobiographical essay in The New Yorker.
 ---
 
@@ -23,6 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/impossible-professor\|The impossible professor]] | “In this instance, chance was fate incarnate”. |  |
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | In occupied Lvov, he goes on, life hung on “minuscule, seemingly unimportant things and the smallest of decisions”, such as the street one took to work. |  |
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | If there were an arrangement, it might as well be “a preestablished disharmony, ending in chaos and madness”. |  |
+| [[fiction/improbable\|The improbable]] | A man who was spared because a barber happened to come down the street will feel, all his life, that he was meant; “in this instance, chance was fate incarnate”. |  |

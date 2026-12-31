@@ -1,7 +1,7 @@
 slug: library/santosbio
 title: João dos Santos, a life
 part: 7 Library
-order: 118
+order: 119
 summary: A short article in the Catholic Encyclopedia.
 ---
 

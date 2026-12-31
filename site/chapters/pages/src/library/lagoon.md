@@ -1,7 +1,7 @@
 slug: library/lagoon
 title: Okorafor, Lagoon, 2014
 part: 7 Library
-order: 176
+order: 195
 summary: An encyclopaedia article on the novel.
 ---
 
@@ -27,4 +27,4 @@ The novel was not reread.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | That the city’s own spirits then wake and take bodies, the trickster Legba at the crossroads among them, is what an invasion story had never thought of: the place was already inhabited by more than people. |  |
+| [[fiction/africa\|Where the wall was never built]] | What the older stories had not thought of is that the city’s own spirits then wake and take bodies, the trickster Legba at the crossroads among them. |  |

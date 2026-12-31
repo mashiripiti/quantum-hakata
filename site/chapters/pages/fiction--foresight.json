@@ -1,0 +1,70 @@
+{
+ "slug": "fiction/foresight",
+ "file": "pages/fiction--foresight.html",
+ "title": "Can the future be calculated?",
+ "part": "9 Science fiction",
+ "order": 4,
+ "summary": "Three ways of reckoning what will come: count the crowd, ask three seers and take the majority, or compute every particle. Each works in a story and each breaks in the same place, which is where somebody reads the result. With the one evening on which a real computer was right and nobody dared to say so.",
+ "words": 1605,
+ "headings": [
+  {
+   "level": 3,
+   "id": "three-sorts-of-reckoning",
+   "text": "Three sorts of reckoning"
+  },
+  {
+   "level": 3,
+   "id": "count-the-crowd",
+   "text": "Count the crowd"
+  },
+  {
+   "level": 3,
+   "id": "ask-three-and-take-the-majority",
+   "text": "Ask three and take the majority"
+  },
+  {
+   "level": 3,
+   "id": "compute-everything",
+   "text": "Compute everything"
+  },
+  {
+   "level": 3,
+   "id": "the-night-when-it-worked",
+   "text": "The night when it worked"
+  },
+  {
+   "level": 3,
+   "id": "where-they-break",
+   "text": "Where they break"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "foundation",
+  "siegfried",
+  "psychohistory",
+  "minority",
+  "devs",
+  "univac",
+  "franchise"
+ ],
+ "links": [
+  "falls",
+  "ch6",
+  "ch7",
+  "fiction/god",
+  "method/record"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The stories are discussed from reference articles.",
+  "The wording of the rules of psychohistory was not compared with the novels."
+ ],
+ "data": []
+}

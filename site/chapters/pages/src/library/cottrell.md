@@ -1,7 +1,7 @@
 slug: library/cottrell
 title: Cottrell, The Ling Qi Jing
 part: 7 Library
-order: 54
+order: 55
 summary: A page by an amateur of Chinese oracles, with a table of the odds of all 125 answers.
 ---
 

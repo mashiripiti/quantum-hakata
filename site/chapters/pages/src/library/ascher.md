@@ -1,7 +1,7 @@
 slug: library/ascher
 title: Ascher, Malagasy sikidy, 1997
 part: 7 Library
-order: 45
+order: 46
 summary: The article that brought the algebra of sikidy to the notice of mathematicians.
 ---
 

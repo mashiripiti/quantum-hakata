@@ -1,7 +1,7 @@
 slug: library/zimcode
 title: Criminal Law Code of Zimbabwe
 part: 7 Library
-order: 112
+order: 113
 summary: The statute that replaced the Act of 1899 on 1 July 2006.
 ---
 
@@ -28,5 +28,5 @@ A statute says what is punishable and not what is done.
 | Page | Passage | Place in the work |
 |---|---|---|
 | [[accounts/law\|Hakata before the law]] | A charge that somebody is a witch, if it is made without reasonable grounds, is still an offence, and evidence about what is commonly associated with witchcraft may be given by experts. |  |
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | A new part of the code, sections 97 to 102, took its place. |  |
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | What the code of 2006 says, in short. |  |
+| [[ideas/chavunduka\|Can a law forbid witchcraft?]] | A new part of the code, sections 97 to 102, took its place. |  |
+| [[ideas/chavunduka\|Can a law forbid witchcraft?]] | What the code of 2006 says, in short. |  |

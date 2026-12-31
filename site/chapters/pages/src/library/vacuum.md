@@ -1,7 +1,7 @@
 slug: library/vacuum
 title: Lem, A perfect vacuum, 1971
 part: 7 Library
-order: 163
+order: 172
 summary: An encyclopaedia article on the book of reviews of books that do not exist.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/impossible-professor\|The impossible professor]] | One of them deals with two volumes by a Professor Kouska of Prague: De Impossibilitate Vitae, on the impossibility of life, and De Impossibilitate Prognoscendi, on the impossibility of forecasting. |  |
+| [[fiction/improbable\|The improbable]] | The review stands in A Perfect Vacuum, of 1971. |  |

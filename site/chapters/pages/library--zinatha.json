@@ -3,9 +3,9 @@
  "file": "pages/library--zinatha.html",
  "title": "Chavunduka, ZINATHA, 1986",
  "part": "7 Library",
- "order": 109,
+ "order": 110,
  "summary": "A chapter on the national association of healers by its president.",
- "words": 115,
+ "words": 98,
  "headings": [
   {
    "level": 3,
@@ -31,9 +31,7 @@
  "references": [
   "zinatha"
  ],
- "links": [
-  "ideas/chavunduka"
- ],
+ "links": [],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],

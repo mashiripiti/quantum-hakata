@@ -3,9 +3,9 @@
  "file": "pages/library--caludeind.html",
  "title": "Calude, Indeterminism and randomness",
  "part": "7 Library",
- "order": 204,
+ "order": 249,
  "summary": "An essay on what can be proved about random sequences.",
- "words": 117,
+ "words": 123,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "caludeind"
  ],
  "links": [
-  "ideas/lottery"
+  "fiction/lottery"
  ],
  "figures": [],
  "tables": 0,

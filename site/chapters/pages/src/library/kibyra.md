@@ -1,7 +1,7 @@
 slug: library/kibyra
 title: A new oracle from Kibyra, 2026
 part: 7 Library
-order: 43
+order: 44
 summary: The first report of an ankle bone oracle dug up in 2024 on a terrace of the agora of Kibyra.
 ---
 

@@ -1,0 +1,87 @@
+{
+ "slug": "fiction/oracles",
+ "file": "pages/fiction--oracles.html",
+ "title": "An oracle that is always right",
+ "part": "9 Science fiction",
+ "order": 3,
+ "summary": "What would be the matter with an oracle that never failed? Five answers from fiction: the question, the missing question, the reader, the looking, and the certainty. And a sixth, from people who are trying to build one.",
+ "words": 2147,
+ "headings": [
+  {
+   "level": 3,
+   "id": "granted",
+   "text": "Granted"
+  },
+  {
+   "level": 3,
+   "id": "the-question-is-wrong",
+   "text": "The question is wrong"
+  },
+  {
+   "level": 3,
+   "id": "the-question-is-missing",
+   "text": "The question is missing"
+  },
+  {
+   "level": 3,
+   "id": "the-reader-leans",
+   "text": "The reader leans"
+  },
+  {
+   "level": 3,
+   "id": "the-looking-changes-it",
+   "text": "The looking changes it"
+  },
+  {
+   "level": 3,
+   "id": "the-certainty-kills",
+   "text": "The certainty kills"
+  },
+  {
+   "level": 3,
+   "id": "the-oracle-in-a-box",
+   "text": "The oracle in a box"
+  },
+  {
+   "level": 3,
+   "id": "five-faults",
+   "text": "Five faults"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "litcharts",
+  "leguin",
+  "investigator",
+  "deepthought",
+  "wikihigh",
+  "dick74",
+  "lai",
+  "dick76",
+  "dune",
+  "cappel",
+  "dunemessiah",
+  "predictor",
+  "oracleai"
+ ],
+ "links": [
+  "method/questions",
+  "method/reading",
+  "ch7",
+  "fiction/seeing",
+  "ideas/chavunduka",
+  "method/power"
+ ],
+ "figures": [],
+ "tables": 1,
+ "values_to_fill": [],
+ "open_questions": [
+  "The novels are quoted from studies and guides that give the page.",
+  "The coin throws behind The Man in the High Castle are not preserved in anything we have read."
+ ],
+ "data": []
+}

@@ -1,7 +1,7 @@
 slug: library/skinner
 title: Skinner, Terrestrial astrology, 1980
 part: 7 Library
-order: 78
+order: 79
 summary: A history of geomancy from Arabia to the modern occult revival.
 ---
 

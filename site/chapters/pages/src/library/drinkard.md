@@ -1,7 +1,7 @@
 slug: library/drinkard
 title: Tutuola, The palm-wine drinkard, 1952
 part: 7 Library
-order: 196
+order: 238
 summary: A reference article on the novel.
 ---
 
@@ -27,4 +27,4 @@ The novel was not reread.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | Their fear they do not sell but lend, at an interest of £3 10s a month. |  |
+| [[fiction/africa\|Where the wall was never built]] | Their fear they do not sell but lend, at an interest of £3 10s a month. |  |

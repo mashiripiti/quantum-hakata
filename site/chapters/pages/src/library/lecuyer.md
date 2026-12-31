@@ -1,7 +1,7 @@
 slug: library/lecuyer
 title: L'Ecuyer, Random number generation, 2017
 part: 7 Library
-order: 218
+order: 263
 summary: A history by one of the makers of modern generators.
 ---
 

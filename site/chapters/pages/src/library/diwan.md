@@ -1,7 +1,7 @@
 slug: library/diwan
 title: Diwan, State law and popular belief, 2004
 part: 7 Library
-order: 113
+order: 114
 summary: A comparison of witchcraft laws in Africa.
 ---
 

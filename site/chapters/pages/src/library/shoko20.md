@@ -1,7 +1,7 @@
 slug: library/shoko20
 title: Shoko, Religion and healing, 2020
 part: 7 Library
-order: 125
+order: 127
 summary: An article on healers and prophets in Zimbabwe.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | He was its first president, while he was dean of social studies. |  |
+| [[ideas/chavunduka\|Can a law forbid witchcraft?]] | In 1980 Gordon Chavunduka, a sociologist who was also the first president of the healers’ association, printed his inaugural lecture in the journal of the University of Zimbabwe under the title “Witchcraft and the law in Zimbabwe”. |  |

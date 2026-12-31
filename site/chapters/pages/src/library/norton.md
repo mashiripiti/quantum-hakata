@@ -1,7 +1,7 @@
 slug: library/norton
 title: Norton, Ancient randomizers
 part: 7 Library
-order: 226
+order: 271
 summary: An essay by a philosopher of science.
 ---
 

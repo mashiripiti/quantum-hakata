@@ -1,7 +1,7 @@
 slug: library/heraclitean
 title: A reader of Somé, 2010
 part: 7 Library
-order: 122
+order: 123
 summary: A review on a private site.
 ---
 
@@ -27,4 +27,4 @@ One reader.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/some\|Malidoma Somé and the thing that knowledge can’t eat]] | One reader, who enjoyed the book, found that “the magical experiences themselves weirdly didn’t ring true”, and suspected that they were shaped by what Western readers expect of a shaman. |  |
+| [[ideas/some\|The thing that knowledge can’t eat]] | One reader, who enjoyed the book, found that “the magical experiences themselves weirdly didn’t ring true”, and suspected that they were shaped by what Western readers expect of a shaman. |  |

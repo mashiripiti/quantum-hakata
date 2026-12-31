@@ -1,7 +1,7 @@
 slug: library/oshoosi
 title: Orisha-Ifa vs. mathematics
 part: 7 Library
-order: 74
+order: 75
 summary: A text by practitioners in answer to readers who bring statistics to Ifá.
 ---
 

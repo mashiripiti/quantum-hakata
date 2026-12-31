@@ -1,0 +1,78 @@
+{
+ "slug": "fiction/africa",
+ "file": "pages/fiction--africa.html",
+ "title": "Where the wall was never built",
+ "part": "9 Science fiction",
+ "order": 11,
+ "summary": "Science fiction is often praised for bringing the spirit and the machine together. In some places nobody had taken them apart. A television that did not work, a death that was sold and a fear that was lent, a water spirit as a wrong hypothesis with good results, a game of cards for the future, and a god who is change.",
+ "words": 1586,
+ "headings": [
+  {
+   "level": 3,
+   "id": "a-wall-and-who-built-it",
+   "text": "A wall, and who built it"
+  },
+  {
+   "level": 3,
+   "id": "the-instrument-that-did-not-work",
+   "text": "The instrument that did not work"
+  },
+  {
+   "level": 3,
+   "id": "a-death-sold-a-fear-lent",
+   "text": "A death sold, a fear lent"
+  },
+  {
+   "level": 3,
+   "id": "a-spirit-as-a-wrong-hypothesis",
+   "text": "A spirit as a wrong hypothesis"
+  },
+  {
+   "level": 3,
+   "id": "a-place-that-is-already-inhabited",
+   "text": "A place that is already inhabited"
+  },
+  {
+   "level": 3,
+   "id": "who-owns-the-forecast",
+   "text": "Who owns the forecast"
+  },
+  {
+   "level": 3,
+   "id": "god-is-change",
+   "text": "God is change"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "talabi",
+  "ozbilen",
+  "lindfors",
+  "drinkard",
+  "moonsamy",
+  "musodza",
+  "musodza16",
+  "lagoon",
+  "binti",
+  "danley",
+  "spaceplace",
+  "eshun",
+  "earthseed"
+ ],
+ "links": [
+  "method/alternatives"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The claim that Musodza's novel is the first science fiction in Shona is its publisher's and has not been checked against library catalogues.",
+  "Whether any earlier fiction puts hakata and a computer in one room was not established.",
+  "Most of the novels are discussed from studies and reference articles."
+ ],
+ "data": []
+}

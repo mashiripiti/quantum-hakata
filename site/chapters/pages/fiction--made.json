@@ -1,0 +1,71 @@
+{
+ "slug": "fiction/made",
+ "file": "pages/fiction--made.html",
+ "title": "Stories that became machines",
+ "part": "9 Science fiction",
+ "order": 13,
+ "summary": "A story cannot foretell a machine, and yet a good many machines were in a story first. A word, a bomb, a way of sending a qubit, and the newest case, in which the machine has itself read the stories and learns from them how a machine behaves.",
+ "words": 1241,
+ "headings": [
+  {
+   "level": 3,
+   "id": "not-prophecy",
+   "text": "Not prophecy"
+  },
+  {
+   "level": 3,
+   "id": "a-word",
+   "text": "A word"
+  },
+  {
+   "level": 3,
+   "id": "a-bomb",
+   "text": "A bomb"
+  },
+  {
+   "level": 3,
+   "id": "a-way-of-sending-a-qubit",
+   "text": "A way of sending a qubit"
+  },
+  {
+   "level": 3,
+   "id": "a-machine-that-has-read-the-stories",
+   "text": "A machine that has read the stories"
+  },
+  {
+   "level": 3,
+   "id": "what-to-put-into-it",
+   "text": "What to put into it"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "rur",
+  "worldsetfree",
+  "lindley",
+  "teleport",
+  "alignpre",
+  "bye"
+ ],
+ "links": [
+  "method/score",
+  "falls",
+  "ideas/secrecy",
+  "fiction/god",
+  "fiction/foresight",
+  "accounts",
+  "accounts/law"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The study of 2026 on language models was read in its abstract and first part.",
+  "How large the effect is in the models that people actually use is not known."
+ ],
+ "data": []
+}

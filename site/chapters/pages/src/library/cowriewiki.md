@@ -1,7 +1,7 @@
 slug: library/cowriewiki
 title: Cowrie-shell divination
 part: 7 Library
-order: 55
+order: 56
 summary: An encyclopaedia article.
 ---
 

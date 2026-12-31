@@ -1,0 +1,37 @@
+{
+ "slug": "library/bye",
+ "file": "pages/library--bye.html",
+ "title": "Bye, on AI and science fiction, 2025",
+ "part": "7 Library",
+ "order": 152,
+ "summary": "A magazine article.",
+ "words": 87,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "bye"
+ ],
+ "links": [
+  "fiction/made"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

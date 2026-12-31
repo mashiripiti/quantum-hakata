@@ -1,7 +1,7 @@
 slug: library/falokun
 title: Falokun Fatunmbi, Mérìndínlógún
 part: 7 Library
-order: 57
+order: 58
 summary: A manual for casters of the sixteen cowries by a priest and author.
 ---
 

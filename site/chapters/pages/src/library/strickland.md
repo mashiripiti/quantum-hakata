@@ -1,7 +1,7 @@
 slug: library/strickland
 title: Strickland, Leibniz on number systems
 part: 7 Library
-order: 159
+order: 166
 summary: A chapter by a historian of philosophy who edits Leibniz's papers on binary.
 ---
 

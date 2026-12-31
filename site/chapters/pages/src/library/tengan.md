@@ -1,7 +1,7 @@
 slug: library/tengan
 title: Tengan, Of life and health, 2018
 part: 7 Library
-order: 129
+order: 131
 summary: A study of Dagara healing by a Dagara anthropologist.
 ---
 
@@ -27,4 +27,4 @@ The introduction was read.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/some\|Malidoma Somé and the thing that knowledge can’t eat]] | In his introduction healing is a cult among six, with a method of diagnosis and a language of its own that healer and patient must share. | pp. 2-14 |
+| [[ideas/some\|The thing that knowledge can’t eat]] | In his introduction healing is a cult among six, with a method of diagnosis and a language of its own that healer and patient must share. | pp. 2-14 |

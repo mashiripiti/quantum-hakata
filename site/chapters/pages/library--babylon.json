@@ -3,9 +3,9 @@
  "file": "pages/library--babylon.html",
  "title": "Borges, The lottery in Babylon, 1941",
  "part": "7 Library",
- "order": 193,
+ "order": 233,
  "summary": "An encyclopaedia article on the story.",
- "words": 184,
+ "words": 198,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,7 @@
   "babylon"
  ],
  "links": [
-  "ideas/lottery"
+  "fiction/lottery"
  ],
  "figures": [],
  "tables": 0,

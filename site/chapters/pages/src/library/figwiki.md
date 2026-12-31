@@ -1,7 +1,7 @@
 slug: library/figwiki
 title: Geomantic figures
 part: 7 Library
-order: 59
+order: 60
 summary: An encyclopaedia article on the sixteen Latin figures.
 ---
 

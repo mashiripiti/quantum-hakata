@@ -1,7 +1,7 @@
 slug: library/litcharts
 title: A guide to The left hand of darkness
 part: 7 Library
-order: 192
+order: 231
 summary: Quotations and a summary of chapter 5.
 ---
 
@@ -27,5 +27,6 @@ A study guide.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | It proves correct. |  |
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | People come to the place, Faxe says, mostly to learn which questions not to ask. |  |
+| [[fiction/oracles\|An oracle that is always right]] | It proves correct. |  |
+| [[fiction/oracles\|An oracle that is always right]] | (p. 74, in.) People come to the place, Faxe says, mostly to learn which questions not to ask. |  |
+| [[fiction/oracles\|An oracle that is always right]] | Unproof is the ground of action” (p. 75, in. |  |

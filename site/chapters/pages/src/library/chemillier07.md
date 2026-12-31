@@ -1,7 +1,7 @@
 slug: library/chemillier07
 title: Chemillier, Mathematics of oral tradition, 2007
 part: 7 Library
-order: 50
+order: 51
 summary: An article by an ethnomathematician who has worked with diviners in the south-west of Madagascar.
 ---
 

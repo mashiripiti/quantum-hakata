@@ -1,7 +1,7 @@
 slug: library/ertel
 title: Ertel, Appraisal of Carlson, 2009
 part: 7 Library
-order: 92
+order: 93
 summary: A recount of Carlson's figures by a psychologist sympathetic to astrology.
 ---
 

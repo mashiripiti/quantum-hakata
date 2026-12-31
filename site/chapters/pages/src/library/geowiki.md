@@ -1,7 +1,7 @@
 slug: library/geowiki
 title: Geomancy
 part: 7 Library
-order: 58
+order: 59
 summary: An encyclopaedia article on the art and its names.
 ---
 

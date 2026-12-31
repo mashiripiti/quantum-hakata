@@ -1,7 +1,7 @@
 slug: library/clarke
 title: Clarke's three laws
 part: 7 Library
-order: 148
+order: 153
 summary: The history of a sentence that everyone quotes.
 ---
 

@@ -1,0 +1,75 @@
+{
+ "slug": "fiction/lottery",
+ "file": "pages/fiction--lottery.html",
+ "title": "A world ruled by chance",
+ "part": "9 Science fiction",
+ "order": 7,
+ "summary": "Hand everything over to an honest lottery, and see what is left. A thief who cannot tell whether he was sentenced or drawn, decisions that are never final, a Company that nobody has seen, a government chosen by lot, and what all this has to do with a computer in somebody else’s building.",
+ "words": 2050,
+ "headings": [
+  {
+   "level": 3,
+   "id": "let-it",
+   "text": "Let it"
+  },
+  {
+   "level": 3,
+   "id": "how-it-grew",
+   "text": "How it grew"
+  },
+  {
+   "level": 3,
+   "id": "no-decision-is-final",
+   "text": "No decision is final"
+  },
+  {
+   "level": 3,
+   "id": "we-too-have-a-company",
+   "text": "We too have a Company"
+  },
+  {
+   "level": 3,
+   "id": "a-government-drawn-by-lot",
+   "text": "A government drawn by lot"
+  },
+  {
+   "level": 3,
+   "id": "one-person-with-a-die",
+   "text": "One person with a die"
+  },
+  {
+   "level": 3,
+   "id": "what-the-lots-are-for",
+   "text": "What the lots are for"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "babylon",
+  "sarlo",
+  "rani",
+  "caludeback",
+  "caludeind",
+  "certified",
+  "solarlottery",
+  "diceman"
+ ],
+ "links": [
+  "method/analysis",
+  "ideas/physicists",
+  "method/throw",
+  "histories/random-machines",
+  "ch4"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The story was not reread as a whole for this page. Its plot and the quotations are taken from studies that cite it, and the bibliography says which."
+ ],
+ "data": []
+}

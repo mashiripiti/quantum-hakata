@@ -1,7 +1,7 @@
 slug: library/musodza16
 title: On Musodza's novel republished, 2016
 part: 7 Library
-order: 185
+order: 213
 summary: A news report.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | The author had taken a dare: somebody had told him that complicated things could not be written in Shona. |  |
+| [[fiction/africa\|Where the wall was never built]] | The author had taken a dare: somebody had told him that complicated things could not be said in that language. |  |

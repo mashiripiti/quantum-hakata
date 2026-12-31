@@ -1,7 +1,7 @@
 slug: library/schucking
 title: Schucking, on the Pauli and Jung letters, 2002
 part: 7 Library
-order: 250
+order: 301
 summary: A physicist reviews the correspondence.
 ---
 

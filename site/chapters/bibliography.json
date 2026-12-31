@@ -76,6 +76,27 @@
   "via": null,
   "note": null
  },
+ "angels": {
+  "status": "read",
+  "text": "Angels and spaceships (F. Brown, 1954). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Angels_and_Spaceships",
+  "via": null,
+  "note": "The story Answer was first printed in this book."
+ },
+ "anxiety": {
+  "status": "read",
+  "text": "Anxiety is the dizziness of freedom (T. Chiang, 2019). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Anxiety_Is_the_Dizziness_of_Freedom",
+  "via": null,
+  "note": null
+ },
+ "oracleai": {
+  "status": "part",
+  "text": "Armstrong, S., Sandberg, A. and Bostrom, N. (2012). Thinking inside the box: controlling and using an oracle AI. <i>Minds and Machines</i> 22 (4), 299-324.",
+  "url": "https://stafforini.com/works/armstrong-2012-thinking-box-controlling/",
+  "via": null,
+  "note": "The abstract was read."
+ },
  "ascher": {
   "status": "part",
   "text": "Ascher, M. (1997). Malagasy <i>sikidy</i>: a case in ethnomathematics. <i>Historia Mathematica</i> 24, 376-395.",
@@ -103,6 +124,13 @@
   "url": "https://arxiv.org/abs/1903.00392",
   "via": null,
   "note": null
+ },
+ "barends": {
+  "status": "part",
+  "text": "Barends, R. et al. (2011). Loss and decoherence due to stray infrared light in superconducting quantum circuits. arXiv:1105.4642.",
+  "url": "https://arxiv.org/abs/1105.4642",
+  "via": null,
+  "note": "The abstract was read."
  },
  "bartos": {
   "status": "read",
@@ -230,6 +258,13 @@
   "via": null,
   "note": "Marked by its publisher as awaiting a check of its facts."
  },
+ "bye": {
+  "status": "read",
+  "text": "Bye, L. (2025). Why AI reading science fiction could be a problem. <i>Transformer</i>, 9 December.",
+  "url": "https://www.transformernews.ai/p/why-ai-reading-science-fiction-could",
+  "via": null,
+  "note": null
+ },
  "boesch": {
   "status": "via",
   "text": "Bösch, H., Steinkamp, F. and Boller, E. (2006). Examining psychokinesis: the interaction of human intention with random number generators. <i>Psychological Bulletin</i> 132.",
@@ -258,6 +293,13 @@
   "via": null,
   "note": "Undated copy; the latest work that it cites is of 2015."
  },
+ "cappel": {
+  "status": "read",
+  "text": "Cappel, R. Science fiction is a humanism: the 'open universe' ethics of Frank Herbert's <i>Dune</i>. American River College, 2012.",
+  "url": "https://thinkyou.bayhonors.org/wp-content/uploads/BHS_Papers/2012_Symposium/RichardCappelTheOpenUniverseEthicsofFrankHerbertsDune.pdf",
+  "via": null,
+  "note": "Quotes <i>Dune</i>, p. 296."
+ },
  "cardano": {
   "status": "read",
   "text": "Cardano, G. (written in the 16th century, printed 1663). <i>Liber de ludo aleae</i>. As presented by D. Bowman. Mathematical Association of America.",
@@ -278,6 +320,13 @@
   "url": "https://arxiv.org/abs/2503.20498",
   "via": null,
   "note": "Abstract read."
+ },
+ "brownanswer": {
+  "status": "read",
+  "text": "Chace, C. Favourite relevant SF short story. On F. Brown, Answer (1954).",
+  "url": "https://calumchace.com/favourite-relevant-sf-short-story/",
+  "via": null,
+  "note": null
  },
  "chav80": {
   "status": "read",
@@ -321,13 +370,6 @@
   "via": null,
   "note": null
  },
- "winstedt": {
-  "status": "part",
-  "text": "Cicero. <i>Letters to Atticus</i>, vol. 1. Translated by E. O. Winstedt. Letter I.12, Rome, 1 January 61 BC, with note.",
-  "url": "https://www.gutenberg.org/files/58418/58418-h/58418-h.htm",
-  "via": null,
-  "note": null
- },
  "clarke": {
   "status": "read",
   "text": "Clarke's three laws. Wikipedia, English. With the references to <i>Profiles of the future</i> (1962, revised 1973) and <i>Science</i> 159 (1968), 255.",
@@ -349,6 +391,13 @@
   "via": null,
   "note": null
  },
+ "eticlab": {
+  "status": "read",
+  "text": "Coding the digital occult: Vodun algorithms. Etic Lab, 21 November 2018.",
+  "url": "https://eticlab.co.uk/coding-the-digital-occult/",
+  "via": null,
+  "note": "Quotes <i>Count Zero</i>, p. 76."
+ },
  "coinwiki": {
   "status": "read",
   "text": "Coin flipping. Wikipedia, English.",
@@ -363,6 +412,20 @@
   "via": null,
   "note": null
  },
+ "cmb": {
+  "status": "part",
+  "text": "Cosmic microwave background. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+  "via": null,
+  "note": null
+ },
+ "cosmic": {
+  "status": "read",
+  "text": "Cosmic rays may soon stymie quantum computing. MIT, 26 August 2020. On Vepsäläinen, A. P. et al., <i>Nature</i>.",
+  "url": "https://physics.mit.edu/news/cosmic-rays-may-soon-stymie-quantum-computing/",
+  "via": null,
+  "note": null
+ },
  "costanza": {
   "status": "read",
   "text": "Costanza, S. (2023). Venus and astragals. <i>I quaderni del ramo d'oro on-line</i> 15, 21-42.",
@@ -374,6 +437,13 @@
   "status": "read",
   "text": "Cottrell, R. The Ling Qi Jing. With the odds of all 125 answers.",
   "url": "https://www.russellcottrell.com/VirtualYarrowStalks/LingQiJing.htm",
+  "via": null,
+  "note": null
+ },
+ "countzero": {
+  "status": "read",
+  "text": "Count Zero (W. Gibson, 1986). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Count_Zero",
   "via": null,
   "note": null
  },
@@ -419,13 +489,6 @@
   "via": null,
   "note": null
  },
- "wikimare": {
-  "status": "read",
-  "text": "Dambudzo Marechera. Wikipedia, English.",
-  "url": "https://en.wikipedia.org/wiki/Dambudzo_Marechera",
-  "via": null,
-  "note": null
- },
  "danley": {
   "status": "part",
   "text": "Danley, L. (2026). African spiritual-mathematical ways of knowing in Binti: an Afrocentric epistemological reading. <i>Imhotep</i> 1 (1).",
@@ -444,6 +507,20 @@
   "status": "read",
   "text": "de Moura, L. and Ullrich, S. (2021). The Lean 4 theorem prover and programming language. <i>Automated Deduction, CADE 28</i>.",
   "url": "https://lean-lang.org/papers/lean4.pdf",
+  "via": null,
+  "note": null
+ },
+ "definitely": {
+  "status": "read",
+  "text": "Definitely maybe (A. and B. Strugatsky, 1977). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Definitely_Maybe_(novel)",
+  "via": null,
+  "note": null
+ },
+ "devs": {
+  "status": "read",
+  "text": "Devs (television series by A. Garland, 2020). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Devs_(TV_series)",
   "via": null,
   "note": null
  },
@@ -524,6 +601,20 @@
   "via": null,
   "note": null
  },
+ "dune": {
+  "status": "part",
+  "text": "Dune (F. Herbert, 1965). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Dune_(novel)",
+  "via": null,
+  "note": null
+ },
+ "dunemessiah": {
+  "status": "read",
+  "text": "Dune Messiah (F. Herbert, 1969). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Dune_Messiah",
+  "via": null,
+  "note": null
+ },
  "eagle": {
   "status": "read",
   "text": "Eagle, A. (2018). Chance versus randomness. <i>Stanford Encyclopedia of Philosophy</i>.",
@@ -577,6 +668,13 @@
   "status": "read",
   "text": "Ertel, S. (2009). Appraisal of Shawn Carlson's renowned astrology tests. <i>Journal of Scientific Exploration</i> 23 (2), 125-137.",
   "url": "https://journalofscientificexploration.org/index.php/jse/article/view/99/37",
+  "via": null,
+  "note": null
+ },
+ "eshun": {
+  "status": "part",
+  "text": "Eshun, K. (2003). Further considerations on Afrofuturism. <i>CR: The New Centennial Review</i> 3 (2), 287-302.",
+  "url": "http://tradingfutures.pbworks.com/f/3.2eshun.pdf",
   "via": null,
   "note": null
  },
@@ -636,10 +734,31 @@
   "via": null,
   "note": "Pp. 16 and 33 to 44."
  },
+ "foundation": {
+  "status": "part",
+  "text": "Foundation series (I. Asimov, from 1942). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Foundation_series",
+  "via": null,
+  "note": null
+ },
+ "franchise": {
+  "status": "read",
+  "text": "Franchise (I. Asimov, 1955). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Franchise_(short_story)",
+  "via": null,
+  "note": null
+ },
  "ciphers": {
   "status": "read",
   "text": "From ciphers to confidentiality: secrecy, openness and priority in science. <i>British Journal for the History of Science</i>.",
   "url": "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/abs/from-ciphers-to-confidentiality-secrecy-openness-and-priority-in-science/6168FC1B2160EE91F047749D987A0743",
+  "via": null,
+  "note": null
+ },
+ "scholem": {
+  "status": "read",
+  "text": "From the bridge: Scholem's golems. Stanford University, Program in Writing and Rhetoric. With passages of G. Scholem, The golem of Prague and the golem of Rehovoth (June 1965).",
+  "url": "https://teachingwriting.stanford.edu/news/bridge-scholems-golems",
   "via": null,
   "note": null
  },
@@ -754,6 +873,20 @@
   "url": "https://www.pindula.co.zw/Gordon_Chavunduka",
   "via": null,
   "note": null
+ },
+ "greatzim": {
+  "status": "read",
+  "text": "Great Zimbabwe. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+  "via": null,
+  "note": null
+ },
+ "grover": {
+  "status": "part",
+  "text": "Grover's algorithm. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Grover%27s_algorithm",
+  "via": null,
+  "note": "For a million entries, a quarter of pi times a thousand steps: calculated by us."
  },
  "guinn": {
   "status": "read",
@@ -888,6 +1021,13 @@
   "via": null,
   "note": "In Korean."
  },
+ "hopkinson": {
+  "status": "read",
+  "text": "Interview with Nalo Hopkinson. <i>Challenging Destiny</i>.",
+  "url": "http://challengingdestiny.com/interviews/hopkinson.htm",
+  "via": null,
+  "note": null
+ },
  "irkwiki": {
   "status": "read",
   "text": "Irk Bitig. Wikipedia, English.",
@@ -1014,11 +1154,18 @@
   "via": null,
   "note": "Reports the count of twelve consultations by P. Mountfort (2016)."
  },
- "laing": {
-  "status": "via",
-  "text": "Laing, K. B. (1992). <i>Major Gentl and the Achimota wars</i>. Heinemann, Oxford.",
-  "url": "https://www.connotations.de/wp-content/uploads/2017/07/ngaboh-smart00701.pdf",
-  "via": "ngaboh",
+ "lasswitz": {
+  "status": "read",
+  "text": "Lasswitz, K. (1904). The universal library. Translated by E. Born. <i>Mithila Review</i>.",
+  "url": "https://mithilareview.com/?p=2798",
+  "via": null,
+  "note": null
+ },
+ "lasswitzde": {
+  "status": "read",
+  "text": "Lasswitz, K. Die Universalbibliothek. Projekt Gutenberg-DE.",
+  "url": "https://projekt-gutenberg.org/authors/kurd-lasswitz/books/bis-zum-nullpunkt-des-seins-und-andere-science-fiction-erzaehlungen/chapter/11",
+  "via": null,
   "note": null
  },
  "lawrence": {
@@ -1084,12 +1231,26 @@
   "via": null,
   "note": null
  },
+ "slowglass": {
+  "status": "read",
+  "text": "Light of other days (B. Shaw, <i>Analog</i>, August 1966). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Light_of_Other_Days",
+  "via": null,
+  "note": null
+ },
  "lindfors": {
   "status": "read",
   "text": "Lindfors, B. Amos Tutuola's television-handed ghostess. <i>ARIEL</i>, 69-77.",
   "url": "https://journalhosting.ucalgary.ca/index.php/ariel/article/view/31664/25740",
   "via": null,
   "note": "Quotes A. Y. Eke's review of a book by G. Parrinder (1958)."
+ },
+ "lindley": {
+  "status": "read",
+  "text": "Lindley, D. The birth of teleportation. <i>Physics</i> 18, 52 (2025), Quantum Milestones.",
+  "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.18.52",
+  "via": null,
+  "note": null
  },
  "lindon": {
   "status": "read",
@@ -1102,6 +1263,20 @@
   "status": "read",
   "text": "Lingqijing. Wikipedia, English.",
   "url": "https://en.wikipedia.org/wiki/Lingqijing",
+  "via": null,
+  "note": null
+ },
+ "brightest": {
+  "status": "read",
+  "text": "List of brightest stars. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/List_of_brightest_stars",
+  "via": null,
+  "note": "Distances only. The article on Rigel gives 848 light-years, give or take 65, from the Hipparcos satellite."
+ },
+ "lordoflight": {
+  "status": "read",
+  "text": "Lord of light (R. Zelazny, 1967). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Lord_of_Light",
   "via": null,
   "note": null
  },
@@ -1175,6 +1350,20 @@
   "via": null,
   "note": "Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page. Page numbers from Pordzik (2009) and Vambe (1980)."
  },
+ "mareins": {
+  "status": "part",
+  "text": "Marechera, D. (1990). <i>The black insider</i>. Edited by F. Veit-Wild. Baobab, Harare. Written in 1978.",
+  "url": "https://archive.org/details/blackinsider00mare",
+  "via": null,
+  "note": "Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page. Other pages from Pordzik and Pattison."
+ },
+ "marepenguin": {
+  "status": "part",
+  "text": "Marechera, D. (2022). <i>The house of hunger</i>. Penguin Classics, London. The publisher's free sample: introduction and the first pages of An interview with himself.",
+  "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241544259/9780241544259-sample.pdf",
+  "via": null,
+  "note": "The introduction, pp. vii-viii, and the interview, pp. 1-4, were read."
+ },
  "masoga": {
   "status": "read",
   "text": "Masoga, M., Nel, P. and Moleleki, M. (2004). African diviner-healers and oral performance: a perspective on Sepedi divination. <i>Acta Academica</i> 36 (1), 40-53.",
@@ -1210,6 +1399,13 @@
   "via": null,
   "note": null
  },
+ "menander": {
+  "status": "read",
+  "text": "Menander, <i>Monostichoi</i> 726, in Cicero, <i>Letters to Atticus</i> 1.12.1. Database of code-switching in Roman literature, University of Cambridge.",
+  "url": "https://csrl.classics.cam.ac.uk/detail.php?id=790",
+  "via": null,
+  "note": null
+ },
  "fitzroy": {
   "status": "read",
   "text": "Met Office. Robert FitzRoy and the early Met Office.",
@@ -1221,6 +1417,13 @@
   "status": "read",
   "text": "Metropolitan Museum of Art. Oracle bone, Shang dynasty, 67.43.14.",
   "url": "https://www.metmuseum.org/art/collection/search/42045",
+  "via": null,
+  "note": null
+ },
+ "midnight": {
+  "status": "read",
+  "text": "Midnight robber (N. Hopkinson, 2000). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Midnight_Robber",
   "via": null,
   "note": null
  },
@@ -1251,6 +1454,20 @@
   "url": "https://scispace.com/pdf/divination-expressed-through-poetry-the-divinatory-poems-of-508tkzprv8.pdf",
   "via": null,
   "note": null
+ },
+ "monday": {
+  "status": "read",
+  "text": "Monday begins on Saturday (A. and B. Strugatsky, 1965). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Monday_Begins_on_Saturday",
+  "via": null,
+  "note": null
+ },
+ "frame": {
+  "status": "part",
+  "text": "Montaigne, M. de. <i>The complete essays of Montaigne</i>. Translated by D. M. Frame. Stanford University Press, Stanford, 1958. Book I, 34, and book II, 28.",
+  "url": "https://archive.org/details/completeessaysof00mont",
+  "via": null,
+  "note": "Read as snippets in the public full-text search of the Internet Archive, which shows a few words round each hit and as a rule no page."
  },
  "moonsamy": {
   "status": "read",
@@ -1357,13 +1574,6 @@
   "via": null,
   "note": null
  },
- "ngaboh": {
-  "status": "read",
-  "text": "Ngaboh-Smart, F. (1997/98). Science and the re-representation of African identity in <i>Major Gentl and the Achimota wars</i>. <i>Connotations</i> 7 (1).",
-  "url": "https://www.connotations.de/wp-content/uploads/2017/07/ngaboh-smart00701.pdf",
-  "via": null,
-  "note": null
- },
  "nistbeacon": {
   "status": "read",
   "text": "NIST (2026). Interoperable randomness beacons: NIST randomness beacon, version 2.0. Project page.",
@@ -1375,6 +1585,13 @@
   "status": "read",
   "text": "No-cloning theorem. Wikipedia, English.",
   "url": "https://en.wikipedia.org/wiki/No-cloning_theorem",
+  "via": null,
+  "note": null
+ },
+ "nocomm": {
+  "status": "read",
+  "text": "No-communication theorem. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/No-communication_theorem",
   "via": null,
   "note": null
  },
@@ -1448,6 +1665,13 @@
   "via": null,
   "note": "After F. Graf, and Pausanias on Bura."
  },
+ "plutarch": {
+  "status": "part",
+  "text": "Plutarch. On tranquillity of mind, 5 and 6 (<i>Moralia</i> 467). Translated by W. C. Helmbold.",
+  "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_tranquillitate_animi*.html",
+  "via": null,
+  "note": null
+ },
  "mutapawar": {
   "status": "read",
   "text": "Portuguese-Mutapa conflicts. Wikipedia, English.",
@@ -1483,10 +1707,24 @@
   "via": null,
   "note": null
  },
+ "psychohistory": {
+  "status": "read",
+  "text": "Psychohistory (fictional). EPFL Graph Search.",
+  "url": "https://graphsearch.epfl.ch/en/concept/475304",
+  "via": null,
+  "note": null
+ },
  "decoherence": {
   "status": "read",
   "text": "Quantum decoherence. Wikipedia, English.",
   "url": "https://en.wikipedia.org/wiki/Quantum_decoherence",
+  "via": null,
+  "note": null
+ },
+ "teleport": {
+  "status": "part",
+  "text": "Quantum teleportation. Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_teleportation",
   "via": null,
   "note": null
  },
@@ -1504,12 +1742,40 @@
   "via": null,
   "note": null
  },
+ "investigator": {
+  "status": "read",
+  "text": "Quote origin: the answer to life, the universe and everything is forty-two (2022). <i>Quote Investigator</i>, 29 October.",
+  "url": "https://quoteinvestigator.com/2022/10/29/answer-universe/",
+  "via": null,
+  "note": null
+ },
+ "rur": {
+  "status": "read",
+  "text": "R.U.R. (K. Čapek, 1920). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/R.U.R.",
+  "via": null,
+  "note": null
+ },
  "rani": {
   "status": "read",
   "text": "Rani, S. I. and Elangovan, M. (2026). Refining the relationship between reality and infinity through the magical realistic vision of Jorge Luis Borges' The lottery in the Babylon and The Zahir. Journal article, vol. 20 (1), 344-346.",
   "url": "https://arimanokku.com/wp-content/uploads/2026/01/75-S.-Ilakkiya-Rani-Dr.-M.-Elangovan.pdf",
   "via": null,
   "note": "Used only for the sentences of Borges that it quotes."
+ },
+ "esa1919": {
+  "status": "read",
+  "text": "Relativity and the 1919 eclipse. European Space Agency.",
+  "url": "https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse",
+  "via": null,
+  "note": null
+ },
+ "mazer": {
+  "status": "read",
+  "text": "Religion, spirituality, and technology in the Sprawl trilogy. The Cyberspace, Hypertext and Critical Theory Web.",
+  "url": "https://cyberartsweb.org/cpace/scifi/gibson/mazer3.html",
+  "via": null,
+  "note": "Quotes <i>Count Zero</i>, pp. 76-77."
  },
  "resane": {
   "status": "read",
@@ -1581,6 +1847,27 @@
   "via": null,
   "note": null
  },
+ "yetzirah": {
+  "status": "part",
+  "text": "<i>Sefer Yetzirah</i> 2:4. Translated by J. Hammer. Sefaria, source sheet 711129.",
+  "url": "https://voices.sefaria.org/sheets/711129",
+  "via": null,
+  "note": null
+ },
+ "sciencenews": {
+  "status": "read",
+  "text": "Separating science fact from fiction in Netflix's 3 Body Problem. <i>Science News</i>. With J. Delabrouille.",
+  "url": "https://sciencenews.org/?p=3138910",
+  "via": null,
+  "note": null
+ },
+ "seventytwo": {
+  "status": "read",
+  "text": "Seventy-two letters (T. Chiang, 2000). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Seventy-Two_Letters",
+  "via": null,
+  "note": null
+ },
  "shallit92": {
   "status": "read",
   "text": "Shallit, J. (1992). Randomized algorithms in \"primitive\" cultures, or what is the oracle complexity of a dead chicken? <i>SIGACT News</i> 23 (4), 77-80.",
@@ -1623,6 +1910,13 @@
   "via": null,
   "note": null
  },
+ "siegfried": {
+  "status": "part",
+  "text": "Siegfried, T. (2006). <i>A beautiful math</i>, chapter 7. Joseph Henry Press, Washington.",
+  "url": "https://www.nationalacademies.org/read/11631/chapter/9",
+  "via": null,
+  "note": "Quotes the Foundation stories."
+ },
  "simmel": {
   "status": "read",
   "text": "Simmel, G. (1906). The sociology of secrecy and of secret societies. <i>American Journal of Sociology</i> 11, 441-498.",
@@ -1637,6 +1931,20 @@
   "via": null,
   "note": null
  },
+ "solarlottery": {
+  "status": "read",
+  "text": "Solar lottery (P. K. Dick, 1955). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Solar_Lottery",
+  "via": null,
+  "note": null
+ },
+ "solaris": {
+  "status": "read",
+  "text": "Solaris (S. Lem, 1961). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Solaris_(novel)",
+  "via": null,
+  "note": null
+ },
  "some94": {
   "status": "read",
   "text": "Somé, M. P. (1994). <i>Of water and the spirit: ritual, magic, and initiation in the life of an African shaman</i>. Putnam, New York.",
@@ -1648,6 +1956,13 @@
   "status": "read",
   "text": "Somé, Malidoma Patrice. In <i>Encyclopedia.com</i>.",
   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/some-malidoma-patrice",
+  "via": null,
+  "note": null
+ },
+ "spaceplace": {
+  "status": "read",
+  "text": "Space is the place (film with Sun Ra, 1974). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Space_Is_the_Place",
   "via": null,
   "note": null
  },
@@ -1676,6 +1991,13 @@
   "status": "read",
   "text": "Storm, L. and Thalbourne, M. A. (2001). Studies of the I Ching: I. A replication. <i>Journal of Parapsychology</i> 65.",
   "url": "https://www.aiprinc.org/documents/para-ac08_Storm%20and%20Thalbourne_2001.pdf",
+  "via": null,
+  "note": null
+ },
+ "storylife": {
+  "status": "read",
+  "text": "Story of your life (T. Chiang, 1998). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/Story_of_Your_Life",
   "via": null,
   "note": null
  },
@@ -1749,6 +2071,20 @@
   "via": null,
   "note": null
  },
+ "diceman": {
+  "status": "read",
+  "text": "The dice man (L. Rhinehart, 1971). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_Dice_Man",
+  "via": null,
+  "note": null
+ },
+ "deepthought": {
+  "status": "part",
+  "text": "<i>The hitchhiker's guide to the galaxy</i>: Deep Thought. LitCharts.",
+  "url": "https://www.litcharts.com/lit/the-hitchhiker-s-guide-to-the-galaxy/characters/deep-thought",
+  "via": null,
+  "note": "Page as given there."
+ },
  "lastquestion": {
   "status": "read",
   "text": "The last question (I. Asimov, 1956). Wikipedia, English.",
@@ -1763,10 +2099,24 @@
   "via": null,
   "note": null
  },
+ "babel": {
+  "status": "read",
+  "text": "The library of Babel (J. L. Borges, 1941). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel",
+  "via": null,
+  "note": "Quotes W. V. Quine."
+ },
  "babylon": {
   "status": "read",
   "text": "The lottery in Babylon (J. L. Borges, <i>Sur</i>, 1941). Wikipedia, English.",
   "url": "https://en.wikipedia.org/wiki/The_Lottery_in_Babylon",
+  "via": null,
+  "note": null
+ },
+ "machinestops": {
+  "status": "read",
+  "text": "The machine stops (E. M. Forster, 1909). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_Machine_Stops",
   "via": null,
   "note": null
  },
@@ -1783,6 +2133,13 @@
   "url": "https://experiments.theoriginaliching.com/en/experimentos/markov-consultas",
   "via": null,
   "note": "No author is named. We calculated the same values."
+ },
+ "minority": {
+  "status": "read",
+  "text": "The minority report (P. K. Dick, 1956). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_Minority_Report",
+  "via": null,
+  "note": null
  },
  "wikinine": {
   "status": "read",
@@ -1805,10 +2162,31 @@
   "via": null,
   "note": null
  },
+ "threebody": {
+  "status": "read",
+  "text": "The three-body problem (Liu Cixin, 2008). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)",
+  "via": null,
+  "note": null
+ },
+ "worldsetfree": {
+  "status": "read",
+  "text": "The world set free (H. G. Wells, 1914). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/The_World_Set_Free",
+  "via": null,
+  "note": "With L. Szilard's recollection."
+ },
  "tibaldini": {
   "status": "read",
   "text": "Tibaldini, M. Astragalomanteion, Sortes Sanctorum, Sortes Monacenses: stratification of gaming practices and cultural traditions from early Antiquity to the Middle Ages. <i>Mirabilia Journal</i> 37.",
   "url": "https://www.revistamirabilia.com/sites/default/files/pdfs/02._art._marco_tibaldini.pdf",
+  "via": null,
+  "note": null
+ },
+ "alignpre": {
+  "status": "part",
+  "text": "Tice, C., Radmard, P., Ratnam, S., Kim, A., Africa, D. D. and O'Brien, K. (2026). Alignment pretraining: AI discourse causes self-fulfilling (mis)alignment. arXiv:2601.10160.",
+  "url": "https://arxiv.org/abs/2601.10160",
   "via": null,
   "note": null
  },
@@ -1839,6 +2217,13 @@
   "url": "",
   "via": "zinwarn",
   "note": "The Act is listed by ZimLII; the council and its register at work are described by NewsDay."
+ },
+ "truenames": {
+  "status": "read",
+  "text": "True names (V. Vinge, 1981). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/True_Names",
+  "via": null,
+  "note": null
  },
  "turing39": {
   "status": "part",
@@ -1874,6 +2259,13 @@
   "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146",
   "via": null,
   "note": null
+ },
+ "univac": {
+  "status": "read",
+  "text": "UNIVAC and the 1952 presidential election. Engineering and Technology History Wiki.",
+  "url": "https://ethw.org/UNIVAC_and_the_1952_Presidential_Election",
+  "via": null,
+  "note": "The hour is the estimate of I. Chinoy."
  },
  "vb91": {
   "status": "read",
@@ -1966,6 +2358,13 @@
   "via": null,
   "note": null
  },
+ "predictor": {
+  "status": "read",
+  "text": "What's expected of us (T. Chiang, <i>Nature</i>, 6 July 2005). Wikipedia, English.",
+  "url": "https://en.wikipedia.org/wiki/What%27s_Expected_of_Us",
+  "via": null,
+  "note": null
+ },
  "wheeler83": {
   "status": "read",
   "text": "Wheeler, J. A. (1983). Law without law. In J. A. Wheeler and W. H. Zurek (eds), <i>Quantum theory and measurement</i>, 182-213. Princeton University Press.",
@@ -2000,13 +2399,6 @@
   "url": "https://en.wikipedia.org/wiki/Sikidy",
   "via": null,
   "note": "Used for dates that we could not check at their sources."
- },
- "wildseed": {
-  "status": "read",
-  "text": "Wild seed (O. E. Butler, 1980). Wikipedia, English.",
-  "url": "https://en.wikipedia.org/wiki/Wild_Seed_(novel)",
-  "via": null,
-  "note": null
  },
  "winch": {
   "status": "via",

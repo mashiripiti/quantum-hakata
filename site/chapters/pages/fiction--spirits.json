@@ -1,0 +1,83 @@
+{
+ "slug": "fiction/spirits",
+ "file": "pages/fiction--spirits.html",
+ "title": "Spirits in the machine",
+ "part": "9 Science fiction",
+ "order": 2,
+ "summary": "What would a spirit have to be for a programmer to accept it? Vodou in the computer network, Eshu as the operating system of a house, true names as passwords, gods who keep the manual to themselves, and a state institute with a Department of Predictions.",
+ "words": 1804,
+ "headings": [
+  {
+   "level": 3,
+   "id": "two-sentences-that-may-mean-the-same",
+   "text": "Two sentences that may mean the same"
+  },
+  {
+   "level": 3,
+   "id": "a-spirit-as-a-program",
+   "text": "A spirit as a program"
+  },
+  {
+   "level": 3,
+   "id": "whose-gods",
+   "text": "Whose gods?"
+  },
+  {
+   "level": 3,
+   "id": "this-study-has-done-the-same",
+   "text": "This study has done the same"
+  },
+  {
+   "level": 3,
+   "id": "the-true-name",
+   "text": "The true name"
+  },
+  {
+   "level": 3,
+   "id": "how-gods-are-made",
+   "text": "How gods are made"
+  },
+  {
+   "level": 3,
+   "id": "if-it-worked",
+   "text": "If it worked"
+  },
+  {
+   "level": 3,
+   "id": "what-is-a-spirit",
+   "text": "What is a spirit?"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "eticlab",
+  "countzero",
+  "mazer",
+  "hopkinson",
+  "midnight",
+  "truenames",
+  "lordoflight",
+  "monday"
+ ],
+ "links": [
+  "ideas/technology-and-magic",
+  "systems/ifa",
+  "method/throw",
+  "method/record",
+  "falls",
+  "ideas/secrecy",
+  "method/alternatives"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "Count Zero, Midnight Robber, True Names, Lord of Light and Monday Begins on Saturday are discussed from studies, interviews and reference articles.",
+  "No diviner or priest has told us what they think of these books."
+ ],
+ "data": []
+}

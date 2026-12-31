@@ -1,7 +1,7 @@
 slug: library/wikisikidy
 title: Sikidy
 part: 7 Library
-order: 85
+order: 86
 summary: An encyclopaedia article with a large bibliography.
 ---
 

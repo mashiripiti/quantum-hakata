@@ -1,7 +1,7 @@
 slug: library/tamura
 title: Tamura and Shikano, Random numbers from a cloud quantum computer, 2019
 part: 7 Library
-order: 267
+order: 322
 summary: A test of a machine with 20 qubits by the very circuit that we use.
 ---
 

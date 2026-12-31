@@ -1,7 +1,7 @@
 slug: library/aiforecast
 title: AI forecasting in 2026
 part: 7 Library
-order: 278
+order: 333
 summary: A survey of eleven analyses.
 ---
 

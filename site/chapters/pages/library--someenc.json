@@ -3,9 +3,9 @@
  "file": "pages/library--someenc.html",
  "title": "Somé in Encyclopedia.com",
  "part": "7 Library",
- "order": 128,
+ "order": 130,
  "summary": "A biographical entry.",
- "words": 110,
+ "words": 61,
  "headings": [
   {
    "level": 3,
@@ -26,9 +26,7 @@
  "references": [
   "someenc"
  ],
- "links": [
-  "ideas/some"
- ],
+ "links": [],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],

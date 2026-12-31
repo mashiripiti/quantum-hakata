@@ -1,7 +1,7 @@
 slug: library/dick65
 title: Dick, Schizophrenia and the Book of Changes, 1965
 part: 7 Library
-order: 171
+order: 185
 summary: An essay.
 ---
 
@@ -21,6 +21,4 @@ Opened and read, in whole or in the pages cited.
 
 ## What rests on it here
 
-| Page | Passage | Place in the work |
-|---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | The book was “analytical and diagnostic, not predictive”, and to be taken in “controlled doses”. |  |
+It was read as background. No sentence of the site depends on it.

@@ -1,7 +1,7 @@
 slug: library/kellynine
 title: Kelly, Arthur C. Clarke: two religious explorations, 2014
 part: 7 Library
-order: 175
+order: 194
 summary: An essay on faith in his stories.
 ---
 

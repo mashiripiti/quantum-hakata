@@ -3,9 +3,9 @@
  "file": "pages/library--tutani.html",
  "title": "Tutani, Chavunduka was a complete humanist, 2013",
  "part": "7 Library",
- "order": 131,
+ "order": 133,
  "summary": "An obituary by a former student.",
- "words": 103,
+ "words": 78,
  "headings": [
   {
    "level": 3,
@@ -26,9 +26,7 @@
  "references": [
   "tutani"
  ],
- "links": [
-  "ideas/chavunduka"
- ],
+ "links": [],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],

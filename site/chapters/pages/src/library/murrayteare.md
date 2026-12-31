@@ -1,7 +1,7 @@
 slug: library/murrayteare
 title: Murray and Teare, A coin landing on edge, 1993
 part: 7 Library
-order: 222
+order: 267
 summary: A physical experiment with a model.
 ---
 

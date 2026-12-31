@@ -1,7 +1,7 @@
 slug: library/nobelcircuits
 title: Superconducting circuits, Physics Today, 2025
 part: 7 Library
-order: 266
+order: 321
 summary: A history for physicists, on the occasion of the Nobel Prize.
 ---
 

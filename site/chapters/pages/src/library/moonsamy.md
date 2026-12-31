@@ -1,7 +1,7 @@
 slug: library/moonsamy
 title: Moonsamy, on The palm-wine drinkard, 2020
 part: 7 Library
-order: 184
+order: 212
 summary: An essay that claims the novel for science fiction.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | Nedine Moonsamy has since argued that the Drinkard is a pioneering work of just that kind, and the sale of the death is her chief exhibit. |  |
+| [[fiction/africa\|Where the wall was never built]] | It has been called a picture of a future in which one could be rid of such things as of any other inconvenience. |  |

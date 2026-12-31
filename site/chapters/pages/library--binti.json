@@ -3,9 +3,9 @@
  "file": "pages/library--binti.html",
  "title": "Okorafor, Binti, 2015",
  "part": "7 Library",
- "order": 165,
+ "order": 176,
  "summary": "A study guide with quotations.",
- "words": 81,
+ "words": 82,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,7 @@
   "binti"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/africa"
  ],
  "figures": [],
  "tables": 0,

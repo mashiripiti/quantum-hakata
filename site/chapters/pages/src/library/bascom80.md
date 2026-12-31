@@ -1,7 +1,7 @@
 slug: library/bascom80
 title: Bascom, Sixteen cowries, 1980
 part: 7 Library
-order: 47
+order: 48
 summary: The companion volume on divination with sixteen shells, from the verses of one diviner.
 ---
 

@@ -3,9 +3,9 @@
  "file": "pages/library--lindfors.html",
  "title": "Lindfors, on Tutuola's television hand",
  "part": "7 Library",
- "order": 182,
+ "order": 203,
  "summary": "An article on where the ghostess got her hand.",
- "words": 159,
+ "words": 156,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "lindfors"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/africa"
  ],
  "figures": [],
  "tables": 0,

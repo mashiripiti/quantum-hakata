@@ -1,7 +1,7 @@
 slug: library/lawrence
 title: Lawrence, Pointers, 2022
 part: 7 Library
-order: 245
+order: 291
 summary: A paper with a good short history of the measurement problem.
 ---
 

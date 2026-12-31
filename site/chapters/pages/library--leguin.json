@@ -3,9 +3,9 @@
  "file": "pages/library--leguin.html",
  "title": "Le Guin, The left hand of darkness, 1969",
  "part": "7 Library",
- "order": 179,
+ "order": 199,
  "summary": "A novel with a chapter on foretelling.",
- "words": 166,
+ "words": 156,
  "headings": [
   {
    "level": 3,
@@ -33,7 +33,7 @@
  ],
  "links": [
   "library/litcharts",
-  "ideas/science-fiction"
+  "fiction/oracles"
  ],
  "figures": [],
  "tables": 0,

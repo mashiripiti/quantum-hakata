@@ -1,7 +1,7 @@
 slug: library/nistbeacon
 title: NIST randomness beacon
 part: 7 Library
-order: 298
+order: 354
 summary: The page of the American standards institute.
 ---
 

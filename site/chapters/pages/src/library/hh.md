@@ -1,7 +1,7 @@
 slug: library/hh
 title: Hong and Henrich, Nuosu divination, 2024
 part: 7 Library
-order: 96
+order: 97
 summary: Field work among the Nuosu of south-west China, with counts of what diviners said and what clients accepted.
 ---
 

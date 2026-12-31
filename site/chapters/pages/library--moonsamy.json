@@ -3,9 +3,9 @@
  "file": "pages/library--moonsamy.html",
  "title": "Moonsamy, on The palm-wine drinkard, 2020",
  "part": "7 Library",
- "order": 184,
+ "order": 212,
  "summary": "An essay that claims the novel for science fiction.",
- "words": 111,
+ "words": 109,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "moonsamy"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/africa"
  ],
  "figures": [],
  "tables": 0,

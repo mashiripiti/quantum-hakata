@@ -1,0 +1,65 @@
+{
+ "slug": "fiction/seeing",
+ "file": "pages/fiction--seeing.html",
+ "title": "Nothing is seen without being struck",
+ "part": "9 Science fiction",
+ "order": 5,
+ "summary": "To see is to be hit by something. A stone, a crowd and a qubit show three things that follow from it: there is no safe place to look from, the look may change what is seen, and a machine that must not be looked at has to be kept in the dark.",
+ "words": 1142,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-stone",
+   "text": "The stone"
+  },
+  {
+   "level": 3,
+   "id": "the-look-that-costs-the-one-who-looks",
+   "text": "The look that costs the one who looks"
+  },
+  {
+   "level": 3,
+   "id": "the-look-that-changes-what-is-seen",
+   "text": "The look that changes what is seen"
+  },
+  {
+   "level": 3,
+   "id": "the-machine-that-must-not-be-seen",
+   "text": "The machine that must not be seen"
+  },
+  {
+   "level": 3,
+   "id": "the-aim",
+   "text": "The aim"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "marepenguin",
+  "cappel",
+  "egan",
+  "barends",
+  "cosmic",
+  "plutarch",
+  "frame"
+ ],
+ "links": [
+  "fiction/oracles",
+  "ch7",
+  "ideas/physicists",
+  "method/record",
+  "ch6"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The remark on the stone is quoted from the opening of a printed interview.",
+  "The passage from Dune is quoted after a study."
+ ],
+ "data": []
+}

@@ -3,9 +3,9 @@
  "file": "pages/library--dick74.html",
  "title": "Cover, interview with Philip K. Dick, 1974",
  "part": "7 Library",
- "order": 168,
+ "order": 181,
  "summary": "A conversation in Vertex.",
- "words": 84,
+ "words": 85,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "dick74"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/oracles"
  ],
  "figures": [],
  "tables": 0,

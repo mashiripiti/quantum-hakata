@@ -1,7 +1,7 @@
 slug: library/wikihigh
 title: The man in the high castle
 part: 7 Library
-order: 194
+order: 235
 summary: An encyclopaedia article.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | Dick wrote The Man in the High Castle, published in October 1962, with the help of the oracle that its characters use. |  |
+| [[fiction/oracles\|An oracle that is always right]] | Dick, came out in October 1962. |  |

@@ -1,7 +1,7 @@
 slug: library/vonneumann
 title: Von Neumann, Various techniques, 1951
 part: 7 Library
-order: 232
+order: 277
 summary: Three pages that every programmer half remembers.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/fitzroy
 title: FitzRoy at the Met Office
 part: 7 Library
-order: 286
+order: 341
 summary: A page from the archive of the office he founded.
 ---
 

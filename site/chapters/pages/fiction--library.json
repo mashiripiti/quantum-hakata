@@ -1,0 +1,65 @@
+{
+ "slug": "fiction/library",
+ "file": "pages/fiction--library.html",
+ "title": "The library of everything",
+ "part": "9 Science fiction",
+ "order": 9,
+ "summary": "Print every possible book, and the truth is certainly among them, with the date of your death and the cure for it. Why that is of no help whatever, what it has to do with four tablets, and how one tells an oracle from a library.",
+ "words": 1348,
+ "headings": [
+  {
+   "level": 3,
+   "id": "a-finite-number-of-books",
+   "text": "A finite number of books"
+  },
+  {
+   "level": 3,
+   "id": "the-truth-is-in-it",
+   "text": "The truth is in it"
+  },
+  {
+   "level": 3,
+   "id": "what-information-is",
+   "text": "What information is"
+  },
+  {
+   "level": 3,
+   "id": "the-smallest-universal-library-in-the-world",
+   "text": "The smallest universal library in the world"
+  },
+  {
+   "level": 3,
+   "id": "where-a-quantum-computer-comes-in-and-where-not",
+   "text": "Where a quantum computer comes in, and where not"
+  },
+  {
+   "level": 3,
+   "id": "how-to-catch-a-library-pretending-to-be-an-oracle",
+   "text": "How to catch a library pretending to be an oracle"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "lasswitz",
+  "babel",
+  "lasswitzde",
+  "grover"
+ ],
+ "links": [
+  "systems/binary",
+  "fiction/god",
+  "method/reading"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The size of the shelves was calculated by us from the figures in the stories.",
+  "Whether the older tale was known to the author of the later one is taken from a reference article."
+ ],
+ "data": []
+}

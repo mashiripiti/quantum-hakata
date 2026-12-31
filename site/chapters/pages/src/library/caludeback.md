@@ -1,7 +1,7 @@
 slug: library/caludeback
 title: Calude, Quantum randomness, 2017
 part: 7 Library
-order: 203
+order: 248
 summary: A chapter on whether quantum generators deserve the word true.
 ---
 
@@ -27,4 +27,4 @@ Abstract, first note and references.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/lottery\|The Company]] | Cristian Calude, who has worked on quantum randomness for years, and who puts “The Lottery in Babylon” in his bibliography and Qaphqa in a footnote, says that perfect randomness does not exist at all, for infinite sequences as for finite ones. |  |
+| [[fiction/lottery\|A world ruled by chance]] | Cristian Calude, who has worked on quantum randomness for years, and who puts “The Lottery in Babylon” in his bibliography and Qaphqa in a footnote, says that perfect randomness does not exist at all, for infinite sequences as for finite ones. |  |

@@ -1,7 +1,7 @@
 slug: library/rani
 title: Rani and Elangovan, on Borges, 2026
 part: 7 Library
-order: 188
+order: 219
 summary: A short article.
 ---
 
@@ -27,4 +27,4 @@ Used for its quotations only.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/lottery\|The Company]] | “No decision is final; all branch into others”. | pp. 344-346 |
+| [[fiction/lottery\|A world ruled by chance]] | “No decision is final; all branch into others”. | pp. 344-346 |

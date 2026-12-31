@@ -1,7 +1,7 @@
 slug: library/coinwiki
 title: Coin flipping
 part: 7 Library
-order: 206
+order: 251
 summary: An encyclopaedia article.
 ---
 

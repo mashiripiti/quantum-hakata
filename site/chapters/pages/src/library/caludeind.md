@@ -1,7 +1,7 @@
 slug: library/caludeind
 title: Calude, Indeterminism and randomness
 part: 7 Library
-order: 204
+order: 249
 summary: An essay on what can be proved about random sequences.
 ---
 
@@ -23,5 +23,5 @@ Opened and read, in whole or in the pages cited. Undated copy; the latest work t
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/lottery\|The Company]] | The notion is “mathematically vacuous”. |  |
-| [[ideas/lottery\|The Company]] | And that a process is random can be certified only by way of a theory. |  |
+| [[fiction/lottery\|A world ruled by chance]] | The notion is “mathematically vacuous”. |  |
+| [[fiction/lottery\|A world ruled by chance]] | And that a process is random can be certified only by way of a theory. |  |

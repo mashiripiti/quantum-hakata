@@ -1,7 +1,7 @@
 slug: library/finley
 title: Murphy, The Finley affair, 1996
 part: 7 Library
-order: 288
+order: 343
 summary: The history of one table of four numbers.
 ---
 

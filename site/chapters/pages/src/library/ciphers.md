@@ -1,7 +1,7 @@
 slug: library/ciphers
 title: From ciphers to confidentiality
 part: 7 Library
-order: 296
+order: 352
 summary: An article on how scientists hid and claimed discoveries.
 ---
 

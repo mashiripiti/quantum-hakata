@@ -1,7 +1,7 @@
 slug: library/riemer
 title: Riemer, Stoyan and Obreschkow, Cuboidal dice, 2014
 part: 7 Library
-order: 229
+order: 274
 summary: Experiments with blocks of unequal sides.
 ---
 

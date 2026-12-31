@@ -1,7 +1,7 @@
 slug: library/mj
 title: MuJoCo
 part: 7 Library
-order: 263
+order: 318
 summary: A program that computes how rigid bodies move and collide, free since 2022.
 ---
 

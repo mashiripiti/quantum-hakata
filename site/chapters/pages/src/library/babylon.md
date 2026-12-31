@@ -1,7 +1,7 @@
 slug: library/babylon
 title: Borges, The lottery in Babylon, 1941
 part: 7 Library
-order: 193
+order: 233
 summary: An encyclopaedia article on the story.
 ---
 
@@ -27,8 +27,8 @@ The story was not reread as a whole.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/lottery\|The Company]] | “The Lottery in Babylon” appeared in a magazine in Buenos Aires in 1941. |  |
-| [[ideas/lottery\|The Company]] | The lottery becomes general and secret, and in the end nothing in the city happens outside it. |  |
-| [[ideas/lottery\|The Company]] | Some say that he must be burned as a thief, others that he must be burned because chance has so decided. |  |
-| [[ideas/lottery\|The Company]] | There are places where one can leave a message, among them a sacred latrine named Qaphqa,. |  |
-| [[ideas/lottery\|The Company]] | It makes no difference, some say, whether the shadowy corporation exists or not, for Babylon “is nothing but an infinite game of chance”. |  |
+| [[fiction/lottery\|A world ruled by chance]] | Jorge Luis Borges described it in 1941, in “The Lottery in Babylon”. |  |
+| [[fiction/lottery\|A world ruled by chance]] | The lottery becomes general and secret, and in the end nothing in the city happens outside it. |  |
+| [[fiction/lottery\|A world ruled by chance]] | Some say that he must be burned as a thief, others that he must be burned because chance has so decided. |  |
+| [[fiction/lottery\|A world ruled by chance]] | There are places where one can leave a message, among them a sacred latrine named Qaphqa,. |  |
+| [[fiction/lottery\|A world ruled by chance]] | It makes no difference, some say, whether the shadowy corporation exists or not, for Babylon “is nothing but an infinite game of chance”. |  |

@@ -1,7 +1,7 @@
 slug: library/gneiting
 title: Gneiting and Raftery, Strictly proper scoring rules, 2005
 part: 7 Library
-order: 283
+order: 338
 summary: The theory of honest scores.
 ---
 

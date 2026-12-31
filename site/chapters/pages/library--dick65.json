@@ -3,9 +3,9 @@
  "file": "pages/library--dick65.html",
  "title": "Dick, Schizophrenia and the Book of Changes, 1965",
  "part": "7 Library",
- "order": 171,
+ "order": 185,
  "summary": "An essay.",
- "words": 88,
+ "words": 75,
  "headings": [
   {
    "level": 3,
@@ -26,9 +26,7 @@
  "references": [
   "dick65"
  ],
- "links": [
-  "ideas/science-fiction"
- ],
+ "links": [],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],

@@ -1,7 +1,7 @@
 slug: library/musodza
 title: On Musodza's first novel, 2011
 part: 7 Library
-order: 173
+order: 189
 summary: A news report.
 ---
 
@@ -27,4 +27,4 @@ The claim is the publisher's.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | The true cause turns out to be more frightening than the legend. |  |
+| [[fiction/africa\|Where the wall was never built]] | The true cause turns out to be more frightening than the legend. |  |

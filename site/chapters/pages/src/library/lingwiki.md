@@ -1,7 +1,7 @@
 slug: library/lingwiki
 title: Lingqijing
 part: 7 Library
-order: 66
+order: 67
 summary: An encyclopaedia article on the oracle of twelve discs.
 ---
 

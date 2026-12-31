@@ -1,7 +1,7 @@
 slug: library/zurek
 title: Zurek, From quantum to classical, 2002
 part: 7 Library
-order: 255
+order: 307
 summary: The best known essay on decoherence, revised after ten years.
 ---
 

@@ -3,9 +3,9 @@
  "file": "pages/library--caludeback.html",
  "title": "Calude, Quantum randomness, 2017",
  "part": "7 Library",
- "order": 203,
+ "order": 248,
  "summary": "A chapter on whether quantum generators deserve the word true.",
- "words": 129,
+ "words": 132,
  "headings": [
   {
    "level": 3,
@@ -32,7 +32,7 @@
   "caludeback"
  ],
  "links": [
-  "ideas/lottery"
+  "fiction/lottery"
  ],
  "figures": [],
  "tables": 0,

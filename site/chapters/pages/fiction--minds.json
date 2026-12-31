@@ -1,0 +1,64 @@
+{
+ "slug": "fiction/minds",
+ "file": "pages/fiction--minds.html",
+ "title": "Machines that think",
+ "part": "9 Science fiction",
+ "order": 10,
+ "summary": "If a machine became cleverer than we are, would it make a better oracle? The stories say that it would stop answering, or answer about us, or turn out to have been the world all along. From which it follows that the best quality of four tablets is that there is nobody at home.",
+ "words": 1287,
+ "headings": [
+  {
+   "level": 3,
+   "id": "a-better-oracle",
+   "text": "A better oracle?"
+  },
+  {
+   "level": 3,
+   "id": "the-one-that-lost-interest",
+   "text": "The one that lost interest"
+  },
+  {
+   "level": 3,
+   "id": "the-one-that-answered-with-ourselves",
+   "text": "The one that answered with ourselves"
+  },
+  {
+   "level": 3,
+   "id": "the-one-that-was-there-already",
+   "text": "The one that was there already"
+  },
+  {
+   "level": 3,
+   "id": "what-a-clever-oracle-would-do-wrong",
+   "text": "What a clever oracle would do wrong"
+  },
+  {
+   "level": 3,
+   "id": "in-praise-of-nobody",
+   "text": "In praise of nobody"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "golem",
+  "solaris",
+  "definitely",
+  "dick76"
+ ],
+ "links": [
+  "method/questions",
+  "method/record",
+  "fiction/seeing"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The novels are discussed from reference articles."
+ ],
+ "data": []
+}

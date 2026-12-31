@@ -1,7 +1,7 @@
 slug: library/simmel
 title: Simmel, The sociology of secrecy, 1906
 part: 7 Library
-order: 157
+order: 164
 summary: An essay by the German sociologist, in its first English version.
 ---
 

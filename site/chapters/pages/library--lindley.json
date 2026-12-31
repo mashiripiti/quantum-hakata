@@ -1,0 +1,37 @@
+{
+ "slug": "library/lindley",
+ "file": "pages/library--lindley.html",
+ "title": "Lindley, The birth of teleportation",
+ "part": "7 Library",
+ "order": 292,
+ "summary": "An article for the anniversary of the discovery.",
+ "words": 94,
+ "headings": [
+  {
+   "level": 3,
+   "id": "what-it-gives",
+   "text": "What it gives"
+  },
+  {
+   "level": 3,
+   "id": "how-far-it-was-read",
+   "text": "How far it was read"
+  },
+  {
+   "level": 3,
+   "id": "what-rests-on-it-here",
+   "text": "What rests on it here"
+  }
+ ],
+ "references": [
+  "lindley"
+ ],
+ "links": [
+  "fiction/made"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [],
+ "data": []
+}

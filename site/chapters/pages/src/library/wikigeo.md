@@ -1,7 +1,7 @@
 slug: library/wikigeo
 title: Arabic geomancy
 part: 7 Library
-order: 84
+order: 85
 summary: An encyclopaedia article.
 ---
 

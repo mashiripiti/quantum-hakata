@@ -3,9 +3,9 @@
  "file": "pages/library--ninebillion.html",
  "title": "Clarke, The nine billion names of God, 1953",
  "part": "7 Library",
- "order": 167,
+ "order": 179,
  "summary": "A story of some ten pages. A computer finishes the work of a monastery, and the stars go out.",
- "words": 140,
+ "words": 144,
  "headings": [
   {
    "level": 3,
@@ -33,7 +33,7 @@
  ],
  "links": [
   "library/wikinine",
-  "ideas/science-fiction"
+  "fiction/god"
  ],
  "figures": [],
  "tables": 0,

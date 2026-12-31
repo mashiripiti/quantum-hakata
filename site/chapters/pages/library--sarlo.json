@@ -3,9 +3,9 @@
  "file": "pages/library--sarlo.html",
  "title": "Sarlo, on Borges",
  "part": "7 Library",
- "order": 189,
+ "order": 221,
  "summary": "A chapter from a book on Borges.",
- "words": 196,
+ "words": 189,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "sarlo"
  ],
  "links": [
-  "ideas/lottery"
+  "fiction/lottery"
  ],
  "figures": [],
  "tables": 0,

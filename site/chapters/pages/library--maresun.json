@@ -3,9 +3,9 @@
  "file": "pages/library--maresun.html",
  "title": "Marechera, Black sunlight, 1980",
  "part": "7 Library",
- "order": 183,
- "summary": "The second book of Dambudzo Marechera, banned for a time in Zimbabwe.",
- "words": 156,
+ "order": 205,
+ "summary": "The novel from which the motto of the site is taken, p. 134 of the edition of 2009.",
+ "words": 131,
  "headings": [
   {
    "level": 3,
@@ -31,9 +31,7 @@
  "references": [
   "maresun"
  ],
- "links": [
-  "ideas/impossible-professor"
- ],
+ "links": [],
  "figures": [],
  "tables": 0,
  "values_to_fill": [],

@@ -1,0 +1,64 @@
+{
+ "slug": "fiction/improbable",
+ "file": "pages/fiction--improbable.html",
+ "title": "The improbable",
+ "part": "9 Science fiction",
+ "order": 8,
+ "summary": "A proof, from the theory of probability, that nobody exists. Where it goes wrong is the whole art of testing an oracle: a small number means nothing until somebody has named the thing beforehand.",
+ "words": 1340,
+ "headings": [
+  {
+   "level": 3,
+   "id": "the-proof",
+   "text": "The proof"
+  },
+  {
+   "level": 3,
+   "id": "a-wrong-door",
+   "text": "A wrong door"
+  },
+  {
+   "level": 3,
+   "id": "where-is-the-mistake",
+   "text": "Where is the mistake?"
+  },
+  {
+   "level": 3,
+   "id": "a-slip-of-the-professor-s",
+   "text": "A slip of the professor's"
+  },
+  {
+   "level": 3,
+   "id": "those-who-are-missing",
+   "text": "Those who are missing"
+  },
+  {
+   "level": 3,
+   "id": "on-the-impossibility-of-forecasting",
+   "text": "On the impossibility of forecasting"
+  },
+  {
+   "level": 3,
+   "id": "what-is-claimed-and-by-whom",
+   "text": "What is claimed, and by whom"
+  }
+ ],
+ "references": [
+  "vacuum",
+  "lemodds",
+  "lem84"
+ ],
+ "links": [
+  "method/reading",
+  "method/record",
+  "method/score",
+  "histories/forecasts"
+ ],
+ "figures": [],
+ "tables": 0,
+ "values_to_fill": [],
+ "open_questions": [
+  "The review was read in the English version printed in The New Yorker in 1978, as a university course has put it online. Whether the figure of 1:796 stands in the Polish text was not checked."
+ ],
+ "data": []
+}

@@ -1,8 +1,8 @@
 slug: library/maresun
 title: Marechera, Black sunlight, 1980
 part: 7 Library
-order: 183
-summary: The second book of Dambudzo Marechera, banned for a time in Zimbabwe.
+order: 205
+summary: The novel from which the motto of the site is taken, p. 134 of the edition of 2009.
 ---
 
 **Literature.** The work: [@maresun]
@@ -13,7 +13,7 @@ Address: `https://archive.org/details/blacksunlight0000mare`
 
 ## What it gives
 
-The passage on writing as though only one kind of reality subsisted, and the double who is told that he is an illusion.
+The sentence at the head of the front page, p. 134 of the edition of 2009.
 
 ## How far it was read
 
@@ -25,6 +25,4 @@ Quoted through critics, with the page of the edition that they used.
 
 ## What rests on it here
 
-| Page | Passage | Place in the work |
-|---|---|---|
-| [[ideas/impossible-professor\|The impossible professor]] | Marechera’s narrator, before he comes to Hamlet, writes of a child’s mind “clenching itself against the blow of sudden life”. |  |
+The motto of the site.

@@ -1,7 +1,7 @@
 slug: library/kelso
 title: Kelso, Witches and healers, 1993
 part: 7 Library
-order: 119
+order: 120
 summary: A letter from an American fellow who travelled among healers.
 ---
 
@@ -27,4 +27,4 @@ A visitor's report.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | They operate in groups”, he told an American visitor in 1993. | p. 12 |
+| [[ideas/chavunduka\|Can a law forbid witchcraft?]] | They operate in groups”, he told an American visitor in 1993. | p. 12 |

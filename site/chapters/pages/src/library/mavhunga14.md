@@ -1,7 +1,7 @@
 slug: library/mavhunga14
 title: On Mavhunga's Transient workspaces, 2014
 part: 7 Library
-order: 134
+order: 136
 summary: A report on a historian of technology at MIT who grew up in Zimbabwe.
 ---
 

@@ -3,9 +3,9 @@
  "file": "pages/library--egan.html",
  "title": "Quarantine, by Egan, 1992",
  "part": "7 Library",
- "order": 187,
+ "order": 216,
  "summary": "An encyclopaedia article on a novel.",
- "words": 102,
+ "words": 91,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "egan"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/seeing"
  ],
  "figures": [],
  "tables": 0,

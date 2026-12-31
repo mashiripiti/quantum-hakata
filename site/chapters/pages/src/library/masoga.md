@@ -1,7 +1,7 @@
 slug: library/masoga
 title: Masoga, Nel and Moleleki, 2004
 part: 7 Library
-order: 40
+order: 41
 summary: An article on the diviner as an oral performer among the Pedi, from interviews.
 ---
 

@@ -1,7 +1,7 @@
 slug: library/mungwini19
 title: Mungwini and others, Epistemic decolonization, 2019
 part: 7 Library
-order: 143
+order: 146
 summary: A discussion among philosophers.
 ---
 

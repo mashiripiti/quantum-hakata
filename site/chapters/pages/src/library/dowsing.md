@@ -1,7 +1,7 @@
 slug: library/dowsing
 title: Enright and Betz, Exchange on dowsing, 1999
 part: 7 Library
-order: 91
+order: 92
 summary: A critic and an experimenter argue about the same 843 trials near Munich.
 ---
 

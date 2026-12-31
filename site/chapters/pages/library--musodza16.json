@@ -3,9 +3,9 @@
  "file": "pages/library--musodza16.html",
  "title": "On Musodza's novel republished, 2016",
  "part": "7 Library",
- "order": 185,
+ "order": 213,
  "summary": "A news report.",
- "words": 87,
+ "words": 89,
  "headings": [
   {
    "level": 3,
@@ -27,7 +27,7 @@
   "musodza16"
  ],
  "links": [
-  "ideas/science-fiction"
+  "fiction/africa"
  ],
  "figures": [],
  "tables": 0,

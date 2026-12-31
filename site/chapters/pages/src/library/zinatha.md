@@ -1,7 +1,7 @@
 slug: library/zinatha
 title: Chavunduka, ZINATHA, 1986
 part: 7 Library
-order: 109
+order: 110
 summary: A chapter on the national association of healers by its president.
 ---
 
@@ -25,6 +25,4 @@ Read in part.
 
 ## What rests on it here
 
-| Page | Passage | Place in the work |
-|---|---|---|
-| [[ideas/chavunduka\|Gordon Chavunduka and the question that would not go away]] | In 1980, the year of independence, the Zimbabwe National Traditional Healers’ Association was formed. |  |
+It was read as background. No sentence of the site depends on it.

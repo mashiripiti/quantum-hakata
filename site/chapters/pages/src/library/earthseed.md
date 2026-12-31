@@ -1,7 +1,7 @@
 slug: library/earthseed
 title: Earthseed
 part: 7 Library
-order: 172
+order: 188
 summary: An encyclopaedia article on the religion in two novels by Octavia Butler.
 ---
 
@@ -23,4 +23,4 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | “God / Is Change”. |  |
+| [[fiction/africa\|Where the wall was never built]] | “God / Is Change”. |  |

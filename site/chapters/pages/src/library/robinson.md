@@ -1,7 +1,7 @@
 slug: library/robinson
 title: Robinson, Divination in ancient China, 1975
 part: 7 Library
-order: 77
+order: 78
 summary: A note in the journal of the Royal Statistical Society.
 ---
 

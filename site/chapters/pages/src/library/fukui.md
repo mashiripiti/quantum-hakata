@@ -1,7 +1,7 @@
 slug: library/fukui
 title: Fukui, The referee was right, and so was Lean, 2026
 part: 7 Library
-order: 272
+order: 327
 summary: An essay on peer review and machine proof, written within days of the events.
 ---
 

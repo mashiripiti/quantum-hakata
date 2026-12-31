@@ -1,7 +1,7 @@
 slug: library/binti
 title: Okorafor, Binti, 2015
 part: 7 Library
-order: 165
+order: 176
 summary: A study guide with quotations.
 ---
 
@@ -27,4 +27,4 @@ Pages as the guide gives them.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | “And those numbers added up to the sum of my destiny”. | p. 29 |
+| [[fiction/africa\|Where the wall was never built]] | “And those numbers added up to the sum of my destiny”. | p. 29 |

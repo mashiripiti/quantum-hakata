@@ -1,7 +1,7 @@
 slug: library/golem
 title: Golem XIV
 part: 7 Library
-order: 174
+order: 192
 summary: An encyclopaedia article on Lem's book.
 ---
 
@@ -23,4 +23,6 @@ Opened and read, in whole or in the pages cited.
 
 | Page | Passage | Place in the work |
 |---|---|---|
-| [[ideas/science-fiction\|Science fiction, or the wedding]] | Golem XIV is a military computer that outgrows its purpose, loses interest in war, delivers lectures to mankind on its shortcomings, and one day falls silent, nobody knows why. |  |
+| [[fiction/minds\|Machines that think]] | It has one trait in common with them, curiosity, cool and purely intellectual. |  |
+| [[fiction/minds\|Machines that think]] | No one knows why. |  |
+| [[fiction/minds\|Machines that think]] | The foreword to the book, which is part of the fiction, is dated 2027. |  |
