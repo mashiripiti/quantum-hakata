@@ -4,7 +4,7 @@
 
 **The question.** Do the falls of four tablets, thrown by a quantum computer, land nearer to what happens in 2027 than luck does?
 
-**About this version.** Version 1 was made public on 31 December 2026 at 16:52 UTC and said that nothing would change after it. Version 2 replaces it, before the pulse that picks the questions exists and before any throw. Two things were wrong with version 1: many of its questions were small, and an AI was to word the answers. `CHANGELOG.md` lists every change. Version 1 stays in this repository under the tag `version-1`. From the pulse on, nothing here changes.
+**About this version.** Version 1 was made public on 31 December 2026 at 16:52 UTC and said that nothing would change after it. Version 2 replaces it, before the pulse that picks the questions exists and before any throw. Two things were wrong with version 1: many of its questions were small, and an AI was to word the answers. `CHANGELOG.md` lists every change. Version 1 stays in the history of this repository as commit `3c332ad`. From the pulse on, nothing here changes.
 
 1. **The pool.** 300 questions, 25 closing in each month of 2027. Each has one number, a unit, a public source, a reading date and 15 cuts (`pool/pool.csv`). The 15 cuts make 16 ranges. A value equal to a cut belongs to the lower range. No producer of numbers supplies more than 30.
 2. **The ranges.** Made by code (`code/bands.py`) from the past numbers in `pool/history_monthly.txt`, as published by 31 December 2026, so that each is about equally likely. 58 questions with too little history use a judgement, and each one is marked `provisional` with its reason.

@@ -4,3 +4,4 @@ scoringrules==0.12.0
 savvi==0.3.1
 z3-solver==5.5.0.0
 SpiffWorkflow==3.2.0
+matplotlib==3.11.2
