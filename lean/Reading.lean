@@ -3,7 +3,7 @@ import Falls
 import Questions
 import Lean.Data.Json
 /-! The program that does the reading. `lean --run Reading.lean table` prints every possible reading of every question.
-`lean --run Reading.lean picked.json throw.json` prints the hundred readings of a throw. -/
+`lean --run Reading.lean picked.json throw.json` prints the 300 readings of a throw. -/
 open Hakata
 
 /-- The one sentence. It is a fixed frame: nothing in it is chosen when it is read. -/
@@ -40,8 +40,8 @@ def reading (picked thrown : String) : IO Unit := do
   let get := fun (f : String) => do IO.ofExcept (Lean.Json.parse (← IO.FS.readFile f))
   let order ← IO.ofExcept ((← get picked).getObjValAs? (Array Nat) "order")
   let shots ← IO.ofExcept ((← get thrown).getObjValAs? (Array Lean.Json) "falls")
-  if order.size != 100 || shots.size != 100 then throw (IO.userError "There must be 100 questions and 100 falls.")
-  for i in [0:100] do
+  if order.size != 300 || shots.size != 300 then throw (IO.userError "There must be 300 questions and 300 falls.")
+  for i in [0:300] do
     let raw ← IO.ofExcept (shots[i]!.getObjValAs? String "measured")
     match questions.find? (·.id == order[i]!), bits? raw with
     | some q, some t => IO.println (line q (i + 1) raw t)

@@ -6,7 +6,7 @@ by OpenTimestamps, which ties it to the Bitcoin blockchain, for nothing and with
   python3 ledger.py --check             checks the whole chain against itself and against the files"""
 import datetime as D, glob, hashlib, json, os, re, subprocess, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); LEDGER = os.path.join(ROOT, "ledger")
-WATCH = ["RULES.md", "pool/*", "lean/*.lean", "lean/lean-toolchain", "code/*.py", "code/*.sh", "code/*.js", ".github/workflows/*.yml", "locked/*", "results/*"]
+WATCH = ["RULES.md", "pool/*", "lean/*.lean", "lean/lean-toolchain", "code/*.py", "code/*.sh", "code/*.js", ".github/workflows/*.yml", "locked/*", "results/*", "results/raw/*"]
 sha = lambda f: hashlib.sha256(open(f, "rb").read()).hexdigest()
 entries = lambda: sorted(glob.glob(LEDGER + "/[0-9]*.json"))
 def files(): return {os.path.relpath(f, ROOT): sha(f) for w in WATCH for f in sorted(glob.glob(os.path.join(ROOT, w))) if os.path.isfile(f)}

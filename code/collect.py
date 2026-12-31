@@ -1,8 +1,9 @@
 """Reads the answers when they fall due. Each source is read once, on or after its reading date; later revisions are ignored.
+This program is blind: it opens the order of the questions and never the falls. The answer of every source is kept, with its fingerprint, in results/raw/.
 Series read by machine: see source(). The others (the yearly reports, the two tournaments, the levels of Lake Kariba and Lake Mead, world
-trade, the launches, the chip maker's sales, the mood index) have no plain data file. They are entered in results/readings.csv with a link, in a
-public commit that anyone can check against the source."""
-import calendar, csv, datetime, json, os, re, sys, urllib.request
+trade, the launches, the chip maker's sales, the mood index) have no plain data file. When they fall due they are listed in results/reading_sheet.csv,
+which holds no falls. Two readers fill in the value separately; it goes into results/readings.csv with a link, in a public commit."""
+import calendar, csv, datetime, gzip, hashlib, json, os, re, sys, urllib.request
 from bands import HERE
 R = os.path.join(HERE, "../results/readings.csv")
 FRED = dict(maize="PMAIZMTUSDM",copper="PCOPPUSDM",rice="PRICENPQUSDM",wheat="PWHEAMTUSDM",allcom="PALLFNFINDEXM",rand="EXSFUS",yen="EXJPUS",
@@ -53,22 +54,29 @@ def source(s, m):
     "asteroids": (f"https://ssd-api.jpl.nasa.gov/cad.api?dist-max=1LD&date-min={a}&date-max={z}&limit=1", lambda t: int(json.loads(t)["total"])),
     "enwiki": (f"https://wikimedia.org/api/rest_v1/metrics/edited-pages/new/en.wikipedia/user/content/monthly/{k(a)}/{k(nxt)}", lambda t: json.loads(t)["items"][0]["results"][0]["new_pages"]),
     }.get(s)
+def keep(i, t):
+    """The source's answer as it was received, and its SHA-256."""
+    b = t.encode(); os.makedirs(HERE + "/../results/raw", exist_ok=True); open(f"{HERE}/../results/raw/{i}.gz", "wb").write(gzip.compress(b, mtime=0)); return hashlib.sha256(b).hexdigest()
 def main(today):
     if not os.path.exists(HERE + "/../locked/picked.json"): return print("Nothing picked yet.")
     pool = {q["id"]: q for q in json.load(open(HERE + "/../pool/pool.json"))}; order = json.load(open(HERE + "/../locked/picked.json"))["order"]
     new = not os.path.exists(R); done = set() if new else {int(x["id"]) for x in csv.DictReader(open(R))}
+    sheet = []
     with open(R, "a", newline="") as f:
         w = csv.writer(f)
-        if new: w.writerow(["id", "value", "read_on", "evidence"])
+        if new: w.writerow(["id", "value", "read_on", "evidence", "sha256", "reader"])
         for i in order:
             q = pool[i]
             if i in done or q["read"] > today: continue
             src = source(q["series"], q["month"])
-            if not src: print("BY HAND:", i, q["question"], q["link"]); continue
-            try: v = src[1](get(src[0]))
+            if not src: sheet.append([i, q["question"], q["unit"], q["closes"], q["read"], q["source"], q["link"]]); continue
+            try: t = get(src[0]); v = src[1](t)
             except Exception as e: print("not yet:", i, q["series"], e); continue
             if v is None: print("not published yet:", i, q["question"]); continue
-            w.writerow([i, v, today, src[0]]); print("read", i, v)
+            w.writerow([i, v, today, src[0], keep(i, t), "machine"]); print("read", i, v)
+    with open(os.path.dirname(R) + "/reading_sheet.csv", "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["id", "question", "unit", "closes", "reading_date", "source", "link"]); w.writerows(sheet)
+    print(len(sheet), "questions due for two readers: results/reading_sheet.csv")
 def selftest():
     assert p_fred("observation_date,EXSFUS\n2027-01-01,16.2249\n2027-02-01,.\n", 1, 2) == 16.22 and p_fred("observation_date,X\n2027-02-01,.\n", 2, 2) is None
     assert p_gis("Year   Jan  Feb\n2027   151 ****\n", 1) == 1.51 and p_gis("2027   151 ****\n", 2) is None

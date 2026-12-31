@@ -1,4 +1,17 @@
-# Changes
+# Amendments
+
+## Version 3, 31 December 2026
+
+Published before the pulse that orders the questions existed, before the throw, and before any observation. The question set, its numbering, its cuts, the rule for the pulse and the reading are unchanged. The amendments follow a review of version 2 for statistical power and for threats to validity. Version 2 is commit `9727990`, and its rules were published in commit `c41d869`.
+
+1. **Sample size.** The primary analysis uses all 300 questions, where version 2 used 100. If the hit probability is 1/8, twice the value under H0, and other intervals are equally likely, the power is 0.89 with 300 questions and 0.38 with 100. The pulse orders all 300. The former selection of 100 remains as the display set.
+2. **Primary analysis.** Version 2 used the mean score alone. It has power 0.20 with 300 questions against the alternative in item 1, because it gives little weight to exact hits. The number of hits is added. The total level stays at 0.01, divided equally.
+3. **Statement of hypotheses.** H0, H1, the unit of analysis, the stopping rule, the treatment of missing data, multiplicity, sensitivity analyses and power are stated.
+4. **Device.** The counts of the sixteen vectors in the 4,000 test shots are published and used in a sensitivity analysis. Version 2 promised the test shots, but its code kept only the share of ones.
+5. **Job record.** The number of the job is published and time-stamped before its result is requested, together with the list of earlier jobs of the same account. In version 2 the number was written down but became public only with the result.
+6. **Observation.** The reading program stores the answer of each source with its SHA-256 value. Questions without a data file are read by two readers from a sheet without falls. A question that closes on the day of the throw is now excluded.
+7. **Last date.** No throw is made after 27 February 2027.
+8. **Language.** The protocol defines each term once.
 
 ## Version 2, 31 December 2026
 

@@ -1,6 +1,6 @@
 """The reading, in Python: the twin of lean/Reading.lean, which is the interpreter. Both must print the same line for every fall of every question.
   python3 read.py table                      every possible reading of every question
-  python3 read.py picked.json throw.json     the hundred readings of a throw"""
+  python3 read.py picked.json throw.json     the 300 readings of a throw"""
 import csv, json, sys
 from bands import HERE, band_of_fall
 FALLS = {int(r["range"]): (r["name"], r["meaning"]) for r in csv.DictReader(open(HERE + "/../pool/falls.csv"))}
@@ -25,5 +25,5 @@ if __name__ == "__main__":
             for place in (1, 2):
                 for b in range(16): print(line(q, place, f"{b:04b}"))
     else:
-        by = {q["id"]: q for q in pool}; order = json.load(open(sys.argv[1]))["order"]; shots = json.load(open(sys.argv[2]))["falls"]; assert len(order) == len(shots) == 100
+        by = {q["id"]: q for q in pool}; order = json.load(open(sys.argv[1]))["order"]; shots = json.load(open(sys.argv[2]))["falls"]; assert len(order) == len(shots) == 300
         for i, (q, f) in enumerate(zip(order, shots), 1): print(line(by[q], i, f["measured"]))

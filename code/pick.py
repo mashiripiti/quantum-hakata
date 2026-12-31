@@ -1,4 +1,5 @@
-"""One machine picks. A pulse of the NIST beacon, one that did not exist when these files went public, chooses 100 of the 300 questions.
+"""The pick. A pulse of the NIST beacon, one that did not exist when these files went public, puts the 300 questions in random order.
+The question in place i is answered by shot i of the throw. Within each month the first few in that order form the display set of 100.
 Which pulse is settled by the hour the files went public, as GitHub's own log records it: see SLOTS."""
 import datetime as D, hashlib, json, os, sys, urllib.error, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); L = os.path.join(HERE, "../locked/")
@@ -15,16 +16,15 @@ def slot(public):
     raise SystemExit("Public too late for every pulse in the rules. Set new ones and lock again.")
 
 def pick(value, pool):
-    out = []
-    for m in range(1, 13):
-        ids = [q["id"] for q in pool if q["month"] == m]
-        ids.sort(key=lambda i: hashlib.sha256(f"{value}|{i}".encode()).hexdigest())
-        out += sorted(ids[:QUOTA[m]])
-    return out                      # question 1 of the throw is out[0], and so on
+    return sorted((q["id"] for q in pool), key=lambda i: hashlib.sha256(f"{value}|{i}".encode()).hexdigest())      # the question in place 1 is the first, and so on
+
+def display(order, pool):
+    month = {q["id"]: q["month"] for q in pool}
+    return [i for m in range(1, 13) for i in sorted([i for i in order if month[i] == m][:QUOTA[m]])]
 
 def control(value):
-    """The control: a hundred throws by an ordinary calculation, from the same public pulse, so that nobody chooses them and anyone can repeat them."""
-    return [1 + int(hashlib.sha256(f"control|{value}|{i}".encode()).hexdigest(), 16) % 16 for i in range(1, 101)]
+    """The control arm: 300 falls by an ordinary calculation, from the same public pulse, so that nobody chooses them and anyone can repeat them."""
+    return [1 + int(hashlib.sha256(f"control|{value}|{i}".encode()).hexdigest(), 16) % 16 for i in range(1, 301)]
 
 def get(u):
     h = {"User-Agent": "quantum-hakata"}; key = os.environ.get("GITHUB_TOKEN")
@@ -68,4 +68,4 @@ if __name__ == "__main__":
     public = went_public(); s = slot(public); now = D.datetime.now(UTC)
     if now < s: print(f"Public since {public:%d %B %H:%M} UTC. The pick is the pulse of {s:%d %B %H:%M} UTC, which has not come yet."); sys.exit()
     value, src = value_at(s, now); pool = json.load(open(HERE + "/../pool/pool.json"))
-    json.dump({"source": src, "files_public_since": public.isoformat(), "value": value, "order": pick(value, pool), "control": control(value)}, open(out, "w"), indent=1); print(src)
+    order = pick(value, pool); json.dump({"source": src, "files_public_since": public.isoformat(), "value": value, "order": order, "display": display(order, pool), "control": control(value)}, open(out, "w"), indent=1); print(src)
