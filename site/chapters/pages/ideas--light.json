@@ -5,7 +5,7 @@
  "part": "0 Ideas",
  "order": -3,
  "summary": "What was the state of the universe at the moment the shutter fell? Marechera asked it in a novel written in 1978, and the answer runs through Rigel, an eclipse seen from an African island, Clarke’s extinguished stars, and a machine that must be kept in the dark.",
- "words": 1592,
+ "words": 1638,
  "headings": [
   {
    "level": 3,
@@ -62,7 +62,9 @@
   "histories/refrigerator",
   "ch7"
  ],
- "figures": [],
+ "figures": [
+  "ideas/stars-out.svg"
+ ],
  "tables": 1,
  "values_to_fill": [],
  "open_questions": [

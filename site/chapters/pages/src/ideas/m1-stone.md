@@ -39,7 +39,7 @@ The book and the child were thrown on the same heap by the same town. One could 
 
 ## The two stones on the tablet
 
-One of the four tablets is named *Kwami*. A Rhodesian official, Howman, wrote down in 1918 what he had been told about it: "the two stones" [@howman]. Face up it was the worst of luck for everyone except a hunter. For the hunter it was good, because the death it spoke of was that of the game ([[tablets/kwami]]).
+One of the four tablets is named *Kwami*. A Rhodesian official, Howman, wrote down in 1918 the explanation current in one district: "the two stones" [@howman]. Face up it was the worst of luck for everyone except a hunter. For the hunter it was good, because the death it spoke of was that of the game ([[tablets/kwami]]).
 
 There is the man with the dog again. One fall and one death, and whether it is good news depends on who has thrown and at what. The Shona record knows what Plutarch's joke knows: that an outcome does not have a value. It gets one from where you stand.
 

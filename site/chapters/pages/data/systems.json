@@ -45,66 +45,102 @@
   "16": 512
  },
  "errors_caught": {
-  "5": [
-   1.0,
-   0.0,
-   1.0
-  ],
-  "6": [
-   1.0,
-   0.0,
-   1.0
-  ],
-  "7": [
-   1.0,
-   0.0,
-   1.0
-  ],
-  "8": [
-   1.0,
-   0.0,
-   1.0
-  ],
-  "9": [
-   1.0,
-   0.0,
-   1.0
-  ],
-  "10": [
-   1.0,
-   0.0,
-   1.0
-  ],
-  "11": [
-   1.0,
-   0.0,
-   1.0
-  ],
-  "12": [
-   1.0,
-   1.0,
-   1.0
-  ],
-  "13": [
-   1.0,
-   0.0,
-   1.0
-  ],
-  "14": [
-   1.0,
-   1.0,
-   1.0
-  ],
-  "15": [
-   1.0,
-   1.0,
-   1.0
-  ],
-  "16": [
-   0.0,
-   1.0,
-   1.0
-  ]
+  "5": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 0,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 4
+  },
+  "6": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 0,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 4
+  },
+  "7": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 0,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 4
+  },
+  "8": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 0,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 4
+  },
+  "9": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 0,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 4
+  },
+  "10": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 0,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 4
+  },
+  "11": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 0,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 4
+  },
+  "12": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 4,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 11
+  },
+  "13": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 0,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 4
+  },
+  "14": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 4,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 11
+  },
+  "15": {
+   "one_line_wrong": 4,
+   "caught_by_even": 4,
+   "caught_by_pairs": 4,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 11
+  },
+  "16": {
+   "one_line_wrong": 4,
+   "caught_by_even": 0,
+   "caught_by_pairs": 4,
+   "caught": 4,
+   "more_lines_wrong": 11,
+   "more_caught": 11
+  }
  },
  "coins": {
   "whole_first": 0.5,

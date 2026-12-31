@@ -51,7 +51,7 @@ Table: When each star must have been put out, for all to vanish from the sky of 
 
 The monks had been at work for three centuries when the computer arrived. So Canopus had already gone when the first of them wrote down the first name, and Deneb before there was a monastery anywhere. The end of the world had been thrown before anyone asked the question. The names, the machine and the hundred days changed nothing. They only came out even.
 
-This is exactly what is said for divination by those who defend it with care: the tablets do not bring about what they show, and both were laid down together ([[ideas/physicists]]). Clarke, who believed nothing of the kind, wrote the best picture of it that exists. And a reader who has Marechera's sentence in his ear will see that the horror of the ending does not lie in the dark. The engineers are looking at something that is finished, and has been for a long time. They were happy under it.
+This is exactly what is said for divination by those who defend it with care: the tablets do not bring about what they show, and both were laid down together ([[ideas/physicists]]). Clarke, who believed nothing of the kind, wrote the best picture of it that exists. And readers who have Marechera's sentence in their ears will see that the horror of the ending does not lie in the dark. The engineers are looking at something that is finished, and has been for a long time. They were happy under it.
 
 Whether Marechera knew the story we have not found. He did not need it.
 
@@ -75,7 +75,7 @@ Light strikes. The builders of quantum computers know this better than anyone. I
 
 So a machine of this kind works at the bottom of a nest of boxes, each colder than the last, and the innermost ones are there to keep out light ([[histories/refrigerator]]). A single visible photon would be a stone through the window. The seer in many traditions goes into the dark in order to see. The machine has to be in the dark in order not to be seen, for whatever light finds out about it is a measurement made by nobody, and ruins the throw.
 
-And then, at the end, we do shine something in: a short pulse of microwaves, which comes back changed ([[ch7]]). That is the shutter. Before it falls there are sixteen possible pictures. What was the state of the four at precisely the moment? The best theory we have says that this question, too, is good grammar and has no answer.
+And then, at the end, we do shine something in: a short pulse of microwaves, which comes back changed ([[ch7]]). That is the shutter. Before it falls there are sixteen possible pictures. What was the state of the four at precisely the moment? By the usual reading of the theory this question, too, is good grammar and has no answer.
 
 ## What is claimed, and by whom
 

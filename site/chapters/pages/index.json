@@ -6,7 +6,7 @@
   "part": "0 Ideas",
   "order": -5,
   "summary": "The Zimbabwean writer who takes us in. A sentence about Hamlet on the last numbered page of his second novel, the thrown stone it comes from, and why a man who mocked every ancestor and every empire is the right person to open a study of four tablets and a quantum computer.",
-  "words": 2358
+  "words": 2356
  },
  {
   "slug": "ideas/stone",
@@ -15,7 +15,7 @@
   "part": "0 Ideas",
   "order": -4,
   "summary": "A man throws at a dog and hits something else. A child sees a stone coming and is asked whether he observed it. Two stones in Marechera, two stones on a Shona tablet, and what they teach about chance and about measurement.",
-  "words": 1056
+  "words": 1055
  },
  {
   "slug": "ideas/light",
@@ -24,7 +24,7 @@
   "part": "0 Ideas",
   "order": -3,
   "summary": "What was the state of the universe at the moment the shutter fell? Marechera asked it in a novel written in 1978, and the answer runs through Rigel, an eclipse seen from an African island, Clarke’s extinguished stars, and a machine that must be kept in the dark.",
-  "words": 1592
+  "words": 1638
  },
  {
   "slug": "ideas/double",
@@ -42,7 +42,7 @@
   "part": "0 Ideas",
   "order": -1,
   "summary": "The man-fish in the river, a family’s account of a healer and an illness, and the laughter of a writer who believed in none of it and could not leave it alone. What witchcraft is in his books, told with the caution that the living and the dead deserve.",
-  "words": 1278
+  "words": 1281
  },
  {
   "slug": "ideas/language",
@@ -51,7 +51,16 @@
   "part": "0 Ideas",
   "order": 0,
   "summary": "A boy loses his speech and reads of a prince who asked an oracle for his. What the oracle answered, what Marechera did to English, why he is learning to speak when he should learn to be silent, and in what language four tablets talk.",
-  "words": 977
+  "words": 988
+ },
+ {
+  "slug": "ideas/science-fiction",
+  "file": "pages/ideas--science-fiction.html",
+  "title": "Science fiction, or the wedding",
+  "part": "0 Ideas",
+  "order": 0,
+  "summary": "Entered through Marechera’s starlight. A ghost with a television in her palm, a water spirit in a laboratory, Lagos and Achimota, and then Clarke’s monks, Asimov, Le Guin’s foretellers, Dick and the I Ching, Lem, Egan and Butler.",
+  "words": 3757
  },
  {
   "slug": "ideas/chavunduka",
@@ -79,15 +88,6 @@
   "order": 3,
   "summary": "Clarke’s third law, read forwards and backwards. Magic as the technology that costs nothing, technology as a spell cast by difficulty, and divination described as an instrument with a specification.",
   "words": 1282
- },
- {
-  "slug": "ideas/science-fiction",
-  "file": "pages/ideas--science-fiction.html",
-  "title": "Science fiction, or the wedding",
-  "part": "0 Ideas",
-  "order": 5,
-  "summary": "Monks who rent a computer to finish the names of God, foretellers who show how useless a right answer is, a novelist who let an oracle write his plot, and two Zimbabwean writers who carried one water spirit from a river to a laboratory.",
-  "words": 3069
  },
  {
   "slug": "ideas/african-thought",
@@ -699,7 +699,7 @@
   "part": "7 Library",
   "order": 1,
   "summary": "The book in which Theodore Bent reported his excavations at Great Zimbabwe, and argued that the ruins had been built by strangers from the north. On that he was wrong.",
-  "words": 278
+  "words": 257
  },
  {
   "slug": "library/bird",
@@ -708,7 +708,7 @@
   "part": "7 Library",
   "order": 2,
   "summary": "A chapter in a yearly almanac for practitioners of magic, by Stephanie Rose Bird.",
-  "words": 498
+  "words": 494
  },
  {
   "slug": "library/bourdillon",
@@ -744,7 +744,7 @@
   "part": "7 Library",
   "order": 6,
   "summary": "The catalogue entry of a wooden tablet from Bikita, one of twelve given by H. N. Watters.",
-  "words": 241
+  "words": 219
  },
  {
   "slug": "library/caiado",
@@ -753,7 +753,7 @@
   "part": "7 Library",
   "order": 7,
   "summary": "The account by a Portuguese trader of the death of Gonçalo da Silveira, passed on in a letter of Luís Fróis and printed with a translation in the Documentos.",
-  "words": 280
+  "words": 281
  },
  {
   "slug": "library/santos",
@@ -762,7 +762,7 @@
   "part": "7 Library",
   "order": 8,
   "summary": "The report of a Portuguese Dominican who spent the years from 1586 to 1597 on the coast and the Zambezi. Theal printed the Portuguese and an English translation in 1901.",
-  "words": 342
+  "words": 344
  },
  {
   "slug": "library/edwards",
@@ -771,7 +771,7 @@
   "part": "7 Library",
   "order": 9,
   "summary": "A note by an official in the annual of the Rhodesian native department, volume 7.",
-  "words": 336
+  "words": 295
  },
  {
   "slug": "library/ellert",
@@ -780,7 +780,7 @@
   "part": "7 Library",
   "order": 10,
   "summary": "An illustrated handbook of tools, vessels, instruments and ornaments, written for the general reader in Zimbabwe.",
-  "words": 485
+  "words": 481
  },
  {
   "slug": "library/gelfand59",
@@ -825,7 +825,7 @@
   "part": "7 Library",
   "order": 15,
   "summary": "An article by a native commissioner of the Victoria district in the South African Journal of Science.",
-  "words": 978
+  "words": 974
  },
  {
   "slug": "library/hunt",
@@ -906,7 +906,7 @@
   "part": "7 Library",
   "order": 24,
   "summary": "An article by an anthropologist who learned to divine at Francistown and was given his set in 1989. It treats the oracle as a medical technology that has spread across peoples and languages.",
-  "words": 1281
+  "words": 1267
  },
  {
   "slug": "library/vb96",
@@ -960,7 +960,7 @@
   "part": "7 Library",
   "order": 30,
   "summary": "Four pages in the Native Affairs Department Annual by a missionary and student of Shona tradition. It is the only article we know of that is devoted to the names.",
-  "words": 309
+  "words": 290
  },
  {
   "slug": "library/werbner",
@@ -969,7 +969,7 @@
   "part": "7 Library",
   "order": 31,
   "summary": "A study of divination in the homes of the Western Kalanga, with fieldwork of 1964 to 1969. It prints two consultations from start to finish.",
-  "words": 1613
+  "words": 1589
  },
  {
   "slug": "library/bentbm",
@@ -1239,7 +1239,7 @@
   "part": "7 Library",
   "order": 61,
   "summary": "A program and its results: language models forecast with and without tarot and the I Ching.",
-  "words": 156
+  "words": 162
  },
  {
   "slug": "library/dowsing",
@@ -1257,7 +1257,7 @@
   "part": "7 Library",
   "order": 63,
   "summary": "A recount of Carlson’s figures by a psychologist sympathetic to astrology.",
-  "words": 160
+  "words": 166
  },
  {
   "slug": "library/ep",
@@ -1347,7 +1347,7 @@
   "part": "7 Library",
   "order": 73,
   "summary": "The third series and the sum of all three.",
-  "words": 173
+  "words": 179
  },
  {
   "slug": "library/storm25",
@@ -1365,7 +1365,7 @@
   "part": "7 Library",
   "order": 75,
   "summary": "The first two of three series in which people threw coins and a hit was defined beforehand.",
-  "words": 147
+  "words": 153
  },
  {
   "slug": "library/vs",
@@ -1383,7 +1383,7 @@
   "part": "7 Library",
   "order": 77,
   "summary": "A reflection by an anthropologist who has collected more than 600 consultations in Cameroon.",
-  "words": 116
+  "words": 117
  },
  {
   "slug": "library/chav80",
@@ -1536,7 +1536,7 @@
   "part": "7 Library",
   "order": 94,
   "summary": "A study of trade, cloth and status on the coast between 1450 and 1600, from Portuguese sources.",
-  "words": 136
+  "words": 137
  },
  {
   "slug": "library/shoko20",
@@ -2013,7 +2013,7 @@
   "part": "7 Library",
   "order": 147,
   "summary": "A prose work edited after his death.",
-  "words": 239
+  "words": 240
  },
  {
   "slug": "library/menander",
@@ -2049,7 +2049,7 @@
   "part": "7 Library",
   "order": 151,
   "summary": "An essay on utopia and destruction in his work.",
-  "words": 132
+  "words": 133
  },
  {
   "slug": "library/egan",
@@ -2085,7 +2085,7 @@
   "part": "7 Library",
   "order": 155,
   "summary": "Quotations and a summary of chapter 5.",
-  "words": 96
+  "words": 93
  },
  {
   "slug": "library/wikihigh",
@@ -2157,7 +2157,7 @@
   "part": "7 Library",
   "order": 163,
   "summary": "Forty-eight people and 350,757 tosses.",
-  "words": 126
+  "words": 131
  },
  {
   "slug": "library/bmkilwa",
@@ -2256,7 +2256,7 @@
   "part": "7 Library",
   "order": 174,
   "summary": "An encyclopaedia article on the prisoner who tossed a coin 10,000 times.",
-  "words": 78
+  "words": 83
  },
  {
   "slug": "library/keller",
@@ -2643,7 +2643,7 @@
   "part": "7 Library",
   "order": 217,
   "summary": "An encyclopaedia article.",
-  "words": 114
+  "words": 115
  },
  {
   "slug": "library/ford",
@@ -2652,7 +2652,7 @@
   "part": "7 Library",
   "order": 218,
   "summary": "The memories of one who worked on the attempt that failed.",
-  "words": 116
+  "words": 117
  },
  {
   "slug": "library/calib",
@@ -2697,7 +2697,7 @@
   "part": "7 Library",
   "order": 223,
   "summary": "A report on three generations of one processor.",
-  "words": 127
+  "words": 133
  },
  {
   "slug": "library/shikano",
@@ -2715,7 +2715,7 @@
   "part": "7 Library",
   "order": 225,
   "summary": "A history for physicists, on the occasion of the Nobel Prize.",
-  "words": 135
+  "words": 134
  },
  {
   "slug": "library/tamura",
@@ -2733,7 +2733,7 @@
   "part": "7 Library",
   "order": 227,
   "summary": "A report for general readers with references.",
-  "words": 101
+  "words": 102
  },
  {
   "slug": "library/leanbug2",
@@ -2769,7 +2769,7 @@
   "part": "7 Library",
   "order": 231,
   "summary": "An essay on peer review and machine proof, written within days of the events.",
-  "words": 152
+  "words": 157
  },
  {
   "slug": "library/itphistory",
@@ -2778,7 +2778,7 @@
   "part": "7 Library",
   "order": 232,
   "summary": "The standard history, by three who took part.",
-  "words": 93
+  "words": 99
  },
  {
   "slug": "library/leanwiki",
@@ -2787,7 +2787,7 @@
   "part": "7 Library",
   "order": 233,
   "summary": "An encyclopaedia article, kept up to date.",
-  "words": 81
+  "words": 86
  },
  {
   "slug": "library/leanrh",
@@ -2913,7 +2913,7 @@
   "part": "7 Library",
   "order": 247,
   "summary": "The history of one table of four numbers.",
-  "words": 89
+  "words": 93
  },
  {
   "slug": "library/nosek",

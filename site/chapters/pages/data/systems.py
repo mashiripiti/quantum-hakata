@@ -18,15 +18,17 @@ def checks(t): return dict(even=par(t[12]) == 0, pairs=t[1] ^ t[14] == t[2] ^ t[
 T = [derive(table(m)) for m in range(65536)]; assert all(all(checks(t).values()) for t in T)
 R["distinct"] = dict(sorted(Counter(len(set(t.values())) for t in T).items())); R["mean_distinct"] = sum(k * v for k, v in R["distinct"].items()) / 65536
 R["judge"] = sorted(Counter(t[12] for t in T).values()); R["last"] = sorted(set(Counter(t[16] for t in T).values())); R["same_all"] = sum(len(set(t.values())) == 1 for t in T); R["princes"] = dict(sorted(Counter(sum(par(v) == 0 for v in t.values()) for t in T).items()))
-import random; random.seed(1); D = {}
-for k in list(range(5, 17)):
-    n = c1 = c2 = c = 0
-    for _ in range(3000):
-        m = random.randrange(65536); e = 1 << random.randrange(4); t = table(m)
+D = {}   # the rules are sums, so whether an error e in figure k is caught does not depend on the table: all 15 errors of each computed figure
+for k in range(5, 17):
+    one = [0, 0, 0]; many = [0, 0]
+    for e in range(1, 16):
+        t = table(0)
         if k < 9: t[k] ^= e; t = derive(t)
         else: t = derive(t, (k, e))
-        q = checks(t); n += 1; c1 += not q["even"]; c2 += not q["pairs"]; c += not (q["even"] and q["pairs"])
-    D[k] = (c1 / n, c2 / n, c / n)
+        q = checks(t); a, b = not q["even"], not q["pairs"]
+        if e in (1, 2, 4, 8): one[0] += a; one[1] += b; one[2] += a or b
+        else: many[0] += 1; many[1] += a or b
+    D[k] = dict(one_line_wrong=4, caught_by_even=one[0], caught_by_pairs=one[1], caught=one[2], more_lines_wrong=many[0], more_caught=many[1])
 R["errors_caught"] = D
 # I Ching
 for name, p in dict(coins=(2, 6, 6, 2), stalks=(1, 5, 7, 3)).items():   # old broken, young whole, young broken, old whole /16
