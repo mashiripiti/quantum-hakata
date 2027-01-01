@@ -42,7 +42,7 @@
    [
     "The stone throws too",
     "The tablet that never lands",
-    "The names",
+    "The names of God",
     "Old light"
    ]
   ],
@@ -97,6 +97,7 @@
  },
  "tops": {
   "/fiction": 19,
+  "/ideas": 3,
   "/fiction/god": 19,
   "/fiction/stars": 20,
   "/fiction/library": 24,

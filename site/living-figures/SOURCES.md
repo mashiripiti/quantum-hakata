@@ -145,11 +145,6 @@
 ## Two coins, made anew
 - The pictures of the Janus coin were calmed with `tools/calm.py`: where the relief has a direction it stays sharp, where it is only grain it is smoothed. The original pictures and their licence stand above, unchanged.
 
-## 17. The stone throws too
-- Average granite, 3.9 g of uranium and 18 g of thorium in a tonne: Int. J. Environ. Res. Public Health 19 (2022) 8643, PMC9317411, Table 1. Potassium 40, 1,167 Bq/kg, the mean of ten granites: PMC7344817, Table 1. From these the rate of about seven decays a second in a cubic centimetre, with the whole chains.
-- The eight alpha energies of the uranium series: standard tables. The range in mica, R = 1.22 E^1.633 micrometres, is a fit from general knowledge and was not read in a paper.
-- The light of a decay is ours. A decay inside a stone gives none that an eye could see, and no sound.
-
 ## 18. The tablet that never lands
 - Schwarzschild's metric. Light: u'' + u = 3/2 rs u^2, solved for each point of the picture in steps of the angle. Test `tests/hole.mjs`: own time from r = 10 to the horizon 20.415 (known 20.415); late fall by e in 2.000 (known 2); edge of the shadow 2.598 (known 2.598); worst error of the picture's own steps 1.1e-5 radians.
 - The ring of dust, its colour and the stars are drawn. Its orbital speed, the shift of its light and the bending are worked out. The tablets are enlarged: at the size shown the hole would be smaller than a hand, and tides, which would break a tablet there, are left out.
@@ -159,15 +154,3 @@
 - After an idea of Arthur C. Clarke, "The Nine Billion Names of God" (1953). No word of it is used.
 - The sound of the pawl is worked out from damped tones chosen by ear, not measured on a machine.
 
-## 20. Old light
-- The same catalogue, with its distances. Those of many hundred light years are known only to a tenth or worse.
-- The tower, 10 m high and 5 m wide, and the wall, 9.7 m high, thirteenth to fourteenth century: World History Encyclopedia, "Great Zimbabwe". The place of the tower beside the wall is ours, not a survey.
-
-## 21. The watched stone
-- Itano, Heinzen, Bollinger, Wineland, Physical Review A 41 (1990) 2295, retold by W. M. Itano (NIST, general publication 899): about 5,000 beryllium ions, a wave of 256 ms, 1 to 64 looks; at 64 no more ions had turned than the error of 2 per cent. Idea: Misra and Sudarshan, J. Math. Phys. 18 (1977) 756 (known, not read for this).
-- The effect is measured on atoms, never on a stone. The fall itself is worked out by the solver.
-- The sound: Hertz's law for 0.85 kg on granite, and low tones of the rock chosen by ear.
-
-## 24. The monkeys' library
-- 27^44 = 9.55 x 10^62 lines. Test `tests/library.mjs`: 20,000 addresses there and back without an error; signs that agree with the motto 1.636 on the average (known 1.630).
-- After the thought of E. Borel (1913) and the library of J. L. Borges (1941), both named from general knowledge. No word of either is used.
