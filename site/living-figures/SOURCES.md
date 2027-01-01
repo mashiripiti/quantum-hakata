@@ -145,6 +145,15 @@
 ## Two coins, made anew
 - The pictures of the Janus coin were calmed with `tools/calm.py`: where the relief has a direction it stays sharp, where it is only grain it is smoothed. The original pictures and their licence stand above, unchanged.
 
+## 17. The stone throws too
+- Average granite, 3.9 g of uranium and 18 g of thorium in a tonne: Int. J. Environ. Res. Public Health 19 (2022) 8643, PMC9317411, Table 1. Potassium 40, 1,167 Bq/kg, the mean of ten granites: PMC7344817, Table 1. From these the rate of about seven decays a second in a cubic centimetre, with the whole chains.
+- The eight alpha energies of the uranium series: standard tables. The range in mica, R = 1.22 E^1.633 micrometres, is a fit from general knowledge and was not read in a paper.
+- The stone is worked out grain by grain: about six hundred crystals, one to five millimetres wide, that grow against one another. Pink potassium feldspar, milky plagioclase, quartz and black mica. The breaks follow the cleavage of each crystal, and quartz breaks in shells. The shares of the four minerals, the shapes and the colours follow general knowledge of granite; no single stone was measured and no photograph is used.
+- Quartz bends light with the index 1.55, zircon with 1.95. Zircon grows as a square prism with a pyramid at each end, axes 1 to 0.905 (general knowledge).
+- Potassium sits in the pink feldspar and the mica, uranium and thorium in the zircon, and the zircon in the mica. That is where the flashes come from.
+- The way in is a picture and not a survey: crystals with plane faces that close up against one another, clear quartz with a few small inclusions, pink and milky feldspar with its planes of cleavage, leaves of brown mica. The dark rings in the mica are real: such haloes stand round zircons in thin slices of granite, and each ring ends where one kind of particle stops.
+- The light of a decay is ours. A decay inside a stone gives none that an eye could see, and no sound. It lights the crystal in which it happens.
+
 ## 18. The tablet that never lands
 - Schwarzschild's metric. Light: u'' + u = 3/2 rs u^2, solved for each point of the picture in steps of the angle. Test `tests/hole.mjs`: own time from r = 10 to the horizon 20.415 (known 20.415); late fall by e in 2.000 (known 2); edge of the shadow 2.598 (known 2.598); worst error of the picture's own steps 1.1e-5 radians.
 - The ring of dust, its colour and the stars are drawn. Its orbital speed, the shift of its light and the bending are worked out. The tablets are enlarged: at the size shown the hole would be smaller than a hand, and tides, which would break a tablet there, are left out.

@@ -11,17 +11,18 @@ The moving objects of https://project-hakata.pages.dev. Each is computed in the 
 | 3 | The decision | `src/decision.js` |
 | 4 | Three hundred throws, a graph that builds itself | `src/graphs.js`, `src/throws-rehearsal.json` |
 | 5 | The quantum computer | `src/quantum-computer.js` |
-| 10 | Two coins | `src/two-coins.js` |
-| 13 | The cube of four dimensions | `src/four-cube.js` |
 | 6 | From the hand to the junction | `src/depth.js` |
 | 7 | The floating magnet | `src/floating.js`, `src/magnet.js`, `src/rigid.js` |
 | 8 | The passage through the wall | `src/passage.js`, `src/wave1d.js`, `src/tap.js` |
 | 9 | Two slits | `src/slits.js` |
+| 10 | Two coins | `src/two-coins.js` |
 | 11 | The game of two players | `src/game.js`, `src/ring.js` |
 | 12 | Three polarisers | `src/polarisers.js` |
+| 13 | The cube of four dimensions | `src/four-cube.js` |
 | 14 | The atom | `src/atom.js`, `src/orbitals.js` |
 | 15 | The fading state | `src/fading.js` |
 | 16 | One whole throw | `src/whole-throw.js`, `src/field-falls.json` |
+| 17 | The stone throws too | `src/stone.js`, `src/granite-cube.js`, `src/zircon.js` |
 | 18 | The tablet that never lands | `src/hole.js` |
 | 19 | The names of God | `src/names.js`, `src/sky.js`, `src/galaxy.js`, `src/stars.json`, `src/tick-sound.js` |
 
