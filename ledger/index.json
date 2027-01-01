@@ -96,8 +96,8 @@
   ],
   "fingerprint": "af95d7de5b6585e591f5f401f8a3b22041f94f7aed1364a95b2866a55f6db30f",
   "previous": "083ce510b15554ae67c1f3e0764d941b8474200095f006ed063dcdb6a16bdf7e",
-  "stamp": "pending",
-  "bitcoin_block": null
+  "stamp": "confirmed",
+  "bitcoin_block": 982504
  },
  {
   "entry": 4,
@@ -114,7 +114,7 @@
   ],
   "fingerprint": "abafceddf743831a944349af5589c412aedee804f62d1bb3e7200a1c54813468",
   "previous": "af95d7de5b6585e591f5f401f8a3b22041f94f7aed1364a95b2866a55f6db30f",
-  "stamp": "pending",
-  "bitcoin_block": null
+  "stamp": "confirmed",
+  "bitcoin_block": 982512
  }
 ]
