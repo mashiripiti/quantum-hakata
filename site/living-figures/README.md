@@ -37,7 +37,9 @@ Each needs what it imports from `src/`, and `src/figures.css`. The older demonst
 
 The caption of each figure stands in `index.html`. Sources and tests: `SOURCES.md`.
 
-**Changed on 1 January 2027, take again:** `src/names.js` with `src/galaxy.js` and `assets/milky.webp` (the Milky Way is a soft band with dark lanes and unresolved stars; brighter stars of unequal size; walls and a tower on the horizon). `src/two-coins.js`, `src/coin-room.js`, `src/coin.js` and `assets/coins/` (large coins, the light follows them up, the field of Janus is calmer). `src/hole.js` (about twenty times less work for the graphics card).
+**Changed on 1 January 2027, take again:** `src/names.js` with `src/galaxy.js` and `assets/milky.webp` (the Milky Way is a soft band with dark lanes and unresolved stars; brighter stars of unequal size; walls and a tower on the horizon). `src/two-coins.js`, `src/coin-room.js`, `src/coin.js` and `assets/coins/` (large coins, the light follows them up, the field of Janus is calmer). `src/hole.js` (far less work for the graphics card; the tablets stay whole, turn their carved faces to us and take the light of the ring; phones and weak machines get steps 1.6 times as long). `src/base.js` (without WebGL a still picture from `assets/stills/` stands in the place of the object).
+
+**Ready for the site now: 18, the black hole, and 19, the names of God.** Take the two source files with all that they import, `assets/milky.webp` and `assets/stills/`.
 
 The numbers 17 to 32 follow `THE SECOND SIXTEEN.md`. Captions stand in `index.html` beside each object.
 
