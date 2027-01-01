@@ -163,3 +163,13 @@
 - After an idea of Arthur C. Clarke, "The Nine Billion Names of God" (1953). No word of it is used.
 - The sound of the pawl is worked out from damped tones chosen by ear, not measured on a machine.
 
+## 20. Old light
+- The same catalogue, with its distances. Those of many hundred light years are known only to a tenth or worse.
+- The walls: dry granite without mortar. Mean face of a block 22 cm wide; courses 6 to 9 cm in the old walls (class P), 9 to 14 cm in the late ones (class Q); the old courses uneven, the late ones level; batter 1 in 6 to 1 in 34: P. Walker, "The dry-stone walls of Great Zimbabwe" (1995 paper, read at core.ac.uk, 286044505).
+- The Conical Tower: about 10 m high and 5.5 m wide at the foot (archeyes.com, "Great Zimbabwe", gives 9 and 5.5; World History Encyclopedia 10 and 5; we take 10 and 5.5). The top, 2.8 m, and the curve of the batter were measured by eye from two photographs on Wikimedia Commons: Andrew Moore, 2019, CC BY-SA 2.0, and Fanny Schertzer, 2015, CC BY 3.0. They were used for measure only; nothing of them is in the object. Colours, lichen and the black streaks of rain also follow them.
+- The great wall, here 7.5 m on its inner side, the low old walls in front and their places are ours, not a survey.
+- The years of building, about 1100 to 1450: the usual span in the literature (UNESCO, Great Zimbabwe National Monument).
+- A star behind stone is neither named nor touched: for every star near the pointer a ray is sent from the eye and tested against the tower and the walls. Tested: no hidden star was named.
+- The light of a star on the stones is drawn many thousand times too strong, or nobody would see it. Where it falls, and the shadows, follow the true direction of the star. The sky turns forty times faster than it does.
+- The Milky Way: outline real (d3-celestial). The dust: the Great Rift from Cygnus to Centaurus, the Coalsack beside the Cross and the Pipe are in their real places; their threads, and the faint stars, are drawn.
+

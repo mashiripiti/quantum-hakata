@@ -25,6 +25,7 @@ The moving objects of https://project-hakata.pages.dev. Each is computed in the 
 | 17 | The stone throws too | `src/stone.js`, `src/granite-cube.js`, `src/zircon.js` |
 | 18 | The tablet that never lands | `src/hole.js` |
 | 19 | The names of God | `src/names.js`, `src/sky.js`, `src/galaxy.js`, `src/stars.json`, `src/tick-sound.js` |
+| 20 | Old light | `src/old-light.js`, `src/dry-stone.js`, `src/sky.js`, `src/galaxy.js`, `src/stars.json` |
 
 Claims, sources and tests: `SOURCES.md`.
 
